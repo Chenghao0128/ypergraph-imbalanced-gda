@@ -1,0 +1,12 @@
+Preparing airport_europe airport_usa IF 10.0 seed 200 counts [47, 21, 10, 102]
+Hypergraph {'adj_edges': 985, 'generator_edges': 1089, 'total_hyperedges': 1089, 'incidences': 2594, 'leaders': {}, 'mean_size': 2.3820018768310547, 'max_size': 6}
+airport_europe_to_airport_usa_if10_seed200_null {'epoch': 1, 'source_ce': 1.4990060329437256, 'domain_ce': 1.4109091758728027, 'target_entropy': 1.3742749691009521} elapsed 1.7
+airport_europe_to_airport_usa_if10_seed200_null {'epoch': 25, 'source_ce': 0.9987838864326477, 'domain_ce': 1.379181146621704, 'target_entropy': 0.9491351246833801} elapsed 2.5
+airport_europe_to_airport_usa_if10_seed200_null {'epoch': 50, 'source_ce': 0.5823935270309448, 'domain_ce': 1.317434310913086, 'target_entropy': 0.8216651678085327} elapsed 3.5
+airport_europe_to_airport_usa_if10_seed200_null {'epoch': 75, 'source_ce': 0.37217628955841064, 'domain_ce': 1.2124896049499512, 'target_entropy': 0.5332696437835693} elapsed 4.4
+airport_europe_to_airport_usa_if10_seed200_null {'epoch': 100, 'source_ce': 0.24698449671268463, 'domain_ce': 1.2946951389312744, 'target_entropy': 0.4372018575668335} elapsed 5.3
+airport_europe_to_airport_usa_if10_seed200_null {'epoch': 125, 'source_ce': 0.17584620416164398, 'domain_ce': 0.9900367856025696, 'target_entropy': 0.3810651898384094} elapsed 6.2
+airport_europe_to_airport_usa_if10_seed200_null {'epoch': 150, 'source_ce': 0.1290576159954071, 'domain_ce': 0.9928445219993591, 'target_entropy': 0.2388526201248169} elapsed 7.1
+airport_europe_to_airport_usa_if10_seed200_null {'epoch': 175, 'source_ce': 0.1021706685423851, 'domain_ce': 1.13115394115448, 'target_entropy': 0.07833586633205414} elapsed 8.0
+airport_europe_to_airport_usa_if10_seed200_null {'epoch': 200, 'source_ce': 0.07216368615627289, 'domain_ce': 1.0286353826522827, 'target_entropy': 0.06797274202108383} elapsed 8.9
+RESULT airport_europe_to_airport_usa_if10_seed200_null {'accuracy': 0.4689075630252101, 'macro_f1': 0.39012312469293137, 'balanced_accuracy': 0.46802472889429414, 'per_class_recall': [0.7070707070707071, 0.1717171717171717, 0.0, 0.9933110367892977], 'source_tail_recall': 0.08585858585858586, 'predicted_counts': [245, 65, 0, 880]}

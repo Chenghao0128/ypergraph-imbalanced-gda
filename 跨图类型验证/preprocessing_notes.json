@@ -1,0 +1,17 @@
+{
+  "brazil": {
+    "raw_edge_rows": 1074,
+    "self_loop_rows": 71,
+    "clean_unique_undirected_edges": 1003
+  },
+  "europe": {
+    "raw_edge_rows": 5995,
+    "self_loop_rows": 2,
+    "clean_unique_undirected_edges": 5993
+  },
+  "usa": {
+    "raw_edge_rows": 13599,
+    "self_loop_rows": 0,
+    "clean_unique_undirected_edges": 13599
+  }
+}

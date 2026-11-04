@@ -1,0 +1,66 @@
+{
+  "date": "2026-11-05",
+  "pairs": [
+    [
+      "airport_brazil",
+      "airport_europe"
+    ],
+    [
+      "airport_brazil",
+      "airport_usa"
+    ],
+    [
+      "airport_europe",
+      "airport_brazil"
+    ],
+    [
+      "airport_europe",
+      "airport_usa"
+    ],
+    [
+      "airport_usa",
+      "airport_brazil"
+    ],
+    [
+      "airport_usa",
+      "airport_europe"
+    ],
+    [
+      "webkb_cornell",
+      "webkb_texas"
+    ],
+    [
+      "webkb_cornell",
+      "webkb_wisconsin"
+    ],
+    [
+      "webkb_texas",
+      "webkb_cornell"
+    ],
+    [
+      "webkb_texas",
+      "webkb_wisconsin"
+    ],
+    [
+      "webkb_wisconsin",
+      "webkb_cornell"
+    ],
+    [
+      "webkb_wisconsin",
+      "webkb_texas"
+    ],
+    [
+      "twitch_pt",
+      "twitch_es"
+    ],
+    [
+      "twitch_es",
+      "twitch_pt"
+    ]
+  ],
+  "variant": "null",
+  "seed": 200,
+  "epochs": 200,
+  "eta": 0,
+  "reason": "E08 established extra branch random draws as a confound; all E09 directions controlled"
+}

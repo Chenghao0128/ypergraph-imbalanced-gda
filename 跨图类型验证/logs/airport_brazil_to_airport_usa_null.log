@@ -1,0 +1,12 @@
+Preparing airport_brazil airport_usa IF 10.0 seed 200 counts [16, 7, 3, 35]
+Hypergraph {'adj_edges': 219, 'generator_edges': 252, 'total_hyperedges': 252, 'incidences': 636, 'leaders': {}, 'mean_size': 2.5238094329833984, 'max_size': 6}
+airport_brazil_to_airport_usa_if10_seed200_null {'epoch': 1, 'source_ce': 1.4974164962768555, 'domain_ce': 1.413634181022644, 'target_entropy': 1.3742679357528687} elapsed 1.6
+airport_brazil_to_airport_usa_if10_seed200_null {'epoch': 25, 'source_ce': 0.8648404479026794, 'domain_ce': 1.3886492252349854, 'target_entropy': 1.0167924165725708} elapsed 2.4
+airport_brazil_to_airport_usa_if10_seed200_null {'epoch': 50, 'source_ce': 0.3165607750415802, 'domain_ce': 1.1714537143707275, 'target_entropy': 0.7525860667228699} elapsed 3.2
+airport_brazil_to_airport_usa_if10_seed200_null {'epoch': 75, 'source_ce': 0.17527757585048676, 'domain_ce': 1.3525052070617676, 'target_entropy': 0.254712849855423} elapsed 4.0
+airport_brazil_to_airport_usa_if10_seed200_null {'epoch': 100, 'source_ce': 0.1473950296640396, 'domain_ce': 0.4440978169441223, 'target_entropy': 0.14217610657215118} elapsed 4.8
+airport_brazil_to_airport_usa_if10_seed200_null {'epoch': 125, 'source_ce': 0.16157622635364532, 'domain_ce': 0.445049524307251, 'target_entropy': 0.09947186708450317} elapsed 5.7
+airport_brazil_to_airport_usa_if10_seed200_null {'epoch': 150, 'source_ce': 0.28554338216781616, 'domain_ce': 7.464454174041748, 'target_entropy': 0.4710473418235779} elapsed 6.5
+airport_brazil_to_airport_usa_if10_seed200_null {'epoch': 175, 'source_ce': 0.14079956710338593, 'domain_ce': 1.393446922302246, 'target_entropy': 0.4510534405708313} elapsed 7.2
+airport_brazil_to_airport_usa_if10_seed200_null {'epoch': 200, 'source_ce': 0.21911534667015076, 'domain_ce': 9.749153137207031, 'target_entropy': 0.13990125060081482} elapsed 8.0
+RESULT airport_brazil_to_airport_usa_if10_seed200_null {'accuracy': 0.2596638655462185, 'macro_f1': 0.11775796333209668, 'balanced_accuracy': 0.25841750841750843, 'per_class_recall': [0.0, 0.03367003367003367, 0.0, 1.0], 'source_tail_recall': 0.016835016835016835, 'predicted_counts': [0, 30, 0, 1160]}

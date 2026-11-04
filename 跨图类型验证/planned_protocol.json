@@ -1,0 +1,75 @@
+{
+  "date": "2026-11-05",
+  "pairs": [
+    [
+      "airport_brazil",
+      "airport_europe"
+    ],
+    [
+      "airport_brazil",
+      "airport_usa"
+    ],
+    [
+      "airport_europe",
+      "airport_brazil"
+    ],
+    [
+      "airport_europe",
+      "airport_usa"
+    ],
+    [
+      "airport_usa",
+      "airport_brazil"
+    ],
+    [
+      "airport_usa",
+      "airport_europe"
+    ],
+    [
+      "webkb_cornell",
+      "webkb_texas"
+    ],
+    [
+      "webkb_cornell",
+      "webkb_wisconsin"
+    ],
+    [
+      "webkb_texas",
+      "webkb_cornell"
+    ],
+    [
+      "webkb_texas",
+      "webkb_wisconsin"
+    ],
+    [
+      "webkb_wisconsin",
+      "webkb_cornell"
+    ],
+    [
+      "webkb_wisconsin",
+      "webkb_texas"
+    ],
+    [
+      "twitch_pt",
+      "twitch_es"
+    ],
+    [
+      "twitch_es",
+      "twitch_pt"
+    ]
+  ],
+  "seed": 200,
+  "epochs": 200,
+  "requested_if": {
+    "Airport": 10,
+    "Twitch": 10,
+    "WebKB": 0
+  },
+  "variants": [
+    "baseline",
+    "generator",
+    "shuffled"
+  ],
+  "source_prior_alpha": 1,
+  "selection": "fixed final epoch, no target-label tuning"
+}

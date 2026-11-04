@@ -1,0 +1,40 @@
+{
+  "date": "2026-11-05",
+  "pairs": [
+    [
+      "webkb_cornell",
+      "webkb_texas"
+    ],
+    [
+      "webkb_cornell",
+      "webkb_wisconsin"
+    ],
+    [
+      "webkb_texas",
+      "webkb_cornell"
+    ],
+    [
+      "webkb_texas",
+      "webkb_wisconsin"
+    ],
+    [
+      "webkb_wisconsin",
+      "webkb_cornell"
+    ],
+    [
+      "webkb_wisconsin",
+      "webkb_texas"
+    ]
+  ],
+  "variants": [
+    "baseline",
+    "generator",
+    "shuffled",
+    "null"
+  ],
+  "source_distribution": "natural full graph",
+  "seed": 200,
+  "epochs": 200,
+  "reason": "released numeric labels differ semantically by university; canonicalization from original named data",
+  "excluded": "18 unaligned WebKB trials under results/ are not valid closed-set GDA comparisons"
+}

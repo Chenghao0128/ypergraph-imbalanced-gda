@@ -1,0 +1,33 @@
+Preparing airport_europe airport_brazil IF 10.0 seed 200 counts [47, 21, 10, 102]
+airport_europe_to_airport_brazil_if10_seed200_baseline {'epoch': 1, 'source_ce': 1.4990060329437256, 'domain_ce': 1.4115684032440186, 'target_entropy': 1.3732894659042358} elapsed 1.6
+airport_europe_to_airport_brazil_if10_seed200_baseline {'epoch': 25, 'source_ce': 1.0010706186294556, 'domain_ce': 1.3811922073364258, 'target_entropy': 0.9420101046562195} elapsed 1.7
+airport_europe_to_airport_brazil_if10_seed200_baseline {'epoch': 50, 'source_ce': 0.5806369185447693, 'domain_ce': 1.3817267417907715, 'target_entropy': 0.7018340826034546} elapsed 1.9
+airport_europe_to_airport_brazil_if10_seed200_baseline {'epoch': 75, 'source_ce': 0.36415955424308777, 'domain_ce': 1.3731913566589355, 'target_entropy': 0.49783435463905334} elapsed 2.1
+airport_europe_to_airport_brazil_if10_seed200_baseline {'epoch': 100, 'source_ce': 0.23979638516902924, 'domain_ce': 1.3443450927734375, 'target_entropy': 0.3547610342502594} elapsed 2.2
+airport_europe_to_airport_brazil_if10_seed200_baseline {'epoch': 125, 'source_ce': 0.17540739476680756, 'domain_ce': 1.4135537147521973, 'target_entropy': 0.2191494107246399} elapsed 2.4
+airport_europe_to_airport_brazil_if10_seed200_baseline {'epoch': 150, 'source_ce': 0.122449591755867, 'domain_ce': 1.3385392427444458, 'target_entropy': 0.18700449168682098} elapsed 2.6
+airport_europe_to_airport_brazil_if10_seed200_baseline {'epoch': 175, 'source_ce': 0.09989918768405914, 'domain_ce': 1.3240998983383179, 'target_entropy': 0.16125065088272095} elapsed 2.7
+airport_europe_to_airport_brazil_if10_seed200_baseline {'epoch': 200, 'source_ce': 0.06483067572116852, 'domain_ce': 1.3492779731750488, 'target_entropy': 0.11966796964406967} elapsed 2.9
+RESULT airport_europe_to_airport_brazil_if10_seed200_baseline {'accuracy': 0.5419847328244275, 'macro_f1': 0.47119305179945914, 'balanced_accuracy': 0.53125, 'per_class_recall': [0.8125, 0.21875, 0.09375, 1.0], 'source_tail_recall': 0.15625, 'predicted_counts': [33, 12, 6, 80]}
+Hypergraph {'adj_edges': 985, 'generator_edges': 1089, 'total_hyperedges': 1089, 'incidences': 2594, 'leaders': {}, 'mean_size': 2.3820018768310547, 'max_size': 6}
+airport_europe_to_airport_brazil_if10_seed200_generator {'epoch': 1, 'source_ce': 1.4995731115341187, 'domain_ce': 1.4110777378082275, 'target_entropy': 1.3732860088348389} elapsed 0.0
+airport_europe_to_airport_brazil_if10_seed200_generator {'epoch': 25, 'source_ce': 1.001219391822815, 'domain_ce': 1.3792353868484497, 'target_entropy': 0.9302863478660583} elapsed 0.3
+airport_europe_to_airport_brazil_if10_seed200_generator {'epoch': 50, 'source_ce': 0.576153576374054, 'domain_ce': 1.3644663095474243, 'target_entropy': 0.6183755397796631} elapsed 0.5
+airport_europe_to_airport_brazil_if10_seed200_generator {'epoch': 75, 'source_ce': 0.3560192584991455, 'domain_ce': 1.348605751991272, 'target_entropy': 0.4034762680530548} elapsed 0.7
+airport_europe_to_airport_brazil_if10_seed200_generator {'epoch': 100, 'source_ce': 0.23549798130989075, 'domain_ce': 1.3116271495819092, 'target_entropy': 0.29745545983314514} elapsed 1.0
+airport_europe_to_airport_brazil_if10_seed200_generator {'epoch': 125, 'source_ce': 0.16675496101379395, 'domain_ce': 1.3864786624908447, 'target_entropy': 0.18585874140262604} elapsed 1.2
+airport_europe_to_airport_brazil_if10_seed200_generator {'epoch': 150, 'source_ce': 0.11623909324407578, 'domain_ce': 1.3123548030853271, 'target_entropy': 0.1365443468093872} elapsed 1.5
+airport_europe_to_airport_brazil_if10_seed200_generator {'epoch': 175, 'source_ce': 0.10407740622758865, 'domain_ce': 1.3849256038665771, 'target_entropy': 0.1528010368347168} elapsed 1.8
+airport_europe_to_airport_brazil_if10_seed200_generator {'epoch': 200, 'source_ce': 0.06417214870452881, 'domain_ce': 1.3650214672088623, 'target_entropy': 0.13359887897968292} elapsed 2.0
+RESULT airport_europe_to_airport_brazil_if10_seed200_generator {'accuracy': 0.5419847328244275, 'macro_f1': 0.4698439466138581, 'balanced_accuracy': 0.53125, 'per_class_recall': [0.8125, 0.21875, 0.09375, 1.0], 'source_tail_recall': 0.15625, 'predicted_counts': [34, 12, 7, 78]}
+Hypergraph {'adj_edges': 985, 'generator_edges': 1090, 'total_hyperedges': 1090, 'incidences': 2600, 'leaders': {}, 'mean_size': 2.3853211402893066, 'max_size': 6, 'feature_permutation_sha256': 'bd24b39c2509447a9dcac738fdbd6d2941fcf08d841c58db4a3c6863c0780e9b'}
+airport_europe_to_airport_brazil_if10_seed200_shuffled {'epoch': 1, 'source_ce': 1.4965261220932007, 'domain_ce': 1.4105899333953857, 'target_entropy': 1.3732860088348389} elapsed 0.0
+airport_europe_to_airport_brazil_if10_seed200_shuffled {'epoch': 25, 'source_ce': 1.0312191247940063, 'domain_ce': 1.3792297840118408, 'target_entropy': 0.9427550435066223} elapsed 0.3
+airport_europe_to_airport_brazil_if10_seed200_shuffled {'epoch': 50, 'source_ce': 0.5979686379432678, 'domain_ce': 1.3602442741394043, 'target_entropy': 0.5845284461975098} elapsed 0.5
+airport_europe_to_airport_brazil_if10_seed200_shuffled {'epoch': 75, 'source_ce': 0.37619733810424805, 'domain_ce': 1.3322396278381348, 'target_entropy': 0.38251814246177673} elapsed 0.7
+airport_europe_to_airport_brazil_if10_seed200_shuffled {'epoch': 100, 'source_ce': 0.25579243898391724, 'domain_ce': 1.2495081424713135, 'target_entropy': 0.2898997962474823} elapsed 1.0
+airport_europe_to_airport_brazil_if10_seed200_shuffled {'epoch': 125, 'source_ce': 0.18295492231845856, 'domain_ce': 1.3844269514083862, 'target_entropy': 0.1796884536743164} elapsed 1.2
+airport_europe_to_airport_brazil_if10_seed200_shuffled {'epoch': 150, 'source_ce': 0.12874236702919006, 'domain_ce': 1.2387357950210571, 'target_entropy': 0.13882039487361908} elapsed 1.5
+airport_europe_to_airport_brazil_if10_seed200_shuffled {'epoch': 175, 'source_ce': 0.114532470703125, 'domain_ce': 1.334089756011963, 'target_entropy': 0.15224462747573853} elapsed 1.8
+airport_europe_to_airport_brazil_if10_seed200_shuffled {'epoch': 200, 'source_ce': 0.0691879466176033, 'domain_ce': 1.2071356773376465, 'target_entropy': 0.14421556890010834} elapsed 2.0
+RESULT airport_europe_to_airport_brazil_if10_seed200_shuffled {'accuracy': 0.5419847328244275, 'macro_f1': 0.47151576493681757, 'balanced_accuracy': 0.53125, 'per_class_recall': [0.8125, 0.21875, 0.09375, 1.0], 'source_tail_recall': 0.15625, 'predicted_counts': [33, 12, 7, 79]}

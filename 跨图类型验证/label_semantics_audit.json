@@ -1,0 +1,79 @@
+{
+  "source": "https://linqs-data.soe.ucsc.edu/public/lbc/WebKB.tgz",
+  "sha256": "62630a2427e5aeffc1158ad4e6ee275a0dacdcff9ef8b4506aef9c4805e75ab4",
+  "matching": "exact feature row only; no model performance used",
+  "domains": {
+    "cornell": {
+      "exact_matches": 183,
+      "unmatched": 0,
+      "ambiguous": 0,
+      "label_contingency": {
+        "0": {
+          "course": 38
+        },
+        "1": {
+          "staff": 16
+        },
+        "2": {
+          "faculty": 30
+        },
+        "3": {
+          "student": 82
+        },
+        "4": {
+          "project": 17
+        }
+      }
+    },
+    "texas": {
+      "exact_matches": 183,
+      "unmatched": 0,
+      "ambiguous": 0,
+      "label_contingency": {
+        "0": {
+          "course": 33
+        },
+        "1": {
+          "staff": 1
+        },
+        "2": {
+          "project": 18
+        },
+        "3": {
+          "student": 101
+        },
+        "4": {
+          "faculty": 30
+        }
+      }
+    },
+    "wisconsin": {
+      "exact_matches": 251,
+      "unmatched": 0,
+      "ambiguous": 0,
+      "label_contingency": {
+        "0": {
+          "staff": 10
+        },
+        "1": {
+          "course": 70
+        },
+        "2": {
+          "student": 118
+        },
+        "3": {
+          "faculty": 32
+        },
+        "4": {
+          "project": 21
+        }
+      }
+    }
+  },
+  "content_members": [
+    "webkb/cornell.content",
+    "webkb/texas.content",
+    "webkb/washington.content",
+    "webkb/wisconsin.content"
+  ]
+}

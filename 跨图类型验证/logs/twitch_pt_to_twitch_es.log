@@ -1,0 +1,33 @@
+Preparing twitch_pt twitch_es IF 10.0 seed 200 counts [1251, 125]
+twitch_pt_to_twitch_es_if10_seed200_baseline {'epoch': 1, 'source_ce': 0.6470680236816406, 'domain_ce': 1.3899471759796143, 'target_entropy': 0.6913215517997742} elapsed 1.9
+twitch_pt_to_twitch_es_if10_seed200_baseline {'epoch': 25, 'source_ce': 0.31026408076286316, 'domain_ce': 1.3762280941009521, 'target_entropy': 0.39778923988342285} elapsed 9.3
+twitch_pt_to_twitch_es_if10_seed200_baseline {'epoch': 50, 'source_ce': 0.28624314069747925, 'domain_ce': 1.4110203981399536, 'target_entropy': 0.2526829242706299} elapsed 17.1
+twitch_pt_to_twitch_es_if10_seed200_baseline {'epoch': 75, 'source_ce': 0.264909029006958, 'domain_ce': 1.5620561838150024, 'target_entropy': 0.3538624346256256} elapsed 24.8
+twitch_pt_to_twitch_es_if10_seed200_baseline {'epoch': 100, 'source_ce': 0.24953657388687134, 'domain_ce': 1.3389054536819458, 'target_entropy': 0.4202037453651428} elapsed 32.6
+twitch_pt_to_twitch_es_if10_seed200_baseline {'epoch': 125, 'source_ce': 0.2385873645544052, 'domain_ce': 1.9836738109588623, 'target_entropy': 0.23569166660308838} elapsed 40.3
+twitch_pt_to_twitch_es_if10_seed200_baseline {'epoch': 150, 'source_ce': 0.23379579186439514, 'domain_ce': 0.6282113790512085, 'target_entropy': 0.0004914268502034247} elapsed 48.1
+twitch_pt_to_twitch_es_if10_seed200_baseline {'epoch': 175, 'source_ce': 0.21614640951156616, 'domain_ce': 0.248914897441864, 'target_entropy': 0.0001413775171386078} elapsed 55.8
+twitch_pt_to_twitch_es_if10_seed200_baseline {'epoch': 200, 'source_ce': 0.19974063336849213, 'domain_ce': 0.3397100865840912, 'target_entropy': 0.0002346072142245248} elapsed 63.6
+RESULT twitch_pt_to_twitch_es_if10_seed200_baseline {'accuracy': 0.7074010327022375, 'macro_f1': 0.41431451612903225, 'balanced_accuracy': 0.5, 'per_class_recall': [1.0, 0.0], 'source_tail_recall': 0.0, 'predicted_counts': [4648, 0]}
+Hypergraph {'adj_edges': 15127, 'generator_edges': 16500, 'total_hyperedges': 16500, 'incidences': 38492, 'leaders': {}, 'mean_size': 2.33284854888916, 'max_size': 6}
+twitch_pt_to_twitch_es_if10_seed200_generator {'epoch': 1, 'source_ce': 0.6470760107040405, 'domain_ce': 1.3894243240356445, 'target_entropy': 0.6913129687309265} elapsed 0.5
+twitch_pt_to_twitch_es_if10_seed200_generator {'epoch': 25, 'source_ce': 0.30927202105522156, 'domain_ce': 1.376802921295166, 'target_entropy': 0.39863458275794983} elapsed 9.1
+twitch_pt_to_twitch_es_if10_seed200_generator {'epoch': 50, 'source_ce': 0.28157225251197815, 'domain_ce': 1.4158480167388916, 'target_entropy': 0.2767963707447052} elapsed 17.8
+twitch_pt_to_twitch_es_if10_seed200_generator {'epoch': 75, 'source_ce': 0.2527623772621155, 'domain_ce': 1.3414052724838257, 'target_entropy': 0.2896999418735504} elapsed 26.5
+twitch_pt_to_twitch_es_if10_seed200_generator {'epoch': 100, 'source_ce': 0.23512396216392517, 'domain_ce': 2.575944185256958, 'target_entropy': 0.4517856538295746} elapsed 35.3
+twitch_pt_to_twitch_es_if10_seed200_generator {'epoch': 125, 'source_ce': 0.22649846971035004, 'domain_ce': 4.667019367218018, 'target_entropy': 0.5716489553451538} elapsed 43.9
+twitch_pt_to_twitch_es_if10_seed200_generator {'epoch': 150, 'source_ce': 0.22935271263122559, 'domain_ce': 2.6329665184020996, 'target_entropy': 0.12008856236934662} elapsed 52.7
+twitch_pt_to_twitch_es_if10_seed200_generator {'epoch': 175, 'source_ce': 0.2142491638660431, 'domain_ce': 0.2082023024559021, 'target_entropy': 0.0008598887943662703} elapsed 61.4
+twitch_pt_to_twitch_es_if10_seed200_generator {'epoch': 200, 'source_ce': 0.1938808560371399, 'domain_ce': 0.1200849860906601, 'target_entropy': 0.0014330192934721708} elapsed 70.0
+RESULT twitch_pt_to_twitch_es_if10_seed200_generator {'accuracy': 0.7074010327022375, 'macro_f1': 0.41431451612903225, 'balanced_accuracy': 0.5, 'per_class_recall': [1.0, 0.0], 'source_tail_recall': 0.0, 'predicted_counts': [4648, 0]}
+Hypergraph {'adj_edges': 15127, 'generator_edges': 16499, 'total_hyperedges': 16499, 'incidences': 38486, 'leaders': {}, 'mean_size': 2.3326261043548584, 'max_size': 6, 'feature_permutation_sha256': 'd11aaa3cd9d7564b8702f59b44b31286caae99f4957104715d70dcdd26feaa62'}
+twitch_pt_to_twitch_es_if10_seed200_shuffled {'epoch': 1, 'source_ce': 0.6468491554260254, 'domain_ce': 1.3893303871154785, 'target_entropy': 0.6913129687309265} elapsed 0.5
+twitch_pt_to_twitch_es_if10_seed200_shuffled {'epoch': 25, 'source_ce': 0.3137466013431549, 'domain_ce': 1.3780035972595215, 'target_entropy': 0.3996615707874298} elapsed 8.9
+twitch_pt_to_twitch_es_if10_seed200_shuffled {'epoch': 50, 'source_ce': 0.2856995463371277, 'domain_ce': 1.4064884185791016, 'target_entropy': 0.25598129630088806} elapsed 17.6
+twitch_pt_to_twitch_es_if10_seed200_shuffled {'epoch': 75, 'source_ce': 0.2531645894050598, 'domain_ce': 1.539870023727417, 'target_entropy': 0.3521474301815033} elapsed 26.5
+twitch_pt_to_twitch_es_if10_seed200_shuffled {'epoch': 100, 'source_ce': 0.23504024744033813, 'domain_ce': 2.528275728225708, 'target_entropy': 0.3892899751663208} elapsed 35.5
+twitch_pt_to_twitch_es_if10_seed200_shuffled {'epoch': 125, 'source_ce': 0.230606809258461, 'domain_ce': 4.6006059646606445, 'target_entropy': 0.6368992328643799} elapsed 44.3
+twitch_pt_to_twitch_es_if10_seed200_shuffled {'epoch': 150, 'source_ce': 0.23917566239833832, 'domain_ce': 3.4305739402770996, 'target_entropy': 0.014398873783648014} elapsed 53.2
+twitch_pt_to_twitch_es_if10_seed200_shuffled {'epoch': 175, 'source_ce': 0.22222872078418732, 'domain_ce': 0.11747615784406662, 'target_entropy': 0.0003336099907755852} elapsed 61.9
+twitch_pt_to_twitch_es_if10_seed200_shuffled {'epoch': 200, 'source_ce': 0.20700308680534363, 'domain_ce': 0.06965860724449158, 'target_entropy': 0.001024440280161798} elapsed 70.6
+RESULT twitch_pt_to_twitch_es_if10_seed200_shuffled {'accuracy': 0.7074010327022375, 'macro_f1': 0.41431451612903225, 'balanced_accuracy': 0.5, 'per_class_recall': [1.0, 0.0], 'source_tail_recall': 0.0, 'predicted_counts': [4648, 0]}

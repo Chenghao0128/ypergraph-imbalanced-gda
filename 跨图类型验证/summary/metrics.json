@@ -1,0 +1,4331 @@
+{
+  "protocol": "56 valid training runs; 112 raw/prior evaluations; single seed; 18 unaligned WebKB trials excluded",
+  "source_prior_alpha": 1,
+  "target_true_prior_used": false,
+  "rows": [
+    {
+      "family": "airport",
+      "source": "airport_brazil",
+      "target": "airport_europe",
+      "setting": "baseline",
+      "mode": "raw",
+      "seed": 200,
+      "requested_if": 10,
+      "actual_if": 11.666666666666666,
+      "source_nodes": 61,
+      "macro_f1": 22.331398933842543,
+      "balanced_accuracy": 31.350267379679142,
+      "tail_recall": 4.04040404040404,
+      "max_prediction_share": 82.70676691729322,
+      "auc": null
+    },
+    {
+      "family": "airport",
+      "source": "airport_brazil",
+      "target": "airport_europe",
+      "setting": "baseline",
+      "mode": "prior",
+      "seed": 200,
+      "requested_if": 10,
+      "actual_if": 11.666666666666666,
+      "source_nodes": 61,
+      "macro_f1": 23.848380834708195,
+      "balanced_accuracy": 30.16934046345811,
+      "tail_recall": 7.07070707070707,
+      "max_prediction_share": 75.18796992481202,
+      "auc": null
+    },
+    {
+      "family": "airport",
+      "source": "airport_brazil",
+      "target": "airport_europe",
+      "setting": "null",
+      "mode": "raw",
+      "seed": 200,
+      "requested_if": 10,
+      "actual_if": 11.666666666666666,
+      "source_nodes": 61,
+      "macro_f1": 22.86657436438959,
+      "balanced_accuracy": 31.610219845513964,
+      "tail_recall": 4.545454545454546,
+      "max_prediction_share": 82.20551378446115,
+      "auc": null
+    },
+    {
+      "family": "airport",
+      "source": "airport_brazil",
+      "target": "airport_europe",
+      "setting": "null",
+      "mode": "prior",
+      "seed": 200,
+      "requested_if": 10,
+      "actual_if": 11.666666666666666,
+      "source_nodes": 61,
+      "macro_f1": 23.306595740271394,
+      "balanced_accuracy": 30.407011289364235,
+      "tail_recall": 6.0606060606060606,
+      "max_prediction_share": 75.93984962406014,
+      "auc": null
+    },
+    {
+      "family": "airport",
+      "source": "airport_brazil",
+      "target": "airport_europe",
+      "setting": "generator",
+      "mode": "raw",
+      "seed": 200,
+      "requested_if": 10,
+      "actual_if": 11.666666666666666,
+      "source_nodes": 61,
+      "macro_f1": 25.15167915774371,
+      "balanced_accuracy": 32.909982174688054,
+      "tail_recall": 5.555555555555555,
+      "max_prediction_share": 71.42857142857143,
+      "auc": null
+    },
+    {
+      "family": "airport",
+      "source": "airport_brazil",
+      "target": "airport_europe",
+      "setting": "generator",
+      "mode": "prior",
+      "seed": 200,
+      "requested_if": 10,
+      "actual_if": 11.666666666666666,
+      "source_nodes": 61,
+      "macro_f1": 26.412103719371327,
+      "balanced_accuracy": 32.94711824123589,
+      "tail_recall": 7.070707070707072,
+      "max_prediction_share": 67.41854636591479,
+      "auc": null
+    },
+    {
+      "family": "airport",
+      "source": "airport_brazil",
+      "target": "airport_europe",
+      "setting": "shuffled",
+      "mode": "raw",
+      "seed": 200,
+      "requested_if": 10,
+      "actual_if": 11.666666666666666,
+      "source_nodes": 61,
+      "macro_f1": 23.981906072070007,
+      "balanced_accuracy": 32.144979203802734,
+      "tail_recall": 5.05050505050505,
+      "max_prediction_share": 72.18045112781954,
+      "auc": null
+    },
+    {
+      "family": "airport",
+      "source": "airport_brazil",
+      "target": "airport_europe",
+      "setting": "shuffled",
+      "mode": "prior",
+      "seed": 200,
+      "requested_if": 10,
+      "actual_if": 11.666666666666666,
+      "source_nodes": 61,
+      "macro_f1": 25.9309364548495,
+      "balanced_accuracy": 32.18954248366013,
+      "tail_recall": 8.08080808080808,
+      "max_prediction_share": 66.66666666666666,
+      "auc": null
+    },
+    {
+      "family": "airport",
+      "source": "airport_brazil",
+      "target": "airport_usa",
+      "setting": "baseline",
+      "mode": "raw",
+      "seed": 200,
+      "requested_if": 10,
+      "actual_if": 11.666666666666666,
+      "source_nodes": 61,
+      "macro_f1": 10.39389860924181,
+      "balanced_accuracy": 25.168350168350166,
+      "tail_recall": 0.0,
+      "max_prediction_share": 99.74789915966386,
+      "auc": null
+    },
+    {
+      "family": "airport",
+      "source": "airport_brazil",
+      "target": "airport_usa",
+      "setting": "baseline",
+      "mode": "prior",
+      "seed": 200,
+      "requested_if": 10,
+      "actual_if": 11.666666666666666,
+      "source_nodes": 61,
+      "macro_f1": 10.428148736972267,
+      "balanced_accuracy": 25.168350168350166,
+      "tail_recall": 0.0,
+      "max_prediction_share": 99.2436974789916,
+      "auc": null
+    },
+    {
+      "family": "airport",
+      "source": "airport_brazil",
+      "target": "airport_usa",
+      "setting": "null",
+      "mode": "raw",
+      "seed": 200,
+      "requested_if": 10,
+      "actual_if": 11.666666666666666,
+      "source_nodes": 61,
+      "macro_f1": 11.775796333209668,
+      "balanced_accuracy": 25.841750841750844,
+      "tail_recall": 1.6835016835016834,
+      "max_prediction_share": 97.47899159663865,
+      "auc": null
+    },
+    {
+      "family": "airport",
+      "source": "airport_brazil",
+      "target": "airport_usa",
+      "setting": "null",
+      "mode": "prior",
+      "seed": 200,
+      "requested_if": 10,
+      "actual_if": 11.666666666666666,
+      "source_nodes": 61,
+      "macro_f1": 17.204466679583803,
+      "balanced_accuracy": 28.962422440683312,
+      "tail_recall": 9.764309764309765,
+      "max_prediction_share": 86.89075630252101,
+      "auc": null
+    },
+    {
+      "family": "airport",
+      "source": "airport_brazil",
+      "target": "airport_usa",
+      "setting": "generator",
+      "mode": "raw",
+      "seed": 200,
+      "requested_if": 10,
+      "actual_if": 11.666666666666666,
+      "source_nodes": 61,
+      "macro_f1": 11.074561403508772,
+      "balanced_accuracy": 25.5050505050505,
+      "tail_recall": 1.0101010101010102,
+      "max_prediction_share": 99.41176470588235,
+      "auc": null
+    },
+    {
+      "family": "airport",
+      "source": "airport_brazil",
+      "target": "airport_usa",
+      "setting": "generator",
+      "mode": "prior",
+      "seed": 200,
+      "requested_if": 10,
+      "actual_if": 11.666666666666666,
+      "source_nodes": 61,
+      "macro_f1": 12.541567189631653,
+      "balanced_accuracy": 26.262626262626267,
+      "tail_recall": 2.525252525252525,
+      "max_prediction_share": 98.0672268907563,
+      "auc": null
+    },
+    {
+      "family": "airport",
+      "source": "airport_brazil",
+      "target": "airport_usa",
+      "setting": "shuffled",
+      "mode": "raw",
+      "seed": 200,
+      "requested_if": 10,
+      "actual_if": 11.666666666666666,
+      "source_nodes": 61,
+      "macro_f1": 11.960354331930509,
+      "balanced_accuracy": 25.925925925925924,
+      "tail_recall": 0.33670033670033667,
+      "max_prediction_share": 97.6470588235294,
+      "auc": null
+    },
+    {
+      "family": "airport",
+      "source": "airport_brazil",
+      "target": "airport_usa",
+      "setting": "shuffled",
+      "mode": "prior",
+      "seed": 200,
+      "requested_if": 10,
+      "actual_if": 11.666666666666666,
+      "source_nodes": 61,
+      "macro_f1": 13.94958559975036,
+      "balanced_accuracy": 26.936026936026934,
+      "tail_recall": 1.6835016835016834,
+      "max_prediction_share": 95.71428571428572,
+      "auc": null
+    },
+    {
+      "family": "airport",
+      "source": "airport_europe",
+      "target": "airport_brazil",
+      "setting": "baseline",
+      "mode": "raw",
+      "seed": 200,
+      "requested_if": 10,
+      "actual_if": 10.2,
+      "source_nodes": 180,
+      "macro_f1": 47.11930517994591,
+      "balanced_accuracy": 53.125,
+      "tail_recall": 15.625,
+      "max_prediction_share": 61.06870229007634,
+      "auc": null
+    },
+    {
+      "family": "airport",
+      "source": "airport_europe",
+      "target": "airport_brazil",
+      "setting": "baseline",
+      "mode": "prior",
+      "seed": 200,
+      "requested_if": 10,
+      "actual_if": 10.2,
+      "source_nodes": 180,
+      "macro_f1": 48.17649281934996,
+      "balanced_accuracy": 53.125,
+      "tail_recall": 18.75,
+      "max_prediction_share": 55.72519083969466,
+      "auc": null
+    },
+    {
+      "family": "airport",
+      "source": "airport_europe",
+      "target": "airport_brazil",
+      "setting": "null",
+      "mode": "raw",
+      "seed": 200,
+      "requested_if": 10,
+      "actual_if": 10.2,
+      "source_nodes": 180,
+      "macro_f1": 48.43362777573304,
+      "balanced_accuracy": 53.90625,
+      "tail_recall": 17.1875,
+      "max_prediction_share": 60.30534351145038,
+      "auc": null
+    },
+    {
+      "family": "airport",
+      "source": "airport_europe",
+      "target": "airport_brazil",
+      "setting": "null",
+      "mode": "prior",
+      "seed": 200,
+      "requested_if": 10,
+      "actual_if": 10.2,
+      "source_nodes": 180,
+      "macro_f1": 48.20821580058088,
+      "balanced_accuracy": 53.125,
+      "tail_recall": 18.75,
+      "max_prediction_share": 54.19847328244275,
+      "auc": null
+    },
+    {
+      "family": "airport",
+      "source": "airport_europe",
+      "target": "airport_brazil",
+      "setting": "generator",
+      "mode": "raw",
+      "seed": 200,
+      "requested_if": 10,
+      "actual_if": 10.2,
+      "source_nodes": 180,
+      "macro_f1": 46.98439466138581,
+      "balanced_accuracy": 53.125,
+      "tail_recall": 15.625,
+      "max_prediction_share": 59.541984732824424,
+      "auc": null
+    },
+    {
+      "family": "airport",
+      "source": "airport_europe",
+      "target": "airport_brazil",
+      "setting": "generator",
+      "mode": "prior",
+      "seed": 200,
+      "requested_if": 10,
+      "actual_if": 10.2,
+      "source_nodes": 180,
+      "macro_f1": 48.81261595547309,
+      "balanced_accuracy": 53.97321428571429,
+      "tail_recall": 18.75,
+      "max_prediction_share": 53.43511450381679,
+      "auc": null
+    },
+    {
+      "family": "airport",
+      "source": "airport_europe",
+      "target": "airport_brazil",
+      "setting": "shuffled",
+      "mode": "raw",
+      "seed": 200,
+      "requested_if": 10,
+      "actual_if": 10.2,
+      "source_nodes": 180,
+      "macro_f1": 47.15157649368176,
+      "balanced_accuracy": 53.125,
+      "tail_recall": 15.625,
+      "max_prediction_share": 60.30534351145038,
+      "auc": null
+    },
+    {
+      "family": "airport",
+      "source": "airport_europe",
+      "target": "airport_brazil",
+      "setting": "shuffled",
+      "mode": "prior",
+      "seed": 200,
+      "requested_if": 10,
+      "actual_if": 10.2,
+      "source_nodes": 180,
+      "macro_f1": 48.06025369978858,
+      "balanced_accuracy": 53.19196428571429,
+      "tail_recall": 17.1875,
+      "max_prediction_share": 57.25190839694656,
+      "auc": null
+    },
+    {
+      "family": "airport",
+      "source": "airport_europe",
+      "target": "airport_usa",
+      "setting": "baseline",
+      "mode": "raw",
+      "seed": 200,
+      "requested_if": 10,
+      "actual_if": 10.2,
+      "source_nodes": 180,
+      "macro_f1": 35.269722381226806,
+      "balanced_accuracy": 43.94389829172438,
+      "tail_recall": 4.377104377104377,
+      "max_prediction_share": 69.32773109243698,
+      "auc": null
+    },
+    {
+      "family": "airport",
+      "source": "airport_europe",
+      "target": "airport_usa",
+      "setting": "baseline",
+      "mode": "prior",
+      "seed": 200,
+      "requested_if": 10,
+      "actual_if": 10.2,
+      "source_nodes": 180,
+      "macro_f1": 38.892508124515395,
+      "balanced_accuracy": 43.31047374525635,
+      "tail_recall": 18.181818181818183,
+      "max_prediction_share": 44.36974789915966,
+      "auc": null
+    },
+    {
+      "family": "airport",
+      "source": "airport_europe",
+      "target": "airport_usa",
+      "setting": "null",
+      "mode": "raw",
+      "seed": 200,
+      "requested_if": 10,
+      "actual_if": 10.2,
+      "source_nodes": 180,
+      "macro_f1": 39.012312469293136,
+      "balanced_accuracy": 46.80247288942942,
+      "tail_recall": 8.585858585858585,
+      "max_prediction_share": 73.94957983193278,
+      "auc": null
+    },
+    {
+      "family": "airport",
+      "source": "airport_europe",
+      "target": "airport_usa",
+      "setting": "null",
+      "mode": "prior",
+      "seed": 200,
+      "requested_if": 10,
+      "actual_if": 10.2,
+      "source_nodes": 180,
+      "macro_f1": 39.86488865100342,
+      "balanced_accuracy": 47.392824566737616,
+      "tail_recall": 9.090909090909092,
+      "max_prediction_share": 71.59663865546219,
+      "auc": null
+    },
+    {
+      "family": "airport",
+      "source": "airport_europe",
+      "target": "airport_usa",
+      "setting": "generator",
+      "mode": "raw",
+      "seed": 200,
+      "requested_if": 10,
+      "actual_if": 10.2,
+      "source_nodes": 180,
+      "macro_f1": 39.388846923805374,
+      "balanced_accuracy": 47.05781336216119,
+      "tail_recall": 7.744107744107745,
+      "max_prediction_share": 68.23529411764706,
+      "auc": null
+    },
+    {
+      "family": "airport",
+      "source": "airport_europe",
+      "target": "airport_usa",
+      "setting": "generator",
+      "mode": "prior",
+      "seed": 200,
+      "requested_if": 10,
+      "actual_if": 10.2,
+      "source_nodes": 180,
+      "macro_f1": 43.538903877091236,
+      "balanced_accuracy": 47.99049581658277,
+      "tail_recall": 15.151515151515152,
+      "max_prediction_share": 58.57142857142858,
+      "auc": null
+    },
+    {
+      "family": "airport",
+      "source": "airport_europe",
+      "target": "airport_usa",
+      "setting": "shuffled",
+      "mode": "raw",
+      "seed": 200,
+      "requested_if": 10,
+      "actual_if": 10.2,
+      "source_nodes": 180,
+      "macro_f1": 39.63740914595563,
+      "balanced_accuracy": 48.150963368354674,
+      "tail_recall": 7.575757575757576,
+      "max_prediction_share": 68.73949579831933,
+      "auc": null
+    },
+    {
+      "family": "airport",
+      "source": "airport_europe",
+      "target": "airport_usa",
+      "setting": "shuffled",
+      "mode": "prior",
+      "seed": 200,
+      "requested_if": 10,
+      "actual_if": 10.2,
+      "source_nodes": 180,
+      "macro_f1": 41.54416271961599,
+      "balanced_accuracy": 48.827179261961874,
+      "tail_recall": 9.595959595959597,
+      "max_prediction_share": 64.2016806722689,
+      "auc": null
+    },
+    {
+      "family": "airport",
+      "source": "airport_usa",
+      "target": "airport_brazil",
+      "setting": "baseline",
+      "mode": "raw",
+      "seed": 200,
+      "requested_if": 10,
+      "actual_if": 10.310344827586206,
+      "source_nodes": 530,
+      "macro_f1": 31.847096554946685,
+      "balanced_accuracy": 38.54910714285714,
+      "tail_recall": 17.1875,
+      "max_prediction_share": 60.30534351145038,
+      "auc": null
+    },
+    {
+      "family": "airport",
+      "source": "airport_usa",
+      "target": "airport_brazil",
+      "setting": "baseline",
+      "mode": "prior",
+      "seed": 200,
+      "requested_if": 10,
+      "actual_if": 10.310344827586206,
+      "source_nodes": 530,
+      "macro_f1": 40.98243993145299,
+      "balanced_accuracy": 42.07589285714286,
+      "tail_recall": 32.8125,
+      "max_prediction_share": 45.038167938931295,
+      "auc": null
+    },
+    {
+      "family": "airport",
+      "source": "airport_usa",
+      "target": "airport_brazil",
+      "setting": "null",
+      "mode": "raw",
+      "seed": 200,
+      "requested_if": 10,
+      "actual_if": 10.310344827586206,
+      "source_nodes": 530,
+      "macro_f1": 32.68797086461466,
+      "balanced_accuracy": 39.33035714285714,
+      "tail_recall": 17.1875,
+      "max_prediction_share": 59.541984732824424,
+      "auc": null
+    },
+    {
+      "family": "airport",
+      "source": "airport_usa",
+      "target": "airport_brazil",
+      "setting": "null",
+      "mode": "prior",
+      "seed": 200,
+      "requested_if": 10,
+      "actual_if": 10.310344827586206,
+      "source_nodes": 530,
+      "macro_f1": 42.5827962764053,
+      "balanced_accuracy": 44.21875,
+      "tail_recall": 31.25,
+      "max_prediction_share": 46.56488549618321,
+      "auc": null
+    },
+    {
+      "family": "airport",
+      "source": "airport_usa",
+      "target": "airport_brazil",
+      "setting": "generator",
+      "mode": "raw",
+      "seed": 200,
+      "requested_if": 10,
+      "actual_if": 10.310344827586206,
+      "source_nodes": 530,
+      "macro_f1": 37.93334545046735,
+      "balanced_accuracy": 42.388392857142854,
+      "tail_recall": 18.75,
+      "max_prediction_share": 67.17557251908397,
+      "auc": null
+    },
+    {
+      "family": "airport",
+      "source": "airport_usa",
+      "target": "airport_brazil",
+      "setting": "generator",
+      "mode": "prior",
+      "seed": 200,
+      "requested_if": 10,
+      "actual_if": 10.310344827586206,
+      "source_nodes": 530,
+      "macro_f1": 48.63774293338371,
+      "balanced_accuracy": 48.973214285714285,
+      "tail_recall": 39.0625,
+      "max_prediction_share": 51.14503816793893,
+      "auc": null
+    },
+    {
+      "family": "airport",
+      "source": "airport_usa",
+      "target": "airport_brazil",
+      "setting": "shuffled",
+      "mode": "raw",
+      "seed": 200,
+      "requested_if": 10,
+      "actual_if": 10.310344827586206,
+      "source_nodes": 530,
+      "macro_f1": 34.79064039408867,
+      "balanced_accuracy": 40.89285714285714,
+      "tail_recall": 17.1875,
+      "max_prediction_share": 61.832061068702295,
+      "auc": null
+    },
+    {
+      "family": "airport",
+      "source": "airport_usa",
+      "target": "airport_brazil",
+      "setting": "shuffled",
+      "mode": "prior",
+      "seed": 200,
+      "requested_if": 10,
+      "actual_if": 10.310344827586206,
+      "source_nodes": 530,
+      "macro_f1": 45.35065892103475,
+      "balanced_accuracy": 45.98214285714286,
+      "tail_recall": 35.9375,
+      "max_prediction_share": 43.51145038167939,
+      "auc": null
+    },
+    {
+      "family": "airport",
+      "source": "airport_usa",
+      "target": "airport_europe",
+      "setting": "baseline",
+      "mode": "raw",
+      "seed": 200,
+      "requested_if": 10,
+      "actual_if": 10.310344827586206,
+      "source_nodes": 530,
+      "macro_f1": 19.62901202811835,
+      "balanced_accuracy": 26.440879382055854,
+      "tail_recall": 8.585858585858587,
+      "max_prediction_share": 72.68170426065163,
+      "auc": null
+    },
+    {
+      "family": "airport",
+      "source": "airport_usa",
+      "target": "airport_europe",
+      "setting": "baseline",
+      "mode": "prior",
+      "seed": 200,
+      "requested_if": 10,
+      "actual_if": 10.310344827586206,
+      "source_nodes": 530,
+      "macro_f1": 21.898391344472657,
+      "balanced_accuracy": 26.010101010101007,
+      "tail_recall": 13.636363636363635,
+      "max_prediction_share": 63.40852130325815,
+      "auc": null
+    },
+    {
+      "family": "airport",
+      "source": "airport_usa",
+      "target": "airport_europe",
+      "setting": "null",
+      "mode": "raw",
+      "seed": 200,
+      "requested_if": 10,
+      "actual_if": 10.310344827586206,
+      "source_nodes": 530,
+      "macro_f1": 19.057739922879872,
+      "balanced_accuracy": 26.1883541295306,
+      "tail_recall": 8.080808080808081,
+      "max_prediction_share": 72.93233082706767,
+      "auc": null
+    },
+    {
+      "family": "airport",
+      "source": "airport_usa",
+      "target": "airport_europe",
+      "setting": "null",
+      "mode": "prior",
+      "seed": 200,
+      "requested_if": 10,
+      "actual_if": 10.310344827586206,
+      "source_nodes": 530,
+      "macro_f1": 22.620026126498754,
+      "balanced_accuracy": 26.752822341057637,
+      "tail_recall": 13.131313131313133,
+      "max_prediction_share": 64.16040100250626,
+      "auc": null
+    },
+    {
+      "family": "airport",
+      "source": "airport_usa",
+      "target": "airport_europe",
+      "setting": "generator",
+      "mode": "raw",
+      "seed": 200,
+      "requested_if": 10,
+      "actual_if": 10.310344827586206,
+      "source_nodes": 530,
+      "macro_f1": 20.614152859241294,
+      "balanced_accuracy": 27.183600713012478,
+      "tail_recall": 7.575757575757576,
+      "max_prediction_share": 72.93233082706767,
+      "auc": null
+    },
+    {
+      "family": "airport",
+      "source": "airport_usa",
+      "target": "airport_europe",
+      "setting": "generator",
+      "mode": "prior",
+      "seed": 200,
+      "requested_if": 10,
+      "actual_if": 10.310344827586206,
+      "source_nodes": 530,
+      "macro_f1": 25.718431306362245,
+      "balanced_accuracy": 29.50089126559715,
+      "tail_recall": 14.646464646464647,
+      "max_prediction_share": 66.16541353383458,
+      "auc": null
+    },
+    {
+      "family": "airport",
+      "source": "airport_usa",
+      "target": "airport_europe",
+      "setting": "shuffled",
+      "mode": "raw",
+      "seed": 200,
+      "requested_if": 10,
+      "actual_if": 10.310344827586206,
+      "source_nodes": 530,
+      "macro_f1": 18.396815251090192,
+      "balanced_accuracy": 25.193107546048722,
+      "tail_recall": 5.555555555555555,
+      "max_prediction_share": 70.17543859649122,
+      "auc": null
+    },
+    {
+      "family": "airport",
+      "source": "airport_usa",
+      "target": "airport_europe",
+      "setting": "shuffled",
+      "mode": "prior",
+      "seed": 200,
+      "requested_if": 10,
+      "actual_if": 10.310344827586206,
+      "source_nodes": 530,
+      "macro_f1": 21.91315329348609,
+      "balanced_accuracy": 26.255199049316698,
+      "tail_recall": 10.606060606060606,
+      "max_prediction_share": 62.907268170426065,
+      "auc": null
+    },
+    {
+      "family": "webkb",
+      "source": "webkb_cornell",
+      "target": "webkb_texas",
+      "setting": "baseline",
+      "mode": "raw",
+      "seed": 200,
+      "requested_if": 0,
+      "actual_if": 5.125,
+      "source_nodes": 183,
+      "macro_f1": 6.895238095238096,
+      "balanced_accuracy": 24.242424242424242,
+      "tail_recall": 33.33333333333333,
+      "max_prediction_share": 95.08196721311475,
+      "auc": null
+    },
+    {
+      "family": "webkb",
+      "source": "webkb_cornell",
+      "target": "webkb_texas",
+      "setting": "baseline",
+      "mode": "prior",
+      "seed": 200,
+      "requested_if": 0,
+      "actual_if": 5.125,
+      "source_nodes": 183,
+      "macro_f1": 6.895238095238096,
+      "balanced_accuracy": 24.242424242424242,
+      "tail_recall": 33.33333333333333,
+      "max_prediction_share": 95.08196721311475,
+      "auc": null
+    },
+    {
+      "family": "webkb",
+      "source": "webkb_cornell",
+      "target": "webkb_texas",
+      "setting": "null",
+      "mode": "raw",
+      "seed": 200,
+      "requested_if": 0,
+      "actual_if": 5.125,
+      "source_nodes": 183,
+      "macro_f1": 30.126472102147233,
+      "balanced_accuracy": 49.950195019501955,
+      "tail_recall": 35.55555555555556,
+      "max_prediction_share": 48.63387978142077,
+      "auc": null
+    },
+    {
+      "family": "webkb",
+      "source": "webkb_cornell",
+      "target": "webkb_texas",
+      "setting": "null",
+      "mode": "prior",
+      "seed": 200,
+      "requested_if": 0,
+      "actual_if": 5.125,
+      "source_nodes": 183,
+      "macro_f1": 29.228758169934636,
+      "balanced_accuracy": 48.94809480948095,
+      "tail_recall": 35.55555555555556,
+      "max_prediction_share": 46.994535519125684,
+      "auc": null
+    },
+    {
+      "family": "webkb",
+      "source": "webkb_cornell",
+      "target": "webkb_texas",
+      "setting": "generator",
+      "mode": "raw",
+      "seed": 200,
+      "requested_if": 0,
+      "actual_if": 5.125,
+      "source_nodes": 183,
+      "macro_f1": 30.912713803689396,
+      "balanced_accuracy": 50.814681468146816,
+      "tail_recall": 36.29629629629629,
+      "max_prediction_share": 43.71584699453552,
+      "auc": null
+    },
+    {
+      "family": "webkb",
+      "source": "webkb_cornell",
+      "target": "webkb_texas",
+      "setting": "generator",
+      "mode": "prior",
+      "seed": 200,
+      "requested_if": 0,
+      "actual_if": 5.125,
+      "source_nodes": 183,
+      "macro_f1": 30.650587834725307,
+      "balanced_accuracy": 50.41864186418642,
+      "tail_recall": 36.29629629629629,
+      "max_prediction_share": 42.07650273224044,
+      "auc": null
+    },
+    {
+      "family": "webkb",
+      "source": "webkb_cornell",
+      "target": "webkb_texas",
+      "setting": "shuffled",
+      "mode": "raw",
+      "seed": 200,
+      "requested_if": 0,
+      "actual_if": 5.125,
+      "source_nodes": 183,
+      "macro_f1": 6.3768115942028984,
+      "balanced_accuracy": 20.0,
+      "tail_recall": 0.0,
+      "max_prediction_share": 95.08196721311475,
+      "auc": null
+    },
+    {
+      "family": "webkb",
+      "source": "webkb_cornell",
+      "target": "webkb_texas",
+      "setting": "shuffled",
+      "mode": "prior",
+      "seed": 200,
+      "requested_if": 0,
+      "actual_if": 5.125,
+      "source_nodes": 183,
+      "macro_f1": 6.534653465346535,
+      "balanced_accuracy": 20.0,
+      "tail_recall": 0.0,
+      "max_prediction_share": 92.34972677595628,
+      "auc": null
+    },
+    {
+      "family": "webkb",
+      "source": "webkb_cornell",
+      "target": "webkb_wisconsin",
+      "setting": "baseline",
+      "mode": "raw",
+      "seed": 200,
+      "requested_if": 0,
+      "actual_if": 5.125,
+      "source_nodes": 183,
+      "macro_f1": 21.24377920929645,
+      "balanced_accuracy": 38.857142857142854,
+      "tail_recall": 33.8095238095238,
+      "max_prediction_share": 52.98804780876494,
+      "auc": null
+    },
+    {
+      "family": "webkb",
+      "source": "webkb_cornell",
+      "target": "webkb_wisconsin",
+      "setting": "baseline",
+      "mode": "prior",
+      "seed": 200,
+      "requested_if": 0,
+      "actual_if": 5.125,
+      "source_nodes": 183,
+      "macro_f1": 21.059299774419827,
+      "balanced_accuracy": 38.57142857142858,
+      "tail_recall": 33.8095238095238,
+      "max_prediction_share": 52.191235059760956,
+      "auc": null
+    },
+    {
+      "family": "webkb",
+      "source": "webkb_cornell",
+      "target": "webkb_wisconsin",
+      "setting": "null",
+      "mode": "raw",
+      "seed": 200,
+      "requested_if": 0,
+      "actual_if": 5.125,
+      "source_nodes": 183,
+      "macro_f1": 15.106227106227108,
+      "balanced_accuracy": 34.285714285714285,
+      "tail_recall": 33.33333333333333,
+      "max_prediction_share": 65.73705179282868,
+      "auc": null
+    },
+    {
+      "family": "webkb",
+      "source": "webkb_cornell",
+      "target": "webkb_wisconsin",
+      "setting": "null",
+      "mode": "prior",
+      "seed": 200,
+      "requested_if": 0,
+      "actual_if": 5.125,
+      "source_nodes": 183,
+      "macro_f1": 15.175953079178885,
+      "balanced_accuracy": 34.285714285714285,
+      "tail_recall": 33.33333333333333,
+      "max_prediction_share": 66.13545816733067,
+      "auc": null
+    },
+    {
+      "family": "webkb",
+      "source": "webkb_cornell",
+      "target": "webkb_wisconsin",
+      "setting": "generator",
+      "mode": "raw",
+      "seed": 200,
+      "requested_if": 0,
+      "actual_if": 5.125,
+      "source_nodes": 183,
+      "macro_f1": 24.92128801431127,
+      "balanced_accuracy": 35.75040355125101,
+      "tail_recall": 24.305555555555554,
+      "max_prediction_share": 57.76892430278885,
+      "auc": null
+    },
+    {
+      "family": "webkb",
+      "source": "webkb_cornell",
+      "target": "webkb_wisconsin",
+      "setting": "generator",
+      "mode": "prior",
+      "seed": 200,
+      "requested_if": 0,
+      "actual_if": 5.125,
+      "source_nodes": 183,
+      "macro_f1": 24.59513912294499,
+      "balanced_accuracy": 35.58091202582728,
+      "tail_recall": 24.305555555555554,
+      "max_prediction_share": 57.76892430278885,
+      "auc": null
+    },
+    {
+      "family": "webkb",
+      "source": "webkb_cornell",
+      "target": "webkb_wisconsin",
+      "setting": "shuffled",
+      "mode": "raw",
+      "seed": 200,
+      "requested_if": 0,
+      "actual_if": 5.125,
+      "source_nodes": 183,
+      "macro_f1": 27.29339741889907,
+      "balanced_accuracy": 29.701372074253435,
+      "tail_recall": 26.50793650793651,
+      "max_prediction_share": 41.832669322709165,
+      "auc": null
+    },
+    {
+      "family": "webkb",
+      "source": "webkb_cornell",
+      "target": "webkb_wisconsin",
+      "setting": "shuffled",
+      "mode": "prior",
+      "seed": 200,
+      "requested_if": 0,
+      "actual_if": 5.125,
+      "source_nodes": 183,
+      "macro_f1": 27.02137511149956,
+      "balanced_accuracy": 29.817897497982244,
+      "tail_recall": 27.549603174603178,
+      "max_prediction_share": 43.42629482071713,
+      "auc": null
+    },
+    {
+      "family": "webkb",
+      "source": "webkb_texas",
+      "target": "webkb_cornell",
+      "setting": "baseline",
+      "mode": "raw",
+      "seed": 200,
+      "requested_if": 0,
+      "actual_if": 101.0,
+      "source_nodes": 183,
+      "macro_f1": 38.0400469258252,
+      "balanced_accuracy": 39.76938760099675,
+      "tail_recall": 29.589783281733745,
+      "max_prediction_share": 57.92349726775956,
+      "auc": null
+    },
+    {
+      "family": "webkb",
+      "source": "webkb_texas",
+      "target": "webkb_cornell",
+      "setting": "baseline",
+      "mode": "prior",
+      "seed": 200,
+      "requested_if": 0,
+      "actual_if": 101.0,
+      "source_nodes": 183,
+      "macro_f1": 39.024375454765945,
+      "balanced_accuracy": 40.945858189232055,
+      "tail_recall": 31.060371517027864,
+      "max_prediction_share": 56.830601092896174,
+      "auc": null
+    },
+    {
+      "family": "webkb",
+      "source": "webkb_texas",
+      "target": "webkb_cornell",
+      "setting": "null",
+      "mode": "raw",
+      "seed": 200,
+      "requested_if": 0,
+      "actual_if": 101.0,
+      "source_nodes": 183,
+      "macro_f1": 33.767321455763664,
+      "balanced_accuracy": 35.75841324976717,
+      "tail_recall": 23.35655314757482,
+      "max_prediction_share": 63.934426229508205,
+      "auc": null
+    },
+    {
+      "family": "webkb",
+      "source": "webkb_texas",
+      "target": "webkb_cornell",
+      "setting": "null",
+      "mode": "prior",
+      "seed": 200,
+      "requested_if": 0,
+      "actual_if": 101.0,
+      "source_nodes": 183,
+      "macro_f1": 33.0984148521462,
+      "balanced_accuracy": 35.23209746029349,
+      "tail_recall": 22.698658410732715,
+      "max_prediction_share": 63.387978142076506,
+      "auc": null
+    },
+    {
+      "family": "webkb",
+      "source": "webkb_texas",
+      "target": "webkb_cornell",
+      "setting": "generator",
+      "mode": "raw",
+      "seed": 200,
+      "requested_if": 0,
+      "actual_if": 101.0,
+      "source_nodes": 183,
+      "macro_f1": 42.289711206119875,
+      "balanced_accuracy": 44.3129200332251,
+      "tail_recall": 34.6594427244582,
+      "max_prediction_share": 58.46994535519126,
+      "auc": null
+    },
+    {
+      "family": "webkb",
+      "source": "webkb_texas",
+      "target": "webkb_cornell",
+      "setting": "generator",
+      "mode": "prior",
+      "seed": 200,
+      "requested_if": 0,
+      "actual_if": 101.0,
+      "source_nodes": 183,
+      "macro_f1": 42.91072653076882,
+      "balanced_accuracy": 44.83923582269879,
+      "tail_recall": 35.31733746130031,
+      "max_prediction_share": 57.92349726775956,
+      "auc": null
+    },
+    {
+      "family": "webkb",
+      "source": "webkb_texas",
+      "target": "webkb_cornell",
+      "setting": "shuffled",
+      "mode": "raw",
+      "seed": 200,
+      "requested_if": 0,
+      "actual_if": 101.0,
+      "source_nodes": 183,
+      "macro_f1": 40.703402059334266,
+      "balanced_accuracy": 41.094162954013434,
+      "tail_recall": 29.721362229102166,
+      "max_prediction_share": 63.387978142076506,
+      "auc": null
+    },
+    {
+      "family": "webkb",
+      "source": "webkb_texas",
+      "target": "webkb_cornell",
+      "setting": "shuffled",
+      "mode": "prior",
+      "seed": 200,
+      "requested_if": 0,
+      "actual_if": 101.0,
+      "source_nodes": 183,
+      "macro_f1": 40.56593661039341,
+      "balanced_accuracy": 41.500415313750665,
+      "tail_recall": 30.534055727554183,
+      "max_prediction_share": 61.74863387978142,
+      "auc": null
+    },
+    {
+      "family": "webkb",
+      "source": "webkb_texas",
+      "target": "webkb_wisconsin",
+      "setting": "baseline",
+      "mode": "raw",
+      "seed": 200,
+      "requested_if": 0,
+      "actual_if": 101.0,
+      "source_nodes": 183,
+      "macro_f1": 25.84189723320158,
+      "balanced_accuracy": 34.19854721549637,
+      "tail_recall": 33.214285714285715,
+      "max_prediction_share": 57.37051792828686,
+      "auc": null
+    },
+    {
+      "family": "webkb",
+      "source": "webkb_texas",
+      "target": "webkb_wisconsin",
+      "setting": "baseline",
+      "mode": "prior",
+      "seed": 200,
+      "requested_if": 0,
+      "actual_if": 101.0,
+      "source_nodes": 183,
+      "macro_f1": 24.91589951098419,
+      "balanced_accuracy": 34.01775625504439,
+      "tail_recall": 34.04761904761905,
+      "max_prediction_share": 60.55776892430279,
+      "auc": null
+    },
+    {
+      "family": "webkb",
+      "source": "webkb_texas",
+      "target": "webkb_wisconsin",
+      "setting": "null",
+      "mode": "raw",
+      "seed": 200,
+      "requested_if": 0,
+      "actual_if": 101.0,
+      "source_nodes": 183,
+      "macro_f1": 36.84681113460183,
+      "balanced_accuracy": 42.26220742534302,
+      "tail_recall": 40.751488095238095,
+      "max_prediction_share": 31.07569721115538,
+      "auc": null
+    },
+    {
+      "family": "webkb",
+      "source": "webkb_texas",
+      "target": "webkb_wisconsin",
+      "setting": "null",
+      "mode": "prior",
+      "seed": 200,
+      "requested_if": 0,
+      "actual_if": 101.0,
+      "source_nodes": 183,
+      "macro_f1": 36.579634181607865,
+      "balanced_accuracy": 41.92322437449557,
+      "tail_recall": 40.751488095238095,
+      "max_prediction_share": 33.067729083665334,
+      "auc": null
+    },
+    {
+      "family": "webkb",
+      "source": "webkb_texas",
+      "target": "webkb_wisconsin",
+      "setting": "generator",
+      "mode": "raw",
+      "seed": 200,
+      "requested_if": 0,
+      "actual_if": 101.0,
+      "source_nodes": 183,
+      "macro_f1": 21.47841379777279,
+      "balanced_accuracy": 29.068401937046005,
+      "tail_recall": 32.09821428571429,
+      "max_prediction_share": 68.12749003984064,
+      "auc": null
+    },
+    {
+      "family": "webkb",
+      "source": "webkb_texas",
+      "target": "webkb_wisconsin",
+      "setting": "generator",
+      "mode": "prior",
+      "seed": 200,
+      "requested_if": 0,
+      "actual_if": 101.0,
+      "source_nodes": 183,
+      "macro_f1": 21.92773892773893,
+      "balanced_accuracy": 29.693401937046005,
+      "tail_recall": 32.87946428571429,
+      "max_prediction_share": 67.72908366533864,
+      "auc": null
+    },
+    {
+      "family": "webkb",
+      "source": "webkb_texas",
+      "target": "webkb_wisconsin",
+      "setting": "shuffled",
+      "mode": "raw",
+      "seed": 200,
+      "requested_if": 0,
+      "actual_if": 101.0,
+      "source_nodes": 183,
+      "macro_f1": 21.696428571428573,
+      "balanced_accuracy": 32.67705811138014,
+      "tail_recall": 38.72767857142857,
+      "max_prediction_share": 68.12749003984064,
+      "auc": null
+    },
+    {
+      "family": "webkb",
+      "source": "webkb_texas",
+      "target": "webkb_wisconsin",
+      "setting": "shuffled",
+      "mode": "prior",
+      "seed": 200,
+      "requested_if": 0,
+      "actual_if": 101.0,
+      "source_nodes": 183,
+      "macro_f1": 21.120390788617367,
+      "balanced_accuracy": 32.33807506053269,
+      "tail_recall": 38.72767857142857,
+      "max_prediction_share": 69.32270916334662,
+      "auc": null
+    },
+    {
+      "family": "webkb",
+      "source": "webkb_wisconsin",
+      "target": "webkb_cornell",
+      "setting": "baseline",
+      "mode": "raw",
+      "seed": 200,
+      "requested_if": 0,
+      "actual_if": 11.8,
+      "source_nodes": 251,
+      "macro_f1": 35.527138846190404,
+      "balanced_accuracy": 39.71048855999396,
+      "tail_recall": 21.96078431372549,
+      "max_prediction_share": 43.169398907103826,
+      "auc": null
+    },
+    {
+      "family": "webkb",
+      "source": "webkb_wisconsin",
+      "target": "webkb_cornell",
+      "setting": "baseline",
+      "mode": "prior",
+      "seed": 200,
+      "requested_if": 0,
+      "actual_if": 11.8,
+      "source_nodes": 251,
+      "macro_f1": 31.312761541863708,
+      "balanced_accuracy": 38.318533061491614,
+      "tail_recall": 29.183006535947715,
+      "max_prediction_share": 40.98360655737705,
+      "auc": null
+    },
+    {
+      "family": "webkb",
+      "source": "webkb_wisconsin",
+      "target": "webkb_cornell",
+      "setting": "null",
+      "mode": "raw",
+      "seed": 200,
+      "requested_if": 0,
+      "actual_if": 11.8,
+      "source_nodes": 251,
+      "macro_f1": 32.53068820780866,
+      "balanced_accuracy": 32.82654987540588,
+      "tail_recall": 14.50980392156863,
+      "max_prediction_share": 73.224043715847,
+      "auc": null
+    },
+    {
+      "family": "webkb",
+      "source": "webkb_wisconsin",
+      "target": "webkb_cornell",
+      "setting": "null",
+      "mode": "prior",
+      "seed": 200,
+      "requested_if": 0,
+      "actual_if": 11.8,
+      "source_nodes": 251,
+      "macro_f1": 33.896472770483726,
+      "balanced_accuracy": 34.1598832087392,
+      "tail_recall": 16.732026143790847,
+      "max_prediction_share": 71.03825136612022,
+      "auc": null
+    },
+    {
+      "family": "webkb",
+      "source": "webkb_wisconsin",
+      "target": "webkb_cornell",
+      "setting": "generator",
+      "mode": "raw",
+      "seed": 200,
+      "requested_if": 0,
+      "actual_if": 11.8,
+      "source_nodes": 251,
+      "macro_f1": 31.91330319715139,
+      "balanced_accuracy": 38.35661607390068,
+      "tail_recall": 29.73856209150327,
+      "max_prediction_share": 55.19125683060109,
+      "auc": null
+    },
+    {
+      "family": "webkb",
+      "source": "webkb_wisconsin",
+      "target": "webkb_cornell",
+      "setting": "generator",
+      "mode": "prior",
+      "seed": 200,
+      "requested_if": 0,
+      "actual_if": 11.8,
+      "source_nodes": 251,
+      "macro_f1": 29.802049167392454,
+      "balanced_accuracy": 36.46872561604873,
+      "tail_recall": 30.84967320261438,
+      "max_prediction_share": 61.20218579234973,
+      "auc": null
+    },
+    {
+      "family": "webkb",
+      "source": "webkb_wisconsin",
+      "target": "webkb_cornell",
+      "setting": "shuffled",
+      "mode": "raw",
+      "seed": 200,
+      "requested_if": 0,
+      "actual_if": 11.8,
+      "source_nodes": 251,
+      "macro_f1": 21.31373442518953,
+      "balanced_accuracy": 27.715302423922072,
+      "tail_recall": 4.044117647058823,
+      "max_prediction_share": 81.4207650273224,
+      "auc": null
+    },
+    {
+      "family": "webkb",
+      "source": "webkb_wisconsin",
+      "target": "webkb_cornell",
+      "setting": "shuffled",
+      "mode": "prior",
+      "seed": 200,
+      "requested_if": 0,
+      "actual_if": 11.8,
+      "source_nodes": 251,
+      "macro_f1": 20.20520459845691,
+      "balanced_accuracy": 26.983595106848902,
+      "tail_recall": 4.044117647058823,
+      "max_prediction_share": 81.9672131147541,
+      "auc": null
+    },
+    {
+      "family": "webkb",
+      "source": "webkb_wisconsin",
+      "target": "webkb_texas",
+      "setting": "baseline",
+      "mode": "raw",
+      "seed": 200,
+      "requested_if": 0,
+      "actual_if": 11.8,
+      "source_nodes": 251,
+      "macro_f1": 28.89060359353102,
+      "balanced_accuracy": 28.399639963996403,
+      "tail_recall": 8.88888888888889,
+      "max_prediction_share": 81.9672131147541,
+      "auc": null
+    },
+    {
+      "family": "webkb",
+      "source": "webkb_wisconsin",
+      "target": "webkb_texas",
+      "setting": "baseline",
+      "mode": "prior",
+      "seed": 200,
+      "requested_if": 0,
+      "actual_if": 11.8,
+      "source_nodes": 251,
+      "macro_f1": 29.490721815177025,
+      "balanced_accuracy": 28.32263226322632,
+      "tail_recall": 10.74074074074074,
+      "max_prediction_share": 73.77049180327869,
+      "auc": null
+    },
+    {
+      "family": "webkb",
+      "source": "webkb_wisconsin",
+      "target": "webkb_texas",
+      "setting": "null",
+      "mode": "raw",
+      "seed": 200,
+      "requested_if": 0,
+      "actual_if": 11.8,
+      "source_nodes": 251,
+      "macro_f1": 21.601670022722654,
+      "balanced_accuracy": 28.208820882088208,
+      "tail_recall": 22.22222222222222,
+      "max_prediction_share": 59.01639344262295,
+      "auc": null
+    },
+    {
+      "family": "webkb",
+      "source": "webkb_wisconsin",
+      "target": "webkb_texas",
+      "setting": "null",
+      "mode": "prior",
+      "seed": 200,
+      "requested_if": 0,
+      "actual_if": 11.8,
+      "source_nodes": 251,
+      "macro_f1": 17.7615485307793,
+      "balanced_accuracy": 25.480548054805478,
+      "tail_recall": 25.925925925925924,
+      "max_prediction_share": 49.18032786885246,
+      "auc": null
+    },
+    {
+      "family": "webkb",
+      "source": "webkb_wisconsin",
+      "target": "webkb_texas",
+      "setting": "generator",
+      "mode": "raw",
+      "seed": 200,
+      "requested_if": 0,
+      "actual_if": 11.8,
+      "source_nodes": 251,
+      "macro_f1": 23.908181460996765,
+      "balanced_accuracy": 25.240324032403237,
+      "tail_recall": 3.3333333333333335,
+      "max_prediction_share": 91.80327868852459,
+      "auc": null
+    },
+    {
+      "family": "webkb",
+      "source": "webkb_wisconsin",
+      "target": "webkb_texas",
+      "setting": "generator",
+      "mode": "prior",
+      "seed": 200,
+      "requested_if": 0,
+      "actual_if": 11.8,
+      "source_nodes": 251,
+      "macro_f1": 23.928362453985912,
+      "balanced_accuracy": 25.240324032403237,
+      "tail_recall": 3.3333333333333335,
+      "max_prediction_share": 90.7103825136612,
+      "auc": null
+    },
+    {
+      "family": "webkb",
+      "source": "webkb_wisconsin",
+      "target": "webkb_texas",
+      "setting": "shuffled",
+      "mode": "raw",
+      "seed": 200,
+      "requested_if": 0,
+      "actual_if": 11.8,
+      "source_nodes": 251,
+      "macro_f1": 35.57048521389606,
+      "balanced_accuracy": 40.4956495649565,
+      "tail_recall": 17.77777777777778,
+      "max_prediction_share": 43.169398907103826,
+      "auc": null
+    },
+    {
+      "family": "webkb",
+      "source": "webkb_wisconsin",
+      "target": "webkb_texas",
+      "setting": "shuffled",
+      "mode": "prior",
+      "seed": 200,
+      "requested_if": 0,
+      "actual_if": 11.8,
+      "source_nodes": 251,
+      "macro_f1": 33.97953964194373,
+      "balanced_accuracy": 39.38013801380138,
+      "tail_recall": 18.88888888888889,
+      "max_prediction_share": 37.704918032786885,
+      "auc": null
+    },
+    {
+      "family": "twitch",
+      "source": "twitch_pt",
+      "target": "twitch_es",
+      "setting": "baseline",
+      "mode": "raw",
+      "seed": 200,
+      "requested_if": 10,
+      "actual_if": 10.008,
+      "source_nodes": 1376,
+      "macro_f1": 41.431451612903224,
+      "balanced_accuracy": 50.0,
+      "tail_recall": 0.0,
+      "max_prediction_share": 100.0,
+      "auc": 0.4404892568341205
+    },
+    {
+      "family": "twitch",
+      "source": "twitch_pt",
+      "target": "twitch_es",
+      "setting": "baseline",
+      "mode": "prior",
+      "seed": 200,
+      "requested_if": 10,
+      "actual_if": 10.008,
+      "source_nodes": 1376,
+      "macro_f1": 41.431451612903224,
+      "balanced_accuracy": 50.0,
+      "tail_recall": 0.0,
+      "max_prediction_share": 100.0,
+      "auc": 0.4404892568341205
+    },
+    {
+      "family": "twitch",
+      "source": "twitch_pt",
+      "target": "twitch_es",
+      "setting": "null",
+      "mode": "raw",
+      "seed": 200,
+      "requested_if": 10,
+      "actual_if": 10.008,
+      "source_nodes": 1376,
+      "macro_f1": 41.431451612903224,
+      "balanced_accuracy": 50.0,
+      "tail_recall": 0.0,
+      "max_prediction_share": 100.0,
+      "auc": 0.45011651102046657
+    },
+    {
+      "family": "twitch",
+      "source": "twitch_pt",
+      "target": "twitch_es",
+      "setting": "null",
+      "mode": "prior",
+      "seed": 200,
+      "requested_if": 10,
+      "actual_if": 10.008,
+      "source_nodes": 1376,
+      "macro_f1": 41.431451612903224,
+      "balanced_accuracy": 50.0,
+      "tail_recall": 0.0,
+      "max_prediction_share": 100.0,
+      "auc": 0.45011651102046657
+    },
+    {
+      "family": "twitch",
+      "source": "twitch_pt",
+      "target": "twitch_es",
+      "setting": "generator",
+      "mode": "raw",
+      "seed": 200,
+      "requested_if": 10,
+      "actual_if": 10.008,
+      "source_nodes": 1376,
+      "macro_f1": 41.431451612903224,
+      "balanced_accuracy": 50.0,
+      "tail_recall": 0.0,
+      "max_prediction_share": 100.0,
+      "auc": 0.4612962018749106
+    },
+    {
+      "family": "twitch",
+      "source": "twitch_pt",
+      "target": "twitch_es",
+      "setting": "generator",
+      "mode": "prior",
+      "seed": 200,
+      "requested_if": 10,
+      "actual_if": 10.008,
+      "source_nodes": 1376,
+      "macro_f1": 41.431451612903224,
+      "balanced_accuracy": 50.0,
+      "tail_recall": 0.0,
+      "max_prediction_share": 100.0,
+      "auc": 0.4612962018749106
+    },
+    {
+      "family": "twitch",
+      "source": "twitch_pt",
+      "target": "twitch_es",
+      "setting": "shuffled",
+      "mode": "raw",
+      "seed": 200,
+      "requested_if": 10,
+      "actual_if": 10.008,
+      "source_nodes": 1376,
+      "macro_f1": 41.431451612903224,
+      "balanced_accuracy": 50.0,
+      "tail_recall": 0.0,
+      "max_prediction_share": 100.0,
+      "auc": 0.4522955578216688
+    },
+    {
+      "family": "twitch",
+      "source": "twitch_pt",
+      "target": "twitch_es",
+      "setting": "shuffled",
+      "mode": "prior",
+      "seed": 200,
+      "requested_if": 10,
+      "actual_if": 10.008,
+      "source_nodes": 1376,
+      "macro_f1": 41.431451612903224,
+      "balanced_accuracy": 50.0,
+      "tail_recall": 0.0,
+      "max_prediction_share": 100.0,
+      "auc": 0.4522955578216688
+    },
+    {
+      "family": "twitch",
+      "source": "twitch_es",
+      "target": "twitch_pt",
+      "setting": "baseline",
+      "mode": "raw",
+      "seed": 200,
+      "requested_if": 10,
+      "actual_if": 10.024390243902438,
+      "source_nodes": 3616,
+      "macro_f1": 27.40027037505392,
+      "balanced_accuracy": 50.46111371114909,
+      "tail_recall": 99.24357034795764,
+      "max_prediction_share": 98.64016736401673,
+      "auc": 0.6330427337403904
+    },
+    {
+      "family": "twitch",
+      "source": "twitch_es",
+      "target": "twitch_pt",
+      "setting": "baseline",
+      "mode": "prior",
+      "seed": 200,
+      "requested_if": 10,
+      "actual_if": 10.024390243902438,
+      "source_nodes": 3616,
+      "macro_f1": 25.689856198989506,
+      "balanced_accuracy": 50.0,
+      "tail_recall": 100.0,
+      "max_prediction_share": 100.0,
+      "auc": 0.6330427337403904
+    },
+    {
+      "family": "twitch",
+      "source": "twitch_es",
+      "target": "twitch_pt",
+      "setting": "null",
+      "mode": "raw",
+      "seed": 200,
+      "requested_if": 10,
+      "actual_if": 10.024390243902438,
+      "source_nodes": 3616,
+      "macro_f1": 39.551059121087576,
+      "balanced_accuracy": 50.0,
+      "tail_recall": 0.0,
+      "max_prediction_share": 100.0,
+      "auc": 0.5339933801823896
+    },
+    {
+      "family": "twitch",
+      "source": "twitch_es",
+      "target": "twitch_pt",
+      "setting": "null",
+      "mode": "prior",
+      "seed": 200,
+      "requested_if": 10,
+      "actual_if": 10.024390243902438,
+      "source_nodes": 3616,
+      "macro_f1": 39.551059121087576,
+      "balanced_accuracy": 50.0,
+      "tail_recall": 0.0,
+      "max_prediction_share": 100.0,
+      "auc": 0.5339933801823896
+    },
+    {
+      "family": "twitch",
+      "source": "twitch_es",
+      "target": "twitch_pt",
+      "setting": "generator",
+      "mode": "raw",
+      "seed": 200,
+      "requested_if": 10,
+      "actual_if": 10.024390243902438,
+      "source_nodes": 3616,
+      "macro_f1": 39.551059121087576,
+      "balanced_accuracy": 50.0,
+      "tail_recall": 0.0,
+      "max_prediction_share": 100.0,
+      "auc": 0.5072758737034577
+    },
+    {
+      "family": "twitch",
+      "source": "twitch_es",
+      "target": "twitch_pt",
+      "setting": "generator",
+      "mode": "prior",
+      "seed": 200,
+      "requested_if": 10,
+      "actual_if": 10.024390243902438,
+      "source_nodes": 3616,
+      "macro_f1": 39.551059121087576,
+      "balanced_accuracy": 50.0,
+      "tail_recall": 0.0,
+      "max_prediction_share": 100.0,
+      "auc": 0.5072758737034577
+    },
+    {
+      "family": "twitch",
+      "source": "twitch_es",
+      "target": "twitch_pt",
+      "setting": "shuffled",
+      "mode": "raw",
+      "seed": 200,
+      "requested_if": 10,
+      "actual_if": 10.024390243902438,
+      "source_nodes": 3616,
+      "macro_f1": 39.551059121087576,
+      "balanced_accuracy": 50.0,
+      "tail_recall": 0.0,
+      "max_prediction_share": 100.0,
+      "auc": 0.42822020749512346
+    },
+    {
+      "family": "twitch",
+      "source": "twitch_es",
+      "target": "twitch_pt",
+      "setting": "shuffled",
+      "mode": "prior",
+      "seed": 200,
+      "requested_if": 10,
+      "actual_if": 10.024390243902438,
+      "source_nodes": 3616,
+      "macro_f1": 39.551059121087576,
+      "balanced_accuracy": 50.0,
+      "tail_recall": 0.0,
+      "max_prediction_share": 100.0,
+      "auc": 0.42822020749512346
+    }
+  ],
+  "per_class": {
+    "airport_brazil->airport_europe:baseline:raw": {
+      "accuracy": 0.3182957393483709,
+      "macro_f1": 0.22331398933842544,
+      "balanced_accuracy": 0.3135026737967914,
+      "per_class_recall": [
+        0.2222222222222222,
+        0.050505050505050504,
+        0.030303030303030304,
+        0.9509803921568627
+      ],
+      "source_tail_recall": 0.0404040404040404,
+      "predicted_counts": [
+        48,
+        15,
+        6,
+        330
+      ],
+      "auc": null
+    },
+    "airport_brazil->airport_europe:baseline:prior": {
+      "accuracy": 0.3057644110275689,
+      "macro_f1": 0.23848380834708194,
+      "balanced_accuracy": 0.3016934046345811,
+      "per_class_recall": [
+        0.2222222222222222,
+        0.0707070707070707,
+        0.0707070707070707,
+        0.8431372549019608
+      ],
+      "source_tail_recall": 0.0707070707070707,
+      "predicted_counts": [
+        47,
+        19,
+        33,
+        300
+      ],
+      "auc": null
+    },
+    "airport_brazil->airport_europe:null:raw": {
+      "accuracy": 0.3208020050125313,
+      "macro_f1": 0.22866574364389589,
+      "balanced_accuracy": 0.31610219845513965,
+      "per_class_recall": [
+        0.23232323232323232,
+        0.06060606060606061,
+        0.030303030303030304,
+        0.9411764705882353
+      ],
+      "source_tail_recall": 0.045454545454545456,
+      "predicted_counts": [
+        52,
+        15,
+        4,
+        328
+      ],
+      "auc": null
+    },
+    "airport_brazil->airport_europe:null:prior": {
+      "accuracy": 0.3082706766917293,
+      "macro_f1": 0.23306595740271394,
+      "balanced_accuracy": 0.30407011289364233,
+      "per_class_recall": [
+        0.23232323232323232,
+        0.06060606060606061,
+        0.06060606060606061,
+        0.8627450980392157
+      ],
+      "source_tail_recall": 0.06060606060606061,
+      "predicted_counts": [
+        57,
+        15,
+        24,
+        303
+      ],
+      "auc": null
+    },
+    "airport_brazil->airport_europe:generator:raw": {
+      "accuracy": 0.3333333333333333,
+      "macro_f1": 0.2515167915774371,
+      "balanced_accuracy": 0.32909982174688057,
+      "per_class_recall": [
+        0.31313131313131315,
+        0.06060606060606061,
+        0.050505050505050504,
+        0.8921568627450981
+      ],
+      "source_tail_recall": 0.05555555555555555,
+      "predicted_counts": [
+        80,
+        19,
+        15,
+        285
+      ],
+      "auc": null
+    },
+    "airport_brazil->airport_europe:generator:prior": {
+      "accuracy": 0.3333333333333333,
+      "macro_f1": 0.26412103719371327,
+      "balanced_accuracy": 0.3294711824123589,
+      "per_class_recall": [
+        0.3333333333333333,
+        0.08080808080808081,
+        0.06060606060606061,
+        0.8431372549019608
+      ],
+      "source_tail_recall": 0.07070707070707072,
+      "predicted_counts": [
+        82,
+        22,
+        26,
+        269
+      ],
+      "auc": null
+    },
+    "airport_brazil->airport_europe:shuffled:raw": {
+      "accuracy": 0.3258145363408521,
+      "macro_f1": 0.23981906072070008,
+      "balanced_accuracy": 0.32144979203802737,
+      "per_class_recall": [
+        0.2828282828282828,
+        0.0707070707070707,
+        0.030303030303030304,
+        0.9019607843137255
+      ],
+      "source_tail_recall": 0.050505050505050504,
+      "predicted_counts": [
+        77,
+        23,
+        11,
+        288
+      ],
+      "auc": null
+    },
+    "airport_brazil->airport_europe:shuffled:prior": {
+      "accuracy": 0.3258145363408521,
+      "macro_f1": 0.259309364548495,
+      "balanced_accuracy": 0.3218954248366013,
+      "per_class_recall": [
+        0.2828282828282828,
+        0.10101010101010101,
+        0.06060606060606061,
+        0.8431372549019608
+      ],
+      "source_tail_recall": 0.0808080808080808,
+      "predicted_counts": [
+        76,
+        31,
+        26,
+        266
+      ],
+      "auc": null
+    },
+    "airport_brazil->airport_usa:baseline:raw": {
+      "accuracy": 0.2529411764705882,
+      "macro_f1": 0.10393898609241811,
+      "balanced_accuracy": 0.2516835016835017,
+      "per_class_recall": [
+        0.006734006734006734,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "source_tail_recall": 0.0,
+      "predicted_counts": [
+        3,
+        0,
+        0,
+        1187
+      ],
+      "auc": null
+    },
+    "airport_brazil->airport_usa:baseline:prior": {
+      "accuracy": 0.2529411764705882,
+      "macro_f1": 0.10428148736972266,
+      "balanced_accuracy": 0.2516835016835017,
+      "per_class_recall": [
+        0.006734006734006734,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "source_tail_recall": 0.0,
+      "predicted_counts": [
+        9,
+        0,
+        0,
+        1181
+      ],
+      "auc": null
+    },
+    "airport_brazil->airport_usa:null:raw": {
+      "accuracy": 0.2596638655462185,
+      "macro_f1": 0.11775796333209668,
+      "balanced_accuracy": 0.25841750841750843,
+      "per_class_recall": [
+        0.0,
+        0.03367003367003367,
+        0.0,
+        1.0
+      ],
+      "source_tail_recall": 0.016835016835016835,
+      "predicted_counts": [
+        0,
+        30,
+        0,
+        1160
+      ],
+      "auc": null
+    },
+    "airport_brazil->airport_usa:null:prior": {
+      "accuracy": 0.2907563025210084,
+      "macro_f1": 0.17204466679583802,
+      "balanced_accuracy": 0.2896242244068331,
+      "per_class_recall": [
+        0.0,
+        0.19528619528619529,
+        0.0,
+        0.9632107023411371
+      ],
+      "source_tail_recall": 0.09764309764309764,
+      "predicted_counts": [
+        0,
+        156,
+        0,
+        1034
+      ],
+      "auc": null
+    },
+    "airport_brazil->airport_usa:generator:raw": {
+      "accuracy": 0.25630252100840334,
+      "macro_f1": 0.11074561403508772,
+      "balanced_accuracy": 0.255050505050505,
+      "per_class_recall": [
+        0.0,
+        0.020202020202020204,
+        0.0,
+        1.0
+      ],
+      "source_tail_recall": 0.010101010101010102,
+      "predicted_counts": [
+        0,
+        7,
+        0,
+        1183
+      ],
+      "auc": null
+    },
+    "airport_brazil->airport_usa:generator:prior": {
+      "accuracy": 0.2638655462184874,
+      "macro_f1": 0.12541567189631653,
+      "balanced_accuracy": 0.26262626262626265,
+      "per_class_recall": [
+        0.0,
+        0.050505050505050504,
+        0.0,
+        1.0
+      ],
+      "source_tail_recall": 0.025252525252525252,
+      "predicted_counts": [
+        0,
+        23,
+        0,
+        1167
+      ],
+      "auc": null
+    },
+    "airport_brazil->airport_usa:shuffled:raw": {
+      "accuracy": 0.2605042016806723,
+      "macro_f1": 0.11960354331930509,
+      "balanced_accuracy": 0.25925925925925924,
+      "per_class_recall": [
+        0.030303030303030304,
+        0.006734006734006734,
+        0.0,
+        1.0
+      ],
+      "source_tail_recall": 0.003367003367003367,
+      "predicted_counts": [
+        26,
+        2,
+        0,
+        1162
+      ],
+      "auc": null
+    },
+    "airport_brazil->airport_usa:shuffled:prior": {
+      "accuracy": 0.27058823529411763,
+      "macro_f1": 0.1394958559975036,
+      "balanced_accuracy": 0.26936026936026936,
+      "per_class_recall": [
+        0.04377104377104377,
+        0.03367003367003367,
+        0.0,
+        1.0
+      ],
+      "source_tail_recall": 0.016835016835016835,
+      "predicted_counts": [
+        38,
+        13,
+        0,
+        1139
+      ],
+      "auc": null
+    },
+    "airport_europe->airport_brazil:baseline:raw": {
+      "accuracy": 0.5419847328244275,
+      "macro_f1": 0.47119305179945914,
+      "balanced_accuracy": 0.53125,
+      "per_class_recall": [
+        0.8125,
+        0.21875,
+        0.09375,
+        1.0
+      ],
+      "source_tail_recall": 0.15625,
+      "predicted_counts": [
+        33,
+        12,
+        6,
+        80
+      ],
+      "auc": null
+    },
+    "airport_europe->airport_brazil:baseline:prior": {
+      "accuracy": 0.5419847328244275,
+      "macro_f1": 0.4817649281934996,
+      "balanced_accuracy": 0.53125,
+      "per_class_recall": [
+        0.75,
+        0.25,
+        0.125,
+        1.0
+      ],
+      "source_tail_recall": 0.1875,
+      "predicted_counts": [
+        31,
+        17,
+        10,
+        73
+      ],
+      "auc": null
+    },
+    "airport_europe->airport_brazil:null:raw": {
+      "accuracy": 0.549618320610687,
+      "macro_f1": 0.48433627775733035,
+      "balanced_accuracy": 0.5390625,
+      "per_class_recall": [
+        0.8125,
+        0.21875,
+        0.125,
+        1.0
+      ],
+      "source_tail_recall": 0.171875,
+      "predicted_counts": [
+        33,
+        12,
+        7,
+        79
+      ],
+      "auc": null
+    },
+    "airport_europe->airport_brazil:null:prior": {
+      "accuracy": 0.5419847328244275,
+      "macro_f1": 0.4820821580058088,
+      "balanced_accuracy": 0.53125,
+      "per_class_recall": [
+        0.75,
+        0.25,
+        0.125,
+        1.0
+      ],
+      "source_tail_recall": 0.1875,
+      "predicted_counts": [
+        31,
+        18,
+        11,
+        71
+      ],
+      "auc": null
+    },
+    "airport_europe->airport_brazil:generator:raw": {
+      "accuracy": 0.5419847328244275,
+      "macro_f1": 0.4698439466138581,
+      "balanced_accuracy": 0.53125,
+      "per_class_recall": [
+        0.8125,
+        0.21875,
+        0.09375,
+        1.0
+      ],
+      "source_tail_recall": 0.15625,
+      "predicted_counts": [
+        34,
+        12,
+        7,
+        78
+      ],
+      "auc": null
+    },
+    "airport_europe->airport_brazil:generator:prior": {
+      "accuracy": 0.549618320610687,
+      "macro_f1": 0.48812615955473093,
+      "balanced_accuracy": 0.5397321428571429,
+      "per_class_recall": [
+        0.8125,
+        0.25,
+        0.125,
+        0.9714285714285714
+      ],
+      "source_tail_recall": 0.1875,
+      "predicted_counts": [
+        34,
+        17,
+        10,
+        70
+      ],
+      "auc": null
+    },
+    "airport_europe->airport_brazil:shuffled:raw": {
+      "accuracy": 0.5419847328244275,
+      "macro_f1": 0.47151576493681757,
+      "balanced_accuracy": 0.53125,
+      "per_class_recall": [
+        0.8125,
+        0.21875,
+        0.09375,
+        1.0
+      ],
+      "source_tail_recall": 0.15625,
+      "predicted_counts": [
+        33,
+        12,
+        7,
+        79
+      ],
+      "auc": null
+    },
+    "airport_europe->airport_brazil:shuffled:prior": {
+      "accuracy": 0.5419847328244275,
+      "macro_f1": 0.4806025369978858,
+      "balanced_accuracy": 0.5319196428571429,
+      "per_class_recall": [
+        0.8125,
+        0.21875,
+        0.125,
+        0.9714285714285714
+      ],
+      "source_tail_recall": 0.171875,
+      "predicted_counts": [
+        33,
+        12,
+        11,
+        75
+      ],
+      "auc": null
+    },
+    "airport_europe->airport_usa:baseline:raw": {
+      "accuracy": 0.4403361344537815,
+      "macro_f1": 0.3526972238122681,
+      "balanced_accuracy": 0.4394389829172438,
+      "per_class_recall": [
+        0.696969696969697,
+        0.003367003367003367,
+        0.08417508417508418,
+        0.9732441471571907
+      ],
+      "source_tail_recall": 0.04377104377104377,
+      "predicted_counts": [
+        243,
+        1,
+        121,
+        825
+      ],
+      "auc": null
+    },
+    "airport_europe->airport_usa:baseline:prior": {
+      "accuracy": 0.4336134453781513,
+      "macro_f1": 0.38892508124515396,
+      "balanced_accuracy": 0.4331047374525635,
+      "per_class_recall": [
+        0.632996632996633,
+        0.0,
+        0.36363636363636365,
+        0.7357859531772575
+      ],
+      "source_tail_recall": 0.18181818181818182,
+      "predicted_counts": [
+        216,
+        0,
+        446,
+        528
+      ],
+      "auc": null
+    },
+    "airport_europe->airport_usa:null:raw": {
+      "accuracy": 0.4689075630252101,
+      "macro_f1": 0.39012312469293137,
+      "balanced_accuracy": 0.46802472889429414,
+      "per_class_recall": [
+        0.7070707070707071,
+        0.1717171717171717,
+        0.0,
+        0.9933110367892977
+      ],
+      "source_tail_recall": 0.08585858585858586,
+      "predicted_counts": [
+        245,
+        65,
+        0,
+        880
+      ],
+      "auc": null
+    },
+    "airport_europe->airport_usa:null:prior": {
+      "accuracy": 0.47478991596638653,
+      "macro_f1": 0.3986488865100342,
+      "balanced_accuracy": 0.4739282456673761,
+      "per_class_recall": [
+        0.7272727272727273,
+        0.1717171717171717,
+        0.010101010101010102,
+        0.9866220735785953
+      ],
+      "source_tail_recall": 0.09090909090909091,
+      "predicted_counts": [
+        255,
+        67,
+        16,
+        852
+      ],
+      "auc": null
+    },
+    "airport_europe->airport_usa:generator:raw": {
+      "accuracy": 0.4714285714285714,
+      "macro_f1": 0.39388846923805376,
+      "balanced_accuracy": 0.4705781336216119,
+      "per_class_recall": [
+        0.7508417508417509,
+        0.13131313131313133,
+        0.02356902356902357,
+        0.9765886287625418
+      ],
+      "source_tail_recall": 0.07744107744107745,
+      "predicted_counts": [
+        272,
+        47,
+        59,
+        812
+      ],
+      "auc": null
+    },
+    "airport_europe->airport_usa:generator:prior": {
+      "accuracy": 0.48067226890756304,
+      "macro_f1": 0.4353890387709124,
+      "balanced_accuracy": 0.47990495816582773,
+      "per_class_recall": [
+        0.6801346801346801,
+        0.11784511784511785,
+        0.18518518518518517,
+        0.9364548494983278
+      ],
+      "source_tail_recall": 0.15151515151515152,
+      "predicted_counts": [
+        236,
+        42,
+        215,
+        697
+      ],
+      "auc": null
+    },
+    "airport_europe->airport_usa:shuffled:raw": {
+      "accuracy": 0.4823529411764706,
+      "macro_f1": 0.39637409145955627,
+      "balanced_accuracy": 0.4815096336835467,
+      "per_class_recall": [
+        0.7912457912457912,
+        0.1414141414141414,
+        0.010101010101010102,
+        0.9832775919732442
+      ],
+      "source_tail_recall": 0.07575757575757576,
+      "predicted_counts": [
+        290,
+        53,
+        29,
+        818
+      ],
+      "auc": null
+    },
+    "airport_europe->airport_usa:shuffled:prior": {
+      "accuracy": 0.4890756302521008,
+      "macro_f1": 0.4154416271961599,
+      "balanced_accuracy": 0.4882717926196187,
+      "per_class_recall": [
+        0.7946127946127947,
+        0.13131313131313133,
+        0.06060606060606061,
+        0.9665551839464883
+      ],
+      "source_tail_recall": 0.09595959595959597,
+      "predicted_counts": [
+        294,
+        51,
+        81,
+        764
+      ],
+      "auc": null
+    },
+    "airport_usa->airport_brazil:baseline:raw": {
+      "accuracy": 0.3969465648854962,
+      "macro_f1": 0.31847096554946686,
+      "balanced_accuracy": 0.3854910714285714,
+      "per_class_recall": [
+        0.3125,
+        0.34375,
+        0.0,
+        0.8857142857142857
+      ],
+      "source_tail_recall": 0.171875,
+      "predicted_counts": [
+        24,
+        27,
+        1,
+        79
+      ],
+      "auc": null
+    },
+    "airport_usa->airport_brazil:baseline:prior": {
+      "accuracy": 0.42748091603053434,
+      "macro_f1": 0.40982439931452985,
+      "balanced_accuracy": 0.4207589285714286,
+      "per_class_recall": [
+        0.3125,
+        0.34375,
+        0.3125,
+        0.7142857142857143
+      ],
+      "source_tail_recall": 0.328125,
+      "predicted_counts": [
+        24,
+        27,
+        21,
+        59
+      ],
+      "auc": null
+    },
+    "airport_usa->airport_brazil:null:raw": {
+      "accuracy": 0.40458015267175573,
+      "macro_f1": 0.3268797086461466,
+      "balanced_accuracy": 0.3933035714285714,
+      "per_class_recall": [
+        0.34375,
+        0.34375,
+        0.0,
+        0.8857142857142857
+      ],
+      "source_tail_recall": 0.171875,
+      "predicted_counts": [
+        25,
+        27,
+        1,
+        78
+      ],
+      "auc": null
+    },
+    "airport_usa->airport_brazil:null:prior": {
+      "accuracy": 0.45038167938931295,
+      "macro_f1": 0.425827962764053,
+      "balanced_accuracy": 0.4421875,
+      "per_class_recall": [
+        0.34375,
+        0.34375,
+        0.28125,
+        0.8
+      ],
+      "source_tail_recall": 0.3125,
+      "predicted_counts": [
+        25,
+        28,
+        17,
+        61
+      ],
+      "auc": null
+    },
+    "airport_usa->airport_brazil:generator:raw": {
+      "accuracy": 0.4351145038167939,
+      "macro_f1": 0.3793334545046735,
+      "balanced_accuracy": 0.42388392857142854,
+      "per_class_recall": [
+        0.40625,
+        0.3125,
+        0.0625,
+        0.9142857142857143
+      ],
+      "source_tail_recall": 0.1875,
+      "predicted_counts": [
+        21,
+        19,
+        3,
+        88
+      ],
+      "auc": null
+    },
+    "airport_usa->airport_brazil:generator:prior": {
+      "accuracy": 0.4961832061068702,
+      "macro_f1": 0.4863774293338371,
+      "balanced_accuracy": 0.48973214285714284,
+      "per_class_recall": [
+        0.40625,
+        0.3125,
+        0.46875,
+        0.7714285714285715
+      ],
+      "source_tail_recall": 0.390625,
+      "predicted_counts": [
+        21,
+        15,
+        28,
+        67
+      ],
+      "auc": null
+    },
+    "airport_usa->airport_brazil:shuffled:raw": {
+      "accuracy": 0.4198473282442748,
+      "macro_f1": 0.3479064039408867,
+      "balanced_accuracy": 0.4089285714285714,
+      "per_class_recall": [
+        0.40625,
+        0.34375,
+        0.0,
+        0.8857142857142857
+      ],
+      "source_tail_recall": 0.171875,
+      "predicted_counts": [
+        24,
+        24,
+        2,
+        81
+      ],
+      "auc": null
+    },
+    "airport_usa->airport_brazil:shuffled:prior": {
+      "accuracy": 0.46564885496183206,
+      "macro_f1": 0.4535065892103475,
+      "balanced_accuracy": 0.4598214285714286,
+      "per_class_recall": [
+        0.40625,
+        0.3125,
+        0.40625,
+        0.7142857142857143
+      ],
+      "source_tail_recall": 0.359375,
+      "predicted_counts": [
+        23,
+        24,
+        27,
+        57
+      ],
+      "auc": null
+    },
+    "airport_usa->airport_europe:baseline:raw": {
+      "accuracy": 0.2681704260651629,
+      "macro_f1": 0.1962901202811835,
+      "balanced_accuracy": 0.26440879382055854,
+      "per_class_recall": [
+        0.12121212121212122,
+        0.16161616161616163,
+        0.010101010101010102,
+        0.7647058823529411
+      ],
+      "source_tail_recall": 0.08585858585858587,
+      "predicted_counts": [
+        40,
+        65,
+        4,
+        290
+      ],
+      "auc": null
+    },
+    "airport_usa->airport_europe:baseline:prior": {
+      "accuracy": 0.2631578947368421,
+      "macro_f1": 0.21898391344472656,
+      "balanced_accuracy": 0.26010101010101006,
+      "per_class_recall": [
+        0.10101010101010101,
+        0.1717171717171717,
+        0.10101010101010101,
+        0.6666666666666666
+      ],
+      "source_tail_recall": 0.13636363636363635,
+      "predicted_counts": [
+        37,
+        75,
+        34,
+        253
+      ],
+      "auc": null
+    },
+    "airport_usa->airport_europe:null:raw": {
+      "accuracy": 0.2656641604010025,
+      "macro_f1": 0.1905773992287987,
+      "balanced_accuracy": 0.261883541295306,
+      "per_class_recall": [
+        0.12121212121212122,
+        0.16161616161616163,
+        0.0,
+        0.7647058823529411
+      ],
+      "source_tail_recall": 0.08080808080808081,
+      "predicted_counts": [
+        44,
+        63,
+        1,
+        291
+      ],
+      "auc": null
+    },
+    "airport_usa->airport_europe:null:prior": {
+      "accuracy": 0.2706766917293233,
+      "macro_f1": 0.22620026126498755,
+      "balanced_accuracy": 0.26752822341057636,
+      "per_class_recall": [
+        0.12121212121212122,
+        0.16161616161616163,
+        0.10101010101010101,
+        0.6862745098039216
+      ],
+      "source_tail_recall": 0.13131313131313133,
+      "predicted_counts": [
+        42,
+        73,
+        28,
+        256
+      ],
+      "auc": null
+    },
+    "airport_usa->airport_europe:generator:raw": {
+      "accuracy": 0.2756892230576441,
+      "macro_f1": 0.20614152859241294,
+      "balanced_accuracy": 0.2718360071301248,
+      "per_class_recall": [
+        0.15151515151515152,
+        0.12121212121212122,
+        0.030303030303030304,
+        0.7843137254901961
+      ],
+      "source_tail_recall": 0.07575757575757576,
+      "predicted_counts": [
+        52,
+        49,
+        7,
+        291
+      ],
+      "auc": null
+    },
+    "airport_usa->airport_europe:generator:prior": {
+      "accuracy": 0.2982456140350877,
+      "macro_f1": 0.25718431306362244,
+      "balanced_accuracy": 0.2950089126559715,
+      "per_class_recall": [
+        0.16161616161616163,
+        0.16161616161616163,
+        0.13131313131313133,
+        0.7254901960784313
+      ],
+      "source_tail_recall": 0.14646464646464646,
+      "predicted_counts": [
+        48,
+        57,
+        30,
+        264
+      ],
+      "auc": null
+    },
+    "airport_usa->airport_europe:shuffled:raw": {
+      "accuracy": 0.2556390977443609,
+      "macro_f1": 0.18396815251090193,
+      "balanced_accuracy": 0.2519310754604872,
+      "per_class_recall": [
+        0.15151515151515152,
+        0.10101010101010101,
+        0.010101010101010102,
+        0.7450980392156863
+      ],
+      "source_tail_recall": 0.05555555555555555,
+      "predicted_counts": [
+        60,
+        55,
+        4,
+        280
+      ],
+      "auc": null
+    },
+    "airport_usa->airport_europe:shuffled:prior": {
+      "accuracy": 0.2656641604010025,
+      "macro_f1": 0.2191315329348609,
+      "balanced_accuracy": 0.26255199049316696,
+      "per_class_recall": [
+        0.16161616161616163,
+        0.15151515151515152,
+        0.06060606060606061,
+        0.6764705882352942
+      ],
+      "source_tail_recall": 0.10606060606060606,
+      "predicted_counts": [
+        55,
+        64,
+        29,
+        251
+      ],
+      "auc": null
+    },
+    "webkb_cornell->webkb_texas:baseline:raw": {
+      "accuracy": 0.04371584699453552,
+      "macro_f1": 0.06895238095238096,
+      "balanced_accuracy": 0.24242424242424243,
+      "per_class_recall": [
+        0.21212121212121213,
+        0.0,
+        0.0,
+        1.0,
+        0.0
+      ],
+      "source_tail_recall": 0.3333333333333333,
+      "predicted_counts": [
+        9,
+        0,
+        0,
+        174,
+        0
+      ],
+      "auc": null
+    },
+    "webkb_cornell->webkb_texas:baseline:prior": {
+      "accuracy": 0.04371584699453552,
+      "macro_f1": 0.06895238095238096,
+      "balanced_accuracy": 0.24242424242424243,
+      "per_class_recall": [
+        0.21212121212121213,
+        0.0,
+        0.0,
+        1.0,
+        0.0
+      ],
+      "source_tail_recall": 0.3333333333333333,
+      "predicted_counts": [
+        9,
+        0,
+        0,
+        174,
+        0
+      ],
+      "auc": null
+    },
+    "webkb_cornell->webkb_texas:null:raw": {
+      "accuracy": 0.5245901639344263,
+      "macro_f1": 0.30126472102147234,
+      "balanced_accuracy": 0.49950195019501953,
+      "per_class_recall": [
+        0.7575757575757576,
+        0.06666666666666667,
+        0.0,
+        1.0,
+        0.6732673267326733
+      ],
+      "source_tail_recall": 0.35555555555555557,
+      "predicted_counts": [
+        46,
+        6,
+        0,
+        42,
+        89
+      ],
+      "auc": null
+    },
+    "webkb_cornell->webkb_texas:null:prior": {
+      "accuracy": 0.5081967213114754,
+      "macro_f1": 0.2922875816993464,
+      "balanced_accuracy": 0.4894809480948095,
+      "per_class_recall": [
+        0.7272727272727273,
+        0.06666666666666667,
+        0.0,
+        1.0,
+        0.6534653465346535
+      ],
+      "source_tail_recall": 0.35555555555555557,
+      "predicted_counts": [
+        47,
+        6,
+        0,
+        44,
+        86
+      ],
+      "auc": null
+    },
+    "webkb_cornell->webkb_texas:generator:raw": {
+      "accuracy": 0.5136612021857924,
+      "macro_f1": 0.30912713803689396,
+      "balanced_accuracy": 0.5081468146814682,
+      "per_class_recall": [
+        0.8181818181818182,
+        0.03333333333333333,
+        0.05555555555555555,
+        1.0,
+        0.6336633663366337
+      ],
+      "source_tail_recall": 0.36296296296296293,
+      "predicted_counts": [
+        52,
+        3,
+        2,
+        46,
+        80
+      ],
+      "auc": null
+    },
+    "webkb_cornell->webkb_texas:generator:prior": {
+      "accuracy": 0.5027322404371585,
+      "macro_f1": 0.30650587834725307,
+      "balanced_accuracy": 0.5041864186418642,
+      "per_class_recall": [
+        0.8181818181818182,
+        0.03333333333333333,
+        0.05555555555555555,
+        1.0,
+        0.6138613861386139
+      ],
+      "source_tail_recall": 0.36296296296296293,
+      "predicted_counts": [
+        52,
+        3,
+        2,
+        49,
+        77
+      ],
+      "auc": null
+    },
+    "webkb_cornell->webkb_texas:shuffled:raw": {
+      "accuracy": 0.18032786885245902,
+      "macro_f1": 0.06376811594202898,
+      "balanced_accuracy": 0.2,
+      "per_class_recall": [
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "source_tail_recall": 0.0,
+      "predicted_counts": [
+        174,
+        0,
+        0,
+        9,
+        0
+      ],
+      "auc": null
+    },
+    "webkb_cornell->webkb_texas:shuffled:prior": {
+      "accuracy": 0.18032786885245902,
+      "macro_f1": 0.06534653465346535,
+      "balanced_accuracy": 0.2,
+      "per_class_recall": [
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "source_tail_recall": 0.0,
+      "predicted_counts": [
+        169,
+        0,
+        0,
+        14,
+        0
+      ],
+      "auc": null
+    },
+    "webkb_cornell->webkb_wisconsin:baseline:raw": {
+      "accuracy": 0.33067729083665337,
+      "macro_f1": 0.21243779209296448,
+      "balanced_accuracy": 0.38857142857142857,
+      "per_class_recall": [
+        0.9285714285714286,
+        0.0,
+        0.7142857142857143,
+        0.3,
+        0.0
+      ],
+      "source_tail_recall": 0.33809523809523806,
+      "predicted_counts": [
+        133,
+        0,
+        83,
+        35,
+        0
+      ],
+      "auc": null
+    },
+    "webkb_cornell->webkb_wisconsin:baseline:prior": {
+      "accuracy": 0.32669322709163345,
+      "macro_f1": 0.21059299774419826,
+      "balanced_accuracy": 0.38571428571428573,
+      "per_class_recall": [
+        0.9142857142857143,
+        0.0,
+        0.7142857142857143,
+        0.3,
+        0.0
+      ],
+      "source_tail_recall": 0.33809523809523806,
+      "predicted_counts": [
+        131,
+        0,
+        84,
+        36,
+        0
+      ],
+      "auc": null
+    },
+    "webkb_cornell->webkb_wisconsin:null:raw": {
+      "accuracy": 0.23904382470119523,
+      "macro_f1": 0.15106227106227108,
+      "balanced_accuracy": 0.34285714285714286,
+      "per_class_recall": [
+        0.7142857142857143,
+        0.0,
+        0.0,
+        1.0,
+        0.0
+      ],
+      "source_tail_recall": 0.3333333333333333,
+      "predicted_counts": [
+        86,
+        0,
+        0,
+        165,
+        0
+      ],
+      "auc": null
+    },
+    "webkb_cornell->webkb_wisconsin:null:prior": {
+      "accuracy": 0.23904382470119523,
+      "macro_f1": 0.15175953079178886,
+      "balanced_accuracy": 0.34285714285714286,
+      "per_class_recall": [
+        0.7142857142857143,
+        0.0,
+        0.0,
+        1.0,
+        0.0
+      ],
+      "source_tail_recall": 0.3333333333333333,
+      "predicted_counts": [
+        85,
+        0,
+        0,
+        166,
+        0
+      ],
+      "auc": null
+    },
+    "webkb_cornell->webkb_wisconsin:generator:raw": {
+      "accuracy": 0.38645418326693226,
+      "macro_f1": 0.24921288014311269,
+      "balanced_accuracy": 0.3575040355125101,
+      "per_class_recall": [
+        0.9142857142857143,
+        0.0625,
+        0.6666666666666666,
+        0.0,
+        0.1440677966101695
+      ],
+      "source_tail_recall": 0.24305555555555555,
+      "predicted_counts": [
+        145,
+        11,
+        70,
+        7,
+        18
+      ],
+      "auc": null
+    },
+    "webkb_cornell->webkb_wisconsin:generator:prior": {
+      "accuracy": 0.38247011952191234,
+      "macro_f1": 0.2459513912294499,
+      "balanced_accuracy": 0.3558091202582728,
+      "per_class_recall": [
+        0.9142857142857143,
+        0.0625,
+        0.6666666666666666,
+        0.0,
+        0.13559322033898305
+      ],
+      "source_tail_recall": 0.24305555555555555,
+      "predicted_counts": [
+        145,
+        11,
+        71,
+        7,
+        17
+      ],
+      "auc": null
+    },
+    "webkb_cornell->webkb_wisconsin:shuffled:raw": {
+      "accuracy": 0.3466135458167331,
+      "macro_f1": 0.2729339741889907,
+      "balanced_accuracy": 0.29701372074253435,
+      "per_class_recall": [
+        0.3,
+        0.5,
+        0.09523809523809523,
+        0.2,
+        0.3898305084745763
+      ],
+      "source_tail_recall": 0.2650793650793651,
+      "predicted_counts": [
+        36,
+        105,
+        6,
+        41,
+        63
+      ],
+      "auc": null
+    },
+    "webkb_cornell->webkb_wisconsin:shuffled:prior": {
+      "accuracy": 0.3386454183266932,
+      "macro_f1": 0.27021375111499557,
+      "balanced_accuracy": 0.29817897497982243,
+      "per_class_recall": [
+        0.3,
+        0.53125,
+        0.09523809523809523,
+        0.2,
+        0.3644067796610169
+      ],
+      "source_tail_recall": 0.27549603174603177,
+      "predicted_counts": [
+        36,
+        109,
+        6,
+        42,
+        58
+      ],
+      "auc": null
+    },
+    "webkb_texas->webkb_cornell:baseline:raw": {
+      "accuracy": 0.546448087431694,
+      "macro_f1": 0.380400469258252,
+      "balanced_accuracy": 0.39769387600996753,
+      "per_class_recall": [
+        0.2894736842105263,
+        0.6,
+        0.29411764705882354,
+        0.0,
+        0.8048780487804879
+      ],
+      "source_tail_recall": 0.29589783281733745,
+      "predicted_counts": [
+        18,
+        46,
+        13,
+        0,
+        106
+      ],
+      "auc": null
+    },
+    "webkb_texas->webkb_cornell:baseline:prior": {
+      "accuracy": 0.5519125683060109,
+      "macro_f1": 0.39024375454765947,
+      "balanced_accuracy": 0.40945858189232054,
+      "per_class_recall": [
+        0.2894736842105263,
+        0.6,
+        0.35294117647058826,
+        0.0,
+        0.8048780487804879
+      ],
+      "source_tail_recall": 0.3106037151702786,
+      "predicted_counts": [
+        18,
+        46,
+        15,
+        0,
+        104
+      ],
+      "auc": null
+    },
+    "webkb_texas->webkb_cornell:null:raw": {
+      "accuracy": 0.546448087431694,
+      "macro_f1": 0.33767321455763666,
+      "balanced_accuracy": 0.35758413249767174,
+      "per_class_recall": [
+        0.34210526315789475,
+        0.5333333333333333,
+        0.058823529411764705,
+        0.0,
+        0.8536585365853658
+      ],
+      "source_tail_recall": 0.2335655314757482,
+      "predicted_counts": [
+        27,
+        36,
+        3,
+        0,
+        117
+      ],
+      "auc": null
+    },
+    "webkb_texas->webkb_cornell:null:prior": {
+      "accuracy": 0.5409836065573771,
+      "macro_f1": 0.33098414852146196,
+      "balanced_accuracy": 0.3523209746029349,
+      "per_class_recall": [
+        0.3157894736842105,
+        0.5333333333333333,
+        0.058823529411764705,
+        0.0,
+        0.8536585365853658
+      ],
+      "source_tail_recall": 0.22698658410732714,
+      "predicted_counts": [
+        26,
+        37,
+        4,
+        0,
+        116
+      ],
+      "auc": null
+    },
+    "webkb_texas->webkb_cornell:generator:raw": {
+      "accuracy": 0.5792349726775956,
+      "macro_f1": 0.42289711206119873,
+      "balanced_accuracy": 0.44312920033225095,
+      "per_class_recall": [
+        0.3157894736842105,
+        0.6,
+        0.47058823529411764,
+        0.0,
+        0.8292682926829268
+      ],
+      "source_tail_recall": 0.346594427244582,
+      "predicted_counts": [
+        19,
+        38,
+        19,
+        0,
+        107
+      ],
+      "auc": null
+    },
+    "webkb_texas->webkb_cornell:generator:prior": {
+      "accuracy": 0.5846994535519126,
+      "macro_f1": 0.4291072653076882,
+      "balanced_accuracy": 0.44839235822698786,
+      "per_class_recall": [
+        0.34210526315789475,
+        0.6,
+        0.47058823529411764,
+        0.0,
+        0.8292682926829268
+      ],
+      "source_tail_recall": 0.35317337461300313,
+      "predicted_counts": [
+        20,
+        38,
+        19,
+        0,
+        106
+      ],
+      "auc": null
+    },
+    "webkb_texas->webkb_cornell:shuffled:raw": {
+      "accuracy": 0.5792349726775956,
+      "macro_f1": 0.40703402059334265,
+      "balanced_accuracy": 0.41094162954013436,
+      "per_class_recall": [
+        0.39473684210526316,
+        0.5,
+        0.29411764705882354,
+        0.0,
+        0.8658536585365854
+      ],
+      "source_tail_recall": 0.29721362229102166,
+      "predicted_counts": [
+        25,
+        29,
+        13,
+        0,
+        116
+      ],
+      "auc": null
+    },
+    "webkb_texas->webkb_cornell:shuffled:prior": {
+      "accuracy": 0.5737704918032787,
+      "macro_f1": 0.4056593661039341,
+      "balanced_accuracy": 0.41500415313750666,
+      "per_class_recall": [
+        0.3684210526315789,
+        0.5,
+        0.35294117647058826,
+        0.0,
+        0.8536585365853658
+      ],
+      "source_tail_recall": 0.3053405572755418,
+      "predicted_counts": [
+        23,
+        29,
+        18,
+        0,
+        113
+      ],
+      "auc": null
+    },
+    "webkb_texas->webkb_wisconsin:baseline:raw": {
+      "accuracy": 0.38247011952191234,
+      "macro_f1": 0.2584189723320158,
+      "balanced_accuracy": 0.34198547215496367,
+      "per_class_recall": [
+        0.4714285714285714,
+        0.0,
+        0.8571428571428571,
+        0.0,
+        0.3813559322033898
+      ],
+      "source_tail_recall": 0.33214285714285713,
+      "predicted_counts": [
+        45,
+        0,
+        144,
+        0,
+        62
+      ],
+      "auc": null
+    },
+    "webkb_texas->webkb_wisconsin:baseline:prior": {
+      "accuracy": 0.36254980079681276,
+      "macro_f1": 0.2491589951098419,
+      "balanced_accuracy": 0.3401775625504439,
+      "per_class_recall": [
+        0.45714285714285713,
+        0.0,
+        0.9047619047619048,
+        0.0,
+        0.3389830508474576
+      ],
+      "source_tail_recall": 0.3404761904761905,
+      "predicted_counts": [
+        43,
+        0,
+        152,
+        0,
+        56
+      ],
+      "auc": null
+    },
+    "webkb_texas->webkb_wisconsin:null:raw": {
+      "accuracy": 0.4900398406374502,
+      "macro_f1": 0.3684681113460183,
+      "balanced_accuracy": 0.42262207425343024,
+      "per_class_recall": [
+        0.5571428571428572,
+        0.40625,
+        0.6666666666666666,
+        0.0,
+        0.4830508474576271
+      ],
+      "source_tail_recall": 0.407514880952381,
+      "predicted_counts": [
+        59,
+        40,
+        78,
+        0,
+        74
+      ],
+      "auc": null
+    },
+    "webkb_texas->webkb_wisconsin:null:prior": {
+      "accuracy": 0.4820717131474104,
+      "macro_f1": 0.3657963418160787,
+      "balanced_accuracy": 0.41923224374495566,
+      "per_class_recall": [
+        0.5571428571428572,
+        0.40625,
+        0.6666666666666666,
+        0.0,
+        0.4661016949152542
+      ],
+      "source_tail_recall": 0.407514880952381,
+      "predicted_counts": [
+        58,
+        38,
+        83,
+        0,
+        72
+      ],
+      "auc": null
+    },
+    "webkb_texas->webkb_wisconsin:generator:raw": {
+      "accuracy": 0.3904382470119522,
+      "macro_f1": 0.2147841379777279,
+      "balanced_accuracy": 0.29068401937046007,
+      "per_class_recall": [
+        0.9714285714285714,
+        0.3125,
+        0.0,
+        0.0,
+        0.1694915254237288
+      ],
+      "source_tail_recall": 0.3209821428571429,
+      "predicted_counts": [
+        171,
+        55,
+        0,
+        0,
+        25
+      ],
+      "auc": null
+    },
+    "webkb_texas->webkb_wisconsin:generator:prior": {
+      "accuracy": 0.3944223107569721,
+      "macro_f1": 0.2192773892773893,
+      "balanced_accuracy": 0.29693401937046005,
+      "per_class_recall": [
+        0.9714285714285714,
+        0.34375,
+        0.0,
+        0.0,
+        0.1694915254237288
+      ],
+      "source_tail_recall": 0.3287946428571429,
+      "predicted_counts": [
+        170,
+        56,
+        0,
+        0,
+        25
+      ],
+      "auc": null
+    },
+    "webkb_texas->webkb_wisconsin:shuffled:raw": {
+      "accuracy": 0.3346613545816733,
+      "macro_f1": 0.21696428571428572,
+      "balanced_accuracy": 0.3267705811138014,
+      "per_class_recall": [
+        0.6428571428571429,
+        0.90625,
+        0.0,
+        0.0,
+        0.0847457627118644
+      ],
+      "source_tail_recall": 0.3872767857142857,
+      "predicted_counts": [
+        70,
+        171,
+        0,
+        0,
+        10
+      ],
+      "auc": null
+    },
+    "webkb_texas->webkb_wisconsin:shuffled:prior": {
+      "accuracy": 0.32669322709163345,
+      "macro_f1": 0.2112039078861737,
+      "balanced_accuracy": 0.3233807506053269,
+      "per_class_recall": [
+        0.6428571428571429,
+        0.90625,
+        0.0,
+        0.0,
+        0.06779661016949153
+      ],
+      "source_tail_recall": 0.3872767857142857,
+      "predicted_counts": [
+        69,
+        174,
+        0,
+        0,
+        8
+      ],
+      "auc": null
+    },
+    "webkb_wisconsin->webkb_cornell:baseline:raw": {
+      "accuracy": 0.5081967213114754,
+      "macro_f1": 0.35527138846190404,
+      "balanced_accuracy": 0.3971048855999396,
+      "per_class_recall": [
+        0.631578947368421,
+        0.1,
+        0.058823529411764705,
+        0.5,
+        0.6951219512195121
+      ],
+      "source_tail_recall": 0.2196078431372549,
+      "predicted_counts": [
+        56,
+        6,
+        2,
+        40,
+        79
+      ],
+      "auc": null
+    },
+    "webkb_wisconsin->webkb_cornell:baseline:prior": {
+      "accuracy": 0.41530054644808745,
+      "macro_f1": 0.3131276154186371,
+      "balanced_accuracy": 0.3831853306149161,
+      "per_class_recall": [
+        0.5526315789473685,
+        0.06666666666666667,
+        0.058823529411764705,
+        0.75,
+        0.4878048780487805
+      ],
+      "source_tail_recall": 0.29183006535947714,
+      "predicted_counts": [
+        47,
+        5,
+        2,
+        75,
+        54
+      ],
+      "auc": null
+    },
+    "webkb_wisconsin->webkb_cornell:null:raw": {
+      "accuracy": 0.5191256830601093,
+      "macro_f1": 0.3253068820780866,
+      "balanced_accuracy": 0.3282654987540588,
+      "per_class_recall": [
+        0.3157894736842105,
+        0.2,
+        0.23529411764705882,
+        0.0,
+        0.8902439024390244
+      ],
+      "source_tail_recall": 0.1450980392156863,
+      "predicted_counts": [
+        23,
+        16,
+        10,
+        0,
+        134
+      ],
+      "auc": null
+    },
+    "webkb_wisconsin->webkb_cornell:null:prior": {
+      "accuracy": 0.5300546448087432,
+      "macro_f1": 0.33896472770483727,
+      "balanced_accuracy": 0.34159883208739206,
+      "per_class_recall": [
+        0.3157894736842105,
+        0.26666666666666666,
+        0.23529411764705882,
+        0.0,
+        0.8902439024390244
+      ],
+      "source_tail_recall": 0.16732026143790849,
+      "predicted_counts": [
+        24,
+        18,
+        11,
+        0,
+        130
+      ],
+      "auc": null
+    },
+    "webkb_wisconsin->webkb_cornell:generator:raw": {
+      "accuracy": 0.4371584699453552,
+      "macro_f1": 0.3191330319715139,
+      "balanced_accuracy": 0.3835661607390068,
+      "per_class_recall": [
+        0.6842105263157895,
+        0.8333333333333334,
+        0.058823529411764705,
+        0.0,
+        0.34146341463414637
+      ],
+      "source_tail_recall": 0.2973856209150327,
+      "predicted_counts": [
+        44,
+        101,
+        2,
+        0,
+        36
+      ],
+      "auc": null
+    },
+    "webkb_wisconsin->webkb_cornell:generator:prior": {
+      "accuracy": 0.40437158469945356,
+      "macro_f1": 0.2980204916739245,
+      "balanced_accuracy": 0.3646872561604873,
+      "per_class_recall": [
+        0.6052631578947368,
+        0.8666666666666667,
+        0.058823529411764705,
+        0.0,
+        0.2926829268292683
+      ],
+      "source_tail_recall": 0.3084967320261438,
+      "predicted_counts": [
+        41,
+        112,
+        2,
+        0,
+        28
+      ],
+      "auc": null
+    },
+    "webkb_wisconsin->webkb_cornell:shuffled:raw": {
+      "accuracy": 0.34972677595628415,
+      "macro_f1": 0.2131373442518953,
+      "balanced_accuracy": 0.2771530242392207,
+      "per_class_recall": [
+        0.9473684210526315,
+        0.0,
+        0.058823529411764705,
+        0.0625,
+        0.3170731707317073
+      ],
+      "source_tail_recall": 0.04044117647058824,
+      "predicted_counts": [
+        149,
+        0,
+        2,
+        2,
+        30
+      ],
+      "auc": null
+    },
+    "webkb_wisconsin->webkb_cornell:shuffled:prior": {
+      "accuracy": 0.3333333333333333,
+      "macro_f1": 0.20205204598456908,
+      "balanced_accuracy": 0.269835951068489,
+      "per_class_recall": [
+        0.9473684210526315,
+        0.0,
+        0.058823529411764705,
+        0.0625,
+        0.2804878048780488
+      ],
+      "source_tail_recall": 0.04044117647058824,
+      "predicted_counts": [
+        150,
+        0,
+        2,
+        4,
+        27
+      ],
+      "auc": null
+    },
+    "webkb_wisconsin->webkb_texas:baseline:raw": {
+      "accuracy": 0.5901639344262295,
+      "macro_f1": 0.28890603593531017,
+      "balanced_accuracy": 0.28399639963996404,
+      "per_class_recall": [
+        0.24242424242424243,
+        0.26666666666666666,
+        0.0,
+        0.0,
+        0.9108910891089109
+      ],
+      "source_tail_recall": 0.08888888888888889,
+      "predicted_counts": [
+        11,
+        16,
+        6,
+        0,
+        150
+      ],
+      "auc": null
+    },
+    "webkb_wisconsin->webkb_texas:baseline:prior": {
+      "accuracy": 0.5628415300546448,
+      "macro_f1": 0.29490721815177023,
+      "balanced_accuracy": 0.2832263226322632,
+      "per_class_recall": [
+        0.24242424242424243,
+        0.26666666666666666,
+        0.05555555555555555,
+        0.0,
+        0.8514851485148515
+      ],
+      "source_tail_recall": 0.1074074074074074,
+      "predicted_counts": [
+        11,
+        19,
+        18,
+        0,
+        135
+      ],
+      "auc": null
+    },
+    "webkb_wisconsin->webkb_texas:null:raw": {
+      "accuracy": 0.453551912568306,
+      "macro_f1": 0.21601670022722655,
+      "balanced_accuracy": 0.2820882088208821,
+      "per_class_recall": [
+        0.06060606060606061,
+        0.0,
+        0.6666666666666666,
+        0.0,
+        0.6831683168316832
+      ],
+      "source_tail_recall": 0.2222222222222222,
+      "predicted_counts": [
+        4,
+        0,
+        59,
+        12,
+        108
+      ],
+      "auc": null
+    },
+    "webkb_wisconsin->webkb_texas:null:prior": {
+      "accuracy": 0.32786885245901637,
+      "macro_f1": 0.177615485307793,
+      "balanced_accuracy": 0.2548054805480548,
+      "per_class_recall": [
+        0.06060606060606061,
+        0.0,
+        0.7777777777777778,
+        0.0,
+        0.43564356435643564
+      ],
+      "source_tail_recall": 0.25925925925925924,
+      "predicted_counts": [
+        4,
+        0,
+        90,
+        21,
+        68
+      ],
+      "auc": null
+    },
+    "webkb_wisconsin->webkb_texas:generator:raw": {
+      "accuracy": 0.5901639344262295,
+      "macro_f1": 0.23908181460996766,
+      "balanced_accuracy": 0.2524032403240324,
+      "per_class_recall": [
+        0.18181818181818182,
+        0.1,
+        0.0,
+        0.0,
+        0.9801980198019802
+      ],
+      "source_tail_recall": 0.03333333333333333,
+      "predicted_counts": [
+        8,
+        6,
+        0,
+        1,
+        168
+      ],
+      "auc": null
+    },
+    "webkb_wisconsin->webkb_texas:generator:prior": {
+      "accuracy": 0.5901639344262295,
+      "macro_f1": 0.23928362453985913,
+      "balanced_accuracy": 0.2524032403240324,
+      "per_class_recall": [
+        0.18181818181818182,
+        0.1,
+        0.0,
+        0.0,
+        0.9801980198019802
+      ],
+      "source_tail_recall": 0.03333333333333333,
+      "predicted_counts": [
+        8,
+        7,
+        0,
+        2,
+        166
+      ],
+      "auc": null
+    },
+    "webkb_wisconsin->webkb_texas:shuffled:raw": {
+      "accuracy": 0.6065573770491803,
+      "macro_f1": 0.35570485213896064,
+      "balanced_accuracy": 0.404956495649565,
+      "per_class_recall": [
+        0.8181818181818182,
+        0.5333333333333333,
+        0.0,
+        0.0,
+        0.6732673267326733
+      ],
+      "source_tail_recall": 0.17777777777777778,
+      "predicted_counts": [
+        53,
+        51,
+        0,
+        0,
+        79
+      ],
+      "auc": null
+    },
+    "webkb_wisconsin->webkb_texas:shuffled:prior": {
+      "accuracy": 0.5628415300546448,
+      "macro_f1": 0.3397953964194373,
+      "balanced_accuracy": 0.3938013801380138,
+      "per_class_recall": [
+        0.8181818181818182,
+        0.5666666666666667,
+        0.0,
+        0.0,
+        0.5841584158415841
+      ],
+      "source_tail_recall": 0.18888888888888888,
+      "predicted_counts": [
+        52,
+        62,
+        0,
+        0,
+        69
+      ],
+      "auc": null
+    },
+    "twitch_pt->twitch_es:baseline:raw": {
+      "accuracy": 0.7074010327022375,
+      "macro_f1": 0.41431451612903225,
+      "balanced_accuracy": 0.5,
+      "per_class_recall": [
+        1.0,
+        0.0
+      ],
+      "source_tail_recall": 0.0,
+      "predicted_counts": [
+        4648,
+        0
+      ],
+      "auc": 0.4404892568341205
+    },
+    "twitch_pt->twitch_es:baseline:prior": {
+      "accuracy": 0.7074010327022375,
+      "macro_f1": 0.41431451612903225,
+      "balanced_accuracy": 0.5,
+      "per_class_recall": [
+        1.0,
+        0.0
+      ],
+      "source_tail_recall": 0.0,
+      "predicted_counts": [
+        4648,
+        0
+      ],
+      "auc": 0.4404892568341205
+    },
+    "twitch_pt->twitch_es:null:raw": {
+      "accuracy": 0.7074010327022375,
+      "macro_f1": 0.41431451612903225,
+      "balanced_accuracy": 0.5,
+      "per_class_recall": [
+        1.0,
+        0.0
+      ],
+      "source_tail_recall": 0.0,
+      "predicted_counts": [
+        4648,
+        0
+      ],
+      "auc": 0.45011651102046657
+    },
+    "twitch_pt->twitch_es:null:prior": {
+      "accuracy": 0.7074010327022375,
+      "macro_f1": 0.41431451612903225,
+      "balanced_accuracy": 0.5,
+      "per_class_recall": [
+        1.0,
+        0.0
+      ],
+      "source_tail_recall": 0.0,
+      "predicted_counts": [
+        4648,
+        0
+      ],
+      "auc": 0.45011651102046657
+    },
+    "twitch_pt->twitch_es:generator:raw": {
+      "accuracy": 0.7074010327022375,
+      "macro_f1": 0.41431451612903225,
+      "balanced_accuracy": 0.5,
+      "per_class_recall": [
+        1.0,
+        0.0
+      ],
+      "source_tail_recall": 0.0,
+      "predicted_counts": [
+        4648,
+        0
+      ],
+      "auc": 0.4612962018749106
+    },
+    "twitch_pt->twitch_es:generator:prior": {
+      "accuracy": 0.7074010327022375,
+      "macro_f1": 0.41431451612903225,
+      "balanced_accuracy": 0.5,
+      "per_class_recall": [
+        1.0,
+        0.0
+      ],
+      "source_tail_recall": 0.0,
+      "predicted_counts": [
+        4648,
+        0
+      ],
+      "auc": 0.4612962018749106
+    },
+    "twitch_pt->twitch_es:shuffled:raw": {
+      "accuracy": 0.7074010327022375,
+      "macro_f1": 0.41431451612903225,
+      "balanced_accuracy": 0.5,
+      "per_class_recall": [
+        1.0,
+        0.0
+      ],
+      "source_tail_recall": 0.0,
+      "predicted_counts": [
+        4648,
+        0
+      ],
+      "auc": 0.4522955578216688
+    },
+    "twitch_pt->twitch_es:shuffled:prior": {
+      "accuracy": 0.7074010327022375,
+      "macro_f1": 0.41431451612903225,
+      "balanced_accuracy": 0.5,
+      "per_class_recall": [
+        1.0,
+        0.0
+      ],
+      "source_tail_recall": 0.0,
+      "predicted_counts": [
+        4648,
+        0
+      ],
+      "auc": 0.4522955578216688
+    },
+    "twitch_es->twitch_pt:baseline:raw": {
+      "accuracy": 0.3540794979079498,
+      "macro_f1": 0.2740027037505392,
+      "balanced_accuracy": 0.5046111371114909,
+      "per_class_recall": [
+        0.016786570743405275,
+        0.9924357034795764
+      ],
+      "source_tail_recall": 0.9924357034795764,
+      "predicted_counts": [
+        26,
+        1886
+      ],
+      "auc": 0.6330427337403904
+    },
+    "twitch_es->twitch_pt:baseline:prior": {
+      "accuracy": 0.3457112970711297,
+      "macro_f1": 0.2568985619898951,
+      "balanced_accuracy": 0.5,
+      "per_class_recall": [
+        0.0,
+        1.0
+      ],
+      "source_tail_recall": 1.0,
+      "predicted_counts": [
+        0,
+        1912
+      ],
+      "auc": 0.6330427337403904
+    },
+    "twitch_es->twitch_pt:null:raw": {
+      "accuracy": 0.6542887029288703,
+      "macro_f1": 0.39551059121087573,
+      "balanced_accuracy": 0.5,
+      "per_class_recall": [
+        1.0,
+        0.0
+      ],
+      "source_tail_recall": 0.0,
+      "predicted_counts": [
+        1912,
+        0
+      ],
+      "auc": 0.5339933801823896
+    },
+    "twitch_es->twitch_pt:null:prior": {
+      "accuracy": 0.6542887029288703,
+      "macro_f1": 0.39551059121087573,
+      "balanced_accuracy": 0.5,
+      "per_class_recall": [
+        1.0,
+        0.0
+      ],
+      "source_tail_recall": 0.0,
+      "predicted_counts": [
+        1912,
+        0
+      ],
+      "auc": 0.5339933801823896
+    },
+    "twitch_es->twitch_pt:generator:raw": {
+      "accuracy": 0.6542887029288703,
+      "macro_f1": 0.39551059121087573,
+      "balanced_accuracy": 0.5,
+      "per_class_recall": [
+        1.0,
+        0.0
+      ],
+      "source_tail_recall": 0.0,
+      "predicted_counts": [
+        1912,
+        0
+      ],
+      "auc": 0.5072758737034577
+    },
+    "twitch_es->twitch_pt:generator:prior": {
+      "accuracy": 0.6542887029288703,
+      "macro_f1": 0.39551059121087573,
+      "balanced_accuracy": 0.5,
+      "per_class_recall": [
+        1.0,
+        0.0
+      ],
+      "source_tail_recall": 0.0,
+      "predicted_counts": [
+        1912,
+        0
+      ],
+      "auc": 0.5072758737034577
+    },
+    "twitch_es->twitch_pt:shuffled:raw": {
+      "accuracy": 0.6542887029288703,
+      "macro_f1": 0.39551059121087573,
+      "balanced_accuracy": 0.5,
+      "per_class_recall": [
+        1.0,
+        0.0
+      ],
+      "source_tail_recall": 0.0,
+      "predicted_counts": [
+        1912,
+        0
+      ],
+      "auc": 0.42822020749512346
+    },
+    "twitch_es->twitch_pt:shuffled:prior": {
+      "accuracy": 0.6542887029288703,
+      "macro_f1": 0.39551059121087573,
+      "balanced_accuracy": 0.5,
+      "per_class_recall": [
+        1.0,
+        0.0
+      ],
+      "source_tail_recall": 0.0,
+      "predicted_counts": [
+        1912,
+        0
+      ],
+      "auc": 0.42822020749512346
+    }
+  },
+  "linear_probe": {
+    "airport_brazil->airport_europe": {
+      "macro_f1": 30.604208658234818,
+      "warnings": [],
+      "iterations": [
+        12
+      ],
+      "metrics": {
+        "accuracy": 0.42857142857142855,
+        "macro_f1": 0.30604208658234816,
+        "balanced_accuracy": 0.4266934046345811,
+        "per_class_recall": [
+          1.0,
+          0.030303030303030304,
+          0.0,
+          0.6764705882352942
+        ],
+        "source_tail_recall": 0.015151515151515152,
+        "predicted_counts": [
+          269,
+          14,
+          0,
+          116
+        ],
+        "auc": null
+      }
+    },
+    "airport_brazil->airport_usa": {
+      "macro_f1": 33.38041358343372,
+      "warnings": [],
+      "iterations": [
+        12
+      ],
+      "metrics": {
+        "accuracy": 0.4773109243697479,
+        "macro_f1": 0.3338041358343372,
+        "balanced_accuracy": 0.47656047656047656,
+        "per_class_recall": [
+          0.9461279461279462,
+          0.037037037037037035,
+          0.0,
+          0.9230769230769231
+        ],
+        "source_tail_recall": 0.018518518518518517,
+        "predicted_counts": [
+          597,
+          28,
+          0,
+          565
+        ],
+        "auc": null
+      }
+    },
+    "airport_europe->airport_brazil": {
+      "macro_f1": 36.85714285714286,
+      "warnings": [],
+      "iterations": [
+        20
+      ],
+      "metrics": {
+        "accuracy": 0.4961832061068702,
+        "macro_f1": 0.3685714285714286,
+        "balanced_accuracy": 0.484375,
+        "per_class_recall": [
+          0.875,
+          0.0625,
+          0.0,
+          1.0
+        ],
+        "source_tail_recall": 0.03125,
+        "predicted_counts": [
+          38,
+          3,
+          0,
+          90
+        ],
+        "auc": null
+      }
+    },
+    "airport_europe->airport_usa": {
+      "macro_f1": 32.57379377809939,
+      "warnings": [],
+      "iterations": [
+        20
+      ],
+      "metrics": {
+        "accuracy": 0.4445378151260504,
+        "macro_f1": 0.3257379377809939,
+        "balanced_accuracy": 0.44363084580475887,
+        "per_class_recall": [
+          0.7575757575757576,
+          0.03367003367003367,
+          0.0,
+          0.9832775919732442
+        ],
+        "source_tail_recall": 0.016835016835016835,
+        "predicted_counts": [
+          321,
+          18,
+          0,
+          851
+        ],
+        "auc": null
+      }
+    },
+    "airport_usa->airport_brazil": {
+      "macro_f1": 44.575118974125985,
+      "warnings": [],
+      "iterations": [
+        24
+      ],
+      "metrics": {
+        "accuracy": 0.5343511450381679,
+        "macro_f1": 0.4457511897412598,
+        "balanced_accuracy": 0.5267857142857143,
+        "per_class_recall": [
+          1.0,
+          0.125,
+          0.125,
+          0.8571428571428571
+        ],
+        "source_tail_recall": 0.125,
+        "predicted_counts": [
+          63,
+          15,
+          5,
+          48
+        ],
+        "auc": null
+      }
+    },
+    "airport_usa->airport_europe": {
+      "macro_f1": 33.71960586078811,
+      "warnings": [],
+      "iterations": [
+        24
+      ],
+      "metrics": {
+        "accuracy": 0.43358395989974935,
+        "macro_f1": 0.33719605860788104,
+        "balanced_accuracy": 0.4323380867498514,
+        "per_class_recall": [
+          1.0,
+          0.1111111111111111,
+          0.020202020202020204,
+          0.5980392156862745
+        ],
+        "source_tail_recall": 0.06565656565656565,
+        "predicted_counts": [
+          247,
+          36,
+          6,
+          110
+        ],
+        "auc": null
+      }
+    },
+    "webkb_cornell->webkb_texas": {
+      "macro_f1": 50.54180602006688,
+      "warnings": [],
+      "iterations": [
+        44
+      ],
+      "metrics": {
+        "accuracy": 0.7759562841530054,
+        "macro_f1": 0.5054180602006688,
+        "balanced_accuracy": 0.48315031503150313,
+        "per_class_recall": [
+          0.8787878787878788,
+          0.4,
+          0.16666666666666666,
+          0.0,
+          0.9702970297029703
+        ],
+        "source_tail_recall": 0.18888888888888888,
+        "predicted_counts": [
+          32,
+          16,
+          5,
+          1,
+          129
+        ],
+        "auc": null
+      }
+    },
+    "webkb_cornell->webkb_wisconsin": {
+      "macro_f1": 61.734020461637144,
+      "warnings": [],
+      "iterations": [
+        44
+      ],
+      "metrics": {
+        "accuracy": 0.8247011952191236,
+        "macro_f1": 0.6173402046163714,
+        "balanced_accuracy": 0.6017382970137207,
+        "per_class_recall": [
+          0.9142857142857143,
+          0.78125,
+          0.38095238095238093,
+          0.0,
+          0.9322033898305084
+        ],
+        "source_tail_recall": 0.38740079365079366,
+        "predicted_counts": [
+          68,
+          30,
+          11,
+          2,
+          140
+        ],
+        "auc": null
+      }
+    },
+    "webkb_texas->webkb_cornell": {
+      "macro_f1": 55.251893349932566,
+      "warnings": [],
+      "iterations": [
+        56
+      ],
+      "metrics": {
+        "accuracy": 0.726775956284153,
+        "macro_f1": 0.5525189334993257,
+        "balanced_accuracy": 0.5899781016386015,
+        "per_class_recall": [
+          0.9210526315789473,
+          0.8,
+          0.4117647058823529,
+          0.0,
+          0.8170731707317073
+        ],
+        "source_tail_recall": 0.5332043343653251,
+        "predicted_counts": [
+          47,
+          33,
+          23,
+          0,
+          80
+        ],
+        "auc": null
+      }
+    },
+    "webkb_texas->webkb_wisconsin": {
+      "macro_f1": 64.01530902142969,
+      "warnings": [],
+      "iterations": [
+        56
+      ],
+      "metrics": {
+        "accuracy": 0.8247011952191236,
+        "macro_f1": 0.6401530902142969,
+        "balanced_accuracy": 0.6613085149313963,
+        "per_class_recall": [
+          0.9571428571428572,
+          0.84375,
+          0.6666666666666666,
+          0.0,
+          0.8389830508474576
+        ],
+        "source_tail_recall": 0.616889880952381,
+        "predicted_counts": [
+          76,
+          34,
+          24,
+          0,
+          117
+        ],
+        "auc": null
+      }
+    },
+    "webkb_wisconsin->webkb_cornell": {
+      "macro_f1": 53.96905693485721,
+      "warnings": [],
+      "iterations": [
+        57
+      ],
+      "metrics": {
+        "accuracy": 0.6994535519125683,
+        "macro_f1": 0.5396905693485721,
+        "balanced_accuracy": 0.578440433939943,
+        "per_class_recall": [
+          0.8947368421052632,
+          0.5333333333333333,
+          0.6470588235294118,
+          0.0,
+          0.8170731707317073
+        ],
+        "source_tail_recall": 0.3934640522875817,
+        "predicted_counts": [
+          53,
+          21,
+          26,
+          0,
+          83
+        ],
+        "auc": null
+      }
+    },
+    "webkb_wisconsin->webkb_texas": {
+      "macro_f1": 49.27149321266969,
+      "warnings": [],
+      "iterations": [
+        57
+      ],
+      "metrics": {
+        "accuracy": 0.7595628415300546,
+        "macro_f1": 0.49271493212669687,
+        "balanced_accuracy": 0.48549254925492547,
+        "per_class_recall": [
+          0.9090909090909091,
+          0.3,
+          0.2777777777777778,
+          0.0,
+          0.9405940594059405
+        ],
+        "source_tail_recall": 0.19259259259259257,
+        "predicted_counts": [
+          45,
+          10,
+          8,
+          0,
+          120
+        ],
+        "auc": null
+      }
+    },
+    "twitch_pt->twitch_es": {
+      "macro_f1": 45.549790411077545,
+      "warnings": [],
+      "iterations": [
+        45
+      ],
+      "metrics": {
+        "accuracy": 0.7127796901893287,
+        "macro_f1": 0.45549790411077545,
+        "balanced_accuracy": 0.5165208601688851,
+        "per_class_recall": [
+          0.9896593673965937,
+          0.04338235294117647
+        ],
+        "source_tail_recall": 0.04338235294117647,
+        "predicted_counts": [
+          4555,
+          93
+        ],
+        "auc": 0.5756044708029197
+      }
+    },
+    "twitch_es->twitch_pt": {
+      "macro_f1": 44.39075028636884,
+      "warnings": [],
+      "iterations": [
+        46
+      ],
+      "metrics": {
+        "accuracy": 0.6600418410041841,
+        "macro_f1": 0.4439075028636884,
+        "balanced_accuracy": 0.5168827116823939,
+        "per_class_recall": [
+          0.9808153477218226,
+          0.0529500756429652
+        ],
+        "source_tail_recall": 0.0529500756429652,
+        "predicted_counts": [
+          1853,
+          59
+        ],
+        "auc": 0.616472631274708
+      }
+    }
+  }
+}

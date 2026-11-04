@@ -1,0 +1,12 @@
+Preparing twitch_pt twitch_es IF 10.0 seed 200 counts [1251, 125]
+Hypergraph {'adj_edges': 15127, 'generator_edges': 16500, 'total_hyperedges': 16500, 'incidences': 38492, 'leaders': {}, 'mean_size': 2.33284854888916, 'max_size': 6}
+twitch_pt_to_twitch_es_if10_seed200_null {'epoch': 1, 'source_ce': 0.6470680236816406, 'domain_ce': 1.3893508911132812, 'target_entropy': 0.6913129687309265} elapsed 2.2
+twitch_pt_to_twitch_es_if10_seed200_null {'epoch': 25, 'source_ce': 0.3103870451450348, 'domain_ce': 1.374149203300476, 'target_entropy': 0.3979787230491638} elapsed 11.5
+twitch_pt_to_twitch_es_if10_seed200_null {'epoch': 50, 'source_ce': 0.2876039445400238, 'domain_ce': 1.399289846420288, 'target_entropy': 0.2568672299385071} elapsed 20.6
+twitch_pt_to_twitch_es_if10_seed200_null {'epoch': 75, 'source_ce': 0.2663176655769348, 'domain_ce': 1.522099256515503, 'target_entropy': 0.2916252911090851} elapsed 29.4
+twitch_pt_to_twitch_es_if10_seed200_null {'epoch': 100, 'source_ce': 0.2655991315841675, 'domain_ce': 3.5476953983306885, 'target_entropy': 0.27595168352127075} elapsed 38.5
+twitch_pt_to_twitch_es_if10_seed200_null {'epoch': 125, 'source_ce': 0.23882585763931274, 'domain_ce': 1.5936872959136963, 'target_entropy': 0.6366090178489685} elapsed 47.3
+twitch_pt_to_twitch_es_if10_seed200_null {'epoch': 150, 'source_ce': 0.24441032111644745, 'domain_ce': 3.254361867904663, 'target_entropy': 0.0031270317267626524} elapsed 56.2
+twitch_pt_to_twitch_es_if10_seed200_null {'epoch': 175, 'source_ce': 0.23715445399284363, 'domain_ce': 0.5267471671104431, 'target_entropy': 1.8727081624092534e-05} elapsed 65.6
+twitch_pt_to_twitch_es_if10_seed200_null {'epoch': 200, 'source_ce': 0.23018763959407806, 'domain_ce': 0.3596121370792389, 'target_entropy': 0.0001221605925820768} elapsed 74.4
+RESULT twitch_pt_to_twitch_es_if10_seed200_null {'accuracy': 0.7074010327022375, 'macro_f1': 0.41431451612903225, 'balanced_accuracy': 0.5, 'per_class_recall': [1.0, 0.0], 'source_tail_recall': 0.0, 'predicted_counts': [4648, 0]}

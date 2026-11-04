@@ -1,0 +1,92 @@
+[
+  {
+    "path": "webkb_cornell_to_webkb_texas_if0_seed200_baseline.json",
+    "sha256": "4e7b207a4e719c20619adbf67fbff576b0c45fe0618aa43c4499a4c588588b64",
+    "reason": "released numeric labels represent different named classes across universities; not valid closed-set GDA"
+  },
+  {
+    "path": "webkb_cornell_to_webkb_texas_if0_seed200_generator.json",
+    "sha256": "cfdcb4c224f8d6894a3cb913cfaee12df98f704dd3bb0e2bbb1cceb4830e86c1",
+    "reason": "released numeric labels represent different named classes across universities; not valid closed-set GDA"
+  },
+  {
+    "path": "webkb_cornell_to_webkb_texas_if0_seed200_shuffled.json",
+    "sha256": "3840be468fb02f19f99298597a1dd547e310de68370519f6ba24d59be17b83de",
+    "reason": "released numeric labels represent different named classes across universities; not valid closed-set GDA"
+  },
+  {
+    "path": "webkb_cornell_to_webkb_wisconsin_if0_seed200_baseline.json",
+    "sha256": "6b83662f88a04cca6f6aff38dd10a648dc3b124025b7a7ab33776031e63adcb1",
+    "reason": "released numeric labels represent different named classes across universities; not valid closed-set GDA"
+  },
+  {
+    "path": "webkb_cornell_to_webkb_wisconsin_if0_seed200_generator.json",
+    "sha256": "710458c69613523ed37fe2994c246bccb2b8ab557371deedc4959c1cf184f85a",
+    "reason": "released numeric labels represent different named classes across universities; not valid closed-set GDA"
+  },
+  {
+    "path": "webkb_cornell_to_webkb_wisconsin_if0_seed200_shuffled.json",
+    "sha256": "78ef689c86e374b929730a3ee8395af154a36012ff7a9dc58edbd12cfa117c44",
+    "reason": "released numeric labels represent different named classes across universities; not valid closed-set GDA"
+  },
+  {
+    "path": "webkb_texas_to_webkb_cornell_if0_seed200_baseline.json",
+    "sha256": "da410ae04e00a76b3a36074636798e3f3413b5db042fb819029e5387fe2253df",
+    "reason": "released numeric labels represent different named classes across universities; not valid closed-set GDA"
+  },
+  {
+    "path": "webkb_texas_to_webkb_cornell_if0_seed200_generator.json",
+    "sha256": "d7c4c15629cfb9920cda9eafd4d72e6e3f512a7e950a0e9c1b00d9d73e2b5edb",
+    "reason": "released numeric labels represent different named classes across universities; not valid closed-set GDA"
+  },
+  {
+    "path": "webkb_texas_to_webkb_cornell_if0_seed200_shuffled.json",
+    "sha256": "7a20e9bbdbf2e6bf12f9d6ab064b298ec30a0c76794a33babf251b0c69d9ac9b",
+    "reason": "released numeric labels represent different named classes across universities; not valid closed-set GDA"
+  },
+  {
+    "path": "webkb_texas_to_webkb_wisconsin_if0_seed200_baseline.json",
+    "sha256": "50da396db1c12ac8676b6c5d10ad9e2fb8822d69d159c9f8d93f2dce2cd6ad6a",
+    "reason": "released numeric labels represent different named classes across universities; not valid closed-set GDA"
+  },
+  {
+    "path": "webkb_texas_to_webkb_wisconsin_if0_seed200_generator.json",
+    "sha256": "be1b2ae6bef29a6b097f5819bd9811d08638a3007d0aac675d06d5f088e0d892",
+    "reason": "released numeric labels represent different named classes across universities; not valid closed-set GDA"
+  },
+  {
+    "path": "webkb_texas_to_webkb_wisconsin_if0_seed200_shuffled.json",
+    "sha256": "9a8100416fbb0779f6aebfdf280ad50fcaef3b5925e2c62d883e36ba34cec5e6",
+    "reason": "released numeric labels represent different named classes across universities; not valid closed-set GDA"
+  },
+  {
+    "path": "webkb_wisconsin_to_webkb_cornell_if0_seed200_baseline.json",
+    "sha256": "eb5d5dbdf8a3bd98aa8ed1c1f940e562d75b9edf6ff4a6598f20a226938f6c4b",
+    "reason": "released numeric labels represent different named classes across universities; not valid closed-set GDA"
+  },
+  {
+    "path": "webkb_wisconsin_to_webkb_cornell_if0_seed200_generator.json",
+    "sha256": "97f9ef6190eaed153de8c2f24db69b124b010c1de9dc84ef47675bdf44064d68",
+    "reason": "released numeric labels represent different named classes across universities; not valid closed-set GDA"
+  },
+  {
+    "path": "webkb_wisconsin_to_webkb_cornell_if0_seed200_shuffled.json",
+    "sha256": "790d6eee50c0a66e71ebe607370d34e40006a59687f96d222e8caf6cbd5a413a",
+    "reason": "released numeric labels represent different named classes across universities; not valid closed-set GDA"
+  },
+  {
+    "path": "webkb_wisconsin_to_webkb_texas_if0_seed200_baseline.json",
+    "sha256": "50dec0f9403daebaae2cc0c18737295e1f6323bd2ce146d1b512990730f8d125",
+    "reason": "released numeric labels represent different named classes across universities; not valid closed-set GDA"
+  },
+  {
+    "path": "webkb_wisconsin_to_webkb_texas_if0_seed200_generator.json",
+    "sha256": "103bd3ac90b2ea01dbe9e73a822f9da2704315fd68058fc5ff719a4ce96a6b4d",
+    "reason": "released numeric labels represent different named classes across universities; not valid closed-set GDA"
+  },
+  {
+    "path": "webkb_wisconsin_to_webkb_texas_if0_seed200_shuffled.json",
+    "sha256": "233125bfeb3d7ed2811c5ad07753f398eea0ed01eb6d234d2ec43d8131e9dc78",
+    "reason": "released numeric labels represent different named classes across universities; not valid closed-set GDA"
+  }
+]

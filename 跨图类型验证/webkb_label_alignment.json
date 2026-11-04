@@ -1,0 +1,64 @@
+{
+  "rule": "canonical alphabetical named classes from original LINQS; no predictions or target scores used",
+  "class_names": [
+    "course",
+    "faculty",
+    "project",
+    "staff",
+    "student"
+  ],
+  "semantic_audit_sha256": "0206f540163cfa1a74970faceadf113970f6e082979f961b80c9f198a3f23f55",
+  "domains": {
+    "webkb_cornell": {
+      "released_to_canonical": {
+        "0": 0,
+        "1": 3,
+        "2": 1,
+        "3": 4,
+        "4": 2
+      },
+      "counts": [
+        38,
+        30,
+        17,
+        16,
+        82
+      ],
+      "canonical_label_sha256": "91931bb7dc895ecaf9cdc398a40678542a3f2b6b05e7274298fd48b525fbdcf4"
+    },
+    "webkb_texas": {
+      "released_to_canonical": {
+        "0": 0,
+        "1": 3,
+        "2": 2,
+        "3": 4,
+        "4": 1
+      },
+      "counts": [
+        33,
+        30,
+        18,
+        1,
+        101
+      ],
+      "canonical_label_sha256": "afa46c8dd072deefd5c968cd1f661c86f5bfb36931799a6abd95043c95518d0a"
+    },
+    "webkb_wisconsin": {
+      "released_to_canonical": {
+        "0": 3,
+        "1": 0,
+        "2": 4,
+        "3": 1,
+        "4": 2
+      },
+      "counts": [
+        70,
+        32,
+        21,
+        10,
+        118
+      ],
+      "canonical_label_sha256": "a81e02ff2d8f2ec78e8130ed9bf8765061e316d743944132e9e8eefd76400661"
+    }
+  }
+}

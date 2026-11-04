@@ -1,0 +1,33 @@
+Preparing airport_usa airport_europe IF 10.0 seed 200 counts [138, 64, 29, 299]
+airport_usa_to_airport_europe_if10_seed200_baseline {'epoch': 1, 'source_ce': 1.497855305671692, 'domain_ce': 1.4132130146026611, 'target_entropy': 1.3737165927886963} elapsed 1.5
+airport_usa_to_airport_europe_if10_seed200_baseline {'epoch': 25, 'source_ce': 0.9849836230278015, 'domain_ce': 1.3528063297271729, 'target_entropy': 1.0644371509552002} elapsed 1.9
+airport_usa_to_airport_europe_if10_seed200_baseline {'epoch': 50, 'source_ce': 0.6333991289138794, 'domain_ce': 1.2578275203704834, 'target_entropy': 1.1417526006698608} elapsed 2.4
+airport_usa_to_airport_europe_if10_seed200_baseline {'epoch': 75, 'source_ce': 0.520121157169342, 'domain_ce': 1.1507008075714111, 'target_entropy': 0.9405580163002014} elapsed 2.8
+airport_usa_to_airport_europe_if10_seed200_baseline {'epoch': 100, 'source_ce': 0.46474751830101013, 'domain_ce': 1.1172339916229248, 'target_entropy': 0.6724907159805298} elapsed 3.2
+airport_usa_to_airport_europe_if10_seed200_baseline {'epoch': 125, 'source_ce': 0.4363601505756378, 'domain_ce': 1.4208695888519287, 'target_entropy': 0.4281887710094452} elapsed 3.7
+airport_usa_to_airport_europe_if10_seed200_baseline {'epoch': 150, 'source_ce': 0.3885156214237213, 'domain_ce': 1.2414402961730957, 'target_entropy': 0.3819356858730316} elapsed 4.1
+airport_usa_to_airport_europe_if10_seed200_baseline {'epoch': 175, 'source_ce': 0.38216081261634827, 'domain_ce': 2.5575475692749023, 'target_entropy': 0.33564749360084534} elapsed 4.5
+airport_usa_to_airport_europe_if10_seed200_baseline {'epoch': 200, 'source_ce': 0.3363928198814392, 'domain_ce': 1.2393174171447754, 'target_entropy': 0.298209547996521} elapsed 5.0
+RESULT airport_usa_to_airport_europe_if10_seed200_baseline {'accuracy': 0.2681704260651629, 'macro_f1': 0.1962901202811835, 'balanced_accuracy': 0.26440879382055854, 'per_class_recall': [0.12121212121212122, 0.16161616161616163, 0.010101010101010102, 0.7647058823529411], 'source_tail_recall': 0.08585858585858587, 'predicted_counts': [40, 65, 4, 290]}
+Hypergraph {'adj_edges': 2554, 'generator_edges': 2965, 'total_hyperedges': 2965, 'incidences': 7574, 'leaders': {}, 'mean_size': 2.554468870162964, 'max_size': 6}
+airport_usa_to_airport_europe_if10_seed200_generator {'epoch': 1, 'source_ce': 1.4959825277328491, 'domain_ce': 1.4111676216125488, 'target_entropy': 1.3737167119979858} elapsed 0.0
+airport_usa_to_airport_europe_if10_seed200_generator {'epoch': 25, 'source_ce': 0.9778391718864441, 'domain_ce': 1.364691972732544, 'target_entropy': 1.0477656126022339} elapsed 0.7
+airport_usa_to_airport_europe_if10_seed200_generator {'epoch': 50, 'source_ce': 0.5923813581466675, 'domain_ce': 1.2448935508728027, 'target_entropy': 1.0945128202438354} elapsed 1.3
+airport_usa_to_airport_europe_if10_seed200_generator {'epoch': 75, 'source_ce': 0.4940880537033081, 'domain_ce': 1.160714864730835, 'target_entropy': 0.9313104152679443} elapsed 2.0
+airport_usa_to_airport_europe_if10_seed200_generator {'epoch': 100, 'source_ce': 0.44221222400665283, 'domain_ce': 1.21622896194458, 'target_entropy': 0.6210581660270691} elapsed 2.6
+airport_usa_to_airport_europe_if10_seed200_generator {'epoch': 125, 'source_ce': 0.40555131435394287, 'domain_ce': 1.0679093599319458, 'target_entropy': 0.4236980974674225} elapsed 3.2
+airport_usa_to_airport_europe_if10_seed200_generator {'epoch': 150, 'source_ce': 0.3640017509460449, 'domain_ce': 1.3937628269195557, 'target_entropy': 0.3717743158340454} elapsed 3.9
+airport_usa_to_airport_europe_if10_seed200_generator {'epoch': 175, 'source_ce': 0.33649036288261414, 'domain_ce': 1.2990496158599854, 'target_entropy': 0.2992802560329437} elapsed 4.6
+airport_usa_to_airport_europe_if10_seed200_generator {'epoch': 200, 'source_ce': 0.28434768319129944, 'domain_ce': 1.2708003520965576, 'target_entropy': 0.26175495982170105} elapsed 5.2
+RESULT airport_usa_to_airport_europe_if10_seed200_generator {'accuracy': 0.2756892230576441, 'macro_f1': 0.20614152859241294, 'balanced_accuracy': 0.2718360071301248, 'per_class_recall': [0.15151515151515152, 0.12121212121212122, 0.030303030303030304, 0.7843137254901961], 'source_tail_recall': 0.07575757575757576, 'predicted_counts': [52, 49, 7, 291]}
+Hypergraph {'adj_edges': 2554, 'generator_edges': 2965, 'total_hyperedges': 2965, 'incidences': 7574, 'leaders': {}, 'mean_size': 2.554468870162964, 'max_size': 6, 'feature_permutation_sha256': '98fe117578d2052bb26c100168e16de6da12debbefab146c0321448a51989e0b'}
+airport_usa_to_airport_europe_if10_seed200_shuffled {'epoch': 1, 'source_ce': 1.4949369430541992, 'domain_ce': 1.4108591079711914, 'target_entropy': 1.3737167119979858} elapsed 0.0
+airport_usa_to_airport_europe_if10_seed200_shuffled {'epoch': 25, 'source_ce': 0.9837015271186829, 'domain_ce': 1.3624366521835327, 'target_entropy': 1.0385009050369263} elapsed 0.7
+airport_usa_to_airport_europe_if10_seed200_shuffled {'epoch': 50, 'source_ce': 0.6027038097381592, 'domain_ce': 1.250282645225525, 'target_entropy': 1.0995807647705078} elapsed 1.3
+airport_usa_to_airport_europe_if10_seed200_shuffled {'epoch': 75, 'source_ce': 0.5043326616287231, 'domain_ce': 1.1856300830841064, 'target_entropy': 0.9524552226066589} elapsed 1.9
+airport_usa_to_airport_europe_if10_seed200_shuffled {'epoch': 100, 'source_ce': 0.44643089175224304, 'domain_ce': 1.176440954208374, 'target_entropy': 0.66949063539505} elapsed 2.5
+airport_usa_to_airport_europe_if10_seed200_shuffled {'epoch': 125, 'source_ce': 0.4079940617084503, 'domain_ce': 1.2179794311523438, 'target_entropy': 0.4158823490142822} elapsed 3.2
+airport_usa_to_airport_europe_if10_seed200_shuffled {'epoch': 150, 'source_ce': 0.3625892996788025, 'domain_ce': 1.31326425075531, 'target_entropy': 0.37726110219955444} elapsed 3.8
+airport_usa_to_airport_europe_if10_seed200_shuffled {'epoch': 175, 'source_ce': 0.33814093470573425, 'domain_ce': 1.3976229429244995, 'target_entropy': 0.3190041780471802} elapsed 4.4
+airport_usa_to_airport_europe_if10_seed200_shuffled {'epoch': 200, 'source_ce': 0.2924564480781555, 'domain_ce': 1.3654100894927979, 'target_entropy': 0.2679016888141632} elapsed 5.1
+RESULT airport_usa_to_airport_europe_if10_seed200_shuffled {'accuracy': 0.2556390977443609, 'macro_f1': 0.18396815251090193, 'balanced_accuracy': 0.2519310754604872, 'per_class_recall': [0.15151515151515152, 0.10101010101010101, 0.010101010101010102, 0.7450980392156863], 'source_tail_recall': 0.05555555555555555, 'predicted_counts': [60, 55, 4, 280]}

@@ -1,0 +1,235 @@
+{
+  "valid_training_runs": 56,
+  "verified_evaluations": 112,
+  "linear_probes": 14,
+  "excluded_trials_preserved": 18,
+  "webkb_exact_semantic_matches": 617,
+  "training_core_unchanged_from": "886e6eb",
+  "training_core_sha256": "149f21343165a228e9bac1738146f87952a17fa5d359e5e47fce299a5ae8bb37",
+  "files": [
+    {
+      "path": "results/airport_brazil_to_airport_europe_if10_seed200_baseline.json",
+      "sha256": "30ea10fee36d43e37a91ea78fa9cf1f68fe81fc6a0b4d240ce6a759e8875f55b"
+    },
+    {
+      "path": "results/airport_brazil_to_airport_europe_if10_seed200_null.json",
+      "sha256": "d0f9b441143c0d5c26d5b03c2c6b336fc271e3956588f2488a26b4eae014351c"
+    },
+    {
+      "path": "results/airport_brazil_to_airport_europe_if10_seed200_generator.json",
+      "sha256": "82f3643135957f5918b7c50ad2aea87b3a593b5f3ddbf540e4e4268cff278a8c"
+    },
+    {
+      "path": "results/airport_brazil_to_airport_europe_if10_seed200_shuffled.json",
+      "sha256": "7affe535cc1997e1c80febf40d7acb41cb76ece965b4019bf9148e6a23368cff"
+    },
+    {
+      "path": "results/airport_brazil_to_airport_usa_if10_seed200_baseline.json",
+      "sha256": "4bbe59d80d1ce00b52784179ddf053f86f6759cf05499360c94814b5af05fc48"
+    },
+    {
+      "path": "results/airport_brazil_to_airport_usa_if10_seed200_null.json",
+      "sha256": "c8a7ba1451d1f487611979f2ddf19668f5b3aff6aa574d7ee39adbbda086806d"
+    },
+    {
+      "path": "results/airport_brazil_to_airport_usa_if10_seed200_generator.json",
+      "sha256": "8e0dc0e7d3c7610309fbbc7a1652094777470ba964b3486bfed35a57ab25fd29"
+    },
+    {
+      "path": "results/airport_brazil_to_airport_usa_if10_seed200_shuffled.json",
+      "sha256": "ffbccf617920e639ab9c4eedf8e35df8ca1077fb2148d207293977296963c5a7"
+    },
+    {
+      "path": "results/airport_europe_to_airport_brazil_if10_seed200_baseline.json",
+      "sha256": "e6e679f89814f6c0f20122990586b1b1d1de80cf4add84b21f29d1b022880661"
+    },
+    {
+      "path": "results/airport_europe_to_airport_brazil_if10_seed200_null.json",
+      "sha256": "4002e4a2b7b029e9ab8af6bf1810dff63a0ce3aa1a5e31a0332f3cb658fe6355"
+    },
+    {
+      "path": "results/airport_europe_to_airport_brazil_if10_seed200_generator.json",
+      "sha256": "6ce84080d37c46d4b5bb84f61404f5023a0cd007373be91c4376bdd309453983"
+    },
+    {
+      "path": "results/airport_europe_to_airport_brazil_if10_seed200_shuffled.json",
+      "sha256": "c814861e117befa1236978206a56cbdda8064d979b1098ad0d0dfe90f269d2a2"
+    },
+    {
+      "path": "results/airport_europe_to_airport_usa_if10_seed200_baseline.json",
+      "sha256": "8443662c2bcbfbc7b54d256084db7a862b24e529dfc1133b30e2628471da8c0f"
+    },
+    {
+      "path": "results/airport_europe_to_airport_usa_if10_seed200_null.json",
+      "sha256": "1fad74c7bb53695b37d4c5d06155a6ebfc0a3bf2b89eb2a8c17e7c0324cd4413"
+    },
+    {
+      "path": "results/airport_europe_to_airport_usa_if10_seed200_generator.json",
+      "sha256": "25a9d681736bb3ee07d342d2912b72f0a83c91d52613c2cb7fd416d92366d44c"
+    },
+    {
+      "path": "results/airport_europe_to_airport_usa_if10_seed200_shuffled.json",
+      "sha256": "1e50890aa34f5877af802f99b4b12a72dd7a01a66d05700e7c3ccea1336e91c8"
+    },
+    {
+      "path": "results/airport_usa_to_airport_brazil_if10_seed200_baseline.json",
+      "sha256": "de103a4cef75f6fb95d912d46d5a616941b93be8ecfc093b8eed9213232b52ce"
+    },
+    {
+      "path": "results/airport_usa_to_airport_brazil_if10_seed200_null.json",
+      "sha256": "8813cfa4411f9ca425b7ab7ff40c81b1724d1aa22dd42f33e5fd27a3f4102e1e"
+    },
+    {
+      "path": "results/airport_usa_to_airport_brazil_if10_seed200_generator.json",
+      "sha256": "6d439c734463c3517d0bd5671b826cc89f7f9d0282d934a0d9ab4fd569b4c5ef"
+    },
+    {
+      "path": "results/airport_usa_to_airport_brazil_if10_seed200_shuffled.json",
+      "sha256": "48f9aebbbb07b172efb8d85229c446da145e529fdaef34d022c0c72b6bc527f8"
+    },
+    {
+      "path": "results/airport_usa_to_airport_europe_if10_seed200_baseline.json",
+      "sha256": "522c0de910f5fe2611d015d36dfeb5535dc158b9afb102a788e327b75d01fd6f"
+    },
+    {
+      "path": "results/airport_usa_to_airport_europe_if10_seed200_null.json",
+      "sha256": "834460a868b71eaec328ad21e801eaab698e0932dd57ac2b29ab85a09af38acf"
+    },
+    {
+      "path": "results/airport_usa_to_airport_europe_if10_seed200_generator.json",
+      "sha256": "2c3f6eafdf7c2dd77e02c4c97475d52f8f7d597da28d05a631e8cf8c7ad6676b"
+    },
+    {
+      "path": "results/airport_usa_to_airport_europe_if10_seed200_shuffled.json",
+      "sha256": "a0ec25f89d414c0ba2be2ad463cf91de9c30f9037527612408f45d55b9d8b0fc"
+    },
+    {
+      "path": "results_webkb_aligned/webkb_cornell_to_webkb_texas_if0_seed200_baseline.json",
+      "sha256": "4dce70e167cbea5144444218c02397f58c7dc707c8cffe19135caba060746ed4"
+    },
+    {
+      "path": "results_webkb_aligned/webkb_cornell_to_webkb_texas_if0_seed200_null.json",
+      "sha256": "e5eaa415c9b61d7b7ac4975ba5185af9f97876c03e487eeccc196eeb7254a712"
+    },
+    {
+      "path": "results_webkb_aligned/webkb_cornell_to_webkb_texas_if0_seed200_generator.json",
+      "sha256": "a8fcd2f85b18d411034fc0b9950e1f4f69d71f84a78e0965b359ba625f695070"
+    },
+    {
+      "path": "results_webkb_aligned/webkb_cornell_to_webkb_texas_if0_seed200_shuffled.json",
+      "sha256": "f596ec60ecdb3f54284338ed32f9b2169eb9781c860b9697b43853b322a97753"
+    },
+    {
+      "path": "results_webkb_aligned/webkb_cornell_to_webkb_wisconsin_if0_seed200_baseline.json",
+      "sha256": "8f454693445dd10663f398a718f73c9ea641c158cf6331ea5905474af8e8351b"
+    },
+    {
+      "path": "results_webkb_aligned/webkb_cornell_to_webkb_wisconsin_if0_seed200_null.json",
+      "sha256": "4d4e5793b406cfe28e5052cccc8cc96eaebc7176f5db6f125933cdf4fca8c0a6"
+    },
+    {
+      "path": "results_webkb_aligned/webkb_cornell_to_webkb_wisconsin_if0_seed200_generator.json",
+      "sha256": "d8aa0d682776873dd7728fa61a2b2c1027a5258fb1b3d3768d090f9ac9b5bcd4"
+    },
+    {
+      "path": "results_webkb_aligned/webkb_cornell_to_webkb_wisconsin_if0_seed200_shuffled.json",
+      "sha256": "b383de057d48ad31bd0eb8381152e91e32cb0c84efff276156abfc633b3cbe42"
+    },
+    {
+      "path": "results_webkb_aligned/webkb_texas_to_webkb_cornell_if0_seed200_baseline.json",
+      "sha256": "d2fea15bfea099241c4ff03d6fff9b302c10e72549cd93e55fdeb51e5229c435"
+    },
+    {
+      "path": "results_webkb_aligned/webkb_texas_to_webkb_cornell_if0_seed200_null.json",
+      "sha256": "a464bf01300e3dfcf18db469f8efc5ad142c1d7ddeaeaeacf08334279ca368d8"
+    },
+    {
+      "path": "results_webkb_aligned/webkb_texas_to_webkb_cornell_if0_seed200_generator.json",
+      "sha256": "b7a15863e6e0921134861f4262e8cf5a66f1fc78eb99b8f3c47763ac5597e2c1"
+    },
+    {
+      "path": "results_webkb_aligned/webkb_texas_to_webkb_cornell_if0_seed200_shuffled.json",
+      "sha256": "12cc0ac78b906746d0df3dd639575bb517ec9b931f5ce67fa98035183a8e2fa0"
+    },
+    {
+      "path": "results_webkb_aligned/webkb_texas_to_webkb_wisconsin_if0_seed200_baseline.json",
+      "sha256": "45094ddb7595568b633a7e58fcb7ebb77c279bc23333deceb496895aa92ce1b3"
+    },
+    {
+      "path": "results_webkb_aligned/webkb_texas_to_webkb_wisconsin_if0_seed200_null.json",
+      "sha256": "168c648790878c404838cb35cb3aad39a915df05589c710a072218a2e53c2d4b"
+    },
+    {
+      "path": "results_webkb_aligned/webkb_texas_to_webkb_wisconsin_if0_seed200_generator.json",
+      "sha256": "06a72a05e094bc2e01947d47ae511d4c9bc8e7940c8fc7c8f332386256a04f7c"
+    },
+    {
+      "path": "results_webkb_aligned/webkb_texas_to_webkb_wisconsin_if0_seed200_shuffled.json",
+      "sha256": "8175d74123aa7bf594971f08db498c12bdfefa5494bc61777fad74fd38ace503"
+    },
+    {
+      "path": "results_webkb_aligned/webkb_wisconsin_to_webkb_cornell_if0_seed200_baseline.json",
+      "sha256": "628fc6d8334440998159b5e4f6741c8ab9ac0bdd4302e719bba10334e6999fba"
+    },
+    {
+      "path": "results_webkb_aligned/webkb_wisconsin_to_webkb_cornell_if0_seed200_null.json",
+      "sha256": "6f5e082f728946ca42b766aa47efc232623c1b08bd868a48e854a7357419a53e"
+    },
+    {
+      "path": "results_webkb_aligned/webkb_wisconsin_to_webkb_cornell_if0_seed200_generator.json",
+      "sha256": "e8fd9642e8c05f249e88d6b009126fefe76d2858c027ba732e6f2e38de381c1b"
+    },
+    {
+      "path": "results_webkb_aligned/webkb_wisconsin_to_webkb_cornell_if0_seed200_shuffled.json",
+      "sha256": "03205a0582a85a5d38f5f5f8493cb68548642a26fdfd7fb61efbcae181fc786c"
+    },
+    {
+      "path": "results_webkb_aligned/webkb_wisconsin_to_webkb_texas_if0_seed200_baseline.json",
+      "sha256": "a61b85a473c71565b6a3bcf4a7e9aa45f8c96e62f38049d2399ca42bb5717eba"
+    },
+    {
+      "path": "results_webkb_aligned/webkb_wisconsin_to_webkb_texas_if0_seed200_null.json",
+      "sha256": "248b1d1d5f4ecdf416195549cb35bbaf52c5d6c1786bafbd21c51da0e26e5c13"
+    },
+    {
+      "path": "results_webkb_aligned/webkb_wisconsin_to_webkb_texas_if0_seed200_generator.json",
+      "sha256": "c6f2e9277c2d51b2576c8f192e3b466ca205ce958f01ecb412bc13482e1c676c"
+    },
+    {
+      "path": "results_webkb_aligned/webkb_wisconsin_to_webkb_texas_if0_seed200_shuffled.json",
+      "sha256": "5080908a06e46f9463e202b9c11d67e875a65aa6b890c820b023cc2a29396c21"
+    },
+    {
+      "path": "results/twitch_pt_to_twitch_es_if10_seed200_baseline.json",
+      "sha256": "56f22f4118f40e3ac6b2d7a95eb85e79903689c1a77aa75282f995afa24a0424"
+    },
+    {
+      "path": "results/twitch_pt_to_twitch_es_if10_seed200_null.json",
+      "sha256": "65c351b4d11f80ab619f4362942d6d89a076dfe1577fe61ad41a8c61127528f8"
+    },
+    {
+      "path": "results/twitch_pt_to_twitch_es_if10_seed200_generator.json",
+      "sha256": "5dde7bbacf9ff25ad2aff3822fd332e61cd931bf5649d8d4d09d2cdaec402f1e"
+    },
+    {
+      "path": "results/twitch_pt_to_twitch_es_if10_seed200_shuffled.json",
+      "sha256": "9675c51f1da8f92c0535a1699068add7907aebc178df6c03ee43e010ae2f9a21"
+    },
+    {
+      "path": "results/twitch_es_to_twitch_pt_if10_seed200_baseline.json",
+      "sha256": "7f80b9f12e01e4ccf202703156a1c6a4d6f34f0ac62bb86a26d3d6e665b576fb"
+    },
+    {
+      "path": "results/twitch_es_to_twitch_pt_if10_seed200_null.json",
+      "sha256": "f23b39d79d7e13879a2ba63623c9797f3222409c0eff4b1e759a66edb8b40cad"
+    },
+    {
+      "path": "results/twitch_es_to_twitch_pt_if10_seed200_generator.json",
+      "sha256": "f5433e95ca15a2a60dd9c94e449d7146fafff63c00d3da7ca47d0b35d0f82ac0"
+    },
+    {
+      "path": "results/twitch_es_to_twitch_pt_if10_seed200_shuffled.json",
+      "sha256": "1a62de64d83f429d2587296c2b11c65c99c40755ec6d516f022b9777414f32d4"
+    }
+  ]
+}

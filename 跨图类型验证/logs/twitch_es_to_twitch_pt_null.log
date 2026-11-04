@@ -1,0 +1,12 @@
+Preparing twitch_es twitch_pt IF 10.0 seed 200 counts [3288, 328]
+Hypergraph {'adj_edges': 31514, 'generator_edges': 35128, 'total_hyperedges': 35128, 'incidences': 84712, 'leaders': {}, 'mean_size': 2.4115235805511475, 'max_size': 6}
+twitch_es_to_twitch_pt_if10_seed200_null {'epoch': 1, 'source_ce': 0.6467752456665039, 'domain_ce': 1.3893191814422607, 'target_entropy': 0.6912533640861511} elapsed 2.7
+twitch_es_to_twitch_pt_if10_seed200_null {'epoch': 25, 'source_ce': 0.3200516402721405, 'domain_ce': 1.3797634840011597, 'target_entropy': 0.3804222047328949} elapsed 11.1
+twitch_es_to_twitch_pt_if10_seed200_null {'epoch': 50, 'source_ce': 0.3017236590385437, 'domain_ce': 1.4528876543045044, 'target_entropy': 0.2932375967502594} elapsed 19.9
+twitch_es_to_twitch_pt_if10_seed200_null {'epoch': 75, 'source_ce': 0.2782878577709198, 'domain_ce': 1.474341869354248, 'target_entropy': 0.37104812264442444} elapsed 28.7
+twitch_es_to_twitch_pt_if10_seed200_null {'epoch': 100, 'source_ce': 0.27410459518432617, 'domain_ce': 3.7752604484558105, 'target_entropy': 0.23183763027191162} elapsed 37.5
+twitch_es_to_twitch_pt_if10_seed200_null {'epoch': 125, 'source_ce': 0.27856364846229553, 'domain_ce': 7.237931728363037, 'target_entropy': 0.5711878538131714} elapsed 46.5
+twitch_es_to_twitch_pt_if10_seed200_null {'epoch': 150, 'source_ce': 0.2689495384693146, 'domain_ce': 4.842966079711914, 'target_entropy': 0.14906170964241028} elapsed 55.4
+twitch_es_to_twitch_pt_if10_seed200_null {'epoch': 175, 'source_ce': 0.2738170325756073, 'domain_ce': 0.63775634765625, 'target_entropy': 0.0025127979461103678} elapsed 64.3
+twitch_es_to_twitch_pt_if10_seed200_null {'epoch': 200, 'source_ce': 0.24517953395843506, 'domain_ce': 0.18303900957107544, 'target_entropy': 0.0032786158844828606} elapsed 73.1
+RESULT twitch_es_to_twitch_pt_if10_seed200_null {'accuracy': 0.6542887029288703, 'macro_f1': 0.39551059121087573, 'balanced_accuracy': 0.5, 'per_class_recall': [1.0, 0.0], 'source_tail_recall': 0.0, 'predicted_counts': [1912, 0]}

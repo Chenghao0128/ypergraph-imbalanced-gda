@@ -1,0 +1,45 @@
+Preparing webkb_texas webkb_cornell IF 0.0 seed 200 counts [33, 30, 18, 1, 101]
+webkb_texas_to_webkb_cornell_if0_seed200_baseline {'epoch': 1, 'source_ce': 1.6351356506347656, 'domain_ce': 1.3902411460876465, 'target_entropy': 1.6027718782424927} elapsed 1.6
+webkb_texas_to_webkb_cornell_if0_seed200_baseline {'epoch': 25, 'source_ce': 0.3797348141670227, 'domain_ce': 1.4893205165863037, 'target_entropy': 0.5804824233055115} elapsed 2.0
+webkb_texas_to_webkb_cornell_if0_seed200_baseline {'epoch': 50, 'source_ce': 0.14041867852210999, 'domain_ce': 1.1081156730651855, 'target_entropy': 0.2827858030796051} elapsed 2.5
+webkb_texas_to_webkb_cornell_if0_seed200_baseline {'epoch': 75, 'source_ce': 0.11701392382383347, 'domain_ce': 2.4243128299713135, 'target_entropy': 0.23960641026496887} elapsed 3.1
+webkb_texas_to_webkb_cornell_if0_seed200_baseline {'epoch': 100, 'source_ce': 0.08009570837020874, 'domain_ce': 2.871286153793335, 'target_entropy': 0.18299321830272675} elapsed 3.6
+webkb_texas_to_webkb_cornell_if0_seed200_baseline {'epoch': 125, 'source_ce': 0.051732614636421204, 'domain_ce': 0.7119893431663513, 'target_entropy': 0.09916307777166367} elapsed 4.0
+webkb_texas_to_webkb_cornell_if0_seed200_baseline {'epoch': 150, 'source_ce': 0.05070465803146362, 'domain_ce': 0.687972366809845, 'target_entropy': 0.08531422168016434} elapsed 4.5
+webkb_texas_to_webkb_cornell_if0_seed200_baseline {'epoch': 175, 'source_ce': 0.03053252398967743, 'domain_ce': 1.2167961597442627, 'target_entropy': 0.10337505489587784} elapsed 5.1
+webkb_texas_to_webkb_cornell_if0_seed200_baseline {'epoch': 200, 'source_ce': 0.022733310237526894, 'domain_ce': 2.2298660278320312, 'target_entropy': 0.06116994842886925} elapsed 5.6
+RESULT webkb_texas_to_webkb_cornell_if0_seed200_baseline {'accuracy': 0.546448087431694, 'macro_f1': 0.380400469258252, 'balanced_accuracy': 0.39769387600996753, 'per_class_recall': [0.2894736842105263, 0.6, 0.29411764705882354, 0.0, 0.8048780487804879], 'source_tail_recall': 0.29589783281733745, 'predicted_counts': [18, 46, 13, 0, 106]}
+Hypergraph {'adj_edges': 279, 'generator_edges': 459, 'total_hyperedges': 459, 'incidences': 1638, 'leaders': {}, 'mean_size': 3.56862735748291, 'max_size': 6}
+webkb_texas_to_webkb_cornell_if0_seed200_generator {'epoch': 1, 'source_ce': 1.6348353624343872, 'domain_ce': 1.3877360820770264, 'target_entropy': 1.6029245853424072} elapsed 0.0
+webkb_texas_to_webkb_cornell_if0_seed200_generator {'epoch': 25, 'source_ce': 0.3487696647644043, 'domain_ce': 1.4873377084732056, 'target_entropy': 0.5275543332099915} elapsed 0.6
+webkb_texas_to_webkb_cornell_if0_seed200_generator {'epoch': 50, 'source_ce': 0.1257908046245575, 'domain_ce': 1.2850961685180664, 'target_entropy': 0.25952622294425964} elapsed 1.2
+webkb_texas_to_webkb_cornell_if0_seed200_generator {'epoch': 75, 'source_ce': 0.07649728655815125, 'domain_ce': 1.558240294456482, 'target_entropy': 0.17727728188037872} elapsed 1.9
+webkb_texas_to_webkb_cornell_if0_seed200_generator {'epoch': 100, 'source_ce': 0.061923038214445114, 'domain_ce': 3.4775476455688477, 'target_entropy': 0.10829957574605942} elapsed 2.5
+webkb_texas_to_webkb_cornell_if0_seed200_generator {'epoch': 125, 'source_ce': 0.034015897661447525, 'domain_ce': 0.6335799098014832, 'target_entropy': 0.08839040249586105} elapsed 3.1
+webkb_texas_to_webkb_cornell_if0_seed200_generator {'epoch': 150, 'source_ce': 0.0329834446310997, 'domain_ce': 0.5909269452095032, 'target_entropy': 0.1110466718673706} elapsed 3.7
+webkb_texas_to_webkb_cornell_if0_seed200_generator {'epoch': 175, 'source_ce': 0.03844550624489784, 'domain_ce': 1.4523370265960693, 'target_entropy': 0.09559523314237595} elapsed 4.3
+webkb_texas_to_webkb_cornell_if0_seed200_generator {'epoch': 200, 'source_ce': 0.025067009031772614, 'domain_ce': 1.3368630409240723, 'target_entropy': 0.047427114099264145} elapsed 4.9
+RESULT webkb_texas_to_webkb_cornell_if0_seed200_generator {'accuracy': 0.5792349726775956, 'macro_f1': 0.42289711206119873, 'balanced_accuracy': 0.44312920033225095, 'per_class_recall': [0.3157894736842105, 0.6, 0.47058823529411764, 0.0, 0.8292682926829268], 'source_tail_recall': 0.346594427244582, 'predicted_counts': [19, 38, 19, 0, 107]}
+Hypergraph {'adj_edges': 279, 'generator_edges': 459, 'total_hyperedges': 459, 'incidences': 1638, 'leaders': {}, 'mean_size': 3.56862735748291, 'max_size': 6, 'feature_permutation_sha256': '30e302fe132dc2930076998878dadd6f503f5bac71f51a5acad90fb46c6a5faa'}
+webkb_texas_to_webkb_cornell_if0_seed200_shuffled {'epoch': 1, 'source_ce': 1.633497714996338, 'domain_ce': 1.3875389099121094, 'target_entropy': 1.6029245853424072} elapsed 0.0
+webkb_texas_to_webkb_cornell_if0_seed200_shuffled {'epoch': 25, 'source_ce': 0.43223801255226135, 'domain_ce': 1.5133781433105469, 'target_entropy': 0.586691677570343} elapsed 0.6
+webkb_texas_to_webkb_cornell_if0_seed200_shuffled {'epoch': 50, 'source_ce': 0.16582751274108887, 'domain_ce': 1.0596864223480225, 'target_entropy': 0.2597816288471222} elapsed 1.3
+webkb_texas_to_webkb_cornell_if0_seed200_shuffled {'epoch': 75, 'source_ce': 0.09490329027175903, 'domain_ce': 2.3469972610473633, 'target_entropy': 0.19706934690475464} elapsed 1.9
+webkb_texas_to_webkb_cornell_if0_seed200_shuffled {'epoch': 100, 'source_ce': 0.08151447027921677, 'domain_ce': 4.039368629455566, 'target_entropy': 0.10297522693872452} elapsed 2.5
+webkb_texas_to_webkb_cornell_if0_seed200_shuffled {'epoch': 125, 'source_ce': 0.07244347035884857, 'domain_ce': 0.9090393781661987, 'target_entropy': 0.09318961203098297} elapsed 3.1
+webkb_texas_to_webkb_cornell_if0_seed200_shuffled {'epoch': 150, 'source_ce': 0.03707471862435341, 'domain_ce': 0.49873945116996765, 'target_entropy': 0.08616667985916138} elapsed 3.9
+webkb_texas_to_webkb_cornell_if0_seed200_shuffled {'epoch': 175, 'source_ce': 0.023326104506850243, 'domain_ce': 0.5900710225105286, 'target_entropy': 0.0869600847363472} elapsed 4.5
+webkb_texas_to_webkb_cornell_if0_seed200_shuffled {'epoch': 200, 'source_ce': 0.03455377370119095, 'domain_ce': 0.8797450661659241, 'target_entropy': 0.08707966655492783} elapsed 5.1
+RESULT webkb_texas_to_webkb_cornell_if0_seed200_shuffled {'accuracy': 0.5792349726775956, 'macro_f1': 0.40703402059334265, 'balanced_accuracy': 0.41094162954013436, 'per_class_recall': [0.39473684210526316, 0.5, 0.29411764705882354, 0.0, 0.8658536585365854], 'source_tail_recall': 0.29721362229102166, 'predicted_counts': [25, 29, 13, 0, 116]}
+Preparing webkb_texas webkb_cornell IF 0.0 seed 200 counts [33, 30, 18, 1, 101]
+Hypergraph {'adj_edges': 279, 'generator_edges': 459, 'total_hyperedges': 459, 'incidences': 1638, 'leaders': {}, 'mean_size': 3.56862735748291, 'max_size': 6}
+webkb_texas_to_webkb_cornell_if0_seed200_null {'epoch': 1, 'source_ce': 1.6351356506347656, 'domain_ce': 1.388181209564209, 'target_entropy': 1.6029245853424072} elapsed 0.0
+webkb_texas_to_webkb_cornell_if0_seed200_null {'epoch': 25, 'source_ce': 0.37306758761405945, 'domain_ce': 1.4427759647369385, 'target_entropy': 0.5483212471008301} elapsed 0.8
+webkb_texas_to_webkb_cornell_if0_seed200_null {'epoch': 50, 'source_ce': 0.17844797670841217, 'domain_ce': 1.0341832637786865, 'target_entropy': 0.24234965443611145} elapsed 1.4
+webkb_texas_to_webkb_cornell_if0_seed200_null {'epoch': 75, 'source_ce': 0.10751194506883621, 'domain_ce': 1.622236967086792, 'target_entropy': 0.2108674943447113} elapsed 2.0
+webkb_texas_to_webkb_cornell_if0_seed200_null {'epoch': 100, 'source_ce': 0.08663897216320038, 'domain_ce': 4.513140678405762, 'target_entropy': 0.12137401849031448} elapsed 2.6
+webkb_texas_to_webkb_cornell_if0_seed200_null {'epoch': 125, 'source_ce': 0.04773129150271416, 'domain_ce': 0.9095724821090698, 'target_entropy': 0.09863647073507309} elapsed 3.1
+webkb_texas_to_webkb_cornell_if0_seed200_null {'epoch': 150, 'source_ce': 0.0421527698636055, 'domain_ce': 0.3270065188407898, 'target_entropy': 0.07280967384576797} elapsed 3.6
+webkb_texas_to_webkb_cornell_if0_seed200_null {'epoch': 175, 'source_ce': 0.02747349627315998, 'domain_ce': 0.39905422925949097, 'target_entropy': 0.06634555011987686} elapsed 4.1
+webkb_texas_to_webkb_cornell_if0_seed200_null {'epoch': 200, 'source_ce': 0.0335855595767498, 'domain_ce': 0.7903761863708496, 'target_entropy': 0.07155568152666092} elapsed 4.5
+RESULT webkb_texas_to_webkb_cornell_if0_seed200_null {'accuracy': 0.546448087431694, 'macro_f1': 0.33767321455763666, 'balanced_accuracy': 0.35758413249767174, 'per_class_recall': [0.34210526315789475, 0.5333333333333333, 0.058823529411764705, 0.0, 0.8536585365853658], 'source_tail_recall': 0.2335655314757482, 'predicted_counts': [27, 36, 3, 0, 117]}

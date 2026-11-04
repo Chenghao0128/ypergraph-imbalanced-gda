@@ -1,0 +1,216 @@
+{
+  "date": "2026-11-05",
+  "protocol": "full graph features, then induced source IF sampling; no target labels for training",
+  "files": {
+    "brazil_edges.txt": {
+      "url": "https://raw.githubusercontent.com/leoribeiro/struc2vec/77b4cc63e79a37b1496f340c7772d932038417ec/graph/brazil-airports.edgelist",
+      "bytes": 6047,
+      "sha256": "896b7bd460ad2da9160888d99bc9099ffe8ed7de3e410833889ea393831bcaa7"
+    },
+    "brazil_labels.txt": {
+      "url": "https://raw.githubusercontent.com/leoribeiro/struc2vec/77b4cc63e79a37b1496f340c7772d932038417ec/graph/labels-brazil-airports.txt",
+      "bytes": 687,
+      "sha256": "8f9d19f10192fbaeb91dfb46dd7eae0fef28bfe1272d41ab96a4494a0d06785f"
+    },
+    "europe_edges.txt": {
+      "url": "https://raw.githubusercontent.com/leoribeiro/struc2vec/77b4cc63e79a37b1496f340c7772d932038417ec/graph/europe-airports.edgelist",
+      "bytes": 40007,
+      "sha256": "bd202178d0d1253c15bd3c9a22cc2a25f630244bbef9060bc30adbf0a5e130f6"
+    },
+    "europe_labels.txt": {
+      "url": "https://raw.githubusercontent.com/leoribeiro/struc2vec/77b4cc63e79a37b1496f340c7772d932038417ec/graph/labels-europe-airports.txt",
+      "bytes": 2295,
+      "sha256": "92bace031cc02937ac9629d6c69387458e5d5016a7dab98490fbf33e392cec4e"
+    },
+    "usa_edges.txt": {
+      "url": "https://raw.githubusercontent.com/leoribeiro/struc2vec/77b4cc63e79a37b1496f340c7772d932038417ec/graph/usa-airports.edgelist",
+      "bytes": 163188,
+      "sha256": "c73fec3eef27ed6d6ef4d8dfa7fd1604b959601a38d399eeaa1f87e8d8d58fc0"
+    },
+    "usa_labels.txt": {
+      "url": "https://raw.githubusercontent.com/leoribeiro/struc2vec/77b4cc63e79a37b1496f340c7772d932038417ec/graph/labels-usa-airports.txt",
+      "bytes": 9531,
+      "sha256": "d4062ff3b3a67c3ae72b581bb68228433223e35d6f0b2d41844d197ad3772195"
+    },
+    "twitch.zip": {
+      "url": "https://snap.stanford.edu/data/twitch.zip",
+      "bytes": 2842994,
+      "sha256": "65a6c4c23da23889517734a8c947e522b2f0c7db179559a3904aeb8793d004dc"
+    },
+    "cornell_out1_node_feature_label.txt": {
+      "url": "https://raw.githubusercontent.com/bingzhewei/geom-gcn/1124af17444d7fd09686504ec46caa3f39f4f632/new_data/cornell/out1_node_feature_label.txt",
+      "bytes": 624308,
+      "sha256": "38561ad44e29199a826ccef7f94f469b94a912076f83fbc453a69b8ac2b4b858"
+    },
+    "cornell_out1_graph_edges.txt": {
+      "url": "https://raw.githubusercontent.com/bingzhewei/geom-gcn/1124af17444d7fd09686504ec46caa3f39f4f632/new_data/cornell/out1_graph_edges.txt",
+      "bytes": 1989,
+      "sha256": "12dc60defc4f8a1f18499e3695bfd62ef0421f9b722297276e7f02dec7ae3dca"
+    },
+    "texas_out1_node_feature_label.txt": {
+      "url": "https://raw.githubusercontent.com/bingzhewei/geom-gcn/1124af17444d7fd09686504ec46caa3f39f4f632/new_data/texas/out1_node_feature_label.txt",
+      "bytes": 624308,
+      "sha256": "cf5a3ca346cdd1210b8342e22517fcbbdae658065b7a3145f59350e50e6236a3"
+    },
+    "texas_out1_graph_edges.txt": {
+      "url": "https://raw.githubusercontent.com/bingzhewei/geom-gcn/1124af17444d7fd09686504ec46caa3f39f4f632/new_data/texas/out1_graph_edges.txt",
+      "bytes": 2172,
+      "sha256": "0fe85183243a78cbee9b85a684f8240963d04d1020d10e9cd2b8cfb25e33b476"
+    },
+    "wisconsin_out1_node_feature_label.txt": {
+      "url": "https://raw.githubusercontent.com/bingzhewei/geom-gcn/1124af17444d7fd09686504ec46caa3f39f4f632/new_data/wisconsin/out1_node_feature_label.txt",
+      "bytes": 856324,
+      "sha256": "a32b0aa38d42f0d36841e8a8cb646d197f0ff33a182ac75a2b4476aeed3c7e4b"
+    },
+    "wisconsin_out1_graph_edges.txt": {
+      "url": "https://raw.githubusercontent.com/bingzhewei/geom-gcn/1124af17444d7fd09686504ec46caa3f39f4f632/new_data/wisconsin/out1_graph_edges.txt",
+      "bytes": 3606,
+      "sha256": "ebd213511c88fce1eda450c2f920600c4b8cbb38f02384856bcc47c6ec1807ae"
+    }
+  },
+  "domains": {
+    "airport_brazil": {
+      "nodes": 131,
+      "edges": 1003,
+      "features": 239,
+      "classes": 4,
+      "counts": [
+        32,
+        32,
+        32,
+        35
+      ],
+      "isolated_fraction": 0.0,
+      "homophily_reporting_only": 0.4307078763708873,
+      "family": "Airport",
+      "feature_rule": "one-hot full undirected graph degree; common max across all three domains",
+      "max_degree": 238,
+      "source_commit": "77b4cc63e79a37b1496f340c7772d932038417ec"
+    },
+    "airport_europe": {
+      "nodes": 399,
+      "edges": 5993,
+      "features": 239,
+      "classes": 4,
+      "counts": [
+        99,
+        99,
+        99,
+        102
+      ],
+      "isolated_fraction": 0.0,
+      "homophily_reporting_only": 0.4046387452027365,
+      "family": "Airport",
+      "feature_rule": "one-hot full undirected graph degree; common max across all three domains",
+      "max_degree": 238,
+      "source_commit": "77b4cc63e79a37b1496f340c7772d932038417ec"
+    },
+    "airport_usa": {
+      "nodes": 1190,
+      "edges": 13599,
+      "features": 239,
+      "classes": 4,
+      "counts": [
+        297,
+        297,
+        297,
+        299
+      ],
+      "isolated_fraction": 0.0,
+      "homophily_reporting_only": 0.6978454298110155,
+      "family": "Airport",
+      "feature_rule": "one-hot full undirected graph degree; common max across all three domains",
+      "max_degree": 238,
+      "source_commit": "77b4cc63e79a37b1496f340c7772d932038417ec"
+    },
+    "twitch_pt": {
+      "nodes": 1912,
+      "edges": 31299,
+      "features": 3170,
+      "classes": 2,
+      "counts": [
+        1251,
+        661
+      ],
+      "isolated_fraction": 0.0,
+      "homophily_reporting_only": 0.5708489089108278,
+      "family": "Twitch",
+      "label": "mature: False=0, True=1",
+      "node_alignment": "new_id matches edge/feature IDs",
+      "feature_rule": "shared released 3170 columns; no target-supervised feature selection"
+    },
+    "twitch_es": {
+      "nodes": 4648,
+      "edges": 59382,
+      "features": 3170,
+      "classes": 2,
+      "counts": [
+        3288,
+        1360
+      ],
+      "isolated_fraction": 0.0,
+      "homophily_reporting_only": 0.5799905695328551,
+      "family": "Twitch",
+      "label": "mature: False=0, True=1",
+      "node_alignment": "new_id matches edge/feature IDs",
+      "feature_rule": "shared released 3170 columns; no target-supervised feature selection"
+    },
+    "webkb_cornell": {
+      "family": "WebKB",
+      "nodes": 183,
+      "edges": 277,
+      "features": 1703,
+      "classes": 5,
+      "counts": [
+        38,
+        16,
+        30,
+        82,
+        17
+      ],
+      "isolated_fraction": 0.0,
+      "homophily_reporting_only": 0.12274368231046931,
+      "feature_rule": "released common 1703-dimensional page word attributes",
+      "preprocessing": "ID-aligned nodes; symmetrize edges, remove self loops and duplicates",
+      "source_commit": "1124af17444d7fd09686504ec46caa3f39f4f632"
+    },
+    "webkb_texas": {
+      "family": "WebKB",
+      "nodes": 183,
+      "edges": 279,
+      "features": 1703,
+      "classes": 5,
+      "counts": [
+        33,
+        1,
+        18,
+        101,
+        30
+      ],
+      "isolated_fraction": 0.0,
+      "homophily_reporting_only": 0.06093189964157706,
+      "feature_rule": "released common 1703-dimensional page word attributes",
+      "preprocessing": "ID-aligned nodes; symmetrize edges, remove self loops and duplicates",
+      "source_commit": "1124af17444d7fd09686504ec46caa3f39f4f632"
+    },
+    "webkb_wisconsin": {
+      "family": "WebKB",
+      "nodes": 251,
+      "edges": 450,
+      "features": 1703,
+      "classes": 5,
+      "counts": [
+        10,
+        70,
+        118,
+        32,
+        21
+      ],
+      "isolated_fraction": 0.0,
+      "homophily_reporting_only": 0.17777777777777778,
+      "feature_rule": "released common 1703-dimensional page word attributes",
+      "preprocessing": "ID-aligned nodes; symmetrize edges, remove self loops and duplicates",
+      "source_commit": "1124af17444d7fd09686504ec46caa3f39f4f632"
+    }
+  }
+}

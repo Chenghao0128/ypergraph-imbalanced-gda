@@ -1,0 +1,45 @@
+Preparing webkb_texas webkb_wisconsin IF 0.0 seed 200 counts [33, 30, 18, 1, 101]
+webkb_texas_to_webkb_wisconsin_if0_seed200_baseline {'epoch': 1, 'source_ce': 1.6351356506347656, 'domain_ce': 1.3960620164871216, 'target_entropy': 1.6034660339355469} elapsed 1.6
+webkb_texas_to_webkb_wisconsin_if0_seed200_baseline {'epoch': 25, 'source_ce': 0.38167262077331543, 'domain_ce': 1.2515093088150024, 'target_entropy': 0.6413241028785706} elapsed 2.1
+webkb_texas_to_webkb_wisconsin_if0_seed200_baseline {'epoch': 50, 'source_ce': 0.16838699579238892, 'domain_ce': 1.1387763023376465, 'target_entropy': 0.0012284342665225267} elapsed 2.6
+webkb_texas_to_webkb_wisconsin_if0_seed200_baseline {'epoch': 75, 'source_ce': 0.08617885410785675, 'domain_ce': 1.1904518604278564, 'target_entropy': 0.1284947395324707} elapsed 3.1
+webkb_texas_to_webkb_wisconsin_if0_seed200_baseline {'epoch': 100, 'source_ce': 0.07790755480527878, 'domain_ce': 6.128574848175049, 'target_entropy': 0.07721364498138428} elapsed 3.6
+webkb_texas_to_webkb_wisconsin_if0_seed200_baseline {'epoch': 125, 'source_ce': 0.07238379120826721, 'domain_ce': 2.8264756202697754, 'target_entropy': 0.09356618672609329} elapsed 4.1
+webkb_texas_to_webkb_wisconsin_if0_seed200_baseline {'epoch': 150, 'source_ce': 0.05495576933026314, 'domain_ce': 3.2198376655578613, 'target_entropy': 0.07042219489812851} elapsed 4.5
+webkb_texas_to_webkb_wisconsin_if0_seed200_baseline {'epoch': 175, 'source_ce': 0.3850894272327423, 'domain_ce': 8.83055305480957, 'target_entropy': 0.10264565795660019} elapsed 5.1
+webkb_texas_to_webkb_wisconsin_if0_seed200_baseline {'epoch': 200, 'source_ce': 0.05789671838283539, 'domain_ce': 0.9437257647514343, 'target_entropy': 0.07846242189407349} elapsed 5.6
+RESULT webkb_texas_to_webkb_wisconsin_if0_seed200_baseline {'accuracy': 0.38247011952191234, 'macro_f1': 0.2584189723320158, 'balanced_accuracy': 0.34198547215496367, 'per_class_recall': [0.4714285714285714, 0.0, 0.8571428571428571, 0.0, 0.3813559322033898], 'source_tail_recall': 0.33214285714285713, 'predicted_counts': [45, 0, 144, 0, 62]}
+Hypergraph {'adj_edges': 279, 'generator_edges': 459, 'total_hyperedges': 459, 'incidences': 1638, 'leaders': {}, 'mean_size': 3.56862735748291, 'max_size': 6}
+webkb_texas_to_webkb_wisconsin_if0_seed200_generator {'epoch': 1, 'source_ce': 1.6348353624343872, 'domain_ce': 1.3983080387115479, 'target_entropy': 1.603283166885376} elapsed 0.0
+webkb_texas_to_webkb_wisconsin_if0_seed200_generator {'epoch': 25, 'source_ce': 0.34461480379104614, 'domain_ce': 1.3946738243103027, 'target_entropy': 0.6093496084213257} elapsed 0.6
+webkb_texas_to_webkb_wisconsin_if0_seed200_generator {'epoch': 50, 'source_ce': 0.11499936133623123, 'domain_ce': 1.1716188192367554, 'target_entropy': 0.00048479108954779804} elapsed 1.1
+webkb_texas_to_webkb_wisconsin_if0_seed200_generator {'epoch': 75, 'source_ce': 0.053097985684871674, 'domain_ce': 0.6429256200790405, 'target_entropy': 0.06117130443453789} elapsed 1.6
+webkb_texas_to_webkb_wisconsin_if0_seed200_generator {'epoch': 100, 'source_ce': 0.0832182988524437, 'domain_ce': 5.238022804260254, 'target_entropy': 0.02322138287127018} elapsed 2.2
+webkb_texas_to_webkb_wisconsin_if0_seed200_generator {'epoch': 125, 'source_ce': 0.08095081150531769, 'domain_ce': 3.983541250228882, 'target_entropy': 0.08876344561576843} elapsed 2.8
+webkb_texas_to_webkb_wisconsin_if0_seed200_generator {'epoch': 150, 'source_ce': 0.04761327803134918, 'domain_ce': 1.2145119905471802, 'target_entropy': 0.05688232555985451} elapsed 3.3
+webkb_texas_to_webkb_wisconsin_if0_seed200_generator {'epoch': 175, 'source_ce': 0.03590758517384529, 'domain_ce': 1.4185315370559692, 'target_entropy': 0.07240406423807144} elapsed 3.8
+webkb_texas_to_webkb_wisconsin_if0_seed200_generator {'epoch': 200, 'source_ce': 0.022968683391809464, 'domain_ce': 0.9408490657806396, 'target_entropy': 0.06753397732973099} elapsed 4.4
+RESULT webkb_texas_to_webkb_wisconsin_if0_seed200_generator {'accuracy': 0.3904382470119522, 'macro_f1': 0.2147841379777279, 'balanced_accuracy': 0.29068401937046007, 'per_class_recall': [0.9714285714285714, 0.3125, 0.0, 0.0, 0.1694915254237288], 'source_tail_recall': 0.3209821428571429, 'predicted_counts': [171, 55, 0, 0, 25]}
+Hypergraph {'adj_edges': 279, 'generator_edges': 459, 'total_hyperedges': 459, 'incidences': 1638, 'leaders': {}, 'mean_size': 3.56862735748291, 'max_size': 6, 'feature_permutation_sha256': '30e302fe132dc2930076998878dadd6f503f5bac71f51a5acad90fb46c6a5faa'}
+webkb_texas_to_webkb_wisconsin_if0_seed200_shuffled {'epoch': 1, 'source_ce': 1.633497714996338, 'domain_ce': 1.3981168270111084, 'target_entropy': 1.603283166885376} elapsed 0.0
+webkb_texas_to_webkb_wisconsin_if0_seed200_shuffled {'epoch': 25, 'source_ce': 0.42390158772468567, 'domain_ce': 1.3630326986312866, 'target_entropy': 0.6631583571434021} elapsed 0.5
+webkb_texas_to_webkb_wisconsin_if0_seed200_shuffled {'epoch': 50, 'source_ce': 0.15835504233837128, 'domain_ce': 1.0567363500595093, 'target_entropy': 0.0010748414788395166} elapsed 1.1
+webkb_texas_to_webkb_wisconsin_if0_seed200_shuffled {'epoch': 75, 'source_ce': 0.07896925508975983, 'domain_ce': 0.4217722415924072, 'target_entropy': 0.04987367242574692} elapsed 1.6
+webkb_texas_to_webkb_wisconsin_if0_seed200_shuffled {'epoch': 100, 'source_ce': 0.13268019258975983, 'domain_ce': 15.226024627685547, 'target_entropy': 0.021499309688806534} elapsed 2.1
+webkb_texas_to_webkb_wisconsin_if0_seed200_shuffled {'epoch': 125, 'source_ce': 0.11260132491588593, 'domain_ce': 8.525395393371582, 'target_entropy': 0.06210125982761383} elapsed 2.7
+webkb_texas_to_webkb_wisconsin_if0_seed200_shuffled {'epoch': 150, 'source_ce': 0.09577268362045288, 'domain_ce': 1.0063375234603882, 'target_entropy': 0.08864662051200867} elapsed 3.2
+webkb_texas_to_webkb_wisconsin_if0_seed200_shuffled {'epoch': 175, 'source_ce': 0.061093881726264954, 'domain_ce': 0.8908791542053223, 'target_entropy': 0.0789986178278923} elapsed 3.7
+webkb_texas_to_webkb_wisconsin_if0_seed200_shuffled {'epoch': 200, 'source_ce': 0.03989465534687042, 'domain_ce': 0.9707306623458862, 'target_entropy': 0.09002206474542618} elapsed 4.3
+RESULT webkb_texas_to_webkb_wisconsin_if0_seed200_shuffled {'accuracy': 0.3346613545816733, 'macro_f1': 0.21696428571428572, 'balanced_accuracy': 0.3267705811138014, 'per_class_recall': [0.6428571428571429, 0.90625, 0.0, 0.0, 0.0847457627118644], 'source_tail_recall': 0.3872767857142857, 'predicted_counts': [70, 171, 0, 0, 10]}
+Preparing webkb_texas webkb_wisconsin IF 0.0 seed 200 counts [33, 30, 18, 1, 101]
+Hypergraph {'adj_edges': 279, 'generator_edges': 459, 'total_hyperedges': 459, 'incidences': 1638, 'leaders': {}, 'mean_size': 3.56862735748291, 'max_size': 6}
+webkb_texas_to_webkb_wisconsin_if0_seed200_null {'epoch': 1, 'source_ce': 1.6351356506347656, 'domain_ce': 1.398861289024353, 'target_entropy': 1.603283166885376} elapsed 0.0
+webkb_texas_to_webkb_wisconsin_if0_seed200_null {'epoch': 25, 'source_ce': 0.37153783440589905, 'domain_ce': 1.2419307231903076, 'target_entropy': 0.6549690961837769} elapsed 0.5
+webkb_texas_to_webkb_wisconsin_if0_seed200_null {'epoch': 50, 'source_ce': 0.15762794017791748, 'domain_ce': 1.2249497175216675, 'target_entropy': 0.00041654985398054123} elapsed 1.1
+webkb_texas_to_webkb_wisconsin_if0_seed200_null {'epoch': 75, 'source_ce': 0.07455578446388245, 'domain_ce': 1.3702707290649414, 'target_entropy': 0.1395900845527649} elapsed 1.6
+webkb_texas_to_webkb_wisconsin_if0_seed200_null {'epoch': 100, 'source_ce': 0.0782417356967926, 'domain_ce': 6.990270614624023, 'target_entropy': 0.04726213961839676} elapsed 2.1
+webkb_texas_to_webkb_wisconsin_if0_seed200_null {'epoch': 125, 'source_ce': 0.06684666872024536, 'domain_ce': 2.356337785720825, 'target_entropy': 0.09105898439884186} elapsed 2.6
+webkb_texas_to_webkb_wisconsin_if0_seed200_null {'epoch': 150, 'source_ce': 0.04227085039019585, 'domain_ce': 2.813835620880127, 'target_entropy': 0.07031633704900742} elapsed 3.2
+webkb_texas_to_webkb_wisconsin_if0_seed200_null {'epoch': 175, 'source_ce': 0.031908802688121796, 'domain_ce': 3.1655938625335693, 'target_entropy': 0.11775210499763489} elapsed 3.7
+webkb_texas_to_webkb_wisconsin_if0_seed200_null {'epoch': 200, 'source_ce': 0.09829387068748474, 'domain_ce': 1.1594130992889404, 'target_entropy': 0.13240326941013336} elapsed 4.3
+RESULT webkb_texas_to_webkb_wisconsin_if0_seed200_null {'accuracy': 0.4900398406374502, 'macro_f1': 0.3684681113460183, 'balanced_accuracy': 0.42262207425343024, 'per_class_recall': [0.5571428571428572, 0.40625, 0.6666666666666666, 0.0, 0.4830508474576271], 'source_tail_recall': 0.407514880952381, 'predicted_counts': [59, 40, 78, 0, 74]}
