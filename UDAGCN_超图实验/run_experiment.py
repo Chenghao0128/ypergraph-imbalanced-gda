@@ -267,7 +267,8 @@ def main():
     ap.add_argument('--variants',nargs='+',default=['baseline','generator','enhanced'])
     ap.add_argument('--epochs',type=int,default=200);ap.add_argument('--eta',type=float,default=.25)
     ap.add_argument('--threads',type=int,default=4);ap.add_argument('--device',default='cpu')
-    ap.add_argument('--output',default='results');args=ap.parse_args()
+    ap.add_argument('--legacy-mean-penalty',action='store_true',help='Historical reproduction only: restore the old linear mean penalty')
+    ap.add_argument('--output',default='results_no_mean');args=ap.parse_args()
     torch.set_num_threads(args.threads)
     out=ROOT/args.output;out.mkdir(exist_ok=True)
     xs,as_,ys=load_domain(args.source);xt,at,yt_eval=load_domain(args.target)
@@ -285,7 +286,11 @@ def main():
             for variant in args.variants:
                 name=f'{args.source}_to_{args.target}_if{imb:g}_seed{seed}_{variant}'
                 result_path=out/(name+'.json')
-                if result_path.exists():print('Skip existing',name,flush=True);continue
+                if result_path.exists():
+                    old=json.loads(result_path.read_text(encoding='utf8'))
+                    if old['config'].get('legacy_mean_penalty',True)!=args.legacy_mean_penalty:
+                        raise ValueError('Loss recipe differs from saved result; use a new output directory.')
+                    print('Skip existing',name,flush=True);continue
                 random.seed(seed);np.random.seed(seed);torch.manual_seed(seed)
                 h=None;hstats=None
                 start=time.time()
@@ -301,8 +306,8 @@ def main():
                     model.train();opt.zero_grad()
                     zs=model.encode(sx,sl,sg,h,args.eta);zt=model.encode(tx,tl,tg)
                     lc=F.cross_entropy(model.cls(zs),sy)
-                    # Preserve original unusual linear mean penalty, deduplicated.
-                    reg=sum(p.mean()*.003 for n,p in model.named_parameters() if n in ['w1','w2'] or 'weight' in n)
+                    # Default repair: remove the signed linear penalty. No added L2/weight decay.
+                    reg=sum(p.mean()*.003 for n,p in model.named_parameters() if n in ['w1','w2'] or 'weight' in n) if args.legacy_mean_penalty else 0.
                     rate=min((epoch+1)/args.epochs,.05)
                     ds=model.domain(Reverse.apply(zs,rate));dt=model.domain(Reverse.apply(zt,rate))
                     ld=F.cross_entropy(ds,torch.zeros(len(y),dtype=torch.long,device=args.device))+F.cross_entropy(dt,torch.ones(len(yt_eval),dtype=torch.long,device=args.device))
@@ -326,9 +331,13 @@ def main():
                         'history':history,'parameter_count':sum(p.numel() for p in model.parameters()),
                         'source_index_sha256':hashlib.sha256(idx.tobytes()).hexdigest(),
                         'model_selection':'fixed final epoch, no target-label selection',
+                        'loss_recipe':'legacy_mean' if args.legacy_mean_penalty else 'no_mean_v1',
+                        'training_code_sha256':hashlib.sha256(Path(__file__).read_bytes()).hexdigest(),
                         'torch_version':torch.__version__}
                 result_path.write_text(json.dumps(result,ensure_ascii=False,indent=2),encoding='utf8')
                 np.savez_compressed(out/(name+'_predictions.npz'),target_predictions=pred,source_original_indices=idx)
+                from visualize_run import plot_run
+                plot_run(result,pred,yt_eval,out/(name+'.png'))
                 print('RESULT',name,result['metrics'],flush=True)
 
 

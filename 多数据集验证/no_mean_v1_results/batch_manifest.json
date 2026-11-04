@@ -1,0 +1,31 @@
+{
+  "date": "2026-11-04",
+  "parent_git_commit": "e2840b569a841b3e4ff555254c48777225bbd1be",
+  "recipe": "no_mean_v1",
+  "only_change": "remove signed mean penalty; other training conditions fixed",
+  "runs": 4,
+  "epochs": 200,
+  "seed": 200,
+  "requested_if": 20,
+  "baseline_prediction_reproduction": "exact match to E06 no_mean_full, both directions",
+  "figures_per_run": 4,
+  "plot_files": [
+    "acm_to_citation_if20_seed200_baseline.png",
+    "acm_to_citation_if20_seed200_generator.png",
+    "class_recall.png",
+    "comparison.png",
+    "dblp_to_acm_if20_seed200_baseline.png",
+    "dblp_to_acm_if20_seed200_generator.png"
+  ],
+  "checks": [
+    "core invariants passed",
+    "historical recipe mismatch rejected without mutation",
+    "final metrics independently recomputed",
+    "source indices and parameter counts matched"
+  ],
+  "sha256": {
+    "UDAGCN_超图实验\\run_experiment.py": "bc2080d3d53116b4fb826a8815e2c7eacf803d0e0fc6fce6bdd1f1f9f11b5d46",
+    "UDAGCN_超图实验\\visualize_run.py": "1de58768dde7bd3bf6d3e4704ab431b6450c8905854295c043e25bf96ec9b716",
+    "多数据集验证\\summarize_no_mean.py": "da65e9a783906701767e48ffa3971e85c6e0941ce1b2099462eec37fdca2484a"
+  }
+}

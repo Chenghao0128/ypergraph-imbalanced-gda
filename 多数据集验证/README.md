@@ -1,5 +1,18 @@
 # 多数据集验证
 
+## E07：正式移除均值项与逐次可视化
+
+`run_multidataset.py`复用的正式核心已默认移除均值惩罚，每次运行自动生成四面板PNG。历史复现须显式开启`--legacy-mean-penalty`，旧批处理脚本已显式保留它。
+本轮只改变均值项，运行两个代表方向的baseline/generator、IF20、seed200、固定200轮。结果目录`no_mean_v1_results`与旧数据分开保存。
+
+```powershell
+python run_multidataset.py --source acm --target citation --ifs 20 --seeds 200 --variants baseline generator --epochs 200 --threads 2 --output no_mean_v1_results
+python run_multidataset.py --source dblp --target acm --ifs 20 --seeds 200 --variants baseline generator --epochs 200 --threads 2 --output no_mean_v1_results
+python summarize_no_mean.py
+```
+
+图表与新旧对照见[本轮报告](no_mean_v1_results/结果与图表.md)。未额外改变归一化、正则、域对抗、目标熵或训练预算。
+
 数据来自ASN作者仓库 https://github.com/yuntaodu/ASN/tree/main/data 。下载时固定commit，原文件SHA256与字段检查见data_audit.json。原始数据含5类多标签，用户明确选择先用单标签子集。
 
 ## 派生数据与边界
