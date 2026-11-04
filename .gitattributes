@@ -1,0 +1,2 @@
+# Matplotlib emits whitespace inside generated SVG path data.
+*.svg -whitespace
