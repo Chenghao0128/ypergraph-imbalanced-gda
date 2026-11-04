@@ -1,0 +1,12 @@
+Preparing acm dblp IF 10.0 seed 200 counts [1268, 504, 2010, 800, 201, 318]
+Hypergraph {'adj_edges': 5431, 'generator_edges': 10434, 'total_hyperedges': 10434, 'incidences': 40880, 'leaders': {}, 'mean_size': 3.9179604053497314, 'max_size': 6, 'control': 'null'}
+acm_to_dblp_if10_seed200_null {'epoch': 1, 'source_ce': 1.7602342367172241, 'domain_ce': 1.3934853076934814, 'target_entropy': 1.7809802293777466} elapsed 4.5
+acm_to_dblp_if10_seed200_null {'epoch': 25, 'source_ce': 0.44054076075553894, 'domain_ce': 1.3092080354690552, 'target_entropy': 1.1760324239730835} elapsed 18.7
+acm_to_dblp_if10_seed200_null {'epoch': 50, 'source_ce': 0.22750818729400635, 'domain_ce': 1.2522423267364502, 'target_entropy': 0.641493558883667} elapsed 33.2
+acm_to_dblp_if10_seed200_null {'epoch': 75, 'source_ce': 0.16492018103599548, 'domain_ce': 1.5859732627868652, 'target_entropy': 0.49784353375434875} elapsed 50.0
+acm_to_dblp_if10_seed200_null {'epoch': 100, 'source_ce': 0.12472677230834961, 'domain_ce': 1.265339732170105, 'target_entropy': 0.3213384747505188} elapsed 68.0
+acm_to_dblp_if10_seed200_null {'epoch': 125, 'source_ce': 0.09526409953832626, 'domain_ce': 1.583284854888916, 'target_entropy': 0.16579867899417877} elapsed 79.8
+acm_to_dblp_if10_seed200_null {'epoch': 150, 'source_ce': 0.07624805718660355, 'domain_ce': 0.9519392251968384, 'target_entropy': 0.1320536881685257} elapsed 109.8
+acm_to_dblp_if10_seed200_null {'epoch': 175, 'source_ce': 0.06196904554963112, 'domain_ce': 1.7682390213012695, 'target_entropy': 0.12991361320018768} elapsed 127.0
+acm_to_dblp_if10_seed200_null {'epoch': 200, 'source_ce': 0.05163849890232086, 'domain_ce': 1.0595777034759521, 'target_entropy': 0.1275089681148529} elapsed 149.1
+RESULT acm_to_dblp_if10_seed200_null {'accuracy': 0.4700609537468627, 'macro_f1': 0.4189607083719, 'balanced_accuracy': 0.5300109360617288, 'per_class_recall': [0.9612068965517241, 0.12157221206581353, 1.0, 1.0, 0.06711409395973154, 0.03017241379310345], 'source_tail_recall': 0.3047146799546621, 'predicted_counts': [2334, 151, 2198, 604, 60, 231]}

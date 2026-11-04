@@ -1,0 +1,4 @@
+Preparing acm dblp IF 10.0 seed 200 counts [1268, 504, 2010, 800, 201, 318]
+Hypergraph {'adj_edges': 5431, 'generator_edges': 10434, 'total_hyperedges': 10434, 'incidences': 40880, 'leaders': {}, 'mean_size': 3.9179604053497314, 'max_size': 6, 'control': 'tail050'}
+acm_to_dblp_if10_seed200_tail050 {'epoch': 1, 'source_ce': 1.760039210319519, 'domain_ce': 1.3934416770935059, 'target_entropy': 1.7809802293777466} elapsed 11.4
+acm_to_dblp_if10_seed200_tail050 {'epoch': 25, 'source_ce': 0.5276480317115784, 'domain_ce': 1.319458246231079, 'target_entropy': 1.2346980571746826} elapsed 71.4

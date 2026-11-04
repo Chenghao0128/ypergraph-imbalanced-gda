@@ -1,0 +1,12 @@
+Preparing acm dblp IF 10.0 seed 201 counts [1268, 504, 2010, 800, 201, 318]
+Hypergraph {'adj_edges': 5400, 'generator_edges': 10402, 'total_hyperedges': 10402, 'incidences': 40812, 'leaders': {}, 'mean_size': 3.923476219177246, 'max_size': 6, 'control': 'tail050'}
+acm_to_dblp_if10_seed201_tail050 {'epoch': 1, 'source_ce': 1.7677228450775146, 'domain_ce': 1.387885570526123, 'target_entropy': 1.788476824760437} elapsed 2.5
+acm_to_dblp_if10_seed201_tail050 {'epoch': 25, 'source_ce': 0.5687875747680664, 'domain_ce': 1.3479468822479248, 'target_entropy': 1.1725842952728271} elapsed 10.9
+acm_to_dblp_if10_seed201_tail050 {'epoch': 50, 'source_ce': 0.2506558299064636, 'domain_ce': 1.3323509693145752, 'target_entropy': 0.6122575402259827} elapsed 19.6
+acm_to_dblp_if10_seed201_tail050 {'epoch': 75, 'source_ce': 0.15751387178897858, 'domain_ce': 1.2570102214813232, 'target_entropy': 0.42348113656044006} elapsed 28.3
+acm_to_dblp_if10_seed201_tail050 {'epoch': 100, 'source_ce': 0.10936129838228226, 'domain_ce': 2.2949984073638916, 'target_entropy': 0.2483479082584381} elapsed 37.0
+acm_to_dblp_if10_seed201_tail050 {'epoch': 125, 'source_ce': 0.08177783340215683, 'domain_ce': 1.9099531173706055, 'target_entropy': 0.12168556451797485} elapsed 45.5
+acm_to_dblp_if10_seed201_tail050 {'epoch': 150, 'source_ce': 0.049205731600522995, 'domain_ce': 1.3530676364898682, 'target_entropy': 0.1264965683221817} elapsed 54.6
+acm_to_dblp_if10_seed201_tail050 {'epoch': 175, 'source_ce': 0.034922756254673004, 'domain_ce': 1.2770836353302002, 'target_entropy': 0.17953363060951233} elapsed 63.5
+acm_to_dblp_if10_seed201_tail050 {'epoch': 200, 'source_ce': 0.027057752013206482, 'domain_ce': 1.3075528144836426, 'target_entropy': 0.23486772179603577} elapsed 72.2
+RESULT acm_to_dblp_if10_seed201_tail050 {'accuracy': 0.6615274291860882, 'macro_f1': 0.6624793758329669, 'balanced_accuracy': 0.7090443517576713, 'per_class_recall': [0.9806034482758621, 0.4149908592321755, 0.9878587196467992, 0.9966442953020134, 0.6655480984340044, 0.20862068965517241], 'source_tail_recall': 0.5714509856558414, 'predicted_counts': [1152, 1213, 1463, 787, 679, 284]}

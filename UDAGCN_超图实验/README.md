@@ -1,5 +1,24 @@
 # UDAGCN 源域超图初步实验
 
+## E08收益机制审计
+
+完成正向七设置三种子21次、反向三设置单种子3次，共24次完整训练，均去均值、固定200轮；每次保存概率与最终检查点（检查点仅本地，Git忽略*.pt），生成四面板图。另做固定强度1的源先验补偿，不用目标真实比例。
+正向相似群组61.99%，零融合55.95%，打乱构群特征行68.64%；尾类硬门控未稳定放大。补偿后相似群组64.61%、打乱群组70.92%。反向仅一seed打乱群组+补偿49.41%，尚低于历史旧配方基线53.33。
+
+结果：[正向全部对照](gain_audit_results/收益机制与探索.md)、[反向复核](gain_reverse_results/反向复核.md)、[机制与局限](../实验记录/06_收益机制假设.md)。
+
+```powershell
+python run_gain_audit.py
+python run_gain_controls.py
+python analyze_gain_embeddings.py
+python probe_source_prior.py
+python summarize_gain_audit.py --require-complete
+python run_gain_reverse.py
+python summarize_gain_reverse.py
+```
+
+完整结果已在Git中，运行时会跳过；若需重建未入Git的检查点，请先使用新输出目录完整训练，并将分析脚本的OUT指向新目录，勿覆盖原始证据。首次并发控制因内存压力中断后，改为单进程队列完整重跑；中断日志不计为性能结果。源先验补偿与打乱群组都是探索性参照，不是已验证的新方法贡献。
+
 ## 当前训练默认值与自动图表（E07）
 
 正式训练已默认移除线性权重均值项，默认输出目录为`results_no_mean`。未额外加入L2、权重衰减或特征归一化。

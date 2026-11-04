@@ -1,0 +1,39 @@
+{
+  "date": "2026-11-04",
+  "parent_commit": "f226393210dbf37a0cad0d7b5c1cb3ba5bff1065",
+  "full_training_runs": {
+    "gain_audit_results": 21,
+    "gain_reverse_results": 3
+  },
+  "training_epochs": 200,
+  "forward_seeds": [
+    200,
+    201,
+    202
+  ],
+  "reverse_seeds": [
+    200
+  ],
+  "posthoc_source_prior_alpha": 1,
+  "target_true_prior_used": false,
+  "posthoc_runs_verified": 24,
+  "checkpoints": "local only; ignored by Git; main metrics/plots can be verified without checkpoints",
+  "incomplete_attempts_not_counted": [
+    "initial parallel null200/null201",
+    "extra tail050200 runtime attempt"
+  ],
+  "smoke_test_not_counted": "2-epoch eta0 runtime check",
+  "code_sha256": {
+    "run_experiment.py": "149f21343165a228e9bac1738146f87952a17fa5d359e5e47fce299a5ae8bb37",
+    "visualize_run.py": "1de58768dde7bd3bf6d3e4704ab431b6450c8905854295c043e25bf96ec9b716",
+    "run_gain_audit.py": "4f0c58ae727234534f953435becd69280d515ce9363cf1eec2d4faeff47a8b24",
+    "run_gain_controls.py": "ca1a7637408e4bcf062b97775faa39ace34d921d99344bc8f44aed2f8430c6d1",
+    "analyze_gain_embeddings.py": "bbb47182b8c95613ba21adc59a0cd9fb87e55ddec6d51e07cf6dddd8bf521f05",
+    "summarize_gain_audit.py": "c0f72cdd589416574deadc640702e0f726a62754e9c8353ac87274b3209f6886",
+    "probe_source_prior.py": "ca621cc68661a3237e316055cfa9362a545c33ea963927819d7d537d0a1a098a",
+    "run_gain_reverse.py": "7b5a38d9533a71871c0cb8f19e707ae2ef36bc934635ba29f54171cc7650cc3e",
+    "summarize_gain_reverse.py": "6206a004f400948243ddd16126022981911fb0a9e25e3c4c878fd8f0139f5c29",
+    "verify_gain_artifacts.py": "e19d0db5698fd672b2f4e61eb734e56c242a6386c9719596501c24c860e58464",
+    "test_core.py": "cd0e1416625442c95824ce9845cf76ec7e548df75eb102ccfde89b74f205bbb0"
+  }
+}

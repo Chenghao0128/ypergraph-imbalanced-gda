@@ -1,0 +1,33 @@
+Preparing dblp acm IF 20.0 seed 200 counts [349, 637, 192, 58, 105, 1160]
+dblp_to_acm_if20_seed200_baseline {'epoch': 1, 'source_ce': 1.9438409805297852, 'domain_ce': 1.3941044807434082, 'target_entropy': 1.780861496925354} elapsed 2.3
+dblp_to_acm_if20_seed200_baseline {'epoch': 25, 'source_ce': 0.18107759952545166, 'domain_ce': 1.0921635627746582, 'target_entropy': 1.316753625869751} elapsed 8.4
+dblp_to_acm_if20_seed200_baseline {'epoch': 50, 'source_ce': 0.032566338777542114, 'domain_ce': 1.2278414964675903, 'target_entropy': 1.0148996114730835} elapsed 14.8
+dblp_to_acm_if20_seed200_baseline {'epoch': 75, 'source_ce': 0.013438898138701916, 'domain_ce': 0.9644917249679565, 'target_entropy': 0.6508948802947998} elapsed 21.1
+dblp_to_acm_if20_seed200_baseline {'epoch': 100, 'source_ce': 0.008107408881187439, 'domain_ce': 0.9302534461021423, 'target_entropy': 0.37688952684402466} elapsed 27.2
+dblp_to_acm_if20_seed200_baseline {'epoch': 125, 'source_ce': 0.007216895464807749, 'domain_ce': 1.3267805576324463, 'target_entropy': 0.251468300819397} elapsed 33.5
+dblp_to_acm_if20_seed200_baseline {'epoch': 150, 'source_ce': 0.007067049387842417, 'domain_ce': 1.044888973236084, 'target_entropy': 0.1586756557226181} elapsed 39.9
+dblp_to_acm_if20_seed200_baseline {'epoch': 175, 'source_ce': 0.007207653019577265, 'domain_ce': 1.586056113243103, 'target_entropy': 0.17873457074165344} elapsed 46.2
+dblp_to_acm_if20_seed200_baseline {'epoch': 200, 'source_ce': 0.005429790820926428, 'domain_ce': 1.6727558374404907, 'target_entropy': 0.22468726336956024} elapsed 52.4
+RESULT dblp_to_acm_if20_seed200_baseline {'accuracy': 0.5136302294197032, 'macro_f1': 0.42957146309569283, 'balanced_accuracy': 0.5320757286821944, 'per_class_recall': [0.7276964047936085, 0.890608875128999, 0.37156430268069224, 0.23338368580060423, 0.024875621890547265, 0.9443254817987152], 'source_tail_recall': 0.33938000379136307, 'predicted_counts': [1221, 2606, 1131, 451, 5, 1996]}
+Hypergraph {'adj_edges': 2392, 'generator_edges': 4877, 'total_hyperedges': 4877, 'incidences': 19694, 'leaders': {}, 'mean_size': 4.038138389587402, 'max_size': 6}
+dblp_to_acm_if20_seed200_generator {'epoch': 1, 'source_ce': 1.944027066230774, 'domain_ce': 1.3935728073120117, 'target_entropy': 1.7808573246002197} elapsed 0.4
+dblp_to_acm_if20_seed200_generator {'epoch': 25, 'source_ce': 0.25390738248825073, 'domain_ce': 1.1485161781311035, 'target_entropy': 1.3029903173446655} elapsed 6.9
+dblp_to_acm_if20_seed200_generator {'epoch': 50, 'source_ce': 0.0434478260576725, 'domain_ce': 1.1863657236099243, 'target_entropy': 0.9721998572349548} elapsed 13.6
+dblp_to_acm_if20_seed200_generator {'epoch': 75, 'source_ce': 0.015128381550312042, 'domain_ce': 0.931956946849823, 'target_entropy': 0.6421573162078857} elapsed 20.4
+dblp_to_acm_if20_seed200_generator {'epoch': 100, 'source_ce': 0.009493183344602585, 'domain_ce': 1.147720217704773, 'target_entropy': 0.346904456615448} elapsed 27.1
+dblp_to_acm_if20_seed200_generator {'epoch': 125, 'source_ce': 0.007327359169721603, 'domain_ce': 1.199939489364624, 'target_entropy': 0.26263701915740967} elapsed 34.0
+dblp_to_acm_if20_seed200_generator {'epoch': 150, 'source_ce': 0.005940975621342659, 'domain_ce': 1.3384473323822021, 'target_entropy': 0.19872397184371948} elapsed 41.0
+dblp_to_acm_if20_seed200_generator {'epoch': 175, 'source_ce': 0.011809135787189007, 'domain_ce': 1.5743629932403564, 'target_entropy': 0.2560027837753296} elapsed 48.0
+dblp_to_acm_if20_seed200_generator {'epoch': 200, 'source_ce': 0.00449072290211916, 'domain_ce': 1.4516034126281738, 'target_entropy': 0.13839103281497955} elapsed 55.0
+RESULT dblp_to_acm_if20_seed200_generator {'accuracy': 0.47705802968960864, 'macro_f1': 0.3963452129397687, 'balanced_accuracy': 0.5133688810596346, 'per_class_recall': [0.729693741677763, 0.9071207430340558, 0.35934848998982016, 0.0324773413897281, 0.12437810945273632, 0.9271948608137045], 'source_tail_recall': 0.3114744206275119, 'predicted_counts': [1275, 2727, 1090, 68, 46, 2204]}
+Hypergraph {'adj_edges': 2392, 'generator_edges': 4874, 'total_hyperedges': 4874, 'incidences': 19676, 'leaders': {}, 'mean_size': 4.036930561065674, 'max_size': 6, 'control': 'shuffled', 'feature_permutation_sha256': '5f0b0eb30600391ba04800dbd9c6365e566aa8717fd9c9f4a7471fc576f2b4b3'}
+dblp_to_acm_if20_seed200_shuffled {'epoch': 1, 'source_ce': 1.9441782236099243, 'domain_ce': 1.3935298919677734, 'target_entropy': 1.7808573246002197} elapsed 0.4
+dblp_to_acm_if20_seed200_shuffled {'epoch': 25, 'source_ce': 0.27323195338249207, 'domain_ce': 1.1785067319869995, 'target_entropy': 1.2870348691940308} elapsed 7.0
+dblp_to_acm_if20_seed200_shuffled {'epoch': 50, 'source_ce': 0.046556610614061356, 'domain_ce': 1.152156949043274, 'target_entropy': 0.9424881935119629} elapsed 13.8
+dblp_to_acm_if20_seed200_shuffled {'epoch': 75, 'source_ce': 0.01600978896021843, 'domain_ce': 0.9348751902580261, 'target_entropy': 0.6160609722137451} elapsed 20.7
+dblp_to_acm_if20_seed200_shuffled {'epoch': 100, 'source_ce': 0.01013270579278469, 'domain_ce': 1.1529337167739868, 'target_entropy': 0.33290985226631165} elapsed 27.5
+dblp_to_acm_if20_seed200_shuffled {'epoch': 125, 'source_ce': 0.015308837406337261, 'domain_ce': 1.4048378467559814, 'target_entropy': 0.34362104535102844} elapsed 34.3
+dblp_to_acm_if20_seed200_shuffled {'epoch': 150, 'source_ce': 0.005414298269897699, 'domain_ce': 1.3925302028656006, 'target_entropy': 0.20307110249996185} elapsed 41.1
+dblp_to_acm_if20_seed200_shuffled {'epoch': 175, 'source_ce': 0.0037586726248264313, 'domain_ce': 0.9120048880577087, 'target_entropy': 0.16483552753925323} elapsed 47.9
+dblp_to_acm_if20_seed200_shuffled {'epoch': 200, 'source_ce': 0.0031378341373056173, 'domain_ce': 1.4950122833251953, 'target_entropy': 0.18134906888008118} elapsed 54.5
+RESULT dblp_to_acm_if20_seed200_shuffled {'accuracy': 0.4863697705802969, 'macro_f1': 0.4428897707037602, 'balanced_accuracy': 0.5404507504180202, 'per_class_recall': [0.7137150466045273, 0.8740970072239422, 0.30607397353240584, 0.229607250755287, 0.16417910447761194, 0.9550321199143469], 'source_tail_recall': 0.3533938438424581, 'predicted_counts': [1311, 2469, 929, 367, 61, 2273]}

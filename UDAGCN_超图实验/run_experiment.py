@@ -268,6 +268,7 @@ def main():
     ap.add_argument('--epochs',type=int,default=200);ap.add_argument('--eta',type=float,default=.25)
     ap.add_argument('--threads',type=int,default=4);ap.add_argument('--device',default='cpu')
     ap.add_argument('--legacy-mean-penalty',action='store_true',help='Historical reproduction only: restore the old linear mean penalty')
+    ap.add_argument('--save-analysis',action='store_true',help='Save final checkpoint and target probabilities for post-hoc mechanism analysis')
     ap.add_argument('--output',default='results_no_mean');args=ap.parse_args()
     torch.set_num_threads(args.threads)
     out=ROOT/args.output;out.mkdir(exist_ok=True)
@@ -321,7 +322,8 @@ def main():
                         history.append(rec);print(name,rec,'elapsed',round(time.time()-start,1),flush=True)
                 model.eval()
                 with torch.no_grad():
-                    pred=model.cls(model.encode(tx,tl,tg)).argmax(-1).cpu().numpy()
+                    final_logits=model.cls(model.encode(tx,tl,tg))
+                    pred=final_logits.argmax(-1).cpu().numpy()
                 # The only access to target ground-truth values in this experiment.
                 result={'config':vars(args),'source':args.source,'target':args.target,'imbalance_setting':imb,
                         'seed':seed,'variant':variant,'source_counts':counts.tolist(),
@@ -335,7 +337,11 @@ def main():
                         'training_code_sha256':hashlib.sha256(Path(__file__).read_bytes()).hexdigest(),
                         'torch_version':torch.__version__}
                 result_path.write_text(json.dumps(result,ensure_ascii=False,indent=2),encoding='utf8')
-                np.savez_compressed(out/(name+'_predictions.npz'),target_predictions=pred,source_original_indices=idx)
+                extra={}
+                if args.save_analysis:
+                    extra['target_probabilities']=final_logits.softmax(-1).cpu().numpy()
+                    torch.save({'model_state':model.state_dict(),'config':vars(args),'source_original_indices':idx.tolist()},out/(name+'_checkpoint.pt'))
+                np.savez_compressed(out/(name+'_predictions.npz'),target_predictions=pred,source_original_indices=idx,**extra)
                 from visualize_run import plot_run
                 plot_run(result,pred,yt_eval,out/(name+'.png'))
                 print('RESULT',name,result['metrics'],flush=True)

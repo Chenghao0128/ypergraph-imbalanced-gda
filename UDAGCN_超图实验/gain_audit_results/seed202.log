@@ -1,0 +1,22 @@
+Preparing acm dblp IF 10.0 seed 202 counts [1268, 504, 2010, 800, 201, 318]
+acm_to_dblp_if10_seed202_baseline {'epoch': 1, 'source_ce': 1.808051347732544, 'domain_ce': 1.3880997896194458, 'target_entropy': 1.784947156906128} elapsed 1.7
+acm_to_dblp_if10_seed202_baseline {'epoch': 25, 'source_ce': 0.5333582162857056, 'domain_ce': 1.3087654113769531, 'target_entropy': 1.2759971618652344} elapsed 9.3
+acm_to_dblp_if10_seed202_baseline {'epoch': 50, 'source_ce': 0.24187415838241577, 'domain_ce': 1.3414981365203857, 'target_entropy': 0.6642376184463501} elapsed 17.1
+acm_to_dblp_if10_seed202_baseline {'epoch': 75, 'source_ce': 0.16820573806762695, 'domain_ce': 1.235358476638794, 'target_entropy': 0.24644291400909424} elapsed 24.9
+acm_to_dblp_if10_seed202_baseline {'epoch': 100, 'source_ce': 0.13090181350708008, 'domain_ce': 1.379866361618042, 'target_entropy': 0.3516884744167328} elapsed 32.9
+acm_to_dblp_if10_seed202_baseline {'epoch': 125, 'source_ce': 0.09916599094867706, 'domain_ce': 1.17472243309021, 'target_entropy': 0.22301775217056274} elapsed 40.8
+acm_to_dblp_if10_seed202_baseline {'epoch': 150, 'source_ce': 0.08839432895183563, 'domain_ce': 2.0545732975006104, 'target_entropy': 0.15374287962913513} elapsed 48.7
+acm_to_dblp_if10_seed202_baseline {'epoch': 175, 'source_ce': 0.06903441250324249, 'domain_ce': 1.0329750776290894, 'target_entropy': 0.17456550896167755} elapsed 56.6
+acm_to_dblp_if10_seed202_baseline {'epoch': 200, 'source_ce': 0.06485562026500702, 'domain_ce': 1.2584524154663086, 'target_entropy': 0.10231336951255798} elapsed 64.6
+RESULT acm_to_dblp_if10_seed202_baseline {'accuracy': 0.5928648261025458, 'macro_f1': 0.5487931377682125, 'balanced_accuracy': 0.6537442779707754, 'per_class_recall': [0.9709051724137931, 0.24588665447897623, 1.0, 1.0, 0.6901565995525727, 0.015517241379310345], 'source_tail_recall': 0.4878901238527148, 'predicted_counts': [1207, 297, 1655, 1737, 622, 60]}
+Hypergraph {'adj_edges': 5550, 'generator_edges': 10569, 'total_hyperedges': 10569, 'incidences': 41214, 'leaders': {}, 'mean_size': 3.89951753616333, 'max_size': 6}
+acm_to_dblp_if10_seed202_generator {'epoch': 1, 'source_ce': 1.807747721672058, 'domain_ce': 1.38847017288208, 'target_entropy': 1.7849527597427368} elapsed 0.9
+acm_to_dblp_if10_seed202_generator {'epoch': 25, 'source_ce': 0.587078869342804, 'domain_ce': 1.338407039642334, 'target_entropy': 1.2816952466964722} elapsed 9.8
+acm_to_dblp_if10_seed202_generator {'epoch': 50, 'source_ce': 0.2559281885623932, 'domain_ce': 1.321923017501831, 'target_entropy': 0.6568419337272644} elapsed 19.0
+acm_to_dblp_if10_seed202_generator {'epoch': 75, 'source_ce': 0.16872945427894592, 'domain_ce': 1.3792552947998047, 'target_entropy': 0.3088662922382355} elapsed 29.2
+acm_to_dblp_if10_seed202_generator {'epoch': 100, 'source_ce': 0.12520410120487213, 'domain_ce': 1.016116976737976, 'target_entropy': 0.24854622781276703} elapsed 37.7
+acm_to_dblp_if10_seed202_generator {'epoch': 125, 'source_ce': 0.09654287993907928, 'domain_ce': 1.3168280124664307, 'target_entropy': 0.17634166777133942} elapsed 46.1
+acm_to_dblp_if10_seed202_generator {'epoch': 150, 'source_ce': 0.07873372733592987, 'domain_ce': 2.173851728439331, 'target_entropy': 0.20295201241970062} elapsed 54.6
+acm_to_dblp_if10_seed202_generator {'epoch': 175, 'source_ce': 0.06477979570627213, 'domain_ce': 1.0555919408798218, 'target_entropy': 0.12276873737573624} elapsed 63.1
+acm_to_dblp_if10_seed202_generator {'epoch': 200, 'source_ce': 0.05237032473087311, 'domain_ce': 1.0769171714782715, 'target_entropy': 0.1303708255290985} elapsed 71.7
+RESULT acm_to_dblp_if10_seed202_generator {'accuracy': 0.5864108999641449, 'macro_f1': 0.5448319261213693, 'balanced_accuracy': 0.645421609189761, 'per_class_recall': [0.9655172413793104, 0.16453382084095064, 1.0, 0.9865771812080537, 0.6610738255033557, 0.09482758620689655], 'source_tail_recall': 0.47675310343981414, 'predicted_counts': [1235, 206, 1847, 1582, 598, 110]}

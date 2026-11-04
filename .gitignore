@@ -5,6 +5,7 @@ UDAGCN/
 **/raw/
 **/prepared/
 **/smoke_results/
+**/smoke_gain_runtime/
 *.pyc
 *.mat
 *.zip
