@@ -1,0 +1,32 @@
+{
+  "seeds": [
+    200,
+    201,
+    202
+  ],
+  "cases": [
+    "acm->dblp IF10",
+    "dblp->acm IF20"
+  ],
+  "variants": [
+    "baseline",
+    "generator",
+    "enhanced",
+    "enhanced_fixed"
+  ],
+  "epochs": 200,
+  "eta": 0.25,
+  "expected_runs": 24,
+  "reused_seed200_files": [
+    "pilot_results\\acm_to_dblp_if10_seed200_baseline.json",
+    "pilot_results\\acm_to_dblp_if10_seed200_generator.json",
+    "pilot_results\\acm_to_dblp_if10_seed200_enhanced.json",
+    "leader_fix_results\\acm_to_dblp_if10_seed200_enhanced_fixed.json",
+    "pilot_results\\dblp_to_acm_if20_seed200_baseline.json",
+    "pilot_results\\dblp_to_acm_if20_seed200_generator.json",
+    "pilot_results\\dblp_to_acm_if20_seed200_enhanced.json",
+    "leader_fix_results\\dblp_to_acm_if20_seed200_enhanced_fixed.json"
+  ],
+  "code_sha256": "54a93d52ddaff6596caff3860f14b2da7aee035e94d1e7b5d3d584b363af7abe",
+  "evaluation": "fixed final epoch; target labels never used for selection"
+}

@@ -1,0 +1,10 @@
+dblp_to_acm_if20_seed200_no_mean_no_adversary 1 source_ce 1.5375 target_counts [0, 8779, 0, 0, 0] seconds 0.8
+dblp_to_acm_if20_seed200_no_mean_no_adversary 25 source_ce 0.2144 target_counts [0, 8778, 1, 0, 0] seconds 14.8
+dblp_to_acm_if20_seed200_no_mean_no_adversary 50 source_ce 0.1025 target_counts [0, 8779, 0, 0, 0] seconds 29.6
+dblp_to_acm_if20_seed200_no_mean_no_adversary 75 source_ce 0.0656 target_counts [0, 8779, 0, 0, 0] seconds 44.2
+dblp_to_acm_if20_seed200_no_mean_no_adversary 100 source_ce 0.0479 target_counts [0, 8779, 0, 0, 0] seconds 59.0
+dblp_to_acm_if20_seed200_no_mean_no_adversary 125 source_ce 0.0394 target_counts [0, 8779, 0, 0, 0] seconds 73.6
+dblp_to_acm_if20_seed200_no_mean_no_adversary 150 source_ce 0.0339 target_counts [0, 8779, 0, 0, 0] seconds 88.3
+dblp_to_acm_if20_seed200_no_mean_no_adversary 175 source_ce 0.0295 target_counts [0, 8779, 0, 0, 0] seconds 102.9
+dblp_to_acm_if20_seed200_no_mean_no_adversary 200 source_ce 0.0271 target_counts [0, 8779, 0, 0, 0] seconds 117.5
+RESULT dblp_to_acm_if20_seed200_no_mean_no_adversary {'accuracy': 0.2649504499373505, 'macro_f1': 0.08378208014407924, 'balanced_accuracy': 0.2, 'per_class_recall': [0.0, 1.0, 0.0, 0.0, 0.0], 'source_tail_recall': 0.0, 'predicted_counts': [0, 8779, 0, 0, 0]}

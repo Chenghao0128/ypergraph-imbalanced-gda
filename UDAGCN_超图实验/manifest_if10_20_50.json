@@ -1,0 +1,23 @@
+{
+  "scope": "2026-11-04 IF10/20 extension; IF50 reused after source-index hash verification",
+  "seed": 200,
+  "epochs": 200,
+  "directions": [
+    "acm->dblp",
+    "dblp->acm"
+  ],
+  "requested_ifs": [
+    10,
+    20,
+    50
+  ],
+  "variants": [
+    "baseline",
+    "generator",
+    "enhanced"
+  ],
+  "target_selection": "fixed final epoch; no target-label model selection",
+  "code_sha256": "745d97d542844e9a1e346d068620dfe6cccbc87f88a4924a75b65465be1838b0",
+  "sampling_change": "feasible exponential head size; IF50 unchanged",
+  "pending_multi_seed": true
+}

@@ -1,0 +1,14 @@
+{
+  "sha256": {
+    "run_experiment.py": "efefba200b72b35b2816a22fe50eaefa1d287050c49323fc05b0d2221def9a7f",
+    "data_download\\udagcn_data_download": "9c6d6e41dd8078ab1dd0542292dc9bd88d897dc7e86b5f17ffe840d2044efcc9"
+  },
+  "packages": {
+    "torch": "2.10.0+cpu",
+    "numpy": "2.3.5",
+    "scipy": "1.16.3",
+    "sklearn": "1.7.2"
+  },
+  "original_repo_commit": "41e189a",
+  "data_source": "https://drive.google.com/file/d/1DzQ3QN9yjQxU4vtYkXyCiJKFw7oCCPSM/view"
+}

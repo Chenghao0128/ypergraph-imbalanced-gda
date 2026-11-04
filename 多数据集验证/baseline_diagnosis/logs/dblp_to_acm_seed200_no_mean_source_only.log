@@ -1,0 +1,10 @@
+dblp_to_acm_if20_seed200_no_mean_source_only 1 source_ce 1.5375 target_counts [0, 8779, 0, 0, 0] seconds 0.9
+dblp_to_acm_if20_seed200_no_mean_source_only 25 source_ce 0.2144 target_counts [206, 6666, 1589, 0, 318] seconds 15.9
+dblp_to_acm_if20_seed200_no_mean_source_only 50 source_ce 0.1025 target_counts [421, 6045, 2020, 0, 293] seconds 31.2
+dblp_to_acm_if20_seed200_no_mean_source_only 75 source_ce 0.0656 target_counts [397, 5819, 2290, 0, 273] seconds 47.0
+dblp_to_acm_if20_seed200_no_mean_source_only 100 source_ce 0.0479 target_counts [441, 5748, 2347, 0, 243] seconds 62.6
+dblp_to_acm_if20_seed200_no_mean_source_only 125 source_ce 0.0393 target_counts [501, 5617, 2379, 0, 282] seconds 78.2
+dblp_to_acm_if20_seed200_no_mean_source_only 150 source_ce 0.034 target_counts [499, 5464, 2534, 0, 282] seconds 93.7
+dblp_to_acm_if20_seed200_no_mean_source_only 175 source_ce 0.0298 target_counts [509, 5239, 2740, 0, 291] seconds 109.0
+dblp_to_acm_if20_seed200_no_mean_source_only 200 source_ce 0.0272 target_counts [522, 5270, 2686, 1, 300] seconds 124.6
+RESULT dblp_to_acm_if20_seed200_no_mean_source_only {'accuracy': 0.4203212210957968, 'macro_f1': 0.3161243666987224, 'balanced_accuracy': 0.34570707161023595, 'per_class_recall': [0.21143174250832408, 0.8026655202063628, 0.552744630071599, 0.0012626262626262627, 0.16043083900226757], 'source_tail_recall': 0.12437506925773929, 'predicted_counts': [522, 5270, 2686, 1, 300]}

@@ -1,0 +1,32 @@
+{
+  "udagcn6_acm": {
+    "mean_row_sum": 7.645884037017822,
+    "mean_l2": 2.7190747261047363,
+    "zero_feature_nodes": 1,
+    "nonzeros_per_node": 7.645883940620783
+  },
+  "udagcn6_dblp": {
+    "mean_row_sum": 9.063104629516602,
+    "mean_l2": 2.9679691791534424,
+    "zero_feature_nodes": 0,
+    "nonzeros_per_node": 9.063105055575475
+  },
+  "asn5_acm": {
+    "mean_row_sum": 34.71238327026367,
+    "mean_l2": 5.884284496307373,
+    "zero_feature_nodes": 0,
+    "nonzeros_per_node": 34.63515206743365
+  },
+  "asn5_citation": {
+    "mean_row_sum": 33.05678939819336,
+    "mean_l2": 5.738135814666748,
+    "zero_feature_nodes": 0,
+    "nonzeros_per_node": 32.99817539058046
+  },
+  "asn5_dblp": {
+    "mean_row_sum": 28.39696502685547,
+    "mean_l2": 5.3172993659973145,
+    "zero_feature_nodes": 0,
+    "nonzeros_per_node": 28.334430426037667
+  }
+}

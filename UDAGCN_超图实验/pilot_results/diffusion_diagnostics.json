@@ -1,0 +1,90 @@
+{
+  "acm_if0": {
+    "ppr_retained_mass_min_mean_max": [
+      0.083173468708992,
+      0.5577284693717957,
+      1.0000001192092896
+    ],
+    "nonself_friends_min_mean_max": [
+      0,
+      0.7739767868051314,
+      5
+    ],
+    "fraction_tail_nodes_without_nonself_friends": 0.5271838729383018,
+    "source_counts": [
+      1502,
+      969,
+      2947,
+      1324,
+      201,
+      467
+    ],
+    "actual_if": 14.661691542288557
+  },
+  "acm_if50": {
+    "ppr_retained_mass_min_mean_max": [
+      0.0927177295088768,
+      0.638726532459259,
+      1.0000001192092896
+    ],
+    "nonself_friends_min_mean_max": [
+      0,
+      0.8162511542012927,
+      5
+    ],
+    "fraction_tail_nodes_without_nonself_friends": 0.5023084025854109,
+    "source_counts": [
+      1347,
+      281,
+      2947,
+      616,
+      58,
+      128
+    ],
+    "actual_if": 50.810344827586206
+  },
+  "dblp_if0": {
+    "ppr_retained_mass_min_mean_max": [
+      0.06258848309516907,
+      0.18444310128688812,
+      1.0000001192092896
+    ],
+    "nonself_friends_min_mean_max": [
+      0,
+      0.09416365824308062,
+      1
+    ],
+    "fraction_tail_nodes_without_nonself_friends": 0.9058363417569194,
+    "source_counts": [
+      928,
+      1094,
+      906,
+      596,
+      894,
+      1160
+    ],
+    "actual_if": 1.9463087248322148
+  },
+  "dblp_if50": {
+    "ppr_retained_mass_min_mean_max": [
+      0.06406096369028091,
+      0.4273110330104828,
+      1.0000001192092896
+    ],
+    "nonself_friends_min_mean_max": [
+      0,
+      0.37411764705882355,
+      4
+    ],
+    "fraction_tail_nodes_without_nonself_friends": 0.7670588235294118,
+    "source_counts": [
+      242,
+      530,
+      110,
+      23,
+      50,
+      1160
+    ],
+    "actual_if": 50.43478260869565
+  }
+}

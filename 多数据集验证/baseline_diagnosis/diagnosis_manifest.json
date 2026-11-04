@@ -1,0 +1,22 @@
+{
+  "runs": 18,
+  "checkpoints_verified": 162,
+  "protocol": "IF20 seed200 fixed epoch200; 2 directions 2x2x2 factorial plus 2 encoder controls; target labels retrospective evaluation only",
+  "training_seconds_sum": 2292.3793318271637,
+  "source_index_hashes": {
+    "acm->citation": "3efceb587629da5d52c6c7c010574482d2b7f50d47e62e7b8712a7bc940bc8cc",
+    "dblp->acm": "33c60977295c37071107c5e4e3f932ac814f79ce9ceaa4df5d2a15bb44320896"
+  },
+  "code_sha256": {
+    "\u5b9e\u9a8c\\\u591a\u6570\u636e\u96c6\u9a8c\u8bc1\\diagnose_baseline.py": "97dab8b581a8a4cbd4bba0ca981b2d4dc4b22bff20e0e3be248e6c1091a39b89",
+    "\u5b9e\u9a8c\\\u591a\u6570\u636e\u96c6\u9a8c\u8bc1\\run_baseline_diagnosis_batch.py": "bc0ba47bfe260b8c09b5c4c81605ee1767314925925a9cf0190a38ad1e7c40a9",
+    "\u5b9e\u9a8c\\\u591a\u6570\u636e\u96c6\u9a8c\u8bc1\\summarize_baseline_diagnosis.py": "5f707dca23c5caf2e3a1aa109369eb4240bb53187ba32e091bf7442400d9f2de",
+    "\u5b9e\u9a8c\\\u591a\u6570\u636e\u96c6\u9a8c\u8bc1\\audit_baseline_inputs.py": "52866d3d5857112bb63cc3c888415bf4fcf17ac56180c623b03d5c8eea3a614b",
+    "\u5b9e\u9a8c\\\u591a\u6570\u636e\u96c6\u9a8c\u8bc1\\check_graph_feature_transfer.py": "e6e865d58eb5704a488cec87c8216a8e8e10dc60238f1c9e28bc3f534e9f6de4",
+    "\u5b9e\u9a8c\\\u591a\u6570\u636e\u96c6\u9a8c\u8bc1\\plot_baseline_diagnosis.py": "640de258ce878a9531f8535aea38ce83f3d111f5bdc7d10d8b7490e6f2c675ed",
+    "\u5b9e\u9a8c\\\u591a\u6570\u636e\u96c6\u9a8c\u8bc1\\run_multidataset.py": "5c262846bf90d0486c66c87b3725fb4dbaa0d36f317666b23c52a851a7bcdf12",
+    "\u5b9e\u9a8c\\UDAGCN_\u8d85\u56fe\u5b9e\u9a8c\\run_experiment.py": "54a93d52ddaff6596caff3860f14b2da7aee035e94d1e7b5d3d584b363af7abe"
+  },
+  "old_results_overwritten": false,
+  "shared_training_core_changed": false
+}

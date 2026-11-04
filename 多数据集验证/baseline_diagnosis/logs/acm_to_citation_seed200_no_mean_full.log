@@ -1,0 +1,10 @@
+acm_to_citation_if20_seed200_no_mean_full 1 source_ce 1.5389 target_counts [0, 8769, 0, 0, 0] seconds 1.0
+acm_to_citation_if20_seed200_no_mean_full 25 source_ce 0.1775 target_counts [0, 8749, 8, 0, 12] seconds 18.7
+acm_to_citation_if20_seed200_no_mean_full 50 source_ce 0.069 target_counts [0, 8671, 96, 2, 0] seconds 36.3
+acm_to_citation_if20_seed200_no_mean_full 75 source_ce 0.0824 target_counts [5881, 2883, 1, 0, 4] seconds 53.7
+acm_to_citation_if20_seed200_no_mean_full 100 source_ce 0.0738 target_counts [8538, 0, 1, 0, 230] seconds 72.3
+acm_to_citation_if20_seed200_no_mean_full 125 source_ce 0.0508 target_counts [11, 0, 0, 0, 8758] seconds 91.0
+acm_to_citation_if20_seed200_no_mean_full 150 source_ce 0.0389 target_counts [10, 3, 1, 0, 8755] seconds 110.2
+acm_to_citation_if20_seed200_no_mean_full 175 source_ce 0.0348 target_counts [41, 109, 67, 0, 8552] seconds 129.0
+acm_to_citation_if20_seed200_no_mean_full 200 source_ce 0.0349 target_counts [8, 1415, 1682, 0, 5664] seconds 148.1
+RESULT acm_to_citation_if20_seed200_no_mean_full {'accuracy': 0.45102064089405863, 'macro_f1': 0.3453690211650198, 'balanced_accuracy': 0.4200174400614377, 'per_class_recall': [0.0, 0.4689497716894977, 0.6613306653326664, 0.0, 0.9698067632850241], 'source_tail_recall': 0.32326892109500804, 'predicted_counts': [8, 1415, 1682, 0, 5664]}

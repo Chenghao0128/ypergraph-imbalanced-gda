@@ -1,0 +1,134 @@
+{
+  "config": {
+    "source": "dblp",
+    "target": "acm",
+    "seeds": [
+      200
+    ],
+    "ifs": [
+      50.0
+    ],
+    "variants": [
+      "baseline",
+      "generator",
+      "enhanced"
+    ],
+    "epochs": 200,
+    "eta": 0.25,
+    "threads": 2,
+    "device": "cpu",
+    "output": "pilot_results"
+  },
+  "source": "dblp",
+  "target": "acm",
+  "imbalance_setting": 50.0,
+  "seed": 200,
+  "variant": "baseline",
+  "source_counts": [
+    242,
+    530,
+    110,
+    23,
+    50,
+    1160
+  ],
+  "actual_source_if": 50.43478260869565,
+  "target_counts_for_reporting_only": [
+    1502,
+    969,
+    2947,
+    1324,
+    201,
+    467
+  ],
+  "tail_classes_from_source": [
+    0,
+    2,
+    3,
+    4
+  ],
+  "hypergraph": null,
+  "metrics": {
+    "accuracy": 0.450472334682861,
+    "macro_f1": 0.37792543307678317,
+    "balanced_accuracy": 0.5079306287684927,
+    "per_class_recall": [
+      0.6591211717709721,
+      0.913312693498452,
+      0.33220223956566,
+      0.006797583081570997,
+      0.208955223880597,
+      0.9271948608137045
+    ],
+    "source_tail_recall": 0.3017690545747,
+    "predicted_counts": [
+      1059,
+      2749,
+      1032,
+      12,
+      208,
+      2350
+    ]
+  },
+  "seconds": 49.01998972892761,
+  "history": [
+    {
+      "epoch": 1,
+      "source_ce": 1.9777241945266724,
+      "domain_ce": 1.3934381008148193,
+      "target_entropy": 1.780860424041748
+    },
+    {
+      "epoch": 25,
+      "source_ce": 0.1590336561203003,
+      "domain_ce": 1.0901265144348145,
+      "target_entropy": 1.2082698345184326
+    },
+    {
+      "epoch": 50,
+      "source_ce": 0.03527254983782768,
+      "domain_ce": 1.1981500387191772,
+      "target_entropy": 1.0357671976089478
+    },
+    {
+      "epoch": 75,
+      "source_ce": 0.0160356592386961,
+      "domain_ce": 0.9485706090927124,
+      "target_entropy": 0.7279126644134521
+    },
+    {
+      "epoch": 100,
+      "source_ce": 0.009861982427537441,
+      "domain_ce": 1.086058259010315,
+      "target_entropy": 0.37096765637397766
+    },
+    {
+      "epoch": 125,
+      "source_ce": 0.0124957961961627,
+      "domain_ce": 1.2036722898483276,
+      "target_entropy": 0.31691211462020874
+    },
+    {
+      "epoch": 150,
+      "source_ce": 0.007408310193568468,
+      "domain_ce": 1.4908592700958252,
+      "target_entropy": 0.18088136613368988
+    },
+    {
+      "epoch": 175,
+      "source_ce": 0.013145091012120247,
+      "domain_ce": 2.4672627449035645,
+      "target_entropy": 0.4174736440181732
+    },
+    {
+      "epoch": 200,
+      "source_ce": 0.005513758864253759,
+      "domain_ce": 2.4446284770965576,
+      "target_entropy": 0.16982118785381317
+    }
+  ],
+  "parameter_count": 967809,
+  "source_index_sha256": "647d9e9a416d2c49e5e96f02b3904af990198409d35462d66f37432f316da61d",
+  "model_selection": "fixed final epoch, no target-label selection",
+  "torch_version": "2.10.0+cpu"
+}

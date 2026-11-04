@@ -1,0 +1,10 @@
+dblp_to_acm_if20_seed200_full 1 source_ce 1.5375 target_counts [0, 8779, 0, 0, 0] seconds 1.0
+dblp_to_acm_if20_seed200_full 25 source_ce 0.2162 target_counts [0, 8777, 0, 0, 2] seconds 15.4
+dblp_to_acm_if20_seed200_full 50 source_ce 0.109 target_counts [0, 8778, 1, 0, 0] seconds 30.2
+dblp_to_acm_if20_seed200_full 75 source_ce 0.0897 target_counts [0, 8653, 126, 0, 0] seconds 44.7
+dblp_to_acm_if20_seed200_full 100 source_ce 0.0858 target_counts [1, 0, 8778, 0, 0] seconds 59.4
+dblp_to_acm_if20_seed200_full 125 source_ce 0.0774 target_counts [0, 0, 8779, 0, 0] seconds 74.2
+dblp_to_acm_if20_seed200_full 150 source_ce 0.0736 target_counts [0, 0, 8779, 0, 0] seconds 88.7
+dblp_to_acm_if20_seed200_full 175 source_ce 0.0587 target_counts [0, 0, 8775, 4, 0] seconds 103.3
+dblp_to_acm_if20_seed200_full 200 source_ce 0.0492 target_counts [0, 0, 8775, 4, 0] seconds 118.0
+RESULT dblp_to_acm_if20_seed200_full {'accuracy': 0.23852374985761476, 'macro_f1': 0.07705611775528978, 'balanced_accuracy': 0.19990453460620525, 'per_class_recall': [0.0, 0.0, 0.9995226730310263, 0.0, 0.0], 'source_tail_recall': 0.0, 'predicted_counts': [0, 0, 8775, 4, 0]}

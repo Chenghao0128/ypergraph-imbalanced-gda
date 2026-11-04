@@ -1,0 +1,33 @@
+Preparing dblp acm IF 50.0 seed 200 counts [242, 530, 110, 23, 50, 1160]
+dblp_to_acm_if50_seed200_baseline {'epoch': 1, 'source_ce': 1.9777241945266724, 'domain_ce': 1.3934381008148193, 'target_entropy': 1.780860424041748} elapsed 1.8
+dblp_to_acm_if50_seed200_baseline {'epoch': 25, 'source_ce': 0.1590336561203003, 'domain_ce': 1.0901265144348145, 'target_entropy': 1.2082698345184326} elapsed 7.4
+dblp_to_acm_if50_seed200_baseline {'epoch': 50, 'source_ce': 0.03527254983782768, 'domain_ce': 1.1981500387191772, 'target_entropy': 1.0357671976089478} elapsed 13.3
+dblp_to_acm_if50_seed200_baseline {'epoch': 75, 'source_ce': 0.0160356592386961, 'domain_ce': 0.9485706090927124, 'target_entropy': 0.7279126644134521} elapsed 19.3
+dblp_to_acm_if50_seed200_baseline {'epoch': 100, 'source_ce': 0.009861982427537441, 'domain_ce': 1.086058259010315, 'target_entropy': 0.37096765637397766} elapsed 25.3
+dblp_to_acm_if50_seed200_baseline {'epoch': 125, 'source_ce': 0.0124957961961627, 'domain_ce': 1.2036722898483276, 'target_entropy': 0.31691211462020874} elapsed 31.3
+dblp_to_acm_if50_seed200_baseline {'epoch': 150, 'source_ce': 0.007408310193568468, 'domain_ce': 1.4908592700958252, 'target_entropy': 0.18088136613368988} elapsed 37.2
+dblp_to_acm_if50_seed200_baseline {'epoch': 175, 'source_ce': 0.013145091012120247, 'domain_ce': 2.4672627449035645, 'target_entropy': 0.4174736440181732} elapsed 43.0
+dblp_to_acm_if50_seed200_baseline {'epoch': 200, 'source_ce': 0.005513758864253759, 'domain_ce': 2.4446284770965576, 'target_entropy': 0.16982118785381317} elapsed 48.9
+RESULT dblp_to_acm_if50_seed200_baseline {'accuracy': 0.450472334682861, 'macro_f1': 0.37792543307678317, 'balanced_accuracy': 0.5079306287684927, 'per_class_recall': [0.6591211717709721, 0.913312693498452, 0.33220223956566, 0.006797583081570997, 0.208955223880597, 0.9271948608137045], 'source_tail_recall': 0.3017690545747, 'predicted_counts': [1059, 2749, 1032, 12, 208, 2350]}
+Hypergraph {'adj_edges': 1994, 'generator_edges': 4092, 'total_hyperedges': 4092, 'incidences': 16576, 'leaders': {}, 'mean_size': 4.050830841064453, 'max_size': 6}
+dblp_to_acm_if50_seed200_generator {'epoch': 1, 'source_ce': 1.9781203269958496, 'domain_ce': 1.394055962562561, 'target_entropy': 1.7808583974838257} elapsed 0.4
+dblp_to_acm_if50_seed200_generator {'epoch': 25, 'source_ce': 0.22092030942440033, 'domain_ce': 1.1173425912857056, 'target_entropy': 1.1875379085540771} elapsed 6.9
+dblp_to_acm_if50_seed200_generator {'epoch': 50, 'source_ce': 0.047503817826509476, 'domain_ce': 1.1407146453857422, 'target_entropy': 0.9982196688652039} elapsed 13.7
+dblp_to_acm_if50_seed200_generator {'epoch': 75, 'source_ce': 0.018009018152952194, 'domain_ce': 1.0648841857910156, 'target_entropy': 0.6415659189224243} elapsed 20.3
+dblp_to_acm_if50_seed200_generator {'epoch': 100, 'source_ce': 0.011465382762253284, 'domain_ce': 1.0143280029296875, 'target_entropy': 0.3333019018173218} elapsed 27.5
+dblp_to_acm_if50_seed200_generator {'epoch': 125, 'source_ce': 0.007283340208232403, 'domain_ce': 1.3990237712860107, 'target_entropy': 0.34827837347984314} elapsed 34.3
+dblp_to_acm_if50_seed200_generator {'epoch': 150, 'source_ce': 0.006152540445327759, 'domain_ce': 1.7018907070159912, 'target_entropy': 0.25275447964668274} elapsed 41.4
+dblp_to_acm_if50_seed200_generator {'epoch': 175, 'source_ce': 0.006445256993174553, 'domain_ce': 1.3071868419647217, 'target_entropy': 0.2445920705795288} elapsed 48.1
+dblp_to_acm_if50_seed200_generator {'epoch': 200, 'source_ce': 0.005947365891188383, 'domain_ce': 1.8451957702636719, 'target_entropy': 0.2380167543888092} elapsed 54.8
+RESULT dblp_to_acm_if50_seed200_generator {'accuracy': 0.4253711201079622, 'macro_f1': 0.37125023205788227, 'balanced_accuracy': 0.5111977636157384, 'per_class_recall': [0.8162450066577897, 0.8421052631578947, 0.14116050220563284, 0.16842900302114805, 0.15920398009950248, 0.9400428265524625], 'source_tail_recall': 0.32125962299601823, 'predicted_counts': [1530, 2320, 425, 541, 395, 2199]}
+Hypergraph {'adj_edges': 1994, 'generator_edges': 4092, 'total_hyperedges': 4491, 'incidences': 17461, 'leaders': {0: 129, 2: 9, 3: 318, 4: 401}, 'mean_size': 3.887998104095459, 'max_size': 6}
+dblp_to_acm_if50_seed200_enhanced {'epoch': 1, 'source_ce': 1.9781116247177124, 'domain_ce': 1.3940536975860596, 'target_entropy': 1.7808583974838257} elapsed 5.5
+dblp_to_acm_if50_seed200_enhanced {'epoch': 25, 'source_ce': 0.20762284100055695, 'domain_ce': 1.11721932888031, 'target_entropy': 1.1927212476730347} elapsed 12.8
+dblp_to_acm_if50_seed200_enhanced {'epoch': 50, 'source_ce': 0.04345867037773132, 'domain_ce': 1.1416664123535156, 'target_entropy': 0.9995602369308472} elapsed 20.4
+dblp_to_acm_if50_seed200_enhanced {'epoch': 75, 'source_ce': 0.017142053693532944, 'domain_ce': 1.0269076824188232, 'target_entropy': 0.6503685712814331} elapsed 26.6
+dblp_to_acm_if50_seed200_enhanced {'epoch': 100, 'source_ce': 0.011514706537127495, 'domain_ce': 1.0165176391601562, 'target_entropy': 0.32116249203681946} elapsed 32.8
+dblp_to_acm_if50_seed200_enhanced {'epoch': 125, 'source_ce': 0.007065173704177141, 'domain_ce': 1.3172283172607422, 'target_entropy': 0.3208801746368408} elapsed 38.9
+dblp_to_acm_if50_seed200_enhanced {'epoch': 150, 'source_ce': 0.005853989161550999, 'domain_ce': 1.7031073570251465, 'target_entropy': 0.24661578238010406} elapsed 44.9
+dblp_to_acm_if50_seed200_enhanced {'epoch': 175, 'source_ce': 0.004502297844737768, 'domain_ce': 1.0458426475524902, 'target_entropy': 0.1573103815317154} elapsed 51.3
+dblp_to_acm_if50_seed200_enhanced {'epoch': 200, 'source_ce': 0.0035568177700042725, 'domain_ce': 1.7891769409179688, 'target_entropy': 0.14450512826442719} elapsed 57.7
+RESULT dblp_to_acm_if50_seed200_enhanced {'accuracy': 0.400944669365722, 'macro_f1': 0.34773399344911854, 'balanced_accuracy': 0.4795111254808275, 'per_class_recall': [0.7070572569906791, 0.8740970072239422, 0.18968442483881914, 0.019637462235649546, 0.11442786069651742, 0.9721627408993576], 'source_tail_recall': 0.2577017511904163, 'predicted_counts': [1227, 2414, 587, 41, 30, 3111]}

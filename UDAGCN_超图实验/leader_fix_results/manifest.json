@@ -1,0 +1,10 @@
+{
+  "code_sha256": "54a93d52ddaff6596caff3860f14b2da7aee035e94d1e7b5d3d584b363af7abe",
+  "seed": 200,
+  "epochs": 200,
+  "cases": [
+    "dblp->acm IF20",
+    "acm->dblp IF10"
+  ],
+  "only_method_change": "supported leader selection with self excluded; unsupported classes skipped"
+}

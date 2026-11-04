@@ -1,0 +1,826 @@
+{
+  "asn5_acm_full_target": {
+    "nodes": 8779,
+    "features": 6775,
+    "counts": [
+      1802,
+      2326,
+      2095,
+      792,
+      1764
+    ],
+    "finite_features": true,
+    "feature_value_range": [
+      1.0,
+      3.0
+    ],
+    "zero_features": 0,
+    "feature_l2": {
+      "min": 4.0,
+      "median": 5.916079998016357,
+      "p95": 6.7082037925720215,
+      "max": 7.8102498054504395
+    },
+    "degree": {
+      "min": 0.0,
+      "median": 2.0,
+      "p95": 8.0,
+      "max": 42.0
+    },
+    "isolated_fraction": 0.013441166419865588,
+    "adjacency_symmetric": true,
+    "edge_homophily_reporting_only": 0.8836642799143721,
+    "operators": {
+      "local": {
+        "nnz": 35873,
+        "row_sum": {
+          "min": 0.5286278128623962,
+          "median": 0.9341791868209839,
+          "p95": 1.2906715273857117,
+          "max": 2.9109389781951904
+        },
+        "column_sum": {
+          "min": 0.5286278128623962,
+          "median": 0.9341791868209839,
+          "p95": 1.2906715273857117,
+          "max": 2.9109385013580322
+        },
+        "twice_propagated_feature_l2": {
+          "min": 0.9054311513900757,
+          "median": 2.535837173461914,
+          "p95": 4.242640495300293,
+          "max": 7.141428470611572
+        },
+        "negative_values": 0,
+        "nonfinite_values": 0,
+        "offdiagonal_weighted_homophily_reporting_only": 0.8671063780784607
+      },
+      "ppmi": {
+        "nnz": 302178,
+        "row_sum": {
+          "min": 0.6466067433357239,
+          "median": 0.9984614849090576,
+          "p95": 1.1211018681526184,
+          "max": 1.2899004220962524
+        },
+        "column_sum": {
+          "min": 0.34940478205680847,
+          "median": 0.9999167919158936,
+          "p95": 1.3256891489028932,
+          "max": 1.7066608667373657
+        },
+        "twice_propagated_feature_l2": {
+          "min": 0.49230387806892395,
+          "median": 1.0616785287857056,
+          "p95": 4.242202186584473,
+          "max": 7.141428470611572
+        },
+        "negative_values": 0,
+        "nonfinite_values": 0,
+        "offdiagonal_weighted_homophily_reporting_only": 0.8075864911079407
+      }
+    }
+  },
+  "asn5_acm_sampled_source": {
+    "nodes": 4306,
+    "features": 6775,
+    "counts": [
+      520,
+      2326,
+      1099,
+      116,
+      245
+    ],
+    "finite_features": true,
+    "feature_value_range": [
+      1.0,
+      3.0
+    ],
+    "zero_features": 0,
+    "feature_l2": {
+      "min": 4.0,
+      "median": 5.916079998016357,
+      "p95": 6.7082037925720215,
+      "max": 7.8102498054504395
+    },
+    "degree": {
+      "min": 0.0,
+      "median": 2.0,
+      "p95": 5.0,
+      "max": 22.0
+    },
+    "isolated_fraction": 0.18091035764050162,
+    "adjacency_symmetric": true,
+    "edge_homophily_reporting_only": 0.8964378391129983,
+    "operators": {
+      "local": {
+        "nnz": 12784,
+        "row_sum": {
+          "min": 0.6080225706100464,
+          "median": 1.0,
+          "p95": 1.232543796300888,
+          "max": 2.3264405727386475
+        },
+        "column_sum": {
+          "min": 0.6080225706100464,
+          "median": 1.0,
+          "p95": 1.2325439155101776,
+          "max": 2.3264405727386475
+        },
+        "twice_propagated_feature_l2": {
+          "min": 1.312680959701538,
+          "median": 3.0607054233551025,
+          "p95": 6.164413928985596,
+          "max": 7.6157732009887695
+        },
+        "negative_values": 0,
+        "nonfinite_values": 0,
+        "offdiagonal_weighted_homophily_reporting_only": 0.8909606337547302
+      },
+      "ppmi": {
+        "nnz": 68524,
+        "row_sum": {
+          "min": 0.7593294382095337,
+          "median": 1.0,
+          "p95": 1.0955635011196136,
+          "max": 1.255661129951477
+        },
+        "column_sum": {
+          "min": 0.5129731297492981,
+          "median": 1.0,
+          "p95": 1.1909783482551575,
+          "max": 1.4532054662704468
+        },
+        "twice_propagated_feature_l2": {
+          "min": 0.7335672378540039,
+          "median": 1.7508394718170166,
+          "p95": 6.164413928985596,
+          "max": 7.6157732009887695
+        },
+        "negative_values": 0,
+        "nonfinite_values": 0,
+        "offdiagonal_weighted_homophily_reporting_only": 0.8445616364479065
+      }
+    }
+  },
+  "asn5_citation_full_target": {
+    "nodes": 8769,
+    "features": 6775,
+    "counts": [
+      2251,
+      2190,
+      1999,
+      673,
+      1656
+    ],
+    "finite_features": true,
+    "feature_value_range": [
+      1.0,
+      3.0
+    ],
+    "zero_features": 0,
+    "feature_l2": {
+      "min": 3.605551242828369,
+      "median": 5.74456262588501,
+      "p95": 6.557438373565674,
+      "max": 7.416198253631592
+    },
+    "degree": {
+      "min": 0.0,
+      "median": 2.0,
+      "p95": 10.0,
+      "max": 104.0
+    },
+    "isolated_fraction": 0.005131713992473486,
+    "adjacency_symmetric": true,
+    "edge_homophily_reporting_only": 0.8689711154704728,
+    "operators": {
+      "local": {
+        "nnz": 38335,
+        "row_sum": {
+          "min": 0.4816553294658661,
+          "median": 0.9082483053207397,
+          "p95": 1.3535763740539553,
+          "max": 4.441157817840576
+        },
+        "column_sum": {
+          "min": 0.4816552996635437,
+          "median": 0.9082483053207397,
+          "p95": 1.3535764217376711,
+          "max": 4.44115686416626
+        },
+        "twice_propagated_feature_l2": {
+          "min": 0.784645676612854,
+          "median": 2.249539375305176,
+          "p95": 4.153311729431152,
+          "max": 6.928203105926514
+        },
+        "negative_values": 0,
+        "nonfinite_values": 0,
+        "offdiagonal_weighted_homophily_reporting_only": 0.8507263660430908
+      },
+      "ppmi": {
+        "nnz": 432857,
+        "row_sum": {
+          "min": 0.6276637315750122,
+          "median": 0.9981144666671753,
+          "p95": 1.1175121307373048,
+          "max": 1.3113197088241577
+        },
+        "column_sum": {
+          "min": 0.3167978823184967,
+          "median": 0.9998704791069031,
+          "p95": 1.4074260473251345,
+          "max": 1.802175760269165
+        },
+        "twice_propagated_feature_l2": {
+          "min": 0.49048787355422974,
+          "median": 0.7912827730178833,
+          "p95": 4.141279792785652,
+          "max": 6.928203105926514
+        },
+        "negative_values": 0,
+        "nonfinite_values": 0,
+        "offdiagonal_weighted_homophily_reporting_only": 0.7947975397109985
+      }
+    }
+  },
+  "asn5_citation_sampled_source": {
+    "nodes": 4168,
+    "features": 6775,
+    "counts": [
+      2251,
+      1064,
+      503,
+      112,
+      238
+    ],
+    "finite_features": true,
+    "feature_value_range": [
+      1.0,
+      3.0
+    ],
+    "zero_features": 0,
+    "feature_l2": {
+      "min": 3.872983455657959,
+      "median": 5.74456262588501,
+      "p95": 6.557438373565674,
+      "max": 7.416198253631592
+    },
+    "degree": {
+      "min": 0.0,
+      "median": 2.0,
+      "p95": 11.0,
+      "max": 79.0
+    },
+    "isolated_fraction": 0.2060940499040307,
+    "adjacency_symmetric": true,
+    "edge_homophily_reporting_only": 0.9296805016422813,
+    "operators": {
+      "local": {
+        "nnz": 17564,
+        "row_sum": {
+          "min": 0.4940319061279297,
+          "median": 0.9886864125728607,
+          "p95": 1.2872059524059265,
+          "max": 3.842433214187622
+        },
+        "column_sum": {
+          "min": 0.4940319061279297,
+          "median": 0.9886863827705383,
+          "p95": 1.287205833196637,
+          "max": 3.842432737350464
+        },
+        "twice_propagated_feature_l2": {
+          "min": 0.7860580086708069,
+          "median": 2.383045792579651,
+          "p95": 6.164413928985596,
+          "max": 7.416198253631592
+        },
+        "negative_values": 0,
+        "nonfinite_values": 0,
+        "offdiagonal_weighted_homophily_reporting_only": 0.8937510251998901
+      },
+      "ppmi": {
+        "nnz": 148678,
+        "row_sum": {
+          "min": 0.761460542678833,
+          "median": 1.0,
+          "p95": 1.0819433748722076,
+          "max": 1.2494237422943115
+        },
+        "column_sum": {
+          "min": 0.328593373298645,
+          "median": 1.0,
+          "p95": 1.2992536783218382,
+          "max": 1.5540961027145386
+        },
+        "twice_propagated_feature_l2": {
+          "min": 0.5865276455879211,
+          "median": 0.9429750144481659,
+          "p95": 6.164413928985596,
+          "max": 7.416198253631592
+        },
+        "negative_values": 0,
+        "nonfinite_values": 0,
+        "offdiagonal_weighted_homophily_reporting_only": 0.8569547533988953
+      }
+    }
+  },
+  "asn5_dblp_full_target": {
+    "nodes": 5469,
+    "features": 6775,
+    "counts": [
+      1188,
+      1808,
+      1307,
+      317,
+      849
+    ],
+    "finite_features": true,
+    "feature_value_range": [
+      1.0,
+      3.0
+    ],
+    "zero_features": 0,
+    "feature_l2": {
+      "min": 3.464101552963257,
+      "median": 5.291502475738525,
+      "p95": 6.164413928985596,
+      "max": 7.0
+    },
+    "degree": {
+      "min": 0.0,
+      "median": 2.0,
+      "p95": 8.0,
+      "max": 126.0
+    },
+    "isolated_fraction": 0.0010970927043335162,
+    "adjacency_symmetric": true,
+    "edge_homophily_reporting_only": 0.8210265924551639,
+    "operators": {
+      "local": {
+        "nnz": 21639,
+        "row_sum": {
+          "min": 0.48997417092323303,
+          "median": 0.9223853945732117,
+          "p95": 1.3106601238250732,
+          "max": 5.747648239135742
+        },
+        "column_sum": {
+          "min": 0.48997417092323303,
+          "median": 0.9223853945732117,
+          "p95": 1.310660195350647,
+          "max": 5.747646808624268
+        },
+        "twice_propagated_feature_l2": {
+          "min": 0.8519339561462402,
+          "median": 2.2913777828216553,
+          "p95": 3.9686269760131836,
+          "max": 6.082762718200684
+        },
+        "negative_values": 0,
+        "nonfinite_values": 0,
+        "offdiagonal_weighted_homophily_reporting_only": 0.8128721714019775
+      },
+      "ppmi": {
+        "nnz": 200969,
+        "row_sum": {
+          "min": 0.7126377820968628,
+          "median": 0.9998846054077148,
+          "p95": 1.1090075731277464,
+          "max": 1.278753399848938
+        },
+        "column_sum": {
+          "min": 0.36521947383880615,
+          "median": 0.9999759793281555,
+          "p95": 1.3003577470779417,
+          "max": 1.6359182596206665
+        },
+        "twice_propagated_feature_l2": {
+          "min": 0.5557290315628052,
+          "median": 0.9036105275154114,
+          "p95": 3.965290880203247,
+          "max": 6.082762718200684
+        },
+        "negative_values": 0,
+        "nonfinite_values": 0,
+        "offdiagonal_weighted_homophily_reporting_only": 0.7567853927612305
+      }
+    }
+  },
+  "asn5_dblp_sampled_source": {
+    "nodes": 3347,
+    "features": 6775,
+    "counts": [
+      404,
+      1808,
+      854,
+      90,
+      191
+    ],
+    "finite_features": true,
+    "feature_value_range": [
+      1.0,
+      3.0
+    ],
+    "zero_features": 0,
+    "feature_l2": {
+      "min": 3.464101552963257,
+      "median": 5.291502475738525,
+      "p95": 6.082762718200684,
+      "max": 6.928203105926514
+    },
+    "degree": {
+      "min": 0.0,
+      "median": 1.0,
+      "p95": 6.0,
+      "max": 50.0
+    },
+    "isolated_fraction": 0.1443083358231252,
+    "adjacency_symmetric": true,
+    "edge_homophily_reporting_only": 0.8561477892186553,
+    "operators": {
+      "local": {
+        "nnz": 9951,
+        "row_sum": {
+          "min": 0.5990147590637207,
+          "median": 1.0,
+          "p95": 1.2561812996864319,
+          "max": 3.310577392578125
+        },
+        "column_sum": {
+          "min": 0.5990147590637207,
+          "median": 1.0,
+          "p95": 1.256181263923645,
+          "max": 3.310577154159546
+        },
+        "twice_propagated_feature_l2": {
+          "min": 1.053600788116455,
+          "median": 2.7493491172790527,
+          "p95": 5.5677642822265625,
+          "max": 6.78233003616333
+        },
+        "negative_values": 0,
+        "nonfinite_values": 0,
+        "offdiagonal_weighted_homophily_reporting_only": 0.842939555644989
+      },
+      "ppmi": {
+        "nnz": 62015,
+        "row_sum": {
+          "min": 0.7585522532463074,
+          "median": 1.0,
+          "p95": 1.0881590962409973,
+          "max": 1.2326246500015259
+        },
+        "column_sum": {
+          "min": 0.5613983273506165,
+          "median": 1.0,
+          "p95": 1.1937373399734497,
+          "max": 1.504760503768921
+        },
+        "twice_propagated_feature_l2": {
+          "min": 0.7229892015457153,
+          "median": 1.503249168395996,
+          "p95": 5.5677642822265625,
+          "max": 6.78233003616333
+        },
+        "negative_values": 0,
+        "nonfinite_values": 0,
+        "offdiagonal_weighted_homophily_reporting_only": 0.8121415972709656
+      }
+    }
+  },
+  "udagcn6_acm_full_target": {
+    "nodes": 7410,
+    "features": 7537,
+    "counts": [
+      1502,
+      969,
+      2947,
+      1324,
+      201,
+      467
+    ],
+    "finite_features": true,
+    "feature_value_range": [
+      1.0,
+      1.0
+    ],
+    "zero_features": 1,
+    "feature_l2": {
+      "min": 0.0,
+      "median": 2.6457512378692627,
+      "p95": 3.464101552963257,
+      "max": 4.582575798034668
+    },
+    "degree": {
+      "min": 0.0,
+      "median": 2.0,
+      "p95": 9.0,
+      "max": 107.0
+    },
+    "isolated_fraction": 0.0021592442645074223,
+    "adjacency_symmetric": true,
+    "edge_homophily_reporting_only": 0.8328041368048625,
+    "operators": {
+      "local": {
+        "nnz": 29456,
+        "row_sum": {
+          "min": 0.48137640953063965,
+          "median": 0.9082483053207397,
+          "p95": 1.3177142143249512,
+          "max": 4.875004768371582
+        },
+        "column_sum": {
+          "min": 0.48137637972831726,
+          "median": 0.9082483053207397,
+          "p95": 1.3177142143249512,
+          "max": 4.87500524520874
+        },
+        "twice_propagated_feature_l2": {
+          "min": 0.5601586103439331,
+          "median": 1.4112189412117004,
+          "p95": 2.321821582317351,
+          "max": 3.605551242828369
+        },
+        "negative_values": 0,
+        "nonfinite_values": 0,
+        "offdiagonal_weighted_homophily_reporting_only": 0.8248500227928162
+      },
+      "ppmi": {
+        "nnz": 284850,
+        "row_sum": {
+          "min": 0.6825364232063293,
+          "median": 0.9992527961730957,
+          "p95": 1.1165585875511168,
+          "max": 1.274878740310669
+        },
+        "column_sum": {
+          "min": 0.2929881811141968,
+          "median": 0.9999202489852905,
+          "p95": 1.3690515398979177,
+          "max": 1.751344084739685
+        },
+        "twice_propagated_feature_l2": {
+          "min": 0.4563791751861572,
+          "median": 0.8390786647796631,
+          "p95": 2.2416337251663174,
+          "max": 3.605551242828369
+        },
+        "negative_values": 0,
+        "nonfinite_values": 0,
+        "offdiagonal_weighted_homophily_reporting_only": 0.7551020979881287
+      }
+    }
+  },
+  "udagcn6_acm_sampled_source": {
+    "nodes": 5898,
+    "features": 7537,
+    "counts": [
+      1502,
+      453,
+      2734,
+      825,
+      136,
+      248
+    ],
+    "finite_features": true,
+    "feature_value_range": [
+      1.0,
+      1.0
+    ],
+    "zero_features": 1,
+    "feature_l2": {
+      "min": 0.0,
+      "median": 2.6457512378692627,
+      "p95": 3.464101552963257,
+      "max": 4.582575798034668
+    },
+    "degree": {
+      "min": 0.0,
+      "median": 2.0,
+      "p95": 8.0,
+      "max": 92.0
+    },
+    "isolated_fraction": 0.07900983384198033,
+    "adjacency_symmetric": true,
+    "edge_homophily_reporting_only": 0.8754475703324808,
+    "operators": {
+      "local": {
+        "nnz": 21538,
+        "row_sum": {
+          "min": 0.5086718201637268,
+          "median": 0.9509568214416504,
+          "p95": 1.3056900024414049,
+          "max": 4.729914665222168
+        },
+        "column_sum": {
+          "min": 0.5086718201637268,
+          "median": 0.9509568214416504,
+          "p95": 1.3056901037693012,
+          "max": 4.72991418838501
+        },
+        "twice_propagated_feature_l2": {
+          "min": 0.0,
+          "median": 1.4651922583580017,
+          "p95": 2.7386128902435303,
+          "max": 4.123105525970459
+        },
+        "negative_values": 0,
+        "nonfinite_values": 0,
+        "offdiagonal_weighted_homophily_reporting_only": 0.8587502241134644
+      },
+      "ppmi": {
+        "nnz": 184462,
+        "row_sum": {
+          "min": 0.7081496715545654,
+          "median": 0.9999804794788361,
+          "p95": 1.1091770231723783,
+          "max": 1.2583320140838623
+        },
+        "column_sum": {
+          "min": 0.4377349019050598,
+          "median": 1.0,
+          "p95": 1.3001145720481873,
+          "max": 1.6231122016906738
+        },
+        "twice_propagated_feature_l2": {
+          "min": 0.0,
+          "median": 0.8872368037700653,
+          "p95": 2.6933478713035583,
+          "max": 4.123105525970459
+        },
+        "negative_values": 0,
+        "nonfinite_values": 0,
+        "offdiagonal_weighted_homophily_reporting_only": 0.8062106370925903
+      }
+    }
+  },
+  "udagcn6_dblp_full_target": {
+    "nodes": 5578,
+    "features": 7537,
+    "counts": [
+      928,
+      1094,
+      906,
+      596,
+      894,
+      1160
+    ],
+    "finite_features": true,
+    "feature_value_range": [
+      1.0,
+      1.0
+    ],
+    "zero_features": 0,
+    "feature_l2": {
+      "min": 1.4142135381698608,
+      "median": 3.0,
+      "p95": 3.7416574954986572,
+      "max": 5.099019527435303
+    },
+    "degree": {
+      "min": 0.0,
+      "median": 1.0,
+      "p95": 5.0,
+      "max": 253.0
+    },
+    "isolated_fraction": 0.0032269630692004303,
+    "adjacency_symmetric": true,
+    "edge_homophily_reporting_only": 0.9655692729766804,
+    "operators": {
+      "local": {
+        "nnz": 20158,
+        "row_sum": {
+          "min": 0.506817102432251,
+          "median": 0.5725476145744324,
+          "p95": 1.0,
+          "max": 11.228997230529785
+        },
+        "column_sum": {
+          "min": 0.506817102432251,
+          "median": 0.5725476145744324,
+          "p95": 1.0,
+          "max": 11.228989601135254
+        },
+        "twice_propagated_feature_l2": {
+          "min": 0.4937421679496765,
+          "median": 0.9712094366550446,
+          "p95": 1.4483305394649495,
+          "max": 5.099019527435303
+        },
+        "negative_values": 0,
+        "nonfinite_values": 0,
+        "offdiagonal_weighted_homophily_reporting_only": 0.936088502407074
+      },
+      "ppmi": {
+        "nnz": 421255,
+        "row_sum": {
+          "min": 0.7027601599693298,
+          "median": 1.0035066604614258,
+          "p95": 1.0750358045101165,
+          "max": 1.1760696172714233
+        },
+        "column_sum": {
+          "min": 0.33119332790374756,
+          "median": 0.9992130994796753,
+          "p95": 1.2113621592521668,
+          "max": 1.4642609357833862
+        },
+        "twice_propagated_feature_l2": {
+          "min": 0.46752360463142395,
+          "median": 0.7163019478321075,
+          "p95": 0.8479509145021439,
+          "max": 5.099019527435303
+        },
+        "negative_values": 0,
+        "nonfinite_values": 0,
+        "offdiagonal_weighted_homophily_reporting_only": 0.9543962478637695
+      }
+    }
+  },
+  "udagcn6_dblp_sampled_source": {
+    "nodes": 2501,
+    "features": 7537,
+    "counts": [
+      349,
+      637,
+      192,
+      58,
+      105,
+      1160
+    ],
+    "finite_features": true,
+    "feature_value_range": [
+      1.0,
+      1.0
+    ],
+    "zero_features": 0,
+    "feature_l2": {
+      "min": 1.4142135381698608,
+      "median": 3.0,
+      "p95": 3.7416574954986572,
+      "max": 4.898979663848877
+    },
+    "degree": {
+      "min": 0.0,
+      "median": 1.0,
+      "p95": 4.0,
+      "max": 213.0
+    },
+    "isolated_fraction": 0.24390243902439024,
+    "adjacency_symmetric": true,
+    "edge_homophily_reporting_only": 0.9774247491638796,
+    "operators": {
+      "local": {
+        "nnz": 7285,
+        "row_sum": {
+          "min": 0.5483368039131165,
+          "median": 0.7061335444450378,
+          "p95": 1.0,
+          "max": 9.98006820678711
+        },
+        "column_sum": {
+          "min": 0.5483368039131165,
+          "median": 0.7061335444450378,
+          "p95": 1.0,
+          "max": 9.980046272277832
+        },
+        "twice_propagated_feature_l2": {
+          "min": 0.528576672077179,
+          "median": 1.1565712690353394,
+          "p95": 3.316624879837036,
+          "max": 4.922392845153809
+        },
+        "negative_values": 0,
+        "nonfinite_values": 0,
+        "offdiagonal_weighted_homophily_reporting_only": 0.9466915130615234
+      },
+      "ppmi": {
+        "nnz": 115188,
+        "row_sum": {
+          "min": 0.7945517897605896,
+          "median": 1.0,
+          "p95": 1.0563565492630005,
+          "max": 1.216160774230957
+        },
+        "column_sum": {
+          "min": 0.012894467450678349,
+          "median": 1.0,
+          "p95": 1.2768837213516235,
+          "max": 1.471753478050232
+        },
+        "twice_propagated_feature_l2": {
+          "min": 0.5364726185798645,
+          "median": 0.8269756436347961,
+          "p95": 3.316624879837036,
+          "max": 4.898979663848877
+        },
+        "negative_values": 0,
+        "nonfinite_values": 0,
+        "offdiagonal_weighted_homophily_reporting_only": 0.9681491255760193
+      }
+    }
+  }
+}

@@ -1,0 +1,18 @@
+{
+  "dataset": "ASN single-label induced subsets",
+  "data_audit_sha256": "2218635550269845c590579f20c931f952ef12e3e259d09ffdeda4b3f24b7e80",
+  "singlelabel_audit_sha256": "deb15f6d2a4dd3025bee733a0abd65d1c0821f29a55269408761907c627f87bb",
+  "core_code_sha256": "54a93d52ddaff6596caff3860f14b2da7aee035e94d1e7b5d3d584b363af7abe",
+  "wrapper_sha256": "5c262846bf90d0486c66c87b3725fb4dbaa0d36f317666b23c52a851a7bcdf12",
+  "directions": 6,
+  "seed": 200,
+  "IF": 20,
+  "epochs": 200,
+  "eta": 0.25,
+  "variants": [
+    "baseline",
+    "generator"
+  ],
+  "expected_runs": 12,
+  "target_model_selection": false
+}

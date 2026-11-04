@@ -1,0 +1,38 @@
+Preparing dblp acm IF 0.0 seed 200 counts [928, 1094, 906, 596, 894, 1160]
+dblp_to_acm_if0_seed200_baseline {'epoch': 1, 'source_ce': 1.826292872428894, 'domain_ce': 1.3935545682907104, 'target_entropy': 1.7808583974838257} elapsed 2.0
+dblp_to_acm_if0_seed200_baseline {'epoch': 25, 'source_ce': 0.12249668687582016, 'domain_ce': 1.1538993120193481, 'target_entropy': 1.0968602895736694} elapsed 11.6
+dblp_to_acm_if0_seed200_baseline {'epoch': 50, 'source_ce': 0.024675890803337097, 'domain_ce': 1.2209429740905762, 'target_entropy': 0.487078994512558} elapsed 21.7
+dblp_to_acm_if0_seed200_baseline {'epoch': 75, 'source_ce': 0.014857329428195953, 'domain_ce': 0.9784955978393555, 'target_entropy': 0.4013994038105011} elapsed 31.8
+dblp_to_acm_if0_seed200_baseline {'epoch': 100, 'source_ce': 0.009868063032627106, 'domain_ce': 1.3120088577270508, 'target_entropy': 0.2721007466316223} elapsed 42.9
+dblp_to_acm_if0_seed200_baseline {'epoch': 125, 'source_ce': 0.007626011967658997, 'domain_ce': 1.1749358177185059, 'target_entropy': 0.17626063525676727} elapsed 54.7
+dblp_to_acm_if0_seed200_baseline {'epoch': 150, 'source_ce': 0.006594998296350241, 'domain_ce': 1.2541873455047607, 'target_entropy': 0.2037498503923416} elapsed 65.8
+dblp_to_acm_if0_seed200_baseline {'epoch': 175, 'source_ce': 0.010150919668376446, 'domain_ce': 2.9393465518951416, 'target_entropy': 0.15128326416015625} elapsed 76.8
+dblp_to_acm_if0_seed200_baseline {'epoch': 200, 'source_ce': 0.017277918756008148, 'domain_ce': 8.1793212890625, 'target_entropy': 0.2392902672290802} elapsed 88.3
+RESULT dblp_to_acm_if0_seed200_baseline {'accuracy': 0.6282051282051282, 'macro_f1': 0.5759370621823918, 'balanced_accuracy': 0.6510936871458467, 'per_class_recall': [0.8155792276964048, 0.7007223942208463, 0.44553783508652867, 0.8081570996978852, 0.6119402985074627, 0.5246252676659529], 'source_tail_recall': 0.6703036152470703, 'predicted_counts': [1583, 1787, 1355, 1224, 961, 500]}
+Hypergraph {'adj_edges': 7290, 'generator_edges': 12807, 'total_hyperedges': 12807, 'incidences': 47682, 'leaders': {}, 'mean_size': 3.7231202125549316, 'max_size': 6}
+dblp_to_acm_if0_seed200_generator {'epoch': 1, 'source_ce': 1.8262054920196533, 'domain_ce': 1.3934836387634277, 'target_entropy': 1.7808611392974854} elapsed 1.1
+dblp_to_acm_if0_seed200_generator {'epoch': 25, 'source_ce': 0.17122872173786163, 'domain_ce': 1.208634376525879, 'target_entropy': 1.0771195888519287} elapsed 13.5
+dblp_to_acm_if0_seed200_generator {'epoch': 50, 'source_ce': 0.027034230530261993, 'domain_ce': 1.2134215831756592, 'target_entropy': 0.4287404716014862} elapsed 27.1
+dblp_to_acm_if0_seed200_generator {'epoch': 75, 'source_ce': 0.014771520160138607, 'domain_ce': 1.1026794910430908, 'target_entropy': 0.32913246750831604} elapsed 40.8
+dblp_to_acm_if0_seed200_generator {'epoch': 100, 'source_ce': 0.009268375113606453, 'domain_ce': 1.2307589054107666, 'target_entropy': 0.23854929208755493} elapsed 54.4
+dblp_to_acm_if0_seed200_generator {'epoch': 125, 'source_ce': 0.010188508778810501, 'domain_ce': 2.4646215438842773, 'target_entropy': 0.1755056083202362} elapsed 69.2
+dblp_to_acm_if0_seed200_generator {'epoch': 150, 'source_ce': 0.004636137746274471, 'domain_ce': 1.58782958984375, 'target_entropy': 0.17432551085948944} elapsed 90.6
+dblp_to_acm_if0_seed200_generator {'epoch': 175, 'source_ce': 0.002259346190840006, 'domain_ce': 0.877880334854126, 'target_entropy': 0.140743687748909} elapsed 105.5
+dblp_to_acm_if0_seed200_generator {'epoch': 200, 'source_ce': 0.0014252265682443976, 'domain_ce': 1.0242886543273926, 'target_entropy': 0.11667250096797943} elapsed 116.6
+RESULT dblp_to_acm_if0_seed200_generator {'accuracy': 0.6661268556005399, 'macro_f1': 0.5932241705028707, 'balanced_accuracy': 0.6650247475358874, 'per_class_recall': [0.8042609853528628, 0.7874097007223942, 0.5079742110620971, 0.8912386706948641, 0.6716417910447762, 0.32762312633832974], 'source_tail_recall': 0.71877891453865, 'predicted_counts': [1417, 2004, 1552, 1463, 665, 309]}
+Hypergraph {'adj_edges': 7290, 'generator_edges': 12807, 'total_hyperedges': 16127, 'incidences': 54630, 'leaders': {0: 969, 2: 363, 3: 890, 4: 86}, 'mean_size': 3.3874869346618652, 'max_size': 6}
+dblp_to_acm_if0_seed200_enhanced {'epoch': 1, 'source_ce': 1.8262178897857666, 'domain_ce': 1.393484354019165, 'target_entropy': 1.7808611392974854} elapsed 19.4
+dblp_to_acm_if0_seed200_enhanced {'epoch': 25, 'source_ce': 0.1676141321659088, 'domain_ce': 1.2056090831756592, 'target_entropy': 1.0761151313781738} elapsed 30.1
+dblp_to_acm_if0_seed200_enhanced {'epoch': 50, 'source_ce': 0.026210179552435875, 'domain_ce': 1.2130510807037354, 'target_entropy': 0.4306305944919586} elapsed 42.3
+dblp_to_acm_if0_seed200_enhanced {'epoch': 75, 'source_ce': 0.014256466180086136, 'domain_ce': 1.096103549003601, 'target_entropy': 0.33600476384162903} elapsed 56.0
+dblp_to_acm_if0_seed200_enhanced {'epoch': 100, 'source_ce': 0.00864237267524004, 'domain_ce': 1.1767592430114746, 'target_entropy': 0.23629039525985718} elapsed 69.0
+dblp_to_acm_if0_seed200_enhanced {'epoch': 125, 'source_ce': 0.008967999368906021, 'domain_ce': 3.1210594177246094, 'target_entropy': 0.1762571632862091} elapsed 82.2
+dblp_to_acm_if0_seed200_enhanced {'epoch': 150, 'source_ce': 0.005997863132506609, 'domain_ce': 2.081679582595825, 'target_entropy': 0.15661415457725525} elapsed 95.1
+dblp_to_acm_if0_seed200_enhanced {'epoch': 175, 'source_ce': 0.0021325561683624983, 'domain_ce': 0.8179481029510498, 'target_entropy': 0.131362646818161} elapsed 106.5
+dblp_to_acm_if0_seed200_enhanced {'epoch': 200, 'source_ce': 0.0013073742156848311, 'domain_ce': 0.815470814704895, 'target_entropy': 0.10294120013713837} elapsed 117.7
+RESULT dblp_to_acm_if0_seed200_enhanced {'accuracy': 0.6473684210526316, 'macro_f1': 0.5836425619031745, 'balanced_accuracy': 0.6599634041444218, 'per_class_recall': [0.7776298268974701, 0.8317853457172343, 0.4709874448591788, 0.8572507552870091, 0.6666666666666666, 0.3554603854389722], 'source_tail_recall': 0.6931336734275811, 'predicted_counts': [1326, 2184, 1430, 1373, 745, 352]}
+Preparing dblp acm IF 0.0 seed 201 counts [928, 1094, 906, 596, 894, 1160]
+dblp_to_acm_if0_seed201_baseline {'epoch': 1, 'source_ce': 1.7886619567871094, 'domain_ce': 1.3870867490768433, 'target_entropy': 1.7884089946746826} elapsed 0.4
+dblp_to_acm_if0_seed201_baseline {'epoch': 25, 'source_ce': 0.15265892446041107, 'domain_ce': 1.1306902170181274, 'target_entropy': 1.1980278491973877} elapsed 9.9
+dblp_to_acm_if0_seed201_baseline {'epoch': 50, 'source_ce': 0.0273472648113966, 'domain_ce': 1.2547281980514526, 'target_entropy': 0.6044953465461731} elapsed 20.0
+dblp_to_acm_if0_seed201_baseline {'epoch': 75, 'source_ce': 0.013631582260131836, 'domain_ce': 0.8941422700881958, 'target_entropy': 0.47056177258491516} elapsed 32.1

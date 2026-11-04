@@ -1,0 +1,61 @@
+{
+  "source_audit": "data_audit.json",
+  "policy": "retain exactly-one-label nodes; induced graph; shared released feature columns retained",
+  "training_target_labels": "target class values for evaluation only; cardinality filter defines the benchmark",
+  "domains": {
+    "acm": {
+      "raw_name": "acmv9",
+      "original_nodes": 9360,
+      "retained_nodes": 8779,
+      "dropped_multilabel_nodes": 581,
+      "undirected_edges": 13547,
+      "features": 6775,
+      "classes": 5,
+      "class_counts": [
+        1802,
+        2326,
+        2095,
+        792,
+        1764
+      ],
+      "isolated_fraction": 0.013441166419865588,
+      "node_mapping_sha256": "78327d41a9e2da2bebf1adf64692d40a443ae44929203be3a193ba0f33c77990"
+    },
+    "citation": {
+      "raw_name": "citationv1",
+      "original_nodes": 8935,
+      "retained_nodes": 8769,
+      "dropped_multilabel_nodes": 166,
+      "undirected_edges": 14783,
+      "features": 6775,
+      "classes": 5,
+      "class_counts": [
+        2251,
+        2190,
+        1999,
+        673,
+        1656
+      ],
+      "isolated_fraction": 0.005131713992473486,
+      "node_mapping_sha256": "4948f90f74b8c513b302cf63790816342573e542bd30c74fea5e380e2c20a481"
+    },
+    "dblp": {
+      "raw_name": "dblpv7",
+      "original_nodes": 5484,
+      "retained_nodes": 5469,
+      "dropped_multilabel_nodes": 15,
+      "undirected_edges": 8085,
+      "features": 6775,
+      "classes": 5,
+      "class_counts": [
+        1188,
+        1808,
+        1307,
+        317,
+        849
+      ],
+      "isolated_fraction": 0.0010970927043335162,
+      "node_mapping_sha256": "9c5f40f5c17c0c67bbcb0bb05bab7c8e4fae83a238cff4dd1c9cb87b4b369332"
+    }
+  }
+}

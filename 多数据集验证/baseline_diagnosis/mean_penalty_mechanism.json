@@ -1,0 +1,40 @@
+{
+  "w1_numel": 867200,
+  "mean_penalty_gradient_per_entry": 3.459409594095941e-09,
+  "adam_epsilon": 1e-08,
+  "learning_rate": 0.003,
+  "steps": 200,
+  "source_absent_weight_shift_under_source_only": -0.15421521590130224,
+  "initial_xavier_bound": 0.02948198280077641,
+  "interpretation": "Only for source-only, no weight decay: source-absent feature rows have zero classification gradient, leaving a constant positive mean-penalty gradient. Adam shifts every such weight negative. With adversary/entropy there can also be target gradients; no claim this formula applies there.",
+  "pairs": {
+    "acm->citation": {
+      "source_absent_columns": 1204,
+      "target_exclusive_feature_mass_per_node": 5.725396156311035,
+      "target_exclusive_feature_mass_fraction": 0.17319878935813904
+    },
+    "dblp->acm": {
+      "source_absent_columns": 2363,
+      "target_exclusive_feature_mass_per_node": 10.367239952087402,
+      "target_exclusive_feature_mass_fraction": 0.29866114258766174
+    }
+  },
+  "adam_constant_gradient_check": {
+    "observed_mean_shift": -0.15421511232852936,
+    "predicted_mean_shift": -0.15421521590130224,
+    "all_negative_after200": true,
+    "absolute_error": 1.0357277288597366e-07
+  },
+  "old_udagcn6_comparison_not_controlled": {
+    "acm->dblp": {
+      "source_absent_columns": 4138,
+      "target_exclusive_feature_mass_per_node": 1.2447113990783691,
+      "target_exclusive_feature_mass_fraction": 0.1373382955789566
+    },
+    "dblp->acm": {
+      "source_absent_columns": 2940,
+      "target_exclusive_feature_mass_per_node": 0.4457489848136902,
+      "target_exclusive_feature_mass_fraction": 0.05829920992255211
+    }
+  }
+}
