@@ -1,0 +1,148 @@
+[
+  {
+    "graph": "airport_brazil",
+    "view": "full",
+    "tail_classes": [
+      0,
+      1,
+      2
+    ],
+    "node_weighted_center_agreement": 0.5645833333333333,
+    "class_balanced_center_agreement": 0.5645833333333333,
+    "class_balanced_random_expectation": 0.23846153846153847
+  },
+  {
+    "graph": "airport_brazil",
+    "view": "source_IF10",
+    "tail_classes": [
+      1,
+      2
+    ],
+    "node_weighted_center_agreement": 0.12,
+    "class_balanced_center_agreement": 0.08571428571428572,
+    "class_balanced_random_expectation": 0.06666666666666667
+  },
+  {
+    "graph": "airport_europe",
+    "view": "full",
+    "tail_classes": [
+      0,
+      1,
+      2
+    ],
+    "node_weighted_center_agreement": 0.27474747474747474,
+    "class_balanced_center_agreement": 0.27474747474747474,
+    "class_balanced_random_expectation": 0.24623115577889446
+  },
+  {
+    "graph": "airport_europe",
+    "view": "source_IF10",
+    "tail_classes": [
+      1,
+      2
+    ],
+    "node_weighted_center_agreement": 0.09677419354838712,
+    "class_balanced_center_agreement": 0.11857142857142856,
+    "class_balanced_random_expectation": 0.08100558659217877
+  },
+  {
+    "graph": "airport_usa",
+    "view": "full",
+    "tail_classes": [
+      0,
+      1,
+      2
+    ],
+    "node_weighted_center_agreement": 0.3257014590347924,
+    "class_balanced_center_agreement": 0.3257014590347924,
+    "class_balanced_random_expectation": 0.24894869638351555
+  },
+  {
+    "graph": "airport_usa",
+    "view": "source_IF10",
+    "tail_classes": [
+      1,
+      2
+    ],
+    "node_weighted_center_agreement": 0.1827956989247312,
+    "class_balanced_center_agreement": 0.16487068965517243,
+    "class_balanced_random_expectation": 0.08601134215500945
+  },
+  {
+    "graph": "webkb_cornell",
+    "view": "full",
+    "tail_classes": [
+      1,
+      2,
+      3
+    ],
+    "node_weighted_center_agreement": 0.3873015873015873,
+    "class_balanced_center_agreement": 0.3490849673202614,
+    "class_balanced_random_expectation": 0.10989010989010989
+  },
+  {
+    "graph": "webkb_texas",
+    "view": "full",
+    "tail_classes": [
+      0,
+      1,
+      2,
+      3
+    ],
+    "node_weighted_center_agreement": 0.40487804878048783,
+    "class_balanced_center_agreement": 0.2791414141414141,
+    "class_balanced_random_expectation": 0.10714285714285715
+  },
+  {
+    "graph": "webkb_wisconsin",
+    "view": "full",
+    "tail_classes": [
+      1,
+      2,
+      3
+    ],
+    "node_weighted_center_agreement": 0.38730158730158737,
+    "class_balanced_center_agreement": 0.31702380952380954,
+    "class_balanced_random_expectation": 0.08
+  },
+  {
+    "graph": "twitch_pt",
+    "view": "full",
+    "tail_classes": [
+      1
+    ],
+    "node_weighted_center_agreement": 0.36217851739788204,
+    "class_balanced_center_agreement": 0.36217851739788204,
+    "class_balanced_random_expectation": 0.3453689167974882
+  },
+  {
+    "graph": "twitch_pt",
+    "view": "source_IF10",
+    "tail_classes": [
+      1
+    ],
+    "node_weighted_center_agreement": 0.12639999999999998,
+    "class_balanced_center_agreement": 0.12639999999999998,
+    "class_balanced_random_expectation": 0.09018181818181818
+  },
+  {
+    "graph": "twitch_es",
+    "view": "full",
+    "tail_classes": [
+      1
+    ],
+    "node_weighted_center_agreement": 0.31750000000000006,
+    "class_balanced_center_agreement": 0.31750000000000006,
+    "class_balanced_random_expectation": 0.29244673983214975
+  },
+  {
+    "graph": "twitch_es",
+    "view": "source_IF10",
+    "tail_classes": [
+      1
+    ],
+    "node_weighted_center_agreement": 0.10182926829268292,
+    "class_balanced_center_agreement": 0.10182926829268292,
+    "class_balanced_random_expectation": 0.09045643153526971
+  }
+]

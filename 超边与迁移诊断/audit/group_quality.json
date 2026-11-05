@@ -1,0 +1,2537 @@
+[
+  {
+    "name": "airport_brazil",
+    "mode": "full",
+    "nodes": 131,
+    "counts": [
+      32,
+      32,
+      32,
+      35
+    ],
+    "tail_classes": [
+      0,
+      1,
+      2
+    ],
+    "source_index_sha256": "949c3ef67313a22a57f13c1c324bfcd5547cd0ad5b9dacf3e086a30b613a78d1",
+    "local_operator": {
+      "all": {
+        "nodes": 131,
+        "with_nonself_support": 131,
+        "same_class_share": 0.24783882890601308,
+        "any_same_class_support": 0.6259541984732825,
+        "zero_nonself_share": 0.0
+      },
+      "tail": {
+        "nodes": 96,
+        "with_nonself_support": 96,
+        "same_class_share": 0.3151477356664974,
+        "any_same_class_support": 0.7708333333333334,
+        "zero_nonself_share": 0.0
+      },
+      "per_class": {
+        "0": {
+          "nodes": 32,
+          "with_nonself_support": 32,
+          "same_class_share": 0.6356202600865202,
+          "any_same_class_support": 1.0,
+          "zero_nonself_share": 0.0
+        },
+        "1": {
+          "nodes": 32,
+          "with_nonself_support": 32,
+          "same_class_share": 0.20104509282261795,
+          "any_same_class_support": 0.90625,
+          "zero_nonself_share": 0.0
+        },
+        "2": {
+          "nodes": 32,
+          "with_nonself_support": 32,
+          "same_class_share": 0.10877785409035409,
+          "any_same_class_support": 0.40625,
+          "zero_nonself_share": 0.0
+        },
+        "3": {
+          "nodes": 35,
+          "with_nonself_support": 35,
+          "same_class_share": 0.06322011322011321,
+          "any_same_class_support": 0.22857142857142856,
+          "zero_nonself_share": 0.0
+        }
+      }
+    },
+    "groups": [
+      {
+        "variant": "generator",
+        "center_agreement": 0.6213740458015268,
+        "tail_center_agreement": 0.5645833333333333,
+        "tail_random_expectation": 0.23846153846153847,
+        "tail_excess_over_random": 0.3261217948717948,
+        "zero_similarity_neighbor_fraction": 0.3709923664122137,
+        "per_class_center_agreement": [
+          0.96875,
+          0.2625,
+          0.4625,
+          0.7771428571428571
+        ],
+        "operator": {
+          "all": {
+            "nodes": 131,
+            "with_nonself_support": 131,
+            "same_class_share": 0.4382419149910471,
+            "any_same_class_support": 0.9618320610687023,
+            "zero_nonself_share": 0.0
+          },
+          "tail": {
+            "nodes": 96,
+            "with_nonself_support": 96,
+            "same_class_share": 0.3707903665077655,
+            "any_same_class_support": 0.9583333333333334,
+            "zero_nonself_share": 0.0
+          },
+          "per_class": {
+            "0": {
+              "nodes": 32,
+              "with_nonself_support": 32,
+              "same_class_share": 0.5286666418363478,
+              "any_same_class_support": 1.0,
+              "zero_nonself_share": 0.0
+            },
+            "1": {
+              "nodes": 32,
+              "with_nonself_support": 32,
+              "same_class_share": 0.2609028375902299,
+              "any_same_class_support": 0.96875,
+              "zero_nonself_share": 0.0
+            },
+            "2": {
+              "nodes": 32,
+              "with_nonself_support": 32,
+              "same_class_share": 0.32280162009671887,
+              "any_same_class_support": 0.90625,
+              "zero_nonself_share": 0.0
+            },
+            "3": {
+              "nodes": 35,
+              "with_nonself_support": 35,
+              "same_class_share": 0.6232518765451905,
+              "any_same_class_support": 0.9714285714285714,
+              "zero_nonself_share": 0.0
+            }
+          }
+        },
+        "mean_self_weight_share": 0.49548174081015045,
+        "hypergraph": {
+          "adj_edges": 1003,
+          "generator_edges": 1065,
+          "total_hyperedges": 1065,
+          "incidences": 2378,
+          "leaders": {},
+          "mean_size": 2.2328639030456543,
+          "max_size": 6
+        }
+      },
+      {
+        "variant": "shuffled",
+        "center_agreement": 0.24427480916030533,
+        "tail_center_agreement": 0.25833333333333336,
+        "tail_random_expectation": 0.23846153846153847,
+        "tail_excess_over_random": 0.019871794871794857,
+        "zero_similarity_neighbor_fraction": 0.3709923664122137,
+        "per_class_center_agreement": [
+          0.5687500000000001,
+          0.14375000000000002,
+          0.0625,
+          0.20571428571428574
+        ],
+        "operator": {
+          "all": {
+            "nodes": 131,
+            "with_nonself_support": 131,
+            "same_class_share": 0.27176335896726017,
+            "any_same_class_support": 0.7709923664122137,
+            "zero_nonself_share": 0.0
+          },
+          "tail": {
+            "nodes": 96,
+            "with_nonself_support": 96,
+            "same_class_share": 0.28457693102944115,
+            "any_same_class_support": 0.8541666666666666,
+            "zero_nonself_share": 0.0
+          },
+          "per_class": {
+            "0": {
+              "nodes": 32,
+              "with_nonself_support": 32,
+              "same_class_share": 0.4706281766085296,
+              "any_same_class_support": 1.0,
+              "zero_nonself_share": 0.0
+            },
+            "1": {
+              "nodes": 32,
+              "with_nonself_support": 32,
+              "same_class_share": 0.23959643594974522,
+              "any_same_class_support": 1.0,
+              "zero_nonself_share": 0.0
+            },
+            "2": {
+              "nodes": 32,
+              "with_nonself_support": 32,
+              "same_class_share": 0.1435061805300486,
+              "any_same_class_support": 0.5625,
+              "zero_nonself_share": 0.0
+            },
+            "3": {
+              "nodes": 35,
+              "with_nonself_support": 35,
+              "same_class_share": 0.23661756131099237,
+              "any_same_class_support": 0.5428571428571428,
+              "zero_nonself_share": 0.0
+            }
+          }
+        },
+        "mean_self_weight_share": 0.5406487925368142,
+        "hypergraph": {
+          "adj_edges": 1003,
+          "generator_edges": 1068,
+          "total_hyperedges": 1068,
+          "incidences": 2396,
+          "leaders": {},
+          "mean_size": 2.243445634841919,
+          "max_size": 6
+        }
+      }
+    ]
+  },
+  {
+    "name": "airport_brazil",
+    "mode": "source_IF10",
+    "nodes": 61,
+    "counts": [
+      16,
+      7,
+      3,
+      35
+    ],
+    "tail_classes": [
+      1,
+      2
+    ],
+    "source_index_sha256": "e1e628101334e90b537370259a0c74846aa302146d5fe201c769421e5eccc23d",
+    "local_operator": {
+      "all": {
+        "nodes": 61,
+        "with_nonself_support": 60,
+        "same_class_share": 0.2540797466494061,
+        "any_same_class_support": 0.45901639344262296,
+        "zero_nonself_share": 0.01639344262295082
+      },
+      "tail": {
+        "nodes": 10,
+        "with_nonself_support": 10,
+        "same_class_share": 0.0875,
+        "any_same_class_support": 0.4,
+        "zero_nonself_share": 0.0
+      },
+      "per_class": {
+        "0": {
+          "nodes": 16,
+          "with_nonself_support": 16,
+          "same_class_share": 0.7106115499352728,
+          "any_same_class_support": 1.0,
+          "zero_nonself_share": 0.0
+        },
+        "1": {
+          "nodes": 7,
+          "with_nonself_support": 7,
+          "same_class_share": 0.125,
+          "any_same_class_support": 0.5714285714285714,
+          "zero_nonself_share": 0.0
+        },
+        "2": {
+          "nodes": 3,
+          "with_nonself_support": 3,
+          "same_class_share": 0.0,
+          "any_same_class_support": 0.0,
+          "zero_nonself_share": 0.0
+        },
+        "3": {
+          "nodes": 35,
+          "with_nonself_support": 34,
+          "same_class_share": 0.08823529411764706,
+          "any_same_class_support": 0.22857142857142856,
+          "zero_nonself_share": 0.02857142857142857
+        }
+      }
+    },
+    "groups": [
+      {
+        "variant": "generator",
+        "center_agreement": 0.7049180327868853,
+        "tail_center_agreement": 0.12,
+        "tail_random_expectation": 0.08,
+        "tail_excess_over_random": 0.04,
+        "zero_similarity_neighbor_fraction": 0.46885245901639344,
+        "per_class_center_agreement": [
+          0.8125,
+          0.17142857142857143,
+          0.0,
+          0.8228571428571428
+        ],
+        "operator": {
+          "all": {
+            "nodes": 61,
+            "with_nonself_support": 61,
+            "same_class_share": 0.5834713285009974,
+            "any_same_class_support": 0.9344262295081968,
+            "zero_nonself_share": 0.0
+          },
+          "tail": {
+            "nodes": 10,
+            "with_nonself_support": 10,
+            "same_class_share": 0.11669813545137661,
+            "any_same_class_support": 0.7,
+            "zero_nonself_share": 0.0
+          },
+          "per_class": {
+            "0": {
+              "nodes": 16,
+              "with_nonself_support": 16,
+              "same_class_share": 0.6133818840206517,
+              "any_same_class_support": 1.0,
+              "zero_nonself_share": 0.0
+            },
+            "1": {
+              "nodes": 7,
+              "with_nonself_support": 7,
+              "same_class_share": 0.16671162207339515,
+              "any_same_class_support": 1.0,
+              "zero_nonself_share": 0.0
+            },
+            "2": {
+              "nodes": 3,
+              "with_nonself_support": 3,
+              "same_class_share": 0.0,
+              "any_same_class_support": 0.0,
+              "zero_nonself_share": 0.0
+            },
+            "3": {
+              "nodes": 35,
+              "with_nonself_support": 35,
+              "same_class_share": 0.7031617011347611,
+              "any_same_class_support": 0.9714285714285714,
+              "zero_nonself_share": 0.0
+            }
+          }
+        },
+        "mean_self_weight_share": 0.45425095834489415,
+        "hypergraph": {
+          "adj_edges": 219,
+          "generator_edges": 252,
+          "total_hyperedges": 252,
+          "incidences": 636,
+          "leaders": {},
+          "mean_size": 2.5238094329833984,
+          "max_size": 6
+        }
+      },
+      {
+        "variant": "shuffled",
+        "center_agreement": 0.25573770491803277,
+        "tail_center_agreement": 0.08,
+        "tail_random_expectation": 0.08,
+        "tail_excess_over_random": 2.0816681711721684e-18,
+        "zero_similarity_neighbor_fraction": 0.46885245901639344,
+        "per_class_center_agreement": [
+          0.5750000000000001,
+          0.1142857142857143,
+          0.0,
+          0.16
+        ],
+        "operator": {
+          "all": {
+            "nodes": 61,
+            "with_nonself_support": 61,
+            "same_class_share": 0.2927450271942712,
+            "any_same_class_support": 0.7868852459016393,
+            "zero_nonself_share": 0.0
+          },
+          "tail": {
+            "nodes": 10,
+            "with_nonself_support": 10,
+            "same_class_share": 0.1037869003863559,
+            "any_same_class_support": 0.6,
+            "zero_nonself_share": 0.0
+          },
+          "per_class": {
+            "0": {
+              "nodes": 16,
+              "with_nonself_support": 16,
+              "same_class_share": 0.50442406937244,
+              "any_same_class_support": 1.0,
+              "zero_nonself_share": 0.0
+            },
+            "1": {
+              "nodes": 7,
+              "with_nonself_support": 7,
+              "same_class_share": 0.148267000551937,
+              "any_same_class_support": 0.8571428571428571,
+              "zero_nonself_share": 0.0
+            },
+            "2": {
+              "nodes": 3,
+              "with_nonself_support": 3,
+              "same_class_share": 0.0,
+              "any_same_class_support": 0.0,
+              "zero_nonself_share": 0.0
+            },
+            "3": {
+              "nodes": 35,
+              "with_nonself_support": 35,
+              "same_class_share": 0.24996550128651254,
+              "any_same_class_support": 0.7428571428571429,
+              "zero_nonself_share": 0.0
+            }
+          }
+        },
+        "mean_self_weight_share": 0.5260217720144579,
+        "hypergraph": {
+          "adj_edges": 219,
+          "generator_edges": 254,
+          "total_hyperedges": 254,
+          "incidences": 648,
+          "leaders": {},
+          "mean_size": 2.5511810779571533,
+          "max_size": 6
+        }
+      }
+    ]
+  },
+  {
+    "name": "airport_europe",
+    "mode": "full",
+    "nodes": 399,
+    "counts": [
+      99,
+      99,
+      99,
+      102
+    ],
+    "tail_classes": [
+      0,
+      1,
+      2
+    ],
+    "source_index_sha256": "027372986d6fd6382b69dfc392b28a584a6dbb6e79ccdf54304206751ba1372c",
+    "local_operator": {
+      "all": {
+        "nodes": 399,
+        "with_nonself_support": 399,
+        "same_class_share": 0.21946933299616303,
+        "any_same_class_support": 0.5989974937343359,
+        "zero_nonself_share": 0.0
+      },
+      "tail": {
+        "nodes": 297,
+        "with_nonself_support": 297,
+        "same_class_share": 0.2676720515807701,
+        "any_same_class_support": 0.7306397306397306,
+        "zero_nonself_share": 0.0
+      },
+      "per_class": {
+        "0": {
+          "nodes": 99,
+          "with_nonself_support": 99,
+          "same_class_share": 0.5892027337779989,
+          "any_same_class_support": 1.0,
+          "zero_nonself_share": 0.0
+        },
+        "1": {
+          "nodes": 99,
+          "with_nonself_support": 99,
+          "same_class_share": 0.17061990861723123,
+          "any_same_class_support": 0.8484848484848485,
+          "zero_nonself_share": 0.0
+        },
+        "2": {
+          "nodes": 99,
+          "with_nonself_support": 99,
+          "same_class_share": 0.04319351234708026,
+          "any_same_class_support": 0.3434343434343434,
+          "zero_nonself_share": 0.0
+        },
+        "3": {
+          "nodes": 102,
+          "with_nonself_support": 102,
+          "same_class_share": 0.07911435829392484,
+          "any_same_class_support": 0.21568627450980393,
+          "zero_nonself_share": 0.0
+        }
+      }
+    },
+    "groups": [
+      {
+        "variant": "generator",
+        "center_agreement": 0.318796992481203,
+        "tail_center_agreement": 0.27474747474747474,
+        "tail_random_expectation": 0.24623115577889448,
+        "tail_excess_over_random": 0.028516318968580277,
+        "zero_similarity_neighbor_fraction": 0.2746867167919799,
+        "per_class_center_agreement": [
+          0.16565656565656564,
+          0.305050505050505,
+          0.3535353535353536,
+          0.4470588235294118
+        ],
+        "operator": {
+          "all": {
+            "nodes": 399,
+            "with_nonself_support": 399,
+            "same_class_share": 0.29814735119087565,
+            "any_same_class_support": 0.9573934837092731,
+            "zero_nonself_share": 0.0
+          },
+          "tail": {
+            "nodes": 297,
+            "with_nonself_support": 297,
+            "same_class_share": 0.29270469465402255,
+            "any_same_class_support": 0.9764309764309764,
+            "zero_nonself_share": 0.0
+          },
+          "per_class": {
+            "0": {
+              "nodes": 99,
+              "with_nonself_support": 99,
+              "same_class_share": 0.437276237163818,
+              "any_same_class_support": 1.0,
+              "zero_nonself_share": 0.0
+            },
+            "1": {
+              "nodes": 99,
+              "with_nonself_support": 99,
+              "same_class_share": 0.2442619153738591,
+              "any_same_class_support": 1.0,
+              "zero_nonself_share": 0.0
+            },
+            "2": {
+              "nodes": 99,
+              "with_nonself_support": 99,
+              "same_class_share": 0.19657593142439042,
+              "any_same_class_support": 0.9292929292929293,
+              "zero_nonself_share": 0.0
+            },
+            "3": {
+              "nodes": 102,
+              "with_nonself_support": 102,
+              "same_class_share": 0.31399508640112456,
+              "any_same_class_support": 0.9019607843137255,
+              "zero_nonself_share": 0.0
+            }
+          }
+        },
+        "mean_self_weight_share": 0.5247247014112735,
+        "hypergraph": {
+          "adj_edges": 5993,
+          "generator_edges": 6212,
+          "total_hyperedges": 6212,
+          "incidences": 13300,
+          "leaders": {},
+          "mean_size": 2.141017436981201,
+          "max_size": 6
+        }
+      },
+      {
+        "variant": "shuffled",
+        "center_agreement": 0.24360902255639102,
+        "tail_center_agreement": 0.1750841750841751,
+        "tail_random_expectation": 0.24623115577889448,
+        "tail_excess_over_random": -0.0711469806947194,
+        "zero_similarity_neighbor_fraction": 0.2746867167919799,
+        "per_class_center_agreement": [
+          0.098989898989899,
+          0.14747474747474745,
+          0.2787878787878788,
+          0.44313725490196076
+        ],
+        "operator": {
+          "all": {
+            "nodes": 399,
+            "with_nonself_support": 399,
+            "same_class_share": 0.26341944725151956,
+            "any_same_class_support": 0.949874686716792,
+            "zero_nonself_share": 0.0
+          },
+          "tail": {
+            "nodes": 297,
+            "with_nonself_support": 297,
+            "same_class_share": 0.2626707573557624,
+            "any_same_class_support": 0.9393939393939394,
+            "zero_nonself_share": 0.0
+          },
+          "per_class": {
+            "0": {
+              "nodes": 99,
+              "with_nonself_support": 99,
+              "same_class_share": 0.41737388722042873,
+              "any_same_class_support": 1.0,
+              "zero_nonself_share": 0.0
+            },
+            "1": {
+              "nodes": 99,
+              "with_nonself_support": 99,
+              "same_class_share": 0.2049650261555367,
+              "any_same_class_support": 0.9393939393939394,
+              "zero_nonself_share": 0.0
+            },
+            "2": {
+              "nodes": 99,
+              "with_nonself_support": 99,
+              "same_class_share": 0.16567335869132171,
+              "any_same_class_support": 0.8787878787878788,
+              "zero_nonself_share": 0.0
+            },
+            "3": {
+              "nodes": 102,
+              "with_nonself_support": 102,
+              "same_class_share": 0.26559945606563584,
+              "any_same_class_support": 0.9803921568627451,
+              "zero_nonself_share": 0.0
+            }
+          }
+        },
+        "mean_self_weight_share": 0.5338167956502602,
+        "hypergraph": {
+          "adj_edges": 5993,
+          "generator_edges": 6212,
+          "total_hyperedges": 6212,
+          "incidences": 13300,
+          "leaders": {},
+          "mean_size": 2.141017436981201,
+          "max_size": 6
+        }
+      }
+    ]
+  },
+  {
+    "name": "airport_europe",
+    "mode": "source_IF10",
+    "nodes": 180,
+    "counts": [
+      47,
+      21,
+      10,
+      102
+    ],
+    "tail_classes": [
+      1,
+      2
+    ],
+    "source_index_sha256": "cf734f1b99f68844126bf18b1a324a6a1b11a53427fcc60e94efd74a20d8dc3e",
+    "local_operator": {
+      "all": {
+        "nodes": 180,
+        "with_nonself_support": 169,
+        "same_class_share": 0.2824747065720028,
+        "any_same_class_support": 0.45,
+        "zero_nonself_share": 0.06111111111111111
+      },
+      "tail": {
+        "nodes": 31,
+        "with_nonself_support": 31,
+        "same_class_share": 0.07183965096678568,
+        "any_same_class_support": 0.3870967741935484,
+        "zero_nonself_share": 0.0
+      },
+      "per_class": {
+        "0": {
+          "nodes": 47,
+          "with_nonself_support": 47,
+          "same_class_share": 0.6767833037939822,
+          "any_same_class_support": 1.0,
+          "zero_nonself_share": 0.0
+        },
+        "1": {
+          "nodes": 21,
+          "with_nonself_support": 21,
+          "same_class_share": 0.10604900857001696,
+          "any_same_class_support": 0.5714285714285714,
+          "zero_nonself_share": 0.0
+        },
+        "2": {
+          "nodes": 10,
+          "with_nonself_support": 10,
+          "same_class_share": 0.0,
+          "any_same_class_support": 0.0,
+          "zero_nonself_share": 0.0
+        },
+        "3": {
+          "nodes": 102,
+          "with_nonself_support": 91,
+          "same_class_share": 0.15057561486132914,
+          "any_same_class_support": 0.21568627450980393,
+          "zero_nonself_share": 0.10784313725490197
+        }
+      }
+    },
+    "groups": [
+      {
+        "variant": "generator",
+        "center_agreement": 0.6888888888888889,
+        "tail_center_agreement": 0.09677419354838712,
+        "tail_random_expectation": 0.09190845197332854,
+        "tail_excess_over_random": 0.004865741575058579,
+        "zero_similarity_neighbor_fraction": 0.39222222222222225,
+        "per_class_center_agreement": [
+          0.7872340425531912,
+          0.05714285714285714,
+          0.18,
+          0.8235294117647058
+        ],
+        "operator": {
+          "all": {
+            "nodes": 180,
+            "with_nonself_support": 180,
+            "same_class_share": 0.5416336134962998,
+            "any_same_class_support": 0.9277777777777778,
+            "zero_nonself_share": 0.0
+          },
+          "tail": {
+            "nodes": 31,
+            "with_nonself_support": 31,
+            "same_class_share": 0.09435796546698735,
+            "any_same_class_support": 0.7419354838709677,
+            "zero_nonself_share": 0.0
+          },
+          "per_class": {
+            "0": {
+              "nodes": 47,
+              "with_nonself_support": 47,
+              "same_class_share": 0.5329775211644954,
+              "any_same_class_support": 1.0,
+              "zero_nonself_share": 0.0
+            },
+            "1": {
+              "nodes": 21,
+              "with_nonself_support": 21,
+              "same_class_share": 0.102434306395769,
+              "any_same_class_support": 0.7619047619047619,
+              "zero_nonself_share": 0.0
+            },
+            "2": {
+              "nodes": 10,
+              "with_nonself_support": 10,
+              "same_class_share": 0.0773976495165459,
+              "any_same_class_support": 0.7,
+              "zero_nonself_share": 0.0
+            },
+            "3": {
+              "nodes": 102,
+              "with_nonself_support": 102,
+              "same_class_share": 0.6815589216188832,
+              "any_same_class_support": 0.9509803921568627,
+              "zero_nonself_share": 0.0
+            }
+          }
+        },
+        "mean_self_weight_share": 0.4621297076968649,
+        "hypergraph": {
+          "adj_edges": 985,
+          "generator_edges": 1089,
+          "total_hyperedges": 1089,
+          "incidences": 2594,
+          "leaders": {},
+          "mean_size": 2.3820018768310547,
+          "max_size": 6
+        }
+      },
+      {
+        "variant": "shuffled",
+        "center_agreement": 0.3111111111111111,
+        "tail_center_agreement": 0.03225806451612903,
+        "tail_random_expectation": 0.09190845197332854,
+        "tail_excess_over_random": -0.05965038745719949,
+        "zero_similarity_neighbor_fraction": 0.39222222222222225,
+        "per_class_center_agreement": [
+          0.5446808510638299,
+          0.01904761904761905,
+          0.06000000000000001,
+          0.28823529411764703
+        ],
+        "operator": {
+          "all": {
+            "nodes": 180,
+            "with_nonself_support": 180,
+            "same_class_share": 0.3418825173453101,
+            "any_same_class_support": 0.7833333333333333,
+            "zero_nonself_share": 0.0
+          },
+          "tail": {
+            "nodes": 31,
+            "with_nonself_support": 31,
+            "same_class_share": 0.06220096945453756,
+            "any_same_class_support": 0.5483870967741935,
+            "zero_nonself_share": 0.0
+          },
+          "per_class": {
+            "0": {
+              "nodes": 47,
+              "with_nonself_support": 47,
+              "same_class_share": 0.4651394711564089,
+              "any_same_class_support": 1.0,
+              "zero_nonself_share": 0.0
+            },
+            "1": {
+              "nodes": 21,
+              "with_nonself_support": 21,
+              "same_class_share": 0.08527299072096658,
+              "any_same_class_support": 0.6190476190476191,
+              "zero_nonself_share": 0.0
+            },
+            "2": {
+              "nodes": 10,
+              "with_nonself_support": 10,
+              "same_class_share": 0.013749724795036592,
+              "any_same_class_support": 0.4,
+              "zero_nonself_share": 0.0
+            },
+            "3": {
+              "nodes": 102,
+              "with_nonself_support": 102,
+              "same_class_share": 0.3700889012226857,
+              "any_same_class_support": 0.7549019607843137,
+              "zero_nonself_share": 0.0
+            }
+          }
+        },
+        "mean_self_weight_share": 0.520132065079528,
+        "hypergraph": {
+          "adj_edges": 985,
+          "generator_edges": 1090,
+          "total_hyperedges": 1090,
+          "incidences": 2600,
+          "leaders": {},
+          "mean_size": 2.3853211402893066,
+          "max_size": 6
+        }
+      }
+    ]
+  },
+  {
+    "name": "airport_usa",
+    "mode": "full",
+    "nodes": 1190,
+    "counts": [
+      297,
+      297,
+      297,
+      299
+    ],
+    "tail_classes": [
+      0,
+      1,
+      2
+    ],
+    "source_index_sha256": "c6676a85c5c0de97d44ca0445bda74299ce307917923f08eb57ce49c57257098",
+    "local_operator": {
+      "all": {
+        "nodes": 1190,
+        "with_nonself_support": 1190,
+        "same_class_share": 0.37276816487927417,
+        "any_same_class_support": 0.6487394957983194,
+        "zero_nonself_share": 0.0
+      },
+      "tail": {
+        "nodes": 891,
+        "with_nonself_support": 891,
+        "same_class_share": 0.46475636069127596,
+        "any_same_class_support": 0.7968574635241302,
+        "zero_nonself_share": 0.0
+      },
+      "per_class": {
+        "0": {
+          "nodes": 297,
+          "with_nonself_support": 297,
+          "same_class_share": 0.8246569669421028,
+          "any_same_class_support": 0.9966329966329966,
+          "zero_nonself_share": 0.0
+        },
+        "1": {
+          "nodes": 297,
+          "with_nonself_support": 297,
+          "same_class_share": 0.3360206949253354,
+          "any_same_class_support": 0.7845117845117845,
+          "zero_nonself_share": 0.0
+        },
+        "2": {
+          "nodes": 297,
+          "with_nonself_support": 297,
+          "same_class_share": 0.23359142020638965,
+          "any_same_class_support": 0.6094276094276094,
+          "zero_nonself_share": 0.0
+        },
+        "3": {
+          "nodes": 299,
+          "with_nonself_support": 299,
+          "same_class_share": 0.0986494944160848,
+          "any_same_class_support": 0.20735785953177258,
+          "zero_nonself_share": 0.0
+        }
+      }
+    },
+    "groups": [
+      {
+        "variant": "generator",
+        "center_agreement": 0.35327731092436976,
+        "tail_center_agreement": 0.3257014590347924,
+        "tail_random_expectation": 0.24894869638351558,
+        "tail_excess_over_random": 0.07675276265127683,
+        "zero_similarity_neighbor_fraction": 0.12352941176470589,
+        "per_class_center_agreement": [
+          0.23299663299663306,
+          0.37979797979797986,
+          0.36430976430976436,
+          0.4354515050167225
+        ],
+        "operator": {
+          "all": {
+            "nodes": 1190,
+            "with_nonself_support": 1190,
+            "same_class_share": 0.4261947807023754,
+            "any_same_class_support": 0.9420168067226891,
+            "zero_nonself_share": 0.0
+          },
+          "tail": {
+            "nodes": 891,
+            "with_nonself_support": 891,
+            "same_class_share": 0.4677061514628299,
+            "any_same_class_support": 0.9472502805836139,
+            "zero_nonself_share": 0.0
+          },
+          "per_class": {
+            "0": {
+              "nodes": 297,
+              "with_nonself_support": 297,
+              "same_class_share": 0.6495259667309738,
+              "any_same_class_support": 1.0,
+              "zero_nonself_share": 0.0
+            },
+            "1": {
+              "nodes": 297,
+              "with_nonself_support": 297,
+              "same_class_share": 0.3917413185849583,
+              "any_same_class_support": 0.8821548821548821,
+              "zero_nonself_share": 0.0
+            },
+            "2": {
+              "nodes": 297,
+              "with_nonself_support": 297,
+              "same_class_share": 0.36185116907255777,
+              "any_same_class_support": 0.9595959595959596,
+              "zero_nonself_share": 0.0
+            },
+            "3": {
+              "nodes": 299,
+              "with_nonself_support": 299,
+              "same_class_share": 0.302493672516539,
+              "any_same_class_support": 0.9264214046822743,
+              "zero_nonself_share": 0.0
+            }
+          }
+        },
+        "mean_self_weight_share": 0.5967289060613983,
+        "hypergraph": {
+          "adj_edges": 13599,
+          "generator_edges": 14540,
+          "total_hyperedges": 14540,
+          "incidences": 32844,
+          "leaders": {},
+          "mean_size": 2.2588720321655273,
+          "max_size": 6
+        }
+      },
+      {
+        "variant": "shuffled",
+        "center_agreement": 0.2626890756302521,
+        "tail_center_agreement": 0.24781144781144782,
+        "tail_random_expectation": 0.24894869638351558,
+        "tail_excess_over_random": -0.0011372485720677367,
+        "zero_similarity_neighbor_fraction": 0.12352941176470589,
+        "per_class_center_agreement": [
+          0.16565656565656564,
+          0.24040404040404043,
+          0.3373737373737374,
+          0.3070234113712375
+        ],
+        "operator": {
+          "all": {
+            "nodes": 1190,
+            "with_nonself_support": 1190,
+            "same_class_share": 0.41633219815352357,
+            "any_same_class_support": 0.9378151260504202,
+            "zero_nonself_share": 0.0
+          },
+          "tail": {
+            "nodes": 891,
+            "with_nonself_support": 891,
+            "same_class_share": 0.46228099583367027,
+            "any_same_class_support": 0.957351290684624,
+            "zero_nonself_share": 0.0
+          },
+          "per_class": {
+            "0": {
+              "nodes": 297,
+              "with_nonself_support": 297,
+              "same_class_share": 0.6439099402802243,
+              "any_same_class_support": 1.0,
+              "zero_nonself_share": 0.0
+            },
+            "1": {
+              "nodes": 297,
+              "with_nonself_support": 297,
+              "same_class_share": 0.3846768946407476,
+              "any_same_class_support": 0.9292929292929293,
+              "zero_nonself_share": 0.0
+            },
+            "2": {
+              "nodes": 297,
+              "with_nonself_support": 297,
+              "same_class_share": 0.358256152580039,
+              "any_same_class_support": 0.9427609427609428,
+              "zero_nonself_share": 0.0
+            },
+            "3": {
+              "nodes": 299,
+              "with_nonself_support": 299,
+              "same_class_share": 0.27940785456485867,
+              "any_same_class_support": 0.8795986622073578,
+              "zero_nonself_share": 0.0
+            }
+          }
+        },
+        "mean_self_weight_share": 0.5709369893353629,
+        "hypergraph": {
+          "adj_edges": 13599,
+          "generator_edges": 14540,
+          "total_hyperedges": 14540,
+          "incidences": 32844,
+          "leaders": {},
+          "mean_size": 2.2588720321655273,
+          "max_size": 6
+        }
+      }
+    ]
+  },
+  {
+    "name": "airport_usa",
+    "mode": "source_IF10",
+    "nodes": 530,
+    "counts": [
+      138,
+      64,
+      29,
+      299
+    ],
+    "tail_classes": [
+      1,
+      2
+    ],
+    "source_index_sha256": "d88d1cccaaa7f97d74f2fed625813067962eede469be38a39a07fa7c6297428d",
+    "local_operator": {
+      "all": {
+        "nodes": 530,
+        "with_nonself_support": 412,
+        "same_class_share": 0.4331031071303825,
+        "any_same_class_support": 0.4509433962264151,
+        "zero_nonself_share": 0.22264150943396227
+      },
+      "tail": {
+        "nodes": 93,
+        "with_nonself_support": 85,
+        "same_class_share": 0.18915486996837066,
+        "any_same_class_support": 0.41935483870967744,
+        "zero_nonself_share": 0.08602150537634409
+      },
+      "per_class": {
+        "0": {
+          "nodes": 138,
+          "with_nonself_support": 138,
+          "same_class_share": 0.8775524303067049,
+          "any_same_class_support": 1.0,
+          "zero_nonself_share": 0.0
+        },
+        "1": {
+          "nodes": 64,
+          "with_nonself_support": 60,
+          "same_class_share": 0.2314416213440806,
+          "any_same_class_support": 0.5,
+          "zero_nonself_share": 0.0625
+        },
+        "2": {
+          "nodes": 29,
+          "with_nonself_support": 25,
+          "same_class_share": 0.08766666666666666,
+          "any_same_class_support": 0.2413793103448276,
+          "zero_nonself_share": 0.13793103448275862
+        },
+        "3": {
+          "nodes": 299,
+          "with_nonself_support": 189,
+          "same_class_share": 0.21829672385227938,
+          "any_same_class_support": 0.20735785953177258,
+          "zero_nonself_share": 0.36789297658862874
+        }
+      }
+    },
+    "groups": [
+      {
+        "variant": "generator",
+        "center_agreement": 0.6162264150943396,
+        "tail_center_agreement": 0.1827956989247312,
+        "tail_random_expectation": 0.09846128828993637,
+        "tail_excess_over_random": 0.08433441063479478,
+        "zero_similarity_neighbor_fraction": 0.19924528301886793,
+        "per_class_center_agreement": [
+          0.30434782608695654,
+          0.21250000000000002,
+          0.11724137931034485,
+          0.8949832775919732
+        ],
+        "operator": {
+          "all": {
+            "nodes": 530,
+            "with_nonself_support": 530,
+            "same_class_share": 0.6264021418778726,
+            "any_same_class_support": 0.9547169811320755,
+            "zero_nonself_share": 0.0
+          },
+          "tail": {
+            "nodes": 93,
+            "with_nonself_support": 93,
+            "same_class_share": 0.23947205325849874,
+            "any_same_class_support": 0.7419354838709677,
+            "zero_nonself_share": 0.0
+          },
+          "per_class": {
+            "0": {
+              "nodes": 138,
+              "with_nonself_support": 138,
+              "same_class_share": 0.6989574673801809,
+              "any_same_class_support": 1.0,
+              "zero_nonself_share": 0.0
+            },
+            "1": {
+              "nodes": 64,
+              "with_nonself_support": 64,
+              "same_class_share": 0.2894771874512882,
+              "any_same_class_support": 0.765625,
+              "zero_nonself_share": 0.0
+            },
+            "2": {
+              "nodes": 29,
+              "with_nonself_support": 29,
+              "same_class_share": 0.1291158950399289,
+              "any_same_class_support": 0.6896551724137931,
+              "zero_nonself_share": 0.0
+            },
+            "3": {
+              "nodes": 299,
+              "with_nonself_support": 299,
+              "same_class_share": 0.7132645610159436,
+              "any_same_class_support": 1.0,
+              "zero_nonself_share": 0.0
+            }
+          }
+        },
+        "mean_self_weight_share": 0.5742153236645271,
+        "hypergraph": {
+          "adj_edges": 2554,
+          "generator_edges": 2965,
+          "total_hyperedges": 2965,
+          "incidences": 7574,
+          "leaders": {},
+          "mean_size": 2.554468870162964,
+          "max_size": 6
+        }
+      },
+      {
+        "variant": "shuffled",
+        "center_agreement": 0.49245283018867925,
+        "tail_center_agreement": 0.023655913978494626,
+        "tail_random_expectation": 0.09846128828993637,
+        "tail_excess_over_random": -0.07480537431144174,
+        "zero_similarity_neighbor_fraction": 0.19924528301886793,
+        "per_class_center_agreement": [
+          0.13333333333333333,
+          0.03125,
+          0.006896551724137932,
+          0.8040133779264214
+        ],
+        "operator": {
+          "all": {
+            "nodes": 530,
+            "with_nonself_support": 530,
+            "same_class_share": 0.5866734164148479,
+            "any_same_class_support": 0.909433962264151,
+            "zero_nonself_share": 0.0
+          },
+          "tail": {
+            "nodes": 93,
+            "with_nonself_support": 93,
+            "same_class_share": 0.1636622926685615,
+            "any_same_class_support": 0.4838709677419355,
+            "zero_nonself_share": 0.0
+          },
+          "per_class": {
+            "0": {
+              "nodes": 138,
+              "with_nonself_support": 138,
+              "same_class_share": 0.6810952811697898,
+              "any_same_class_support": 1.0,
+              "zero_nonself_share": 0.0
+            },
+            "1": {
+              "nodes": 64,
+              "with_nonself_support": 64,
+              "same_class_share": 0.2066731569631378,
+              "any_same_class_support": 0.578125,
+              "zero_nonself_share": 0.0
+            },
+            "2": {
+              "nodes": 29,
+              "with_nonself_support": 29,
+              "same_class_share": 0.0687417645701862,
+              "any_same_class_support": 0.27586206896551724,
+              "zero_nonself_share": 0.0
+            },
+            "3": {
+              "nodes": 299,
+              "with_nonself_support": 299,
+              "same_class_share": 0.6746661159874989,
+              "any_same_class_support": 1.0,
+              "zero_nonself_share": 0.0
+            }
+          }
+        },
+        "mean_self_weight_share": 0.5469094961984866,
+        "hypergraph": {
+          "adj_edges": 2554,
+          "generator_edges": 2965,
+          "total_hyperedges": 2965,
+          "incidences": 7574,
+          "leaders": {},
+          "mean_size": 2.554468870162964,
+          "max_size": 6
+        }
+      }
+    ]
+  },
+  {
+    "name": "webkb_cornell",
+    "mode": "full",
+    "nodes": 183,
+    "counts": [
+      38,
+      30,
+      17,
+      16,
+      82
+    ],
+    "tail_classes": [
+      1,
+      2,
+      3
+    ],
+    "source_index_sha256": "e712939f08ff263a1b9c94c206069115b09ac52c0b5e92c0854b05b7780d943c",
+    "local_operator": {
+      "all": {
+        "nodes": 183,
+        "with_nonself_support": 183,
+        "same_class_share": 0.11095361155528577,
+        "any_same_class_support": 0.2459016393442623,
+        "zero_nonself_share": 0.0
+      },
+      "tail": {
+        "nodes": 63,
+        "with_nonself_support": 63,
+        "same_class_share": 0.06917989417989416,
+        "any_same_class_support": 0.19047619047619047,
+        "zero_nonself_share": 0.0
+      },
+      "per_class": {
+        "0": {
+          "nodes": 38,
+          "with_nonself_support": 38,
+          "same_class_share": 0.19899088873053036,
+          "any_same_class_support": 0.34210526315789475,
+          "zero_nonself_share": 0.0
+        },
+        "1": {
+          "nodes": 30,
+          "with_nonself_support": 30,
+          "same_class_share": 0.0,
+          "any_same_class_support": 0.0,
+          "zero_nonself_share": 0.0
+        },
+        "2": {
+          "nodes": 17,
+          "with_nonself_support": 17,
+          "same_class_share": 0.2029411764705882,
+          "any_same_class_support": 0.47058823529411764,
+          "zero_nonself_share": 0.0
+        },
+        "3": {
+          "nodes": 16,
+          "with_nonself_support": 16,
+          "same_class_share": 0.056770833333333326,
+          "any_same_class_support": 0.25,
+          "zero_nonself_share": 0.0
+        },
+        "4": {
+          "nodes": 82,
+          "with_nonself_support": 82,
+          "same_class_share": 0.10225029036004646,
+          "any_same_class_support": 0.24390243902439024,
+          "zero_nonself_share": 0.0
+        }
+      }
+    },
+    "groups": [
+      {
+        "variant": "generator",
+        "center_agreement": 0.6524590163934426,
+        "tail_center_agreement": 0.3873015873015873,
+        "tail_random_expectation": 0.12053026338740624,
+        "tail_excess_over_random": 0.26677132391418107,
+        "zero_similarity_neighbor_fraction": 0.0,
+        "per_class_center_agreement": [
+          0.7105263157894738,
+          0.5266666666666666,
+          0.27058823529411763,
+          0.25,
+          0.8292682926829267
+        ],
+        "operator": {
+          "all": {
+            "nodes": 183,
+            "with_nonself_support": 183,
+            "same_class_share": 0.46972213196460544,
+            "any_same_class_support": 0.9781420765027322,
+            "zero_nonself_share": 0.0
+          },
+          "tail": {
+            "nodes": 63,
+            "with_nonself_support": 63,
+            "same_class_share": 0.2761887708864044,
+            "any_same_class_support": 0.9365079365079365,
+            "zero_nonself_share": 0.0
+          },
+          "per_class": {
+            "0": {
+              "nodes": 38,
+              "with_nonself_support": 38,
+              "same_class_share": 0.5726004833331569,
+              "any_same_class_support": 1.0,
+              "zero_nonself_share": 0.0
+            },
+            "1": {
+              "nodes": 30,
+              "with_nonself_support": 30,
+              "same_class_share": 0.3628098576063881,
+              "any_same_class_support": 0.9666666666666667,
+              "zero_nonself_share": 0.0
+            },
+            "2": {
+              "nodes": 17,
+              "with_nonself_support": 17,
+              "same_class_share": 0.18355841048102817,
+              "any_same_class_support": 0.8235294117647058,
+              "zero_nonself_share": 0.0
+            },
+            "3": {
+              "nodes": 16,
+              "with_nonself_support": 16,
+              "same_class_share": 0.21219399121714727,
+              "any_same_class_support": 1.0,
+              "zero_nonself_share": 0.0
+            },
+            "4": {
+              "nodes": 82,
+              "with_nonself_support": 82,
+              "same_class_share": 0.5707370636221873,
+              "any_same_class_support": 1.0,
+              "zero_nonself_share": 0.0
+            }
+          }
+        },
+        "mean_self_weight_share": 0.3563426368566941,
+        "hypergraph": {
+          "adj_edges": 277,
+          "generator_edges": 458,
+          "total_hyperedges": 458,
+          "incidences": 1640,
+          "leaders": {},
+          "mean_size": 3.5807859897613525,
+          "max_size": 6
+        }
+      },
+      {
+        "variant": "shuffled",
+        "center_agreement": 0.2710382513661202,
+        "tail_center_agreement": 0.08253968253968254,
+        "tail_random_expectation": 0.12053026338740624,
+        "tail_excess_over_random": -0.037990580847723714,
+        "zero_similarity_neighbor_fraction": 0.0,
+        "per_class_center_agreement": [
+          0.2736842105263158,
+          0.16000000000000003,
+          0.011764705882352941,
+          0.0125,
+          0.4146341463414634
+        ],
+        "operator": {
+          "all": {
+            "nodes": 183,
+            "with_nonself_support": 183,
+            "same_class_share": 0.25303740039262723,
+            "any_same_class_support": 0.9016393442622951,
+            "zero_nonself_share": 0.0
+          },
+          "tail": {
+            "nodes": 63,
+            "with_nonself_support": 63,
+            "same_class_share": 0.10600122676894787,
+            "any_same_class_support": 0.7301587301587301,
+            "zero_nonself_share": 0.0
+          },
+          "per_class": {
+            "0": {
+              "nodes": 38,
+              "with_nonself_support": 38,
+              "same_class_share": 0.20150817983750313,
+              "any_same_class_support": 0.9736842105263158,
+              "zero_nonself_share": 0.0
+            },
+            "1": {
+              "nodes": 30,
+              "with_nonself_support": 30,
+              "same_class_share": 0.14217714686839616,
+              "any_same_class_support": 0.8333333333333334,
+              "zero_nonself_share": 0.0
+            },
+            "2": {
+              "nodes": 17,
+              "with_nonself_support": 17,
+              "same_class_share": 0.061198136177596514,
+              "any_same_class_support": 0.5294117647058824,
+              "zero_nonself_share": 0.0
+            },
+            "3": {
+              "nodes": 16,
+              "with_nonself_support": 16,
+              "same_class_share": 0.08577466033579312,
+              "any_same_class_support": 0.75,
+              "zero_nonself_share": 0.0
+            },
+            "4": {
+              "nodes": 82,
+              "with_nonself_support": 82,
+              "same_class_share": 0.38988361160465795,
+              "any_same_class_support": 1.0,
+              "zero_nonself_share": 0.0
+            }
+          }
+        },
+        "mean_self_weight_share": 0.3590719153194757,
+        "hypergraph": {
+          "adj_edges": 277,
+          "generator_edges": 458,
+          "total_hyperedges": 458,
+          "incidences": 1640,
+          "leaders": {},
+          "mean_size": 3.5807859897613525,
+          "max_size": 6
+        }
+      }
+    ]
+  },
+  {
+    "name": "webkb_texas",
+    "mode": "full",
+    "nodes": 183,
+    "counts": [
+      33,
+      30,
+      18,
+      1,
+      101
+    ],
+    "tail_classes": [
+      0,
+      1,
+      2,
+      3
+    ],
+    "source_index_sha256": "e712939f08ff263a1b9c94c206069115b09ac52c0b5e92c0854b05b7780d943c",
+    "local_operator": {
+      "all": {
+        "nodes": 183,
+        "with_nonself_support": 183,
+        "same_class_share": 0.05666450410905569,
+        "any_same_class_support": 0.12568306010928962,
+        "zero_nonself_share": 0.0
+      },
+      "tail": {
+        "nodes": 82,
+        "with_nonself_support": 82,
+        "same_class_share": 0.0255100789534075,
+        "any_same_class_support": 0.0975609756097561,
+        "zero_nonself_share": 0.0
+      },
+      "per_class": {
+        "0": {
+          "nodes": 33,
+          "with_nonself_support": 33,
+          "same_class_share": 0.030885780885780884,
+          "any_same_class_support": 0.09090909090909091,
+          "zero_nonself_share": 0.0
+        },
+        "1": {
+          "nodes": 30,
+          "with_nonself_support": 30,
+          "same_class_share": 0.0,
+          "any_same_class_support": 0.0,
+          "zero_nonself_share": 0.0
+        },
+        "2": {
+          "nodes": 18,
+          "with_nonself_support": 18,
+          "same_class_share": 0.059588650274924784,
+          "any_same_class_support": 0.2777777777777778,
+          "zero_nonself_share": 0.0
+        },
+        "3": {
+          "nodes": 1,
+          "with_nonself_support": 1,
+          "same_class_share": 0.0,
+          "any_same_class_support": 0.0,
+          "zero_nonself_share": 0.0
+        },
+        "4": {
+          "nodes": 101,
+          "with_nonself_support": 101,
+          "same_class_share": 0.08195819581958194,
+          "any_same_class_support": 0.1485148514851485,
+          "zero_nonself_share": 0.0
+        }
+      }
+    },
+    "groups": [
+      {
+        "variant": "generator",
+        "center_agreement": 0.6568306010928963,
+        "tail_center_agreement": 0.40487804878048783,
+        "tail_random_expectation": 0.14955775931385687,
+        "tail_excess_over_random": 0.25532028946663093,
+        "zero_similarity_neighbor_fraction": 0.0,
+        "per_class_center_agreement": [
+          0.6121212121212121,
+          0.32666666666666655,
+          0.17777777777777778,
+          0.0,
+          0.8613861386138613
+        ],
+        "operator": {
+          "all": {
+            "nodes": 183,
+            "with_nonself_support": 183,
+            "same_class_share": 0.4845547730786114,
+            "any_same_class_support": 0.9672131147540983,
+            "zero_nonself_share": 0.0
+          },
+          "tail": {
+            "nodes": 82,
+            "with_nonself_support": 82,
+            "same_class_share": 0.31436716237064805,
+            "any_same_class_support": 0.926829268292683,
+            "zero_nonself_share": 0.0
+          },
+          "per_class": {
+            "0": {
+              "nodes": 33,
+              "with_nonself_support": 33,
+              "same_class_share": 0.5189079208113626,
+              "any_same_class_support": 1.0,
+              "zero_nonself_share": 0.0
+            },
+            "1": {
+              "nodes": 30,
+              "with_nonself_support": 30,
+              "same_class_share": 0.22475590404434204,
+              "any_same_class_support": 0.9333333333333333,
+              "zero_nonself_share": 0.0
+            },
+            "2": {
+              "nodes": 18,
+              "with_nonself_support": 18,
+              "same_class_share": 0.1061927114604398,
+              "any_same_class_support": 0.8333333333333334,
+              "zero_nonself_share": 0.0
+            },
+            "3": {
+              "nodes": 1,
+              "with_nonself_support": 1,
+              "same_class_share": 0.0,
+              "any_same_class_support": 0.0,
+              "zero_nonself_share": 0.0
+            },
+            "4": {
+              "nodes": 101,
+              "with_nonself_support": 101,
+              "same_class_share": 0.6227268926632945,
+              "any_same_class_support": 1.0,
+              "zero_nonself_share": 0.0
+            }
+          }
+        },
+        "mean_self_weight_share": 0.3837403668295479,
+        "hypergraph": {
+          "adj_edges": 279,
+          "generator_edges": 459,
+          "total_hyperedges": 459,
+          "incidences": 1638,
+          "leaders": {},
+          "mean_size": 3.56862735748291,
+          "max_size": 6
+        }
+      },
+      {
+        "variant": "shuffled",
+        "center_agreement": 0.4142076502732241,
+        "tail_center_agreement": 0.12195121951219512,
+        "tail_random_expectation": 0.14955775931385687,
+        "tail_excess_over_random": -0.027606539801661747,
+        "zero_similarity_neighbor_fraction": 0.0,
+        "per_class_center_agreement": [
+          0.10909090909090911,
+          0.14666666666666667,
+          0.11111111111111113,
+          0.0,
+          0.6514851485148515
+        ],
+        "operator": {
+          "all": {
+            "nodes": 183,
+            "with_nonself_support": 183,
+            "same_class_share": 0.31404749212662053,
+            "any_same_class_support": 0.8743169398907104,
+            "zero_nonself_share": 0.0
+          },
+          "tail": {
+            "nodes": 82,
+            "with_nonself_support": 82,
+            "same_class_share": 0.09431147612447399,
+            "any_same_class_support": 0.7195121951219512,
+            "zero_nonself_share": 0.0
+          },
+          "per_class": {
+            "0": {
+              "nodes": 33,
+              "with_nonself_support": 33,
+              "same_class_share": 0.11085479491055526,
+              "any_same_class_support": 0.696969696969697,
+              "zero_nonself_share": 0.0
+            },
+            "1": {
+              "nodes": 30,
+              "with_nonself_support": 30,
+              "same_class_share": 0.08912101853423082,
+              "any_same_class_support": 0.6666666666666666,
+              "zero_nonself_share": 0.0
+            },
+            "2": {
+              "nodes": 18,
+              "with_nonself_support": 18,
+              "same_class_share": 0.07787234745175663,
+              "any_same_class_support": 0.8888888888888888,
+              "zero_nonself_share": 0.0
+            },
+            "3": {
+              "nodes": 1,
+              "with_nonself_support": 1,
+              "same_class_share": 0.0,
+              "any_same_class_support": 0.0,
+              "zero_nonself_share": 0.0
+            },
+            "4": {
+              "nodes": 101,
+              "with_nonself_support": 101,
+              "same_class_share": 0.4924470298709375,
+              "any_same_class_support": 1.0,
+              "zero_nonself_share": 0.0
+            }
+          }
+        },
+        "mean_self_weight_share": 0.3855508721029595,
+        "hypergraph": {
+          "adj_edges": 279,
+          "generator_edges": 459,
+          "total_hyperedges": 459,
+          "incidences": 1638,
+          "leaders": {},
+          "mean_size": 3.56862735748291,
+          "max_size": 6
+        }
+      }
+    ]
+  },
+  {
+    "name": "webkb_wisconsin",
+    "mode": "full",
+    "nodes": 251,
+    "counts": [
+      70,
+      32,
+      21,
+      10,
+      118
+    ],
+    "tail_classes": [
+      1,
+      2,
+      3
+    ],
+    "source_index_sha256": "4158acca28dfda8a8298e852e7c2ea94ce113926addb4c7789d4e397f6efbf8c",
+    "local_operator": {
+      "all": {
+        "nodes": 251,
+        "with_nonself_support": 251,
+        "same_class_share": 0.15522412876929237,
+        "any_same_class_support": 0.3346613545816733,
+        "zero_nonself_share": 0.0
+      },
+      "tail": {
+        "nodes": 63,
+        "with_nonself_support": 63,
+        "same_class_share": 0.11496462091700187,
+        "any_same_class_support": 0.36507936507936506,
+        "zero_nonself_share": 0.0
+      },
+      "per_class": {
+        "0": {
+          "nodes": 70,
+          "with_nonself_support": 70,
+          "same_class_share": 0.3671008090270385,
+          "any_same_class_support": 0.7,
+          "zero_nonself_share": 0.0
+        },
+        "1": {
+          "nodes": 32,
+          "with_nonself_support": 32,
+          "same_class_share": 0.04220848595848596,
+          "any_same_class_support": 0.1875,
+          "zero_nonself_share": 0.0
+        },
+        "2": {
+          "nodes": 21,
+          "with_nonself_support": 21,
+          "same_class_share": 0.21708410636982065,
+          "any_same_class_support": 0.7142857142857143,
+          "zero_nonself_share": 0.0
+        },
+        "3": {
+          "nodes": 10,
+          "with_nonself_support": 10,
+          "same_class_share": 0.13333333333333333,
+          "any_same_class_support": 0.2,
+          "zero_nonself_share": 0.0
+        },
+        "4": {
+          "nodes": 118,
+          "with_nonself_support": 118,
+          "same_class_share": 0.05102905569007263,
+          "any_same_class_support": 0.1016949152542373,
+          "zero_nonself_share": 0.0
+        }
+      }
+    },
+    "groups": [
+      {
+        "variant": "generator",
+        "center_agreement": 0.703585657370518,
+        "tail_center_agreement": 0.38730158730158737,
+        "tail_random_expectation": 0.09536507936507935,
+        "tail_excess_over_random": 0.29193650793650794,
+        "zero_similarity_neighbor_fraction": 0.0,
+        "per_class_center_agreement": [
+          0.7599999999999999,
+          0.5625,
+          0.22857142857142856,
+          0.16,
+          0.8389830508474576
+        ],
+        "operator": {
+          "all": {
+            "nodes": 251,
+            "with_nonself_support": 251,
+            "same_class_share": 0.5185524149576198,
+            "any_same_class_support": 0.9840637450199203,
+            "zero_nonself_share": 0.0
+          },
+          "tail": {
+            "nodes": 63,
+            "with_nonself_support": 63,
+            "same_class_share": 0.2994762826991838,
+            "any_same_class_support": 0.9682539682539683,
+            "zero_nonself_share": 0.0
+          },
+          "per_class": {
+            "0": {
+              "nodes": 70,
+              "with_nonself_support": 70,
+              "same_class_share": 0.6413119601539474,
+              "any_same_class_support": 0.9714285714285714,
+              "zero_nonself_share": 0.0
+            },
+            "1": {
+              "nodes": 32,
+              "with_nonself_support": 32,
+              "same_class_share": 0.38110419011987084,
+              "any_same_class_support": 1.0,
+              "zero_nonself_share": 0.0
+            },
+            "2": {
+              "nodes": 21,
+              "with_nonself_support": 21,
+              "same_class_share": 0.2421998370340582,
+              "any_same_class_support": 0.9523809523809523,
+              "zero_nonself_share": 0.0
+            },
+            "3": {
+              "nodes": 10,
+              "with_nonself_support": 10,
+              "same_class_share": 0.15854751484974855,
+              "any_same_class_support": 0.9,
+              "zero_nonself_share": 0.0
+            },
+            "4": {
+              "nodes": 118,
+              "with_nonself_support": 118,
+              "same_class_share": 0.5626933316401496,
+              "any_same_class_support": 1.0,
+              "zero_nonself_share": 0.0
+            }
+          }
+        },
+        "mean_self_weight_share": 0.3713923152609419,
+        "hypergraph": {
+          "adj_edges": 450,
+          "generator_edges": 686,
+          "total_hyperedges": 686,
+          "incidences": 2316,
+          "leaders": {},
+          "mean_size": 3.3760933876037598,
+          "max_size": 6
+        }
+      },
+      {
+        "variant": "shuffled",
+        "center_agreement": 0.3258964143426295,
+        "tail_center_agreement": 0.0888888888888889,
+        "tail_random_expectation": 0.09536507936507935,
+        "tail_excess_over_random": -0.006476190476190473,
+        "zero_similarity_neighbor_fraction": 0.0,
+        "per_class_center_agreement": [
+          0.2942857142857142,
+          0.10625000000000001,
+          0.05714285714285714,
+          0.1,
+          0.47118644067796617
+        ],
+        "operator": {
+          "all": {
+            "nodes": 251,
+            "with_nonself_support": 251,
+            "same_class_share": 0.2834011274827078,
+            "any_same_class_support": 0.9442231075697212,
+            "zero_nonself_share": 0.0
+          },
+          "tail": {
+            "nodes": 63,
+            "with_nonself_support": 63,
+            "same_class_share": 0.10380373133752167,
+            "any_same_class_support": 0.8095238095238095,
+            "zero_nonself_share": 0.0
+          },
+          "per_class": {
+            "0": {
+              "nodes": 70,
+              "with_nonself_support": 70,
+              "same_class_share": 0.2935055444629148,
+              "any_same_class_support": 0.9714285714285714,
+              "zero_nonself_share": 0.0
+            },
+            "1": {
+              "nodes": 32,
+              "with_nonself_support": 32,
+              "same_class_share": 0.08138792598102176,
+              "any_same_class_support": 0.84375,
+              "zero_nonself_share": 0.0
+            },
+            "2": {
+              "nodes": 21,
+              "with_nonself_support": 21,
+              "same_class_share": 0.14478095735074464,
+              "any_same_class_support": 0.8571428571428571,
+              "zero_nonself_share": 0.0
+            },
+            "3": {
+              "nodes": 10,
+              "with_nonself_support": 10,
+              "same_class_share": 0.08948213385055316,
+              "any_same_class_support": 0.6,
+              "zero_nonself_share": 0.0
+            },
+            "4": {
+              "nodes": 118,
+              "with_nonself_support": 118,
+              "same_class_share": 0.3732937272160318,
+              "any_same_class_support": 1.0,
+              "zero_nonself_share": 0.0
+            }
+          }
+        },
+        "mean_self_weight_share": 0.3693526236847444,
+        "hypergraph": {
+          "adj_edges": 450,
+          "generator_edges": 687,
+          "total_hyperedges": 687,
+          "incidences": 2322,
+          "leaders": {},
+          "mean_size": 3.3799126148223877,
+          "max_size": 6
+        }
+      }
+    ]
+  },
+  {
+    "name": "twitch_pt",
+    "mode": "full",
+    "nodes": 1912,
+    "counts": [
+      1251,
+      661
+    ],
+    "tail_classes": [
+      1
+    ],
+    "source_index_sha256": "3bf04b47841394115054d3c6a0e30a3690bb094892e0461c21b2c67d56fc5f1a",
+    "local_operator": {
+      "all": {
+        "nodes": 1912,
+        "with_nonself_support": 1912,
+        "same_class_share": 0.5949053750214164,
+        "any_same_class_support": 0.9592050209205021,
+        "zero_nonself_share": 0.0
+      },
+      "tail": {
+        "nodes": 661,
+        "with_nonself_support": 661,
+        "same_class_share": 0.4152254331396514,
+        "any_same_class_support": 0.9319213313161876,
+        "zero_nonself_share": 0.0
+      },
+      "per_class": {
+        "0": {
+          "nodes": 1251,
+          "with_nonself_support": 1251,
+          "same_class_share": 0.6898441772467134,
+          "any_same_class_support": 0.973621103117506,
+          "zero_nonself_share": 0.0
+        },
+        "1": {
+          "nodes": 661,
+          "with_nonself_support": 661,
+          "same_class_share": 0.4152254331396514,
+          "any_same_class_support": 0.9319213313161876,
+          "zero_nonself_share": 0.0
+        }
+      }
+    },
+    "groups": [
+      {
+        "variant": "generator",
+        "center_agreement": 0.5765690376569038,
+        "tail_center_agreement": 0.36217851739788204,
+        "tail_random_expectation": 0.3453689167974882,
+        "tail_excess_over_random": 0.016809600600393798,
+        "zero_similarity_neighbor_fraction": 0.0,
+        "per_class_center_agreement": [
+          0.6898481215027977,
+          0.36217851739788204
+        ],
+        "operator": {
+          "all": {
+            "nodes": 1912,
+            "with_nonself_support": 1912,
+            "same_class_share": 0.5883034357263581,
+            "any_same_class_support": 1.0,
+            "zero_nonself_share": 0.0
+          },
+          "tail": {
+            "nodes": 661,
+            "with_nonself_support": 661,
+            "same_class_share": 0.4027346079898629,
+            "any_same_class_support": 1.0,
+            "zero_nonself_share": 0.0
+          },
+          "per_class": {
+            "0": {
+              "nodes": 1251,
+              "with_nonself_support": 1251,
+              "same_class_share": 0.6863537915487589,
+              "any_same_class_support": 1.0,
+              "zero_nonself_share": 0.0
+            },
+            "1": {
+              "nodes": 661,
+              "with_nonself_support": 661,
+              "same_class_share": 0.4027346079898629,
+              "any_same_class_support": 1.0,
+              "zero_nonself_share": 0.0
+            }
+          }
+        },
+        "mean_self_weight_share": 0.46482825371472575,
+        "hypergraph": {
+          "adj_edges": 31299,
+          "generator_edges": 33209,
+          "total_hyperedges": 33209,
+          "incidences": 74058,
+          "leaders": {},
+          "mean_size": 2.230058193206787,
+          "max_size": 6
+        }
+      },
+      {
+        "variant": "shuffled",
+        "center_agreement": 0.5502092050209205,
+        "tail_center_agreement": 0.33524962178517403,
+        "tail_random_expectation": 0.3453689167974882,
+        "tail_excess_over_random": -0.010119295012314223,
+        "zero_similarity_neighbor_fraction": 0.0,
+        "per_class_center_agreement": [
+          0.66378896882494,
+          0.33524962178517403
+        ],
+        "operator": {
+          "all": {
+            "nodes": 1912,
+            "with_nonself_support": 1912,
+            "same_class_share": 0.5748562215313223,
+            "any_same_class_support": 0.9994769874476988,
+            "zero_nonself_share": 0.0
+          },
+          "tail": {
+            "nodes": 661,
+            "with_nonself_support": 661,
+            "same_class_share": 0.39071280977769424,
+            "any_same_class_support": 0.9984871406959153,
+            "zero_nonself_share": 0.0
+          },
+          "per_class": {
+            "0": {
+              "nodes": 1251,
+              "with_nonself_support": 1251,
+              "same_class_share": 0.6721534199079398,
+              "any_same_class_support": 1.0,
+              "zero_nonself_share": 0.0
+            },
+            "1": {
+              "nodes": 661,
+              "with_nonself_support": 661,
+              "same_class_share": 0.39071280977769424,
+              "any_same_class_support": 0.9984871406959153,
+              "zero_nonself_share": 0.0
+            }
+          }
+        },
+        "mean_self_weight_share": 0.4722859551754795,
+        "hypergraph": {
+          "adj_edges": 31299,
+          "generator_edges": 33208,
+          "total_hyperedges": 33208,
+          "incidences": 74052,
+          "leaders": {},
+          "mean_size": 2.2299447059631348,
+          "max_size": 6
+        }
+      }
+    ]
+  },
+  {
+    "name": "twitch_pt",
+    "mode": "source_IF10",
+    "nodes": 1376,
+    "counts": [
+      1251,
+      125
+    ],
+    "tail_classes": [
+      1
+    ],
+    "source_index_sha256": "e44afc1f0727e9f1bf13bf058c7a135e2e65b3513a54b6cb0f42c7c45f91f7bc",
+    "local_operator": {
+      "all": {
+        "nodes": 1376,
+        "with_nonself_support": 1343,
+        "same_class_share": 0.8419740270631612,
+        "any_same_class_support": 0.9549418604651163,
+        "zero_nonself_share": 0.023982558139534885
+      },
+      "tail": {
+        "nodes": 125,
+        "with_nonself_support": 120,
+        "same_class_share": 0.15659180504335976,
+        "any_same_class_support": 0.768,
+        "zero_nonself_share": 0.04
+      },
+      "per_class": {
+        "0": {
+          "nodes": 1251,
+          "with_nonself_support": 1223,
+          "same_class_share": 0.9092233047756519,
+          "any_same_class_support": 0.973621103117506,
+          "zero_nonself_share": 0.02238209432454037
+        },
+        "1": {
+          "nodes": 125,
+          "with_nonself_support": 120,
+          "same_class_share": 0.15659180504335976,
+          "any_same_class_support": 0.768,
+          "zero_nonself_share": 0.04
+        }
+      }
+    },
+    "groups": [
+      {
+        "variant": "generator",
+        "center_agreement": 0.8511627906976744,
+        "tail_center_agreement": 0.12639999999999998,
+        "tail_random_expectation": 0.09018181818181817,
+        "tail_excess_over_random": 0.03621818181818181,
+        "zero_similarity_neighbor_fraction": 0.0,
+        "per_class_center_agreement": [
+          0.9235811350919265,
+          0.12639999999999998
+        ],
+        "operator": {
+          "all": {
+            "nodes": 1376,
+            "with_nonself_support": 1376,
+            "same_class_share": 0.8431954201754152,
+            "any_same_class_support": 0.9941860465116279,
+            "zero_nonself_share": 0.0
+          },
+          "tail": {
+            "nodes": 125,
+            "with_nonself_support": 125,
+            "same_class_share": 0.14402578064746444,
+            "any_same_class_support": 0.936,
+            "zero_nonself_share": 0.0
+          },
+          "per_class": {
+            "0": {
+              "nodes": 1251,
+              "with_nonself_support": 1251,
+              "same_class_share": 0.9130564952681359,
+              "any_same_class_support": 1.0,
+              "zero_nonself_share": 0.0
+            },
+            "1": {
+              "nodes": 125,
+              "with_nonself_support": 125,
+              "same_class_share": 0.14402578064746444,
+              "any_same_class_support": 0.936,
+              "zero_nonself_share": 0.0
+            }
+          }
+        },
+        "mean_self_weight_share": 0.434692788238771,
+        "hypergraph": {
+          "adj_edges": 15127,
+          "generator_edges": 16500,
+          "total_hyperedges": 16500,
+          "incidences": 38492,
+          "leaders": {},
+          "mean_size": 2.33284854888916,
+          "max_size": 6
+        }
+      },
+      {
+        "variant": "shuffled",
+        "center_agreement": 0.8337209302325582,
+        "tail_center_agreement": 0.10399999999999997,
+        "tail_random_expectation": 0.09018181818181817,
+        "tail_excess_over_random": 0.01381818181818182,
+        "zero_similarity_neighbor_fraction": 0.0,
+        "per_class_center_agreement": [
+          0.9066346922462031,
+          0.10399999999999997
+        ],
+        "operator": {
+          "all": {
+            "nodes": 1376,
+            "with_nonself_support": 1376,
+            "same_class_share": 0.8378513131379999,
+            "any_same_class_support": 0.9956395348837209,
+            "zero_nonself_share": 0.0
+          },
+          "tail": {
+            "nodes": 125,
+            "with_nonself_support": 125,
+            "same_class_share": 0.13471007914544972,
+            "any_same_class_support": 0.952,
+            "zero_nonself_share": 0.0
+          },
+          "per_class": {
+            "0": {
+              "nodes": 1251,
+              "with_nonself_support": 1251,
+              "same_class_share": 0.9081092302036023,
+              "any_same_class_support": 1.0,
+              "zero_nonself_share": 0.0
+            },
+            "1": {
+              "nodes": 125,
+              "with_nonself_support": 125,
+              "same_class_share": 0.13471007914544972,
+              "any_same_class_support": 0.952,
+              "zero_nonself_share": 0.0
+            }
+          }
+        },
+        "mean_self_weight_share": 0.44003005088953234,
+        "hypergraph": {
+          "adj_edges": 15127,
+          "generator_edges": 16499,
+          "total_hyperedges": 16499,
+          "incidences": 38486,
+          "leaders": {},
+          "mean_size": 2.3326261043548584,
+          "max_size": 6
+        }
+      }
+    ]
+  },
+  {
+    "name": "twitch_es",
+    "mode": "full",
+    "nodes": 4648,
+    "counts": [
+      3288,
+      1360
+    ],
+    "tail_classes": [
+      1
+    ],
+    "source_index_sha256": "69c49e07635847c10af4bcbd0ecf8d9c4248fe230200f8579c66d2acd75fb32f",
+    "local_operator": {
+      "all": {
+        "nodes": 4648,
+        "with_nonself_support": 4648,
+        "same_class_share": 0.6186023375547787,
+        "any_same_class_support": 0.9604130808950087,
+        "zero_nonself_share": 0.0
+      },
+      "tail": {
+        "nodes": 1360,
+        "with_nonself_support": 1360,
+        "same_class_share": 0.4133545298125736,
+        "any_same_class_support": 0.925,
+        "zero_nonself_share": 0.0
+      },
+      "per_class": {
+        "0": {
+          "nodes": 3288,
+          "with_nonself_support": 3288,
+          "same_class_share": 0.7034980244554474,
+          "any_same_class_support": 0.9750608272506083,
+          "zero_nonself_share": 0.0
+        },
+        "1": {
+          "nodes": 1360,
+          "with_nonself_support": 1360,
+          "same_class_share": 0.4133545298125736,
+          "any_same_class_support": 0.925,
+          "zero_nonself_share": 0.0
+        }
+      }
+    },
+    "groups": [
+      {
+        "variant": "generator",
+        "center_agreement": 0.6200946643717727,
+        "tail_center_agreement": 0.31750000000000006,
+        "tail_random_expectation": 0.29244673983214975,
+        "tail_excess_over_random": 0.025053260167850255,
+        "zero_similarity_neighbor_fraction": 0.0,
+        "per_class_center_agreement": [
+          0.7452554744525547,
+          0.31750000000000006
+        ],
+        "operator": {
+          "all": {
+            "nodes": 4648,
+            "with_nonself_support": 4648,
+            "same_class_share": 0.6229496000987266,
+            "any_same_class_support": 0.9982788296041308,
+            "zero_nonself_share": 0.0
+          },
+          "tail": {
+            "nodes": 1360,
+            "with_nonself_support": 1360,
+            "same_class_share": 0.3578650156154651,
+            "any_same_class_support": 0.9941176470588236,
+            "zero_nonself_share": 0.0
+          },
+          "per_class": {
+            "0": {
+              "nodes": 3288,
+              "with_nonself_support": 3288,
+              "same_class_share": 0.732595291977448,
+              "any_same_class_support": 1.0,
+              "zero_nonself_share": 0.0
+            },
+            "1": {
+              "nodes": 1360,
+              "with_nonself_support": 1360,
+              "same_class_share": 0.3578650156154651,
+              "any_same_class_support": 0.9941176470588236,
+              "zero_nonself_share": 0.0
+            }
+          }
+        },
+        "mean_self_weight_share": 0.4483210726694,
+        "hypergraph": {
+          "adj_edges": 59382,
+          "generator_edges": 64025,
+          "total_hyperedges": 64025,
+          "incidences": 146622,
+          "leaders": {},
+          "mean_size": 2.290074110031128,
+          "max_size": 6
+        }
+      },
+      {
+        "variant": "shuffled",
+        "center_agreement": 0.5854991394148021,
+        "tail_center_agreement": 0.2911764705882353,
+        "tail_random_expectation": 0.29244673983214975,
+        "tail_excess_over_random": -0.0012702692439144478,
+        "zero_similarity_neighbor_fraction": 0.0,
+        "per_class_center_agreement": [
+          0.7072384428223845,
+          0.2911764705882353
+        ],
+        "operator": {
+          "all": {
+            "nodes": 4648,
+            "with_nonself_support": 4648,
+            "same_class_share": 0.6091504303906116,
+            "any_same_class_support": 0.9991394148020654,
+            "zero_nonself_share": 0.0
+          },
+          "tail": {
+            "nodes": 1360,
+            "with_nonself_support": 1360,
+            "same_class_share": 0.34826250695952965,
+            "any_same_class_support": 0.9970588235294118,
+            "zero_nonself_share": 0.0
+          },
+          "per_class": {
+            "0": {
+              "nodes": 3288,
+              "with_nonself_support": 3288,
+              "same_class_share": 0.7170602770652682,
+              "any_same_class_support": 1.0,
+              "zero_nonself_share": 0.0
+            },
+            "1": {
+              "nodes": 1360,
+              "with_nonself_support": 1360,
+              "same_class_share": 0.34826250695952965,
+              "any_same_class_support": 0.9970588235294118,
+              "zero_nonself_share": 0.0
+            }
+          }
+        },
+        "mean_self_weight_share": 0.4554489136232544,
+        "hypergraph": {
+          "adj_edges": 59382,
+          "generator_edges": 64026,
+          "total_hyperedges": 64026,
+          "incidences": 146628,
+          "leaders": {},
+          "mean_size": 2.2901320457458496,
+          "max_size": 6
+        }
+      }
+    ]
+  },
+  {
+    "name": "twitch_es",
+    "mode": "source_IF10",
+    "nodes": 3616,
+    "counts": [
+      3288,
+      328
+    ],
+    "tail_classes": [
+      1
+    ],
+    "source_index_sha256": "b41b9279c72982ef324f6f71c97dc549df13a8c1a8377c9b6461595bdec0200e",
+    "local_operator": {
+      "all": {
+        "nodes": 3616,
+        "with_nonself_support": 3560,
+        "same_class_share": 0.8349819322535827,
+        "any_same_class_support": 0.952433628318584,
+        "zero_nonself_share": 0.015486725663716814
+      },
+      "tail": {
+        "nodes": 328,
+        "with_nonself_support": 322,
+        "same_class_share": 0.1621387266633838,
+        "any_same_class_support": 0.725609756097561,
+        "zero_nonself_share": 0.018292682926829267
+      },
+      "per_class": {
+        "0": {
+          "nodes": 3288,
+          "with_nonself_support": 3238,
+          "same_class_share": 0.9018922201473578,
+          "any_same_class_support": 0.9750608272506083,
+          "zero_nonself_share": 0.015206812652068127
+        },
+        "1": {
+          "nodes": 328,
+          "with_nonself_support": 322,
+          "same_class_share": 0.1621387266633838,
+          "any_same_class_support": 0.725609756097561,
+          "zero_nonself_share": 0.018292682926829267
+        }
+      }
+    },
+    "groups": [
+      {
+        "variant": "generator",
+        "center_agreement": 0.8432522123893805,
+        "tail_center_agreement": 0.10182926829268292,
+        "tail_random_expectation": 0.09045643153526971,
+        "tail_excess_over_random": 0.01137283675741322,
+        "zero_similarity_neighbor_fraction": 0.0,
+        "per_class_center_agreement": [
+          0.9172141119221412,
+          0.10182926829268292
+        ],
+        "operator": {
+          "all": {
+            "nodes": 3616,
+            "with_nonself_support": 3616,
+            "same_class_share": 0.8426918347747994,
+            "any_same_class_support": 0.9939159292035398,
+            "zero_nonself_share": 0.0
+          },
+          "tail": {
+            "nodes": 328,
+            "with_nonself_support": 328,
+            "same_class_share": 0.1349212252303197,
+            "any_same_class_support": 0.9329268292682927,
+            "zero_nonself_share": 0.0
+          },
+          "per_class": {
+            "0": {
+              "nodes": 3288,
+              "with_nonself_support": 3288,
+              "same_class_share": 0.9132966887682877,
+              "any_same_class_support": 1.0,
+              "zero_nonself_share": 0.0
+            },
+            "1": {
+              "nodes": 328,
+              "with_nonself_support": 328,
+              "same_class_share": 0.1349212252303197,
+              "any_same_class_support": 0.9329268292682927,
+              "zero_nonself_share": 0.0
+            }
+          }
+        },
+        "mean_self_weight_share": 0.42132748971692086,
+        "hypergraph": {
+          "adj_edges": 31514,
+          "generator_edges": 35128,
+          "total_hyperedges": 35128,
+          "incidences": 84712,
+          "leaders": {},
+          "mean_size": 2.4115235805511475,
+          "max_size": 6
+        }
+      },
+      {
+        "variant": "shuffled",
+        "center_agreement": 0.8409845132743363,
+        "tail_center_agreement": 0.09878048780487804,
+        "tail_random_expectation": 0.09045643153526971,
+        "tail_excess_over_random": 0.008324056269608344,
+        "zero_similarity_neighbor_fraction": 0.0,
+        "per_class_center_agreement": [
+          0.9150243309002434,
+          0.09878048780487804
+        ],
+        "operator": {
+          "all": {
+            "nodes": 3616,
+            "with_nonself_support": 3616,
+            "same_class_share": 0.8388674123888421,
+            "any_same_class_support": 0.9952986725663717,
+            "zero_nonself_share": 0.0
+          },
+          "tail": {
+            "nodes": 328,
+            "with_nonself_support": 328,
+            "same_class_share": 0.1317166533349211,
+            "any_same_class_support": 0.948170731707317,
+            "zero_nonself_share": 0.0
+          },
+          "per_class": {
+            "0": {
+              "nodes": 3288,
+              "with_nonself_support": 3288,
+              "same_class_share": 0.9094104321484792,
+              "any_same_class_support": 1.0,
+              "zero_nonself_share": 0.0
+            },
+            "1": {
+              "nodes": 328,
+              "with_nonself_support": 328,
+              "same_class_share": 0.1317166533349211,
+              "any_same_class_support": 0.948170731707317,
+              "zero_nonself_share": 0.0
+            }
+          }
+        },
+        "mean_self_weight_share": 0.42526570910201006,
+        "hypergraph": {
+          "adj_edges": 31514,
+          "generator_edges": 35128,
+          "total_hyperedges": 35128,
+          "incidences": 84712,
+          "leaders": {},
+          "mean_size": 2.4115235805511475,
+          "max_size": 6
+        }
+      }
+    ]
+  }
+]

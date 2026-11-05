@@ -1,0 +1,108 @@
+{
+  "trainings": 24,
+  "metric_paths_verified": 96,
+  "full_e09_replays": 6,
+  "audit_graph_views": 13,
+  "audit_sha256": "8d9be4c5a66223ad029f3e93e465a63e20f042e94ef252cebf496d58a4be2cb9",
+  "audit_code_sha256": "1a7de12acaea5f7a70417aad3003f92af06675b619d35d48bda374f8f3a55887",
+  "same_initial_weights_and_source_indices_per_direction": true,
+  "no_target_label_selection": true,
+  "files": [
+    {
+      "path": "results/airport_usa_to_airport_brazil_source_null.json",
+      "sha256": "53e72994a2e65c6958c9e1d6f0b644a8e0c120722ec0e5d5afa22dc74ddf6b14"
+    },
+    {
+      "path": "results/airport_usa_to_airport_brazil_source_generator.json",
+      "sha256": "5103efc5f8ae85073df4602e615ce23dce66dddb62dca124083f1156c2e4f34f"
+    },
+    {
+      "path": "results/airport_usa_to_airport_brazil_adversarial_null.json",
+      "sha256": "d7f4abf62dd667087c93f85308d6ee92842f86c51d5e770eb79dc671f701b77a"
+    },
+    {
+      "path": "results/airport_usa_to_airport_brazil_adversarial_generator.json",
+      "sha256": "19d2290512c8a84b72e7ecb4eb490aea820a16dc92b5725039afb92aebe8144d"
+    },
+    {
+      "path": "results/airport_usa_to_airport_brazil_entropy_null.json",
+      "sha256": "e9fddeffb027dc77d2c86789d5d1a3a3a1a607d41a0d74dd8f514013c99b0177"
+    },
+    {
+      "path": "results/airport_usa_to_airport_brazil_entropy_generator.json",
+      "sha256": "f6e8830c9e37982cf2be30944d3c8c923e4af85c7efb04fbb4571dd6766d4375"
+    },
+    {
+      "path": "results/airport_usa_to_airport_brazil_full_null.json",
+      "sha256": "18d5e9c41aaa8b96344b16bc65f2429c48f703d78a8682317c236d6b92f0efa6"
+    },
+    {
+      "path": "results/airport_usa_to_airport_brazil_full_generator.json",
+      "sha256": "201b61c774a38a3234e52f7a8f685d1c1eccfa6f26e35ba452ee70e6381dd0a0"
+    },
+    {
+      "path": "results/webkb_texas_to_webkb_wisconsin_source_null.json",
+      "sha256": "f56cc567fbb6970cf5e317ad4e8b4b2bf4ca5b9b6d10e02ba3ea7baa086fb89b"
+    },
+    {
+      "path": "results/webkb_texas_to_webkb_wisconsin_source_generator.json",
+      "sha256": "2dad4caad51def89d7d69b6d71971f5282d60446d5b271d3d77cfeb9b826554b"
+    },
+    {
+      "path": "results/webkb_texas_to_webkb_wisconsin_adversarial_null.json",
+      "sha256": "2fae234e7eae2647e7c115578f2c48635cc7b2f41440e7f34f940a7133fb735a"
+    },
+    {
+      "path": "results/webkb_texas_to_webkb_wisconsin_adversarial_generator.json",
+      "sha256": "049f71060343905ed94db143fb1cd94f630f095e717183588191a75ea94c869b"
+    },
+    {
+      "path": "results/webkb_texas_to_webkb_wisconsin_entropy_null.json",
+      "sha256": "a7591e61b09fe703b8654ee9f32042c3eae52f519ce4f43ecf0ac0066e2668f3"
+    },
+    {
+      "path": "results/webkb_texas_to_webkb_wisconsin_entropy_generator.json",
+      "sha256": "1f0846b3b16996d802088e1b51c92d15f92581cb037e8b6f9b6120037088e430"
+    },
+    {
+      "path": "results/webkb_texas_to_webkb_wisconsin_full_null.json",
+      "sha256": "b15fa55c23e48a9a98a43dde8bbf5032223a851c1649f8a6d86b11d19de103f1"
+    },
+    {
+      "path": "results/webkb_texas_to_webkb_wisconsin_full_generator.json",
+      "sha256": "8703e941fb7cfc38c9437f13c5f29b35a618729b732b20db1b4374a877705057"
+    },
+    {
+      "path": "results/twitch_es_to_twitch_pt_source_null.json",
+      "sha256": "b8694670c6c95220256bd48b015a72908d8c8f0b34d782c663ef8d34744a6f79"
+    },
+    {
+      "path": "results/twitch_es_to_twitch_pt_source_generator.json",
+      "sha256": "ee235bdb3899fcf0bd518edf2e318361e7cad57fdc798f726cd2da31073f3533"
+    },
+    {
+      "path": "results/twitch_es_to_twitch_pt_adversarial_null.json",
+      "sha256": "05adab1b3654bd7252ad2867ad1a40795bb68ca825e65146354480d6590d3a50"
+    },
+    {
+      "path": "results/twitch_es_to_twitch_pt_adversarial_generator.json",
+      "sha256": "995cfd5674320ad7bcdf1daf7642a73fc082d8c1646753c76918b8cbb891fc8c"
+    },
+    {
+      "path": "results/twitch_es_to_twitch_pt_entropy_null.json",
+      "sha256": "20511d3245e4cbe437fbd154cd815cd7d9e04af171ff7f3a7eb041146c2f7530"
+    },
+    {
+      "path": "results/twitch_es_to_twitch_pt_entropy_generator.json",
+      "sha256": "7904281aaba9829062408e5019edc8ef45bffc28bd8274d339443644c63bbe7b"
+    },
+    {
+      "path": "results/twitch_es_to_twitch_pt_full_null.json",
+      "sha256": "06f1bcc05991365e7ea760c0b9334d36699564abfa4c050cdcc458b0655c7e8b"
+    },
+    {
+      "path": "results/twitch_es_to_twitch_pt_full_generator.json",
+      "sha256": "69aaad366a9d07372813ce7e8a952bfab158f7a8f4a458fa83d26b83b1a105ff"
+    }
+  ]
+}

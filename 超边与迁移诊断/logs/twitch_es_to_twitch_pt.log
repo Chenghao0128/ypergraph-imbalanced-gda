@@ -1,0 +1,10 @@
+DONE twitch_es_to_twitch_pt_source_null target 51.37 source_fit 83.84 sec 122.6
+DONE twitch_es_to_twitch_pt_source_generator target 50.29 source_fit 87.03 sec 129.1
+
+--- coordinator resume; completed JSON results are skipped ---
+DONE twitch_es_to_twitch_pt_adversarial_null target 39.55 source_fit 60.93 sec 124.0
+DONE twitch_es_to_twitch_pt_adversarial_generator target 39.53 source_fit 74.12 sec 126.5
+DONE twitch_es_to_twitch_pt_entropy_null target 39.71 source_fit 84.49 sec 115.6
+DONE twitch_es_to_twitch_pt_entropy_generator target 39.64 source_fit 87.7 sec 114.4
+DONE twitch_es_to_twitch_pt_full_null target 39.55 source_fit 62.42 sec 122.8
+DONE twitch_es_to_twitch_pt_full_generator target 39.55 source_fit 71.74 sec 107.6

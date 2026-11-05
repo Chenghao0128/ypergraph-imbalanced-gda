@@ -1,0 +1,155 @@
+{
+  "source": "twitch_es",
+  "target": "twitch_pt",
+  "seed": 200,
+  "variant": "null",
+  "recipe": "full",
+  "imbalance_setting": 10,
+  "source_counts": [
+    3288,
+    328
+  ],
+  "tail_classes_from_source": [
+    1
+  ],
+  "metrics": {
+    "accuracy": 0.6542887029288703,
+    "macro_f1": 0.39551059121087573,
+    "balanced_accuracy": 0.5,
+    "per_class_recall": [
+      1.0,
+      0.0
+    ],
+    "source_tail_recall": 0.0,
+    "predicted_counts": [
+      1912,
+      0
+    ]
+  },
+  "all_metrics": {
+    "source_train": {
+      "accuracy": 0.9192477876106194,
+      "macro_f1": 0.6242234433277339,
+      "balanced_accuracy": 0.58781377959765,
+      "per_class_recall": [
+        0.9927007299270073,
+        0.18292682926829268
+      ],
+      "source_tail_recall": 0.18292682926829268,
+      "predicted_counts": [
+        3532,
+        84
+      ]
+    },
+    "source_without_h": {
+      "accuracy": 0.9192477876106194,
+      "macro_f1": 0.6242234433277339,
+      "balanced_accuracy": 0.58781377959765,
+      "per_class_recall": [
+        0.9927007299270073,
+        0.18292682926829268
+      ],
+      "source_tail_recall": 0.18292682926829268,
+      "predicted_counts": [
+        3532,
+        84
+      ]
+    },
+    "target": {
+      "accuracy": 0.6542887029288703,
+      "macro_f1": 0.39551059121087573,
+      "balanced_accuracy": 0.5,
+      "per_class_recall": [
+        1.0,
+        0.0
+      ],
+      "source_tail_recall": 0.0,
+      "predicted_counts": [
+        1912,
+        0
+      ]
+    },
+    "target_with_h": {
+      "accuracy": 0.6542887029288703,
+      "macro_f1": 0.39551059121087573,
+      "balanced_accuracy": 0.5,
+      "per_class_recall": [
+        1.0,
+        0.0
+      ],
+      "source_tail_recall": 0.0,
+      "predicted_counts": [
+        1912,
+        0
+      ]
+    }
+  },
+  "history": [
+    {
+      "epoch": 1,
+      "source_ce": 0.6467752456665039,
+      "domain_ce": 1.3893191814422607,
+      "target_entropy": 0.6912533640861511
+    },
+    {
+      "epoch": 25,
+      "source_ce": 0.3200516402721405,
+      "domain_ce": 1.3797634840011597,
+      "target_entropy": 0.3804222047328949
+    },
+    {
+      "epoch": 50,
+      "source_ce": 0.3017236590385437,
+      "domain_ce": 1.4528876543045044,
+      "target_entropy": 0.2932375967502594
+    },
+    {
+      "epoch": 75,
+      "source_ce": 0.2782878577709198,
+      "domain_ce": 1.474341869354248,
+      "target_entropy": 0.37104812264442444
+    },
+    {
+      "epoch": 100,
+      "source_ce": 0.27410459518432617,
+      "domain_ce": 3.7752604484558105,
+      "target_entropy": 0.23183763027191162
+    },
+    {
+      "epoch": 125,
+      "source_ce": 0.27856364846229553,
+      "domain_ce": 7.237931728363037,
+      "target_entropy": 0.5711878538131714
+    },
+    {
+      "epoch": 150,
+      "source_ce": 0.2689495384693146,
+      "domain_ce": 4.842966079711914,
+      "target_entropy": 0.14906170964241028
+    },
+    {
+      "epoch": 175,
+      "source_ce": 0.2738170325756073,
+      "domain_ce": 0.63775634765625,
+      "target_entropy": 0.0025127979461103678
+    },
+    {
+      "epoch": 200,
+      "source_ce": 0.24517953395843506,
+      "domain_ce": 0.18303900957107544,
+      "target_entropy": 0.0032786158844828606
+    }
+  ],
+  "loss_recipe": "full / no mean / diagnostic",
+  "epochs": 200,
+  "eta": 0,
+  "seconds": 121.46937155723572,
+  "initial_parameter_sha256": "f50fba9fbb7d58ee9e19da4a4432683c0144fe6968eb97278c7ed0db9f557962",
+  "source_index_sha256": "b41b9279c72982ef324f6f71c97dc549df13a8c1a8377c9b6461595bdec0200e",
+  "training_code_sha256": "b12e8660043cc81b91c41a5255fdd2e10392a9a0fdb5ebe7f2f91b62c19359d1",
+  "core_sha256": "149f21343165a228e9bac1738146f87952a17fa5d359e5e47fce299a5ae8bb37",
+  "protocol_sha256": "47c3387d7e5a22988c544761b1107a9e9788e69f3457e78c2e5bd4325ac7cdd8",
+  "full_loss_replay_passed": true,
+  "source_metrics_scope": "training fit only; no source held-out validation",
+  "target_h_scope": "frozen-model, label-free hypergraph construction, fixed eta, no tuning or refit"
+}

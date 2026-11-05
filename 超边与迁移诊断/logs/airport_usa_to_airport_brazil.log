@@ -1,0 +1,10 @@
+DONE airport_usa_to_airport_brazil_source_null target 42.9 source_fit 76.2 sec 12.5
+DONE airport_usa_to_airport_brazil_source_generator target 44.69 source_fit 82.48 sec 8.9
+DONE airport_usa_to_airport_brazil_adversarial_null target 34.87 source_fit 74.52 sec 7.9
+DONE airport_usa_to_airport_brazil_adversarial_generator target 37.23 source_fit 81.85 sec 7.9
+DONE airport_usa_to_airport_brazil_entropy_null target 38.98 source_fit 76.2 sec 7.7
+DONE airport_usa_to_airport_brazil_entropy_generator target 41.5 source_fit 82.62 sec 8.2
+DONE airport_usa_to_airport_brazil_full_null target 32.69 source_fit 74.89 sec 7.4
+DONE airport_usa_to_airport_brazil_full_generator target 37.93 source_fit 81.55 sec 7.7
+
+--- coordinator resume; completed JSON results are skipped ---
