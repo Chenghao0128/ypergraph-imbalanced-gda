@@ -1,0 +1,35 @@
+{
+  "date": "2026-11-08",
+  "pairs": [
+    [
+      "acm",
+      "dblp"
+    ],
+    [
+      "dblp",
+      "acm"
+    ]
+  ],
+  "seeds": [
+    200,
+    201,
+    202
+  ],
+  "epochs": 200,
+  "variants": [
+    "null",
+    "source_static",
+    "both_static",
+    "both_reliable",
+    "both_dynamic"
+  ],
+  "losses": [
+    "source",
+    "full"
+  ],
+  "source_sampling": "fixed seed200; ACM IF10 / DBLP IF20; old six-class 7537 features",
+  "dynamic": "warmup 50 epochs then rebuild detached base-path embeddings at 51/76/101/126/151/176; eval mode; original edges retained",
+  "reliable": "remove cosine<=0 members from input-feature Top5; no target-label selection",
+  "scope": "component diagnosis, not DHGNN reproduction; ordinary added-edge controls pending",
+  "training_count": 60
+}
