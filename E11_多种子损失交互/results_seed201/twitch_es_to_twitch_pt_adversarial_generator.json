@@ -1,0 +1,155 @@
+{
+  "source": "twitch_es",
+  "target": "twitch_pt",
+  "seed": 201,
+  "variant": "generator",
+  "recipe": "adversarial",
+  "imbalance_setting": 10,
+  "source_counts": [
+    3288,
+    328
+  ],
+  "tail_classes_from_source": [
+    1
+  ],
+  "metrics": {
+    "accuracy": 0.6542887029288703,
+    "macro_f1": 0.39551059121087573,
+    "balanced_accuracy": 0.5,
+    "per_class_recall": [
+      1.0,
+      0.0
+    ],
+    "source_tail_recall": 0.0,
+    "predicted_counts": [
+      1912,
+      0
+    ]
+  },
+  "all_metrics": {
+    "source_train": {
+      "accuracy": 0.9173119469026548,
+      "macro_f1": 0.6435142001289198,
+      "balanced_accuracy": 0.6059618123553498,
+      "per_class_recall": [
+        0.9863138686131386,
+        0.22560975609756098
+      ],
+      "source_tail_recall": 0.22560975609756098,
+      "predicted_counts": [
+        3497,
+        119
+      ]
+    },
+    "source_without_h": {
+      "accuracy": 0.9153761061946902,
+      "macro_f1": 0.5931898297457436,
+      "balanced_accuracy": 0.5664723161830159,
+      "per_class_recall": [
+        0.9927007299270073,
+        0.1402439024390244
+      ],
+      "source_tail_recall": 0.1402439024390244,
+      "predicted_counts": [
+        3546,
+        70
+      ]
+    },
+    "target": {
+      "accuracy": 0.6542887029288703,
+      "macro_f1": 0.39551059121087573,
+      "balanced_accuracy": 0.5,
+      "per_class_recall": [
+        1.0,
+        0.0
+      ],
+      "source_tail_recall": 0.0,
+      "predicted_counts": [
+        1912,
+        0
+      ]
+    },
+    "target_with_h": {
+      "accuracy": 0.6542887029288703,
+      "macro_f1": 0.39551059121087573,
+      "balanced_accuracy": 0.5,
+      "per_class_recall": [
+        1.0,
+        0.0
+      ],
+      "source_tail_recall": 0.0,
+      "predicted_counts": [
+        1912,
+        0
+      ]
+    }
+  },
+  "history": [
+    {
+      "epoch": 1,
+      "source_ce": 0.7720984816551208,
+      "domain_ce": 1.3919003009796143,
+      "target_entropy": 0.6887820363044739
+    },
+    {
+      "epoch": 25,
+      "source_ce": 0.3319190740585327,
+      "domain_ce": 1.3875373601913452,
+      "target_entropy": 0.4094637930393219
+    },
+    {
+      "epoch": 50,
+      "source_ce": 0.30427777767181396,
+      "domain_ce": 1.4717209339141846,
+      "target_entropy": 0.3342345952987671
+    },
+    {
+      "epoch": 75,
+      "source_ce": 0.2886045575141907,
+      "domain_ce": 1.5195136070251465,
+      "target_entropy": 0.304075688123703
+    },
+    {
+      "epoch": 100,
+      "source_ce": 0.26895228028297424,
+      "domain_ce": 1.2021340131759644,
+      "target_entropy": 0.33880436420440674
+    },
+    {
+      "epoch": 125,
+      "source_ce": 0.24884437024593353,
+      "domain_ce": 2.085437536239624,
+      "target_entropy": 0.06203259527683258
+    },
+    {
+      "epoch": 150,
+      "source_ce": 0.23061828315258026,
+      "domain_ce": 0.8853120803833008,
+      "target_entropy": 0.14898642897605896
+    },
+    {
+      "epoch": 175,
+      "source_ce": 0.2258533537387848,
+      "domain_ce": 2.9344735145568848,
+      "target_entropy": 0.37965157628059387
+    },
+    {
+      "epoch": 200,
+      "source_ce": 0.2438943088054657,
+      "domain_ce": 4.717645645141602,
+      "target_entropy": 0.0026068612933158875
+    }
+  ],
+  "loss_recipe": "adversarial / no mean / diagnostic",
+  "epochs": 200,
+  "eta": 0.25,
+  "seconds": 48.038538455963135,
+  "initial_parameter_sha256": "d3e9e446a8751d9cc1a2803f57c04cb6ff8a9a8268d5b2dcd74b5294500d2a69",
+  "source_index_sha256": "b41b9279c72982ef324f6f71c97dc549df13a8c1a8377c9b6461595bdec0200e",
+  "training_code_sha256": "fb0024d5f89f85d8ccf21a91693bc78b54266aa75636254c66af0281f0c52f5e",
+  "core_sha256": "149f21343165a228e9bac1738146f87952a17fa5d359e5e47fce299a5ae8bb37",
+  "protocol_sha256": "29b742a3d99bcc3e10426725ad74701b7db63002e7c30a7bfbae4c864c05ab28",
+  "full_loss_replay_passed": false,
+  "source_metrics_scope": "training fit only; no source held-out validation",
+  "target_h_scope": "frozen-model, label-free hypergraph construction, fixed eta, no tuning or refit"
+}

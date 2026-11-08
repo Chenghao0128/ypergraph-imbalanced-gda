@@ -1,0 +1,52 @@
+{
+  "date": "2026-11-08",
+  "purpose": "paired static source+target hypergraph training versus E11 source-only; exploratory selected directions",
+  "pairs": [
+    [
+      "airport_usa",
+      "airport_brazil"
+    ],
+    [
+      "webkb_texas",
+      "webkb_wisconsin"
+    ],
+    [
+      "twitch_es",
+      "twitch_pt"
+    ]
+  ],
+  "selection": "one prior positive, one negative, one collapse case; selected using E09 outcomes, not an unbiased sample",
+  "seed": 200,
+  "epochs": 200,
+  "variants": [
+    "null",
+    "generator"
+  ],
+  "losses": [
+    "source",
+    "full"
+  ],
+  "k": 5,
+  "eta": 0.25,
+  "source_sampling": "fixed E10 seed200 indices; only training and PPMI seeds change",
+  "graph_audit": "all eight E09 graphs; full graph and sampled source where different; labels used only after constructing groups",
+  "metrics": [
+    "center-neighbor agreement",
+    "tail support",
+    "off-diagonal propagation same-class share",
+    "source training fit (not generalization)",
+    "target macro-F1",
+    "tail recall",
+    "prediction distribution"
+  ],
+  "target_hypergraph": "both training and evaluation use feature/edge-only target H; no target labels",
+  "losses_detail": "always compute all forward passes to match dropout RNG; only loss multipliers change; no mean penalty/weight decay; same model/Adam/learning rate as E09",
+  "model_selection": "fixed final epoch; no target truth for training/tuning/selection",
+  "full_replay": "not applicable to new seeds",
+  "limitation": "single seed; source metrics are training fit; no controlled proof of single-graph versus cross-domain generalization",
+  "core_sha256": "149f21343165a228e9bac1738146f87952a17fa5d359e5e47fce299a5ae8bb37",
+  "seeds": [
+    201
+  ],
+  "trainings": 12
+}

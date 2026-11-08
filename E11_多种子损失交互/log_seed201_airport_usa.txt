@@ -1,0 +1,8 @@
+DONE airport_usa_to_airport_brazil_source_null target 49.52 source_fit 78.76 sec 6.2
+DONE airport_usa_to_airport_brazil_source_generator target 52.77 source_fit 81.68 sec 3.1
+DONE airport_usa_to_airport_brazil_adversarial_null target 42.59 source_fit 79.07 sec 3.3
+DONE airport_usa_to_airport_brazil_adversarial_generator target 44.44 source_fit 80.77 sec 3.6
+DONE airport_usa_to_airport_brazil_entropy_null target 51.31 source_fit 79.29 sec 3.3
+DONE airport_usa_to_airport_brazil_entropy_generator target 51.64 source_fit 81.81 sec 3.2
+DONE airport_usa_to_airport_brazil_full_null target 40.89 source_fit 78.03 sec 3.5
+DONE airport_usa_to_airport_brazil_full_generator target 43.47 source_fit 80.64 sec 3.2

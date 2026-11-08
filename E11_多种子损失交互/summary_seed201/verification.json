@@ -1,0 +1,108 @@
+{
+  "trainings": 24,
+  "metric_paths_verified": 96,
+  "full_e09_replays": 0,
+  "audit_graph_views": 13,
+  "audit_sha256": "8d9be4c5a66223ad029f3e93e465a63e20f042e94ef252cebf496d58a4be2cb9",
+  "audit_code_sha256": "1a7de12acaea5f7a70417aad3003f92af06675b619d35d48bda374f8f3a55887",
+  "same_initial_weights_and_source_indices_per_direction": true,
+  "no_target_label_selection": true,
+  "files": [
+    {
+      "path": "results_seed201/airport_usa_to_airport_brazil_source_null.json",
+      "sha256": "8747d5e61dc01744a2181d473825be90aeb3c02726ffa47fd59110c2b3d4ed42"
+    },
+    {
+      "path": "results_seed201/airport_usa_to_airport_brazil_source_generator.json",
+      "sha256": "61bd60051040aeaa55831430cc600bdfee44d8da642bcdfff57ffe4dac176664"
+    },
+    {
+      "path": "results_seed201/airport_usa_to_airport_brazil_adversarial_null.json",
+      "sha256": "de0bca0411e9e6c6a1b17847cef72beabdf80295f76fd96c71a52e32b617fbce"
+    },
+    {
+      "path": "results_seed201/airport_usa_to_airport_brazil_adversarial_generator.json",
+      "sha256": "b9c71a40294ba4604f2372d3ed6904d7f4bd75f9da53be3376a76362fae19375"
+    },
+    {
+      "path": "results_seed201/airport_usa_to_airport_brazil_entropy_null.json",
+      "sha256": "7a20738b091abeb5b68a19d34a26b8b914498c0cbbd5cfc6732d48555dfab6c4"
+    },
+    {
+      "path": "results_seed201/airport_usa_to_airport_brazil_entropy_generator.json",
+      "sha256": "810947a60bc27b08ef8d169b541f9f2f7d02319f883284663747742bb3ebb380"
+    },
+    {
+      "path": "results_seed201/airport_usa_to_airport_brazil_full_null.json",
+      "sha256": "13eb0d3e091e48aa8877b4f0b0720043bc52289e9c01e23317ce6ddead6ac563"
+    },
+    {
+      "path": "results_seed201/airport_usa_to_airport_brazil_full_generator.json",
+      "sha256": "da6701795feeed9b2f4e1c27b7fb362b2424d09603a5fe9727b04ac1ff39d38f"
+    },
+    {
+      "path": "results_seed201/webkb_texas_to_webkb_wisconsin_source_null.json",
+      "sha256": "c0e50d8207d8d61205f6b31b93a02852f924e53b2a10476e3f81a35d60dc61d1"
+    },
+    {
+      "path": "results_seed201/webkb_texas_to_webkb_wisconsin_source_generator.json",
+      "sha256": "44de02d907755b786c1c9e3d19101443ee3e66e18022b9e4a75fc143d05a3c96"
+    },
+    {
+      "path": "results_seed201/webkb_texas_to_webkb_wisconsin_adversarial_null.json",
+      "sha256": "0d2cd98075ebb3df1a0f7d6a756dce5d87697f63b336c5cc08616581ff230554"
+    },
+    {
+      "path": "results_seed201/webkb_texas_to_webkb_wisconsin_adversarial_generator.json",
+      "sha256": "c6846930f2a177a73db7313fd2b2526900aed741dab771977857a225cf7e84e7"
+    },
+    {
+      "path": "results_seed201/webkb_texas_to_webkb_wisconsin_entropy_null.json",
+      "sha256": "ddf6d8ca17736de9e486c5888dd9c3bce4420fd351e4c0792ea1442dcb2a0d67"
+    },
+    {
+      "path": "results_seed201/webkb_texas_to_webkb_wisconsin_entropy_generator.json",
+      "sha256": "2fcf43fc56f3d048be11d0f0b95709ccfb511b86123606028d2ba29270096d68"
+    },
+    {
+      "path": "results_seed201/webkb_texas_to_webkb_wisconsin_full_null.json",
+      "sha256": "10963224a5df18b667da20f63c643a4719526faa7485c50ad15b7c895230d8f7"
+    },
+    {
+      "path": "results_seed201/webkb_texas_to_webkb_wisconsin_full_generator.json",
+      "sha256": "47cd18458bc6be24715c031add3488dcba06dab2e2574b5fba61ab4d71557c68"
+    },
+    {
+      "path": "results_seed201/twitch_es_to_twitch_pt_source_null.json",
+      "sha256": "c56cd06223d8b16a9edb1211579aa626d52cdc2bb7b3cdee91b4fa492e423223"
+    },
+    {
+      "path": "results_seed201/twitch_es_to_twitch_pt_source_generator.json",
+      "sha256": "2eb3d828b80a3e78f4c7b823a7d0f6911f809f8defe7c44eb483e1bd1d67604b"
+    },
+    {
+      "path": "results_seed201/twitch_es_to_twitch_pt_adversarial_null.json",
+      "sha256": "9569877fbf484c383c7cd0f761b550416134558376776115b8d13aece9817a62"
+    },
+    {
+      "path": "results_seed201/twitch_es_to_twitch_pt_adversarial_generator.json",
+      "sha256": "2742ea12dba1d024c04f53758d39b6e6712c3f5b4c17908c72699b8fac8ffafc"
+    },
+    {
+      "path": "results_seed201/twitch_es_to_twitch_pt_entropy_null.json",
+      "sha256": "23d01a924d20a7cd6fa8eaad0884d76014e516e539382c73c45a34841038626f"
+    },
+    {
+      "path": "results_seed201/twitch_es_to_twitch_pt_entropy_generator.json",
+      "sha256": "aac61c0b2fc6fc48acfeb0828291abb860153e5acffbb50b7ffae51d4f084302"
+    },
+    {
+      "path": "results_seed201/twitch_es_to_twitch_pt_full_null.json",
+      "sha256": "14fc772fb21fbdcad308b6405f3f8e218154ba6e5ff938a86f313bc37ee28c85"
+    },
+    {
+      "path": "results_seed201/twitch_es_to_twitch_pt_full_generator.json",
+      "sha256": "ba5fbf1e4a5e789bb1a640cb6e7111a12bcc027a37b90ccbcaf286574e0fe70c"
+    }
+  ]
+}

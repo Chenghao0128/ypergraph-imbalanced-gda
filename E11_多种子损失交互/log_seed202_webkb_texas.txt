@@ -1,0 +1,8 @@
+DONE webkb_texas_to_webkb_wisconsin_source_null target 39.3 source_fit 100.0 sec 6.1
+DONE webkb_texas_to_webkb_wisconsin_source_generator target 40.26 source_fit 100.0 sec 3.6
+DONE webkb_texas_to_webkb_wisconsin_adversarial_null target 18.21 source_fit 98.69 sec 3.4
+DONE webkb_texas_to_webkb_wisconsin_adversarial_generator target 24.95 source_fit 100.0 sec 3.5
+DONE webkb_texas_to_webkb_wisconsin_entropy_null target 16.54 source_fit 100.0 sec 3.4
+DONE webkb_texas_to_webkb_wisconsin_entropy_generator target 25.8 source_fit 100.0 sec 3.5
+DONE webkb_texas_to_webkb_wisconsin_full_null target 29.55 source_fit 99.36 sec 3.5
+DONE webkb_texas_to_webkb_wisconsin_full_generator target 32.31 source_fit 100.0 sec 3.5
