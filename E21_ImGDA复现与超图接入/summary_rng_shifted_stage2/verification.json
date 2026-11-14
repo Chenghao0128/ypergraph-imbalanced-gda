@@ -1,0 +1,93 @@
+[
+  {
+    "group": "our_results_30",
+    "variant": "baseline_ce",
+    "probability_and_metrics_pass": true,
+    "source_hash": "cd814b624f36abf14c894be4c61dd013afd745cd34e486edd6c2b8950f005338"
+  },
+  {
+    "group": "our_results_30",
+    "variant": "null_ce",
+    "probability_and_metrics_pass": true,
+    "source_hash": "cd814b624f36abf14c894be4c61dd013afd745cd34e486edd6c2b8950f005338"
+  },
+  {
+    "group": "our_results_30",
+    "variant": "hyper_ce",
+    "probability_and_metrics_pass": true,
+    "source_hash": "cd814b624f36abf14c894be4c61dd013afd745cd34e486edd6c2b8950f005338"
+  },
+  {
+    "group": "our_results_30",
+    "variant": "baseline_logit",
+    "probability_and_metrics_pass": true,
+    "source_hash": "cd814b624f36abf14c894be4c61dd013afd745cd34e486edd6c2b8950f005338"
+  },
+  {
+    "group": "our_results_30",
+    "variant": "null_logit",
+    "probability_and_metrics_pass": true,
+    "source_hash": "cd814b624f36abf14c894be4c61dd013afd745cd34e486edd6c2b8950f005338"
+  },
+  {
+    "group": "our_results_30",
+    "variant": "hyper_logit",
+    "probability_and_metrics_pass": true,
+    "source_hash": "cd814b624f36abf14c894be4c61dd013afd745cd34e486edd6c2b8950f005338"
+  },
+  {
+    "group": "author_pilot50",
+    "variant": "released_cache",
+    "probability_and_metrics_pass": true,
+    "source_hash": "cd814b624f36abf14c894be4c61dd013afd745cd34e486edd6c2b8950f005338"
+  },
+  {
+    "group": "author_pilot50",
+    "variant": "rebuilt_cache",
+    "probability_and_metrics_pass": true,
+    "source_hash": "cd814b624f36abf14c894be4c61dd013afd745cd34e486edd6c2b8950f005338"
+  },
+  {
+    "group": "author_pilot50",
+    "variant": "rebuilt_null",
+    "probability_and_metrics_pass": true,
+    "source_hash": "cd814b624f36abf14c894be4c61dd013afd745cd34e486edd6c2b8950f005338"
+  },
+  {
+    "group": "author_pilot50",
+    "variant": "rebuilt_hyper",
+    "probability_and_metrics_pass": true,
+    "source_hash": "cd814b624f36abf14c894be4c61dd013afd745cd34e486edd6c2b8950f005338"
+  },
+  {
+    "group": "author_results_200",
+    "variant": "released_cache",
+    "probability_and_metrics_pass": true,
+    "source_hash": "cd814b624f36abf14c894be4c61dd013afd745cd34e486edd6c2b8950f005338"
+  },
+  {
+    "group": "author_results_rebuilt200",
+    "variant": "rebuilt_cache",
+    "probability_and_metrics_pass": true,
+    "source_hash": "cd814b624f36abf14c894be4c61dd013afd745cd34e486edd6c2b8950f005338"
+  },
+  {
+    "group": "author_results_rebuilt200",
+    "variant": "rebuilt_null",
+    "probability_and_metrics_pass": true,
+    "source_hash": "cd814b624f36abf14c894be4c61dd013afd745cd34e486edd6c2b8950f005338"
+  },
+  {
+    "group": "author_results_rebuilt200",
+    "variant": "rebuilt_hyper",
+    "probability_and_metrics_pass": true,
+    "source_hash": "cd814b624f36abf14c894be4c61dd013afd745cd34e486edd6c2b8950f005338"
+  },
+  {
+    "paired_initializations_equal": true,
+    "source_sampling_identical": true,
+    "fixed_epochs": true,
+    "target_labels_used_only_after_fixed_training": true,
+    "selection_assertion_basis": "training scripts never read target labels in loop; no target-best checkpoint code"
+  }
+]

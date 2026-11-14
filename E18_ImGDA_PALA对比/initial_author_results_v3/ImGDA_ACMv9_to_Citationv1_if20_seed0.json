@@ -1,0 +1,42 @@
+{
+  "method": "ImGDA",
+  "source": "ACMv9",
+  "target": "Citationv1",
+  "seed": 0,
+  "IF": 20,
+  "epochs": 200,
+  "selection": "fixed epoch200, no target-best",
+  "accuracy": 0.18287632904308898,
+  "macro_f1": 0.09906091781899129,
+  "per_class_recall": [
+    0.0,
+    0.4946190271201033,
+    0.2340319361277445,
+    0.0,
+    0.00966183574879227
+  ],
+  "source_tail_recall": 0.00322061191626409,
+  "source_counts": [
+    491,
+    2198,
+    1039,
+    109,
+    232
+  ],
+  "parameter_scope": "author defaults hidden512; CPU-adapted author code",
+  "audit": {
+    "source_counts": [
+      491,
+      2198,
+      1039,
+      109,
+      232
+    ],
+    "source_indices_sha256": "cd814b624f36abf14c894be4c61dd013afd745cd34e486edd6c2b8950f005338",
+    "source_nodes": 4069,
+    "target_nodes": 8935,
+    "features": 6775,
+    "cache_max_source": 4068,
+    "cache_max_target": 8934
+  }
+}

@@ -20,3 +20,20 @@ UDAGCN/
 .env
 .env.*
 Thumbs.db
+
+# Local execution environment and derived binary caches (kept on this workstation)
+**/python311/
+*.pkl
+*.dll
+*.pyd
+*.exe
+*.lib
+*.obj
+E18_ImGDA_PALA对比/get-pip.py
+
+# Small scientific artifacts required to verify E21 cache repair
+!E21_ImGDA复现与超图接入/prepared/
+E21_ImGDA复现与超图接入/prepared/*
+!E21_ImGDA复现与超图接入/prepared/source_global_rebuilt.pt
+!E21_ImGDA复现与超图接入/prepared/source_global_rebuilt.json
+!E18_ImGDA_PALA对比/initial_author_results_v3/ImGDA_ACMv9_to_Citationv1_if20_seed0_inputs.npz

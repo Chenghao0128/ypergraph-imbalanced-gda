@@ -1,0 +1,46 @@
+{
+  "stats": {
+    "adj_edges": 6098,
+    "generator_edges": 10162,
+    "total_hyperedges": 10162,
+    "incidences": 36580,
+    "leaders": {},
+    "mean_size": 3.5996851921081543,
+    "max_size": 6
+  },
+  "mean_group_majority_fraction": 0.802433904087122,
+  "pure_group_fraction": 0.5195827592993505,
+  "group_size_counts": {
+    "2.0": 6098,
+    "6.0": 4064
+  },
+  "per_source_class": [
+    {
+      "class_id": 0,
+      "source_count": 491,
+      "mean_same_class_fraction_in_H_neighborhood": 0.28561526121790815
+    },
+    {
+      "class_id": 1,
+      "source_count": 2198,
+      "mean_same_class_fraction_in_H_neighborhood": 0.6105743526379206
+    },
+    {
+      "class_id": 2,
+      "source_count": 1039,
+      "mean_same_class_fraction_in_H_neighborhood": 0.4028488378529136
+    },
+    {
+      "class_id": 3,
+      "source_count": 109,
+      "mean_same_class_fraction_in_H_neighborhood": 0.28183671597892024
+    },
+    {
+      "class_id": 4,
+      "source_count": 232,
+      "mean_same_class_fraction_in_H_neighborhood": 0.21612701648271343
+    }
+  ],
+  "source_edge_homophily": 0.8007543456871106,
+  "warning": "Posthoc source-only group audit; labels never used to build these groups; majority purity is head-class-biased and not a guarantee of transfer reliability."
+}

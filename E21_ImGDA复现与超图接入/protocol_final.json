@@ -1,0 +1,36 @@
+{
+  "status": "completed",
+  "dataset": "released ACMv9 to Citationv1",
+  "source_nodes": 4069,
+  "target_nodes": 8935,
+  "source_IF": 20,
+  "seed": 0,
+  "author_epochs": 200,
+  "our_epochs": 30,
+  "author_primary": {
+    "released_cache": "author_results_200",
+    "rebuilt_cache": "author_results_rebuilt200_corrected",
+    "rebuilt_null": "author_results_rebuilt200_corrected",
+    "rebuilt_hyper": "author_results_rebuilt200_corrected"
+  },
+  "our_primary": "our_results_30",
+  "standardized50": "deterministic50",
+  "posthoc200": "deterministic_evaluation_corrected",
+  "primary_report": "summary/最终结论.md",
+  "summary_script": "summarize_corrected.py",
+  "finish_script": "finish_report_corrected.py",
+  "source_cache": "prepared/source_global_rebuilt.pt",
+  "resume_protocol": "resume directly from POST-eval50 RNG; do not replay evaluation at resume; corrected checkpoints store both pre/post eval RNG",
+  "excluded": [
+    "Torch2.4CPU author diagnostic metrics",
+    "author_results_rebuilt200 (extra evaluation at resume shifted RNG)",
+    "summary_rng_shifted_stage2"
+  ],
+  "target_selection": false,
+  "git_commit": false,
+  "git_push": false,
+  "valid_model_configurations": 10,
+  "nominal_valid_epoch_updates": 980,
+  "snapshots50_are_not_independent_seeds": true,
+  "seconds_metadata_note": "For resumed files seconds counts this execution stage (51-200), not total200 training wall time"
+}

@@ -1,0 +1,39 @@
+C:\Users\Lenovo\Desktop\知识图谱图的域迁移问题\实验\E18_ImGDA_PALA对比\runtime_v3\ImGDA\utils.py:23: FutureWarning: You are using `torch.load` with `weights_only=False` (the current default value), which uses the default pickle module implicitly. It is possible to construct malicious pickle data which will execute arbitrary code during unpickling (See https://github.com/pytorch/pytorch/blob/main/SECURITY.md#untrusted-models for more details). In a future release, the default value for `weights_only` will be flipped to `True`. This limits the functions that could be executed during unpickling. Arbitrary objects will no longer be allowed to be loaded via this mode unless they are explicitly allowlisted by the user via `torch.serialization.add_safe_globals`. We recommend you start setting `weights_only=True` for any use case where you don't have full control of the loaded file. Please open an issue on GitHub for any issues related to this experimental feature.
+  self.data, self.slices = torch.load(self.processed_paths[0])
+Namespace(source='ACMv9', target='Citationv1', learning_rate=0.01, imbalance_factor=20, weight_decay=0.001, drop_out=0.1, encoder_dim=512, device='cpu', epochs=200, dynamic_temperature=0.5, k=200, times=1)
+number of nodes for each class: [491, 2198, 1039, 109, 232]
+Load data done! Start experiment!
+begin experiment 1
+time: 1, Epoch: 0, f1_micro: 0.2243, f1_macro: 0.0733
+time: 1, Epoch: 10, f1_micro: 0.1797, f1_macro: 0.0694
+time: 1, Epoch: 20, f1_micro: 0.1828, f1_macro: 0.0696
+time: 1, Epoch: 30, f1_micro: 0.1831, f1_macro: 0.0630
+time: 1, Epoch: 40, f1_micro: 0.1831, f1_macro: 0.0647
+time: 1, Epoch: 50, f1_micro: 0.2373, f1_macro: 0.1021
+time: 1, Epoch: 60, f1_micro: 0.2251, f1_macro: 0.0761
+time: 1, Epoch: 70, f1_micro: 0.2209, f1_macro: 0.0740
+time: 1, Epoch: 80, f1_micro: 0.2290, f1_macro: 0.1142
+time: 1, Epoch: 90, f1_micro: 0.2260, f1_macro: 0.0803
+time: 1, Epoch: 100, f1_micro: 0.2271, f1_macro: 0.0792
+time: 1, Epoch: 110, f1_micro: 0.2241, f1_macro: 0.0733
+time: 1, Epoch: 120, f1_micro: 0.2244, f1_macro: 0.0735
+time: 1, Epoch: 130, f1_micro: 0.2243, f1_macro: 0.0733
+time: 1, Epoch: 140, f1_micro: 0.2245, f1_macro: 0.0736
+time: 1, Epoch: 150, f1_micro: 0.2245, f1_macro: 0.0736
+time: 1, Epoch: 160, f1_micro: 0.2245, f1_macro: 0.0736
+time: 1, Epoch: 170, f1_micro: 0.2243, f1_macro: 0.0736
+time: 1, Epoch: 180, f1_micro: 0.2241, f1_macro: 0.0735
+time: 1, Epoch: 190, f1_micro: 0.2243, f1_macro: 0.0737
+============================================================
+ experiment 1 done, results: best_f1_micro: 0.1829, best_f1_macro: 0.0991
+===============================================================================================
+
+source:ACMv9, target:Citationv1, imbalanced factor: 20, experiment time: 1,task done!
+best f1_micro  results:
+0.1829
+best macro  results:
+0.0991
+micro average value: 0.18287632904308898
+micro std value: 0.0
+macro average value: 0.09906091781899129
+macro std value: 0.0

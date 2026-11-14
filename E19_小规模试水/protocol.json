@@ -1,0 +1,25 @@
+{
+  "date": "2026-11-13",
+  "purpose": "bounded feasibility diagnosis, not final method ranking",
+  "source": "ACMv9",
+  "target": "Citationv1",
+  "IF": 20,
+  "seed": 0,
+  "epochs": 10,
+  "trainings": 8,
+  "variants": [
+    "baseline",
+    "null",
+    "source_static",
+    "source_coherent"
+  ],
+  "losses": [
+    "source",
+    "full"
+  ],
+  "loss_schedule": "original epoch/200 schedule retained; 10 epochs is cap, not new adaptation hyperparameters",
+  "data": "exact E18 author sampled graph and global-cache tensors; no re-sampling",
+  "selection": "fixed10; no target-driven selection",
+  "authors": "reuse existing ImGDA200-run logged early trajectory as diagnostic, no new full run; PALA one-step failure trace, not normal score",
+  "scope": "no further IF or seed expansion; no Git"
+}

@@ -1,0 +1,11 @@
+Namespace(source='ACMv9', target='Citationv1', learning_rate=0.01, imbalance_factor=20, weight_decay=0.001, drop_out=0.1, encoder_dim=512, device='cpu', epochs=1, beta=0.9, epsilon=0.2, gamma=5, anchor_num=200, times=1)
+number of nodes for each class: [491, 2198, 1039, 109, 232]
+Load data done! Start experiment!
+begin experiment 1
+LOADED_PROTOTYPE_FUNCTION C:\Users\Lenovo\Desktop\知识图谱图的域迁移问题\实验\E18_ImGDA_PALA对比\runtime_diagnostic_v4\PALA\utils.py
+PROTOTYPE_SCALARS 0 {'l1': 7.0378336906433105, 'l2': 7.401082992553711, 'l3': 7.815248489379883, 'l4': inf, 'loss': inf} prototype_finite True new_prototype_finite True
+PROTOTYPE_SCALARS 1 {'l1': 6.9958062171936035, 'l2': 7.249467849731445, 'l3': 7.709701061248779, 'l4': inf, 'loss': inf} prototype_finite True new_prototype_finite True
+PROTOTYPE_SCALARS 2 {'l1': 7.072258949279785, 'l2': 7.085079669952393, 'l3': 7.84536075592041, 'l4': inf, 'loss': inf} prototype_finite True new_prototype_finite True
+PROTOTYPE_SCALARS 3 {'l1': 6.448935508728027, 'l2': 6.72620964050293, 'l3': 7.166040897369385, 'l4': inf, 'loss': inf} prototype_finite True new_prototype_finite True
+PROTOTYPE_SCALARS 4 {'l1': 7.018399715423584, 'l2': 7.155079364776611, 'l3': 7.8599443435668945, 'l4': inf, 'loss': inf} prototype_finite True new_prototype_finite True
+LOSS_COMPONENTS {'prototype': inf, 'alignment': 1.3024423122406006, 'classification': 3953.22705078125, 'elr': 0.6523461937904358, 'source_finite': True, 'target_finite': True}

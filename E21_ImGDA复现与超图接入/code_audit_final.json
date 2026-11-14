@@ -1,0 +1,206 @@
+{
+  "python": "3.14.5 (tags/v3.14.5:5607950, May 10 2026, 10:43:50) [MSC v.1944 64 bit (AMD64)]",
+  "torch": "2.10.0+cpu",
+  "numpy": "2.3.5",
+  "git_head": "c48a7c3a0cb2770ac2cb64385d2bb4da1fd6ab71",
+  "git_action": "read-only status/head; no commit/push",
+  "source_snapshot": "d4237cdb142a4618057090b6d23af0ff85aa6ae9",
+  "file_hashes": {
+    "E21_ImGDA复现与超图接入\\audit_hypergraph.py": "eab89b775b390919c11ed12b4543c081da4dcc2f1b8c16aedcc24370d3da44e3",
+    "E21_ImGDA复现与超图接入\\audit_input_identity.py": "2c666c213d64bca70fb0d913dbb68a9d1e286dadede1356fe924d2b502076e4c",
+    "E21_ImGDA复现与超图接入\\audit_public_code.py": "f7bf8bd8dc87f909f84b0086255a7683beb743de740be7f63afccbc5e15f616e",
+    "E21_ImGDA复现与超图接入\\evaluate_checkpoints.py": "e233356ccab7c13faabe75bc2009b184c7362b348ba0d12cf979b4cae5bd4ff1",
+    "E21_ImGDA复现与超图接入\\evaluate_checkpoints_corrected.py": "e79497874aa98cd1b081c59a657f60b4b07106b2de2f45bd73f3829d5de11e3d",
+    "E21_ImGDA复现与超图接入\\evaluate_pilot50_deterministic.py": "737adcb86b6e60a868b4c399f44b37001f5a1866308d4c8094597383f9fb4d1d",
+    "E21_ImGDA复现与超图接入\\extract_pinned.py": "a6e6e8d88e8985fa22eef81fc53e246b1b81dea3836d487c125ab4a319aca927",
+    "E21_ImGDA复现与超图接入\\fast_encoder.py": "666842e383aa3fddfc5845868a9345aef7658dede5b302abcef8ee45194d11fd",
+    "E21_ImGDA复现与超图接入\\finish_report.py": "acef693bd5085c44e8ef444f93ab137113886975624a2f1b1c7d52912078a911",
+    "E21_ImGDA复现与超图接入\\finish_report_corrected.py": "b7dd9ab54166a1d14725cb6bca33774bbd1777c9863a223f2ffa3a93d5c8ac40",
+    "E21_ImGDA复现与超图接入\\method_update.py": "b28668f193f1dc911d1c4a692f3a11062260a5e5c23034f44bb1eec6b5cca306",
+    "E21_ImGDA复现与超图接入\\plot_diagnostics.py": "85a15468f722330fc22163ddd8912497c7f675b113ea21d99126ee76b6877466",
+    "E21_ImGDA复现与超图接入\\prepare_cache.py": "ed9ba006f47ac580d641c692b0f20f54f77ef52456b3c96201ed7b4ee8b74ee6",
+    "E21_ImGDA复现与超图接入\\probe_scatter.py": "edec80fd08ac7986c3804ba4e3302f4532d08513d080be25b323f0fd99a62e51",
+    "E21_ImGDA复现与超图接入\\resume_author.py": "ba8074d40ee0492ca4f3b80bae4aa410dd45912afd5c6fe95a7a5c81b57efb93",
+    "E21_ImGDA复现与超图接入\\resume_author_corrected.py": "e26f5407ff6f7ac324c4f02f161be4cd36d127324c6e603fbad94eb0a1fc9a20",
+    "E21_ImGDA复现与超图接入\\run_author.py": "fa0fe002cc22358b228763c6a9d30aaf7417ed4aad2b7a4a0f34bd3b3e0586f3",
+    "E21_ImGDA复现与超图接入\\run_author_pilot50.py": "ca2bca30d02af5168c534ac7f8ce772cc94c81f504ad735ddad203a7f47d9d84",
+    "E21_ImGDA复现与超图接入\\run_author_public200_only.py": "9d3aa9098ed8bb5baf90f5f64399df46fe83deb218402e7229312f974ec40665",
+    "E21_ImGDA复现与超图接入\\run_modern_diagnostic.py": "dec9d8e7d002b160f50f68fb44f0c6fd020b2e8bbc6de7bd62f8d77ec2372297",
+    "E21_ImGDA复现与超图接入\\run_ours.py": "3f61658d9005ee6907399dd316af0847989f7add85edc19d691c156ad0da626a",
+    "E21_ImGDA复现与超图接入\\run_ours_executed.py": "2679ba46d2ff20cbcea08a5c878722d2763bad615d1f7d71d6338ba0a24f5a51",
+    "E21_ImGDA复现与超图接入\\summarize.py": "9aac099ca823f78dbc487db19c2a788a28604b77b42dc27b39e4eebf36da052f",
+    "E21_ImGDA复现与超图接入\\summarize_corrected.py": "f5f5df29e1ae06d0f3780894534942d484f64dbad1984c6c8fa1fbc54907e3b6",
+    "E21_ImGDA复现与超图接入\\summarize_full200.py": "4255da293b5fb553257182b1344c304b61e32372b6dea268933c9259b17e0c0f",
+    "E21_ImGDA复现与超图接入\\summarize_stage1.py": "6f8e0962fa770960b23e70ec2f87c1b7156a834ce7e24a5194baf55f089329a4",
+    "E21_ImGDA复现与超图接入\\verify_fast.py": "c6cb59837f37c667cf502675d228472551cbbe81869b2a8e4c7dec3617fe0d74",
+    "E21_ImGDA复现与超图接入\\verify_resume_step.py": "59670c91bbb283a9d35fbf5af1bffc0df93bb337cb6a1699a8986f2f71a85152",
+    "E21_ImGDA复现与超图接入\\author_diagnostic\\args.py": "f5b6ab61342ffbccba070ae0db4a822d235336adc73d92c9b29dc55cd1188e06",
+    "E21_ImGDA复现与超图接入\\author_diagnostic\\cpu_scatter.py": "6a3bf0b62568eba97ab2b79dafac3aa84f0ca84d4007819a300e48b8445dbba1",
+    "E21_ImGDA复现与超图接入\\author_diagnostic\\diagnose.py": "e5fe69c51b5a5d76487b8e35772dfb72422c9b25fd3f9946e5cc398694d0a479",
+    "E21_ImGDA复现与超图接入\\author_diagnostic\\Models.py": "4c2045cf167a4c115c557417977174574102247a803f87154b750ef4a7fdf0bc",
+    "E21_ImGDA复现与超图接入\\author_diagnostic\\probe.py": "95e61d4de5f2edc9efe25d2884a638e92904b439e5c9d39faf99e0d6a0bfdbe6",
+    "E21_ImGDA复现与超图接入\\author_diagnostic\\probe_modern.py": "c12b87869d9ecc8edf2fa0b37f5f6d8761fdedf14dc1d7bc49598902265cb61b",
+    "E21_ImGDA复现与超图接入\\author_diagnostic\\utils.py": "31c4976def773934a647cba647853b3957d5e288cc288dd5bf1633edacc3c861",
+    "E21_ImGDA复现与超图接入\\author_modern\\args.py": "f5b6ab61342ffbccba070ae0db4a822d235336adc73d92c9b29dc55cd1188e06",
+    "E21_ImGDA复现与超图接入\\author_modern\\cpu_scatter.py": "6a3bf0b62568eba97ab2b79dafac3aa84f0ca84d4007819a300e48b8445dbba1",
+    "E21_ImGDA复现与超图接入\\author_modern\\diagnose.py": "39111d74a5344851b6ef2c250ce4bd677c3b518f944e42746004e95ea3dc1cdd",
+    "E21_ImGDA复现与超图接入\\author_modern\\Models.py": "4c2045cf167a4c115c557417977174574102247a803f87154b750ef4a7fdf0bc",
+    "E21_ImGDA复现与超图接入\\author_modern\\probe.py": "95e61d4de5f2edc9efe25d2884a638e92904b439e5c9d39faf99e0d6a0bfdbe6",
+    "E21_ImGDA复现与超图接入\\author_modern\\probe_modern.py": "c12b87869d9ecc8edf2fa0b37f5f6d8761fdedf14dc1d7bc49598902265cb61b",
+    "E21_ImGDA复现与超图接入\\author_modern\\utils.py": "c809a6100232375567fb06453663ef18136e92faba02831a134101613c88c15f",
+    "E21_ImGDA复现与超图接入\\author_modern\\GNN\\cached_gcn_conv.py": "4c4b95ad417e722bcb804e510aebe2d90f5372a4f43b36ce88c3605297e22fc9",
+    "E21_ImGDA复现与超图接入\\author_modern\\GNN\\ppmi_conv.py": "5fa7e2feb337d82095f877e8bbc0e61e0d57a2a1afb9572835bb2910d2f59c1f",
+    "E21_ImGDA复现与超图接入\\author_modern\\GNN\\__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "E21_ImGDA复现与超图接入\\author_diagnostic\\GNN\\cached_gcn_conv.py": "907a2dbc02ea0764f9832ad4f3616600c38054b015330b44b6be7febc07ee6f6",
+    "E21_ImGDA复现与超图接入\\author_diagnostic\\GNN\\ppmi_conv.py": "8780ba5681f10ff10dfcf7bdc233aa05e1eb66635943d39768666175eebe39f7",
+    "E21_ImGDA复现与超图接入\\author_diagnostic\\GNN\\__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "E21_ImGDA复现与超图接入\\vendor\\torch_geometric\\inspector.py": "dfe17fed94c20b56ca7bb476f171e7291566e337e6535b7304426785e825ae72",
+    "UDAGCN_超图实验\\run_experiment.py": "149f21343165a228e9bac1738146f87952a17fa5d359e5e47fce299a5ae8bb37",
+    "E20_可学习超图融合\\model.py": "114d5983f90a512b98277a54ade684f7258cd2488b590cf2a90de37898cfa459"
+  },
+  "protocols": {
+    "protocol.json": {
+      "direction": "ACMv9 to Citationv1",
+      "IF": 20,
+      "seed": 0,
+      "author_epochs": 200,
+      "our_epochs": 30,
+      "author_variants": [
+        "released_cache",
+        "rebuilt_cache",
+        "rebuilt_null",
+        "rebuilt_hyper"
+      ],
+      "our_variants": [
+        "baseline_ce",
+        "null_ce",
+        "hyper_ce",
+        "baseline_logit",
+        "null_logit",
+        "hyper_logit"
+      ],
+      "author_settings": "public defaults:512x512,Adam lr .01 wd .001,dropout .1,k200,gamma .5; all public losses including existing implementation discrepancies retained",
+      "author_hyper": "source global embedding=(1-eta)*global+eta*H; H encoder shares existing weights,source compensation, original binary+input cosineTop5 groups; eta0/.25; local and target unchanged",
+      "our_settings": "existing modern128-16 attention; Adam .003,source CE only; same source/target graphs; rebuilt source cache; existing Top5 H source fusion .25",
+      "our_improvement": "paper Eq13: CE(logits+log(source counts), source y), inference raw logits; no target labels",
+      "selection": "fixed epoch200 author /30 our, no target-best epoch; author existing eval forward retained solely for RNG schedule, no per-epoch target metrics used",
+      "runtime": "system Python3.14 Torch2.10CPU, copied pure PyG2.6.1 with typing-only compatibility adapter; CPU native scatter replaces extension; equivalent sparse encoder tested output and gradient",
+      "scope": "single pair/seed not full reproduction; 200 epochs predeclared author budget, no seed/IF sweep",
+      "old_evidence": "E18 Torch2.4CPU singlethread also has incorrect graph aggregation; previous short author numbers invalid method evidence",
+      "paper_url": "https://proceedings.neurips.cc/paper_files/paper/2025/file/455b24e256981fb97f7a650993c35c98-Paper-Conference.pdf"
+    },
+    "protocol_continuation200.json": {
+      "reason": "Equal default200 budget across all four author-backbone conditions; continue all three repaired-cache conditions unconditionally from epoch50, retain pilot50. No target-best or early stop.",
+      "epochs": 200,
+      "seed": 0,
+      "variants": [
+        "rebuilt_cache",
+        "rebuilt_null",
+        "rebuilt_hyper"
+      ],
+      "checkpoint_rng": "saved immediately before epoch50 existing target eval; replay exactly once before training51",
+      "start_epoch": 51,
+      "end_epoch": 200,
+      "report": "All final200 results, not best of50/200; separate fixed50 diagnostic table remains.",
+      "runtime_threads_per_process": 2
+    },
+    "protocol_staging.json": {
+      "direction": "ACMv9 to Citationv1",
+      "IF": 20,
+      "seed": 0,
+      "author_epochs": 200,
+      "our_epochs": 30,
+      "author_variants": [
+        "released_cache",
+        "rebuilt_cache",
+        "rebuilt_null",
+        "rebuilt_hyper"
+      ],
+      "our_variants": [
+        "baseline_ce",
+        "null_ce",
+        "hyper_ce",
+        "baseline_logit",
+        "null_logit",
+        "hyper_logit"
+      ],
+      "author_settings": "public defaults:512x512,Adam lr .01 wd .001,dropout .1,k200,gamma .5; all public losses including existing implementation discrepancies retained",
+      "author_hyper": "source global embedding=(1-eta)*global+eta*H; H encoder shares existing weights,source compensation, original binary+input cosineTop5 groups; eta0/.25; local and target unchanged",
+      "our_settings": "existing modern128-16 attention; Adam .003,source CE only; same source/target graphs; rebuilt source cache; existing Top5 H source fusion .25",
+      "our_improvement": "paper Eq13: CE(logits+log(source counts), source y), inference raw logits; no target labels",
+      "selection": "fixed epoch200 author /30 our, no target-best epoch; author existing eval forward retained solely for RNG schedule, no per-epoch target metrics used",
+      "runtime": "system Python3.14 Torch2.10CPU, copied pure PyG2.6.1 with typing-only compatibility adapter; CPU native scatter replaces extension; equivalent sparse encoder tested output and gradient",
+      "scope": "single pair/seed not full reproduction; 200 epochs predeclared author budget, no seed/IF sweep",
+      "old_evidence": "E18 Torch2.4CPU singlethread also has incorrect graph aggregation; previous short author numbers invalid method evidence",
+      "paper_url": "https://proceedings.neurips.cc/paper_files/paper/2025/file/455b24e256981fb97f7a650993c35c98-Paper-Conference.pdf",
+      "staging": "Keep public released-cache ImGDA200 as one budget-matched reproduction attempt; author repairs/hyper only fixed50 diagnostic matched against pinned checkpoint. Stop pending other200 queue after first finishes. No target metrics consulted to choose this budget.",
+      "author_pilot_epochs": 50
+    },
+    "protocol_final.json": {
+      "status": "completed",
+      "dataset": "released ACMv9 to Citationv1",
+      "source_nodes": 4069,
+      "target_nodes": 8935,
+      "source_IF": 20,
+      "seed": 0,
+      "author_epochs": 200,
+      "our_epochs": 30,
+      "author_primary": {
+        "released_cache": "author_results_200",
+        "rebuilt_cache": "author_results_rebuilt200_corrected",
+        "rebuilt_null": "author_results_rebuilt200_corrected",
+        "rebuilt_hyper": "author_results_rebuilt200_corrected"
+      },
+      "our_primary": "our_results_30",
+      "standardized50": "deterministic50",
+      "posthoc200": "deterministic_evaluation_corrected",
+      "primary_report": "summary/最终结论.md",
+      "summary_script": "summarize_corrected.py",
+      "finish_script": "finish_report_corrected.py",
+      "source_cache": "prepared/source_global_rebuilt.pt",
+      "resume_protocol": "resume directly from POST-eval50 RNG; do not replay evaluation at resume; corrected checkpoints store both pre/post eval RNG",
+      "excluded": [
+        "Torch2.4CPU author diagnostic metrics",
+        "author_results_rebuilt200 (extra evaluation at resume shifted RNG)",
+        "summary_rng_shifted_stage2"
+      ],
+      "target_selection": false,
+      "git_commit": false,
+      "git_push": false,
+      "valid_model_configurations": 10,
+      "nominal_valid_epoch_updates": 980,
+      "snapshots50_are_not_independent_seeds": true,
+      "seconds_metadata_note": "For resumed files seconds counts this execution stage (51-200), not total200 training wall time"
+    }
+  },
+  "final_checks": [
+    {
+      "variant": "rebuilt_cache",
+      "epochs": 200,
+      "optimizer_steps": [
+        200.0
+      ],
+      "history_rows": 200,
+      "pre_eval_rng_saved": true
+    },
+    {
+      "variant": "rebuilt_null",
+      "epochs": 200,
+      "optimizer_steps": [
+        200.0
+      ],
+      "history_rows": 200,
+      "pre_eval_rng_saved": true
+    },
+    {
+      "variant": "rebuilt_hyper",
+      "epochs": 200,
+      "optimizer_steps": [
+        200.0
+      ],
+      "history_rows": 200,
+      "pre_eval_rng_saved": true
+    }
+  ],
+  "state": "complete; corrected primary only"
+}

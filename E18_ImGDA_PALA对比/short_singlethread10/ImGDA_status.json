@@ -1,0 +1,8 @@
+{
+  "method": "ImGDA",
+  "returncode": 0,
+  "epochs": 10,
+  "seconds": 118.86924481391907,
+  "scope": "fixed10 single-seed bounded feasibility; no paper ranking",
+  "pala_original_loss_restored": true
+}

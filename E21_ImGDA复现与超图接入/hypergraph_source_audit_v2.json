@@ -1,0 +1,54 @@
+{
+  "stats": {
+    "adj_edges": 6098,
+    "generator_edges": 10162,
+    "total_hyperedges": 10162,
+    "incidences": 36580,
+    "leaders": {},
+    "mean_size": 3.5996851921081543,
+    "max_size": 6
+  },
+  "mean_group_majority_fraction": 0.802433904087122,
+  "pure_group_fraction": 0.5195827592993505,
+  "by_group_size": {
+    "2": {
+      "count": 6098,
+      "majority_fraction": 0.9003771728435552,
+      "pure_fraction": 0.8007543456871106
+    },
+    "6": {
+      "count": 4064,
+      "majority_fraction": 0.6554708005249344,
+      "pure_fraction": 0.09768700787401575
+    }
+  },
+  "per_source_class": [
+    {
+      "class_id": 0,
+      "source_count": 491,
+      "mean_same_class_fraction_in_H_neighborhood": 0.28561526121790815
+    },
+    {
+      "class_id": 1,
+      "source_count": 2198,
+      "mean_same_class_fraction_in_H_neighborhood": 0.6105743526379206
+    },
+    {
+      "class_id": 2,
+      "source_count": 1039,
+      "mean_same_class_fraction_in_H_neighborhood": 0.4028488378529136
+    },
+    {
+      "class_id": 3,
+      "source_count": 109,
+      "mean_same_class_fraction_in_H_neighborhood": 0.28183671597892024
+    },
+    {
+      "class_id": 4,
+      "source_count": 232,
+      "mean_same_class_fraction_in_H_neighborhood": 0.21612701648271343
+    }
+  ],
+  "source_edge_homophily": 0.8007543456871106,
+  "warning": "Source labels used only for posthoc audit; construction passed all-zero dummy labels. Size2 groups are original binary edges; size6 are generated Top5 groups."
+}

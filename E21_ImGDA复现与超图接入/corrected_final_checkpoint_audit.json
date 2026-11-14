@@ -1,0 +1,29 @@
+[
+  {
+    "variant": "rebuilt_cache",
+    "epochs": 200,
+    "optimizer_steps": [
+      200.0
+    ],
+    "history_rows": 200,
+    "pre_eval_rng_saved": true
+  },
+  {
+    "variant": "rebuilt_null",
+    "epochs": 200,
+    "optimizer_steps": [
+      200.0
+    ],
+    "history_rows": 200,
+    "pre_eval_rng_saved": true
+  },
+  {
+    "variant": "rebuilt_hyper",
+    "epochs": 200,
+    "optimizer_steps": [
+      200.0
+    ],
+    "history_rows": 200,
+    "pre_eval_rng_saved": true
+  }
+]

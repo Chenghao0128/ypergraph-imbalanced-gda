@@ -1,0 +1,35 @@
+{
+  "torch": "2.4.0+cpu",
+  "tests": [
+    {
+      "size": 8,
+      "input_max": 2.1152193546295166,
+      "prototype_max": 1.5091077089309692,
+      "python_input_norm": 2.935931321940497,
+      "torch_input_norm": 2.935931444168091,
+      "python_normalized_norm": 0.9999999706665371,
+      "torch_normalized_norm": 0.9999999403953552,
+      "python_normalized_sum": -1.3124182671308517,
+      "torch_normalized_sum": -1.3124182224273682,
+      "broadcast_expected": 0.7432454302686411,
+      "einsum_value": 0.7432454228401184,
+      "expanded_value": 0.7432454228401184,
+      "all_ones_sum": 8.0
+    },
+    {
+      "size": 512,
+      "input_max": 4.1014933586120605,
+      "prototype_max": 3.0973734855651855,
+      "python_input_norm": 23.294746802177578,
+      "torch_input_norm": 23.294748306274414,
+      "python_normalized_norm": 0.9999999350620821,
+      "torch_normalized_norm": 0.9999998807907104,
+      "python_normalized_sum": 1.4814761710149469,
+      "torch_normalized_sum": 1.4814763069152832,
+      "broadcast_expected": 1.21224357377193,
+      "einsum_value": 1.212243676185608,
+      "expanded_value": 1.212243676185608,
+      "all_ones_sum": 512.0
+    }
+  ]
+}

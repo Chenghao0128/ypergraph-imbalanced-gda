@@ -1,0 +1,59 @@
+{
+  "date": "2026-11-08",
+  "pairs": [
+    [
+      "acm",
+      "citation"
+    ],
+    [
+      "citation",
+      "acm"
+    ],
+    [
+      "dblp",
+      "citation"
+    ],
+    [
+      "citation",
+      "dblp"
+    ]
+  ],
+  "seeds": [
+    200,
+    201,
+    202
+  ],
+  "epochs": 200,
+  "variants": [
+    "baseline",
+    "null",
+    "source_static",
+    "both_static",
+    "both_reliable",
+    "both_dynamic"
+  ],
+  "losses": [
+    "source",
+    "full"
+  ],
+  "training_count": 144,
+  "data": "ASN single-label subsets: ACM8779 Citation8769 DBLP5469, 6775 common features, five aligned classes; NOT original six-class UDAGCN data",
+  "source_sampling": "fixed seed200 IF20; training and PPMI seed200/201/202",
+  "model_selection": "fixed epoch200; target truth evaluation only; no tuning",
+  "loss": "source CE; full adds original domain adversarial and target entropy schedules; no mean penalty or weight decay",
+  "eta": 0.25,
+  "k": 5,
+  "dynamic_updates": [
+    51,
+    76,
+    101,
+    126,
+    151,
+    176
+  ],
+  "reliable": "remove cosine<=0 members from feature Top5; original edges retained",
+  "controls_pending": [
+    "ordinary added edges",
+    "random updates"
+  ]
+}

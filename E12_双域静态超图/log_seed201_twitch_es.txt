@@ -1,0 +1,4 @@
+DONE twitch_es_to_twitch_pt_source_null target 54.22 source_fit 79.84 sec 76.4
+DONE twitch_es_to_twitch_pt_source_generator target 56.3 source_fit 84.1 sec 72.9
+DONE twitch_es_to_twitch_pt_full_null target 25.78 source_fit 54.73 sec 75.9
+DONE twitch_es_to_twitch_pt_full_generator target 39.71 source_fit 67.03 sec 82.5

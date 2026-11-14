@@ -1,0 +1,211 @@
+{
+  "hypergraph_updates": [],
+  "source": "citation",
+  "target": "acm",
+  "seed": 201,
+  "variant": "both_static",
+  "recipe": "full",
+  "imbalance_setting": 20,
+  "source_counts": [
+    2251,
+    1064,
+    503,
+    112,
+    238
+  ],
+  "tail_classes_from_source": [
+    2,
+    3,
+    4
+  ],
+  "metrics": {
+    "accuracy": 0.20093404715799065,
+    "macro_f1": 0.0671412030542001,
+    "balanced_accuracy": 0.1999976091065357,
+    "per_class_recall": [
+      0.0005549389567147614,
+      0.0,
+      0.0,
+      0.0,
+      0.9994331065759637
+    ],
+    "source_tail_recall": 0.33314436885865456,
+    "predicted_counts": [
+      4,
+      0,
+      0,
+      1,
+      8774
+    ]
+  },
+  "all_metrics": {
+    "source_train": {
+      "accuracy": 0.994721689059501,
+      "macro_f1": 0.991419413484459,
+      "balanced_accuracy": 0.990871755699842,
+      "per_class_recall": [
+        0.9977787649933363,
+        0.9924812030075187,
+        0.9940357852882704,
+        0.9910714285714286,
+        0.9789915966386554
+      ],
+      "source_tail_recall": 0.9880329368327848,
+      "predicted_counts": [
+        2252,
+        1066,
+        503,
+        113,
+        234
+      ]
+    },
+    "source_without_h": {
+      "accuracy": 0.9875239923224568,
+      "macro_f1": 0.9854049712190325,
+      "balanced_accuracy": 0.9886380047999339,
+      "per_class_recall": [
+        0.989782318969347,
+        0.9821428571428571,
+        0.9880715705765407,
+        1.0,
+        0.9831932773109243
+      ],
+      "source_tail_recall": 0.9904216159624885,
+      "predicted_counts": [
+        2237,
+        1071,
+        508,
+        115,
+        237
+      ]
+    },
+    "target": {
+      "accuracy": 0.20093404715799065,
+      "macro_f1": 0.0671412030542001,
+      "balanced_accuracy": 0.1999976091065357,
+      "per_class_recall": [
+        0.0005549389567147614,
+        0.0,
+        0.0,
+        0.0,
+        0.9994331065759637
+      ],
+      "source_tail_recall": 0.33314436885865456,
+      "predicted_counts": [
+        4,
+        0,
+        0,
+        1,
+        8774
+      ]
+    },
+    "target_without_h": {
+      "accuracy": 0.2019592208679804,
+      "macro_f1": 0.0692025953189143,
+      "balanced_accuracy": 0.20099649922862226,
+      "per_class_recall": [
+        0.005549389567147614,
+        0.0,
+        0.0,
+        0.0,
+        0.9994331065759637
+      ],
+      "source_tail_recall": 0.33314436885865456,
+      "predicted_counts": [
+        16,
+        1,
+        0,
+        1,
+        8761
+      ]
+    },
+    "target_with_h": {
+      "accuracy": 0.20093404715799065,
+      "macro_f1": 0.0671412030542001,
+      "balanced_accuracy": 0.1999976091065357,
+      "per_class_recall": [
+        0.0005549389567147614,
+        0.0,
+        0.0,
+        0.0,
+        0.9994331065759637
+      ],
+      "source_tail_recall": 0.33314436885865456,
+      "predicted_counts": [
+        4,
+        0,
+        0,
+        1,
+        8774
+      ]
+    }
+  },
+  "history": [
+    {
+      "epoch": 1,
+      "source_ce": 1.5663565397262573,
+      "domain_ce": 1.3898773193359375,
+      "target_entropy": 1.6013767719268799
+    },
+    {
+      "epoch": 25,
+      "source_ce": 0.33048659563064575,
+      "domain_ce": 1.0245376825332642,
+      "target_entropy": 1.069451093673706
+    },
+    {
+      "epoch": 50,
+      "source_ce": 0.11031784862279892,
+      "domain_ce": 1.70025634765625,
+      "target_entropy": 0.5790632367134094
+    },
+    {
+      "epoch": 75,
+      "source_ce": 0.07767371833324432,
+      "domain_ce": 6.183495044708252,
+      "target_entropy": 0.3123970925807953
+    },
+    {
+      "epoch": 100,
+      "source_ce": 0.07976076006889343,
+      "domain_ce": 3.5070557594299316,
+      "target_entropy": 0.2564033269882202
+    },
+    {
+      "epoch": 125,
+      "source_ce": 0.04390903562307358,
+      "domain_ce": 0.1673564612865448,
+      "target_entropy": 0.05019290745258331
+    },
+    {
+      "epoch": 150,
+      "source_ce": 0.034776486456394196,
+      "domain_ce": 0.13925370573997498,
+      "target_entropy": 0.016469210386276245
+    },
+    {
+      "epoch": 175,
+      "source_ce": 0.028888212516903877,
+      "domain_ce": 0.0635831281542778,
+      "target_entropy": 0.007588638458400965
+    },
+    {
+      "epoch": 200,
+      "source_ce": 0.02624383196234703,
+      "domain_ce": 0.04750411584973335,
+      "target_entropy": 0.005533196032047272
+    }
+  ],
+  "loss_recipe": "full / no mean / diagnostic",
+  "epochs": 200,
+  "eta": 0.25,
+  "seconds": 118.78230381011963,
+  "initial_parameter_sha256": "3f1d0c5d111324bba81d0e41fd7eddf22c28b7b5fc23b001341fa1ef3181706f",
+  "source_index_sha256": "00bfbf9d7d4c87a7a1d12a273f1055f3aaf516d04246b2b2f9bb8baf1e2dd5e7",
+  "training_code_sha256": "ac3064dc3a76784b55bafcf0e773b8c223ce7a49d3776cc515516bd4917425b9",
+  "core_sha256": "149f21343165a228e9bac1738146f87952a17fa5d359e5e47fce299a5ae8bb37",
+  "protocol_sha256": "406ca94bb1375d1834473763d69529bcca43edb8b9dd9c7672cb69782b57d427",
+  "full_loss_replay_passed": false,
+  "source_metrics_scope": "training fit only; no source held-out validation",
+  "target_h_scope": "baseline: no H forward; null: eta0; source_static: source H only; other variants: label-free two-domain H"
+}

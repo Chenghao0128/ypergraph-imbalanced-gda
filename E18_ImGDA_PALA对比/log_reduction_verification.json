@@ -1,0 +1,6 @@
+{
+  "value_error": 0.0,
+  "max_gradient_error": 4.163336342344337e-17,
+  "large_input_finite": true,
+  "identity": "log(1+(sumexp(a)+sumexp(b))*(sumexp(c)+sumexp(d))) = softplus(logaddexp(LSE(a),LSE(b))+logaddexp(LSE(c),LSE(d)))"
+}

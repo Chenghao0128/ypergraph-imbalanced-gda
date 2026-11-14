@@ -1,0 +1,29 @@
+[
+  {
+    "mode": "baseline",
+    "probability_metrics_pass": true,
+    "source_hash": "cd814b624f36abf14c894be4c61dd013afd745cd34e486edd6c2b8950f005338"
+  },
+  {
+    "mode": "null",
+    "probability_metrics_pass": true,
+    "source_hash": "cd814b624f36abf14c894be4c61dd013afd745cd34e486edd6c2b8950f005338"
+  },
+  {
+    "mode": "fixed025",
+    "probability_metrics_pass": true,
+    "source_hash": "cd814b624f36abf14c894be4c61dd013afd745cd34e486edd6c2b8950f005338"
+  },
+  {
+    "mode": "learned",
+    "probability_metrics_pass": true,
+    "source_hash": "cd814b624f36abf14c894be4c61dd013afd745cd34e486edd6c2b8950f005338"
+  },
+  {
+    "initialization_equal": true,
+    "source_sampling_equal": true
+  },
+  {
+    "source_probabilities_and_fit_pass": true
+  }
+]

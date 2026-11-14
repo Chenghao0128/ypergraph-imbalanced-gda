@@ -1,0 +1,13 @@
+{
+  "failure": "Original PALA contrastive reduction has nonfinite loss in first smoke training; evidence smoke_v2/PALA.log",
+  "change": "runtime_v3/PALA only: log-domain algebraically equivalent scalar prototype contrastive reduction",
+  "preserved": [
+    "dim=1 normalization of 3D tensors",
+    "scalar summation over all logits",
+    "released prototype broadcasting",
+    "dropout and RNG",
+    "all loss coefficients"
+  ],
+  "validation": "test_log_reduction.py value and gradient checks before retry",
+  "outputs": "smoke_v3 and initial_*_results_v3, no old files overwritten"
+}

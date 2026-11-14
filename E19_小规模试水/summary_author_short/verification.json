@@ -1,0 +1,7 @@
+{
+  "author_trainings": 2,
+  "hypergraph_trainings": 8,
+  "epochs": 10,
+  "same_source_indices": true,
+  "finite_losses_and_logits": true
+}

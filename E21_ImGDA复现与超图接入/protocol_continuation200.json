@@ -1,0 +1,15 @@
+{
+  "reason": "Equal default200 budget across all four author-backbone conditions; continue all three repaired-cache conditions unconditionally from epoch50, retain pilot50. No target-best or early stop.",
+  "epochs": 200,
+  "seed": 0,
+  "variants": [
+    "rebuilt_cache",
+    "rebuilt_null",
+    "rebuilt_hyper"
+  ],
+  "checkpoint_rng": "saved immediately before epoch50 existing target eval; replay exactly once before training51",
+  "start_epoch": 51,
+  "end_epoch": 200,
+  "report": "All final200 results, not best of50/200; separate fixed50 diagnostic table remains.",
+  "runtime_threads_per_process": 2
+}

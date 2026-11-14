@@ -1,0 +1,103 @@
+{
+  "anchor_argument_effect_test": {
+    "prototypes_equal_despite_different_anchor_sets": true,
+    "actual_prototypes": [
+      [
+        4.0,
+        5.0,
+        6.0,
+        7.0
+      ],
+      [
+        16.0,
+        17.0,
+        18.0,
+        19.0
+      ]
+    ],
+    "anchor_set_A": [
+      0,
+      3
+    ],
+    "anchor_set_B": [
+      2,
+      5
+    ]
+  },
+  "full_counts": [
+    1916,
+    2767,
+    2110,
+    803,
+    1764
+  ],
+  "sampled_counts": [
+    491,
+    2198,
+    1039,
+    109,
+    232
+  ],
+  "public_temperature": [
+    0.8462233543395996,
+    1.0,
+    0.8812793493270874,
+    0.6451029777526855,
+    0.8187568187713623
+  ],
+  "sampled_temperature": [
+    0.6116924285888672,
+    1.0,
+    0.7363512516021729,
+    0.5247952938079834,
+    0.5527752637863159
+  ],
+  "code_paper_differences": [
+    {
+      "item": "attention fusion",
+      "paper": "Eq5/6 learned local/global attention",
+      "code": "no attention parameter; target_embedding=local+global; classifier uses global only"
+    },
+    {
+      "item": "prototype anchors",
+      "paper": "prototype mean over selected degree anchors",
+      "code": "calculate_prototypes ignores anchor_nodes, averages all source nodes of class"
+    },
+    {
+      "item": "classification compensation",
+      "paper": "Eq13 CE(logits+log Nc)",
+      "code": "trainable per-source-node embedding compensation initialized Normal(-1,1), ordinary CE; not same formula"
+    },
+    {
+      "item": "temperature counts",
+      "paper": "Nc current imbalanced source counts",
+      "code": "main.train uses label (full source y), not labels (sampled source)"
+    },
+    {
+      "item": "cross branch denominator",
+      "paper": "Eq9 contrasts class prototypes",
+      "code": "prototype query contrasts against all source node embeddings; denominator sums nodes"
+    },
+    {
+      "item": "cross domain loss",
+      "paper": "Eq11 compares fused prototypes including negative classes",
+      "code": "normalizes similarities only among same-pseudo-class source anchors and divides mean again by target class size"
+    },
+    {
+      "item": "evaluation dropout",
+      "paper": "not detailed",
+      "code": "nn.Dropout in Python list remains training=True after encoder.eval()"
+    },
+    {
+      "item": "selection",
+      "paper": "5-run reported aggregate; exact selection not explicit in text inspected",
+      "code": "public main selects max target micro-F1 epoch; current experiments fixed final epoch"
+    },
+    {
+      "item": "global weights",
+      "paper": "Eq3 max(logPMI,0)",
+      "code": "norm() keeps signed PMI; provided cache has negative normalized weights"
+    }
+  ],
+  "limitations": "These are auditable public-code/paper discrepancies, not proven separate causes of metric gap; only controlled experiments can establish their effects."
+}

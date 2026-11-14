@@ -1,0 +1,15 @@
+Archive E11-E21 research and corrected ImGDA reproduction
+
+Preserve completed studies, partial E11/E12 evidence, training scripts,
+per-class metrics, predictions, visualizations, verification and handoff.
+
+Record the valid IF20 ACMv9-to-Citationv1 single-seed ImGDA result:
+76.13% Accuracy / 73.26% Macro-F1 at fixed epoch200 with rebuilt cache.
+Include matched hypergraph controls and source-class-count loss trials.
+
+Keep invalid Torch2.4CPU and shifted-resume evidence clearly separated
+from the corrected primary results. Preserve source-index and code hashes.
+
+Exclude the local Python runtime, dense graph packages and large model
+weights; retain a local-artifact inventory and selected SHA256 hashes.
+Archive the small corrected source cache, its metadata and source indices.

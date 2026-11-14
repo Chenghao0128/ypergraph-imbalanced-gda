@@ -1,0 +1,20 @@
+{
+  "source": {
+    "nodes": 4069,
+    "local_unique": 12196,
+    "cached_global_unique": 72720,
+    "direct_edge_coverage": 0.006969498196129879,
+    "permuted_coverage": 0.005001639881928501,
+    "negative_global_norm_count": 174,
+    "global_norm_count": 72720
+  },
+  "target": {
+    "nodes": 8935,
+    "local_unique": 30196,
+    "cached_global_unique": 226990,
+    "direct_edge_coverage": 0.9828454099880779,
+    "permuted_coverage": 0.0026493575307987814,
+    "negative_global_norm_count": 561,
+    "global_norm_count": 226990
+  }
+}

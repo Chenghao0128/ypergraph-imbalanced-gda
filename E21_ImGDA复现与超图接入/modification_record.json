@@ -1,0 +1,16 @@
+{
+  "author_snapshot_commit": "d4237cdb142a4618057090b6d23af0ff85aa6ae9",
+  "source": "https://github.com/maxin88scu/ImGDA",
+  "portability": [
+    "CPU .to(x.device) replacing hardcoded CUDA",
+    "native sum scatter adapter, same mathematical operation",
+    "CPU pickle tensor storage remap",
+    "PyG typing representation shim for Python3.14, no propagation formula changes"
+  ],
+  "execution": [
+    "FastEncoder sparse inputs/propagation verified output/gradient and first10 training parity",
+    "Fixed final epoch, no target-best",
+    "Public unregistered Dropout behavior retained in training/eval loop; separate deterministic posthoc evaluation planned"
+  ],
+  "algorithm": "Public losses and existing semantic discrepancies preserved for author baseline; rebuilt cache is separate factor; source-H mixture separate factor; our class-count loss uses paperEq13, not a claimed public-code formula."
+}

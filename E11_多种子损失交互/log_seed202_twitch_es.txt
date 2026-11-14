@@ -1,0 +1,7 @@
+DONE twitch_es_to_twitch_pt_source_null target 59.03 source_fit 86.75 sec 53.2
+DONE twitch_es_to_twitch_pt_source_generator target 47.69 source_fit 85.91 sec 55.8
+DONE twitch_es_to_twitch_pt_adversarial_null target 58.49 source_fit 65.87 sec 59.7
+DONE twitch_es_to_twitch_pt_adversarial_generator target 39.7 source_fit 73.31 sec 60.6
+DONE twitch_es_to_twitch_pt_entropy_null target 39.71 source_fit 83.71 sec 61.0
+DONE twitch_es_to_twitch_pt_entropy_generator target 39.66 source_fit 87.0 sec 60.8
+DONE twitch_es_to_twitch_pt_full_null target 39.7 source_fit 63.76 sec 66.8

@@ -1,0 +1,18 @@
+{
+  "bug": "checkpoint is saved AFTER evaluation, not before. Prior resume added one extra evaluation and therefore shifted dropout RNG.",
+  "affected": "author_results_rebuilt200 three conditions; retained as RNG-schedule diagnostic, excluded from strict paired primary comparison",
+  "unaffected": [
+    "author_results_200/released_cache",
+    "our_results_30",
+    "author_pilot50 trained weights"
+  ],
+  "repair": "resume directly from original50 post-eval RNG to epoch51; new directory author_results_rebuilt200_corrected; save both pre/post evaluation RNG for exact replay",
+  "epochs": 200,
+  "all_variants": [
+    "rebuilt_cache",
+    "rebuilt_null",
+    "rebuilt_hyper"
+  ],
+  "selection": "All three rerun for code correctness, not target score; no choice between old and new by score",
+  "pilot50_note": "Pinned public-cache50 extraction also used post-eval RNG; it was an additional stochastic evaluation of fixed50 weights, not exact original eval. Use new deterministic50 check for the cache-only comparison."
+}

@@ -1,0 +1,59 @@
+--- author_reference/utils.py
++++ author_modern/utils.py
+@@ -7,7 +7,7 @@
+ import torch
+ import os.path as osp
+ import numpy as np
+-from torch_scatter import scatter_add
++from cpu_scatter import scatter_add
+ import torch_geometric
+ import torch.nn.functional as F
+ 
+--- author_reference/GNN/cached_gcn_conv.py
++++ author_modern/GNN/cached_gcn_conv.py
+@@ -1,6 +1,6 @@
+ import torch
+ from torch.nn import Parameter
+-from torch_scatter import scatter_add
++from cpu_scatter import scatter_add
+ from torch_geometric.nn.conv import MessagePassing
+ from torch_geometric.utils import add_remaining_self_loops
+ 
+@@ -128,7 +128,7 @@
+         # with open('tmp/' + cache_name + '.pkl', 'wb') as f:
+         #     pickle.dump(self.cache_dict[cache_name], f)
+ 
+-        self.weight = self.weight.to('cuda')
++        self.weight = self.weight.to(x.device)
+         x = torch.matmul(x, self.weight)
+         if use_ppmi:
+             if not cache_name in self.cache_dict:
+@@ -144,14 +144,14 @@
+                         pickle.dump(self.cache_dict[cache_name],f)
+             else:
+                 edge_index, norm = self.cache_dict[cache_name]
+-            edge_index=edge_index.to('cuda')
+-            norm = norm.to('cuda')
++            edge_index=edge_index.to(x.device)
++            norm = norm.to(x.device)
+             return self.propagate(edge_index, x=x, norm=norm)
+         else:
+             edge_index, norm = self.norm2(edge_index, x.size(0), edge_weight,
+                                          self.improved, x.dtype)
+-            edge_index=edge_index.to('cuda')
+-            norm = norm.to('cuda')
++            edge_index=edge_index.to(x.device)
++            norm = norm.to(x.device)
+             return self.propagate(edge_index, x=x, norm=norm)
+ 
+         # print("cached_gcn/edge_index_device:",edge_index.device)
+--- author_reference/GNN/ppmi_conv.py
++++ author_modern/GNN/ppmi_conv.py
+@@ -1,6 +1,6 @@
+ from collections import Counter
+ import torch
+-from torch_scatter import scatter_add
++from cpu_scatter import scatter_add
+ from torch_geometric.utils import add_remaining_self_loops
+ import numpy as np
+ from tqdm import tqdm

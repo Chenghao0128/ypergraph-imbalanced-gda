@@ -1,0 +1,13 @@
+{
+  "method": "PALA",
+  "changes": [
+    "CPU hardcoding portability",
+    "CPU remap serialized tensor storage",
+    "seed0 before deterministic data preparation",
+    "fixed final epoch replaces target-best epoch",
+    "capture existing forward logits without extra RNG",
+    "source-defined class count for PALA ELR"
+  ],
+  "original_main_sha256": "c723718de57b8894d1895de820ab8030fa18c04c08d70230f90db25efdfb1e6c",
+  "adapted_main_sha256": "94e01884dede008afcb5e6fe8fc18d2539c810564dc8a6535d3dd18d08693b15"
+}

@@ -1,0 +1,17 @@
+{
+  "source_features_match_author_subset": true,
+  "source_labels_match_author_subset": true,
+  "source_edges_match_author_induced_graph": true,
+  "target_features_match_author": true,
+  "target_labels_match_author": true,
+  "target_edges_match_author": true,
+  "source_nodes": 4069,
+  "target_nodes": 8935,
+  "source_counts": [
+    491,
+    2198,
+    1039,
+    109,
+    232
+  ]
+}

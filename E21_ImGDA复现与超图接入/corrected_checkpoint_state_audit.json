@@ -1,0 +1,32 @@
+[
+  {
+    "variant": "rebuilt_cache",
+    "checkpoint_epoch": 100,
+    "optimizer_steps": [
+      100.0
+    ],
+    "state_finite": true,
+    "pre_post_eval_rng_differ": true,
+    "initial_hash": "df09e6d444537e859fba6f49e3b571169076a85adc8ba3ef22079f0eb0b0db37"
+  },
+  {
+    "variant": "rebuilt_null",
+    "checkpoint_epoch": 75,
+    "optimizer_steps": [
+      75.0
+    ],
+    "state_finite": true,
+    "pre_post_eval_rng_differ": true,
+    "initial_hash": "df09e6d444537e859fba6f49e3b571169076a85adc8ba3ef22079f0eb0b0db37"
+  },
+  {
+    "variant": "rebuilt_hyper",
+    "checkpoint_epoch": 75,
+    "optimizer_steps": [
+      75.0
+    ],
+    "state_finite": true,
+    "pre_post_eval_rng_differ": true,
+    "initial_hash": "df09e6d444537e859fba6f49e3b571169076a85adc8ba3ef22079f0eb0b0db37"
+  }
+]

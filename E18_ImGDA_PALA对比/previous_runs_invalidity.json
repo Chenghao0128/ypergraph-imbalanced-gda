@@ -1,0 +1,12 @@
+{
+  "date": "2026-11-13",
+  "status": "prior Torch2.4CPU two-thread runs invalid as model-performance evidence",
+  "evidence": "E19 thread_check_2.4.0_cpu_2.json: all-ones row sums wrong; three repeats sizes100x512/200x512. One thread passes, Torch2.10 two threads passes.",
+  "affected": [
+    "E18 ImGDA200-epoch target9.91 result",
+    "E18 interrupted ImGDA reverse28 epochs",
+    "E18 PALA prototype-inf smoke diagnostics"
+  ],
+  "action": "retain all files; exclude from comparative method conclusions; first restore PALA original formula in new single-thread runtime and run2epochs",
+  "scope": "local environment issue, not a general claim about PyTorch or author code"
+}

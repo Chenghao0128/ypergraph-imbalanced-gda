@@ -1,0 +1,88 @@
+{
+  "acm": {
+    "matched_rows": 3686,
+    "labels_agreement": 1.0,
+    "feature_nonzero_differences": 0,
+    "feature_max_abs_difference": 0.0,
+    "label_crosstab": [
+      [
+        467,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        1845,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        1035,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        107,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        232
+      ]
+    ]
+  },
+  "citation": {
+    "matched_rows": 8769,
+    "labels_agreement": 1.0,
+    "feature_nonzero_differences": 0,
+    "feature_max_abs_difference": 0.0,
+    "label_crosstab": [
+      [
+        2251,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        2190,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        1999,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        673,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        1656
+      ]
+    ]
+  }
+}

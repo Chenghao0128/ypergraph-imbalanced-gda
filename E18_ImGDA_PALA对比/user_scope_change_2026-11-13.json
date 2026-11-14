@@ -1,0 +1,6 @@
+{
+  "reason": "User requests small trial and broad picture before full experiments",
+  "stopped": "Citationv1\u2192ACMv9 IF20 seed0 interrupted after28 recorded losses; coordinator stopped to prevent queued full runs",
+  "preserved": "all original results, interrupted logs, smoke failures retained",
+  "next": "one direction ACMv9\u2192Citationv1 IF20 seed0; diagnose then bounded short runs, no automatic IF/multiseed expansion"
+}

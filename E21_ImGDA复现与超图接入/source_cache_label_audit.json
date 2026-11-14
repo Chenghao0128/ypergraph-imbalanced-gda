@@ -1,0 +1,12 @@
+{
+  "released_source_cache": {
+    "nonself_same_class_fraction": 0.4055294169057989,
+    "positive_mass_same_class_fraction": 0.3931436240673065,
+    "nonself_edges": 68651
+  },
+  "rebuilt_source_cache": {
+    "nonself_same_class_fraction": 0.739717753815332,
+    "positive_mass_same_class_fraction": 0.7848096489906311,
+    "nonself_edges": 67884
+  }
+}

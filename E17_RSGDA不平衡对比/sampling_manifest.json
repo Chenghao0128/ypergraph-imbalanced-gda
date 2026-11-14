@@ -1,0 +1,542 @@
+[
+  {
+    "graph": "airport_brazil",
+    "seed": 200,
+    "requested_IF": 1,
+    "actual_IF": 1.0,
+    "visible_counts": [
+      8,
+      8,
+      8,
+      8
+    ],
+    "label_budget": 32,
+    "source_label_index_sha256": "c344c77301f27acfb35ea02695e7abf1133a1ef94199890aa6748c405c604284",
+    "source_y_sha256": "fd673706f0b9a27a23aa907549a7e006bea2dbab1f5cf3667549edcc0a1093ee"
+  },
+  {
+    "graph": "airport_brazil",
+    "seed": 201,
+    "requested_IF": 1,
+    "actual_IF": 1.0,
+    "visible_counts": [
+      8,
+      8,
+      8,
+      8
+    ],
+    "label_budget": 32,
+    "source_label_index_sha256": "e39462c11e42cd92b186bc49d20ebfc1d2ebdd5f9b25469b4a0c4050e6e8f781",
+    "source_y_sha256": "fd673706f0b9a27a23aa907549a7e006bea2dbab1f5cf3667549edcc0a1093ee"
+  },
+  {
+    "graph": "airport_brazil",
+    "seed": 202,
+    "requested_IF": 1,
+    "actual_IF": 1.0,
+    "visible_counts": [
+      8,
+      8,
+      8,
+      8
+    ],
+    "label_budget": 32,
+    "source_label_index_sha256": "6b3d1d7c99aa79775dc9c9a6d4330e5e9f4a39d5020d4385a2e4d8338c30fb33",
+    "source_y_sha256": "fd673706f0b9a27a23aa907549a7e006bea2dbab1f5cf3667549edcc0a1093ee"
+  },
+  {
+    "graph": "airport_brazil",
+    "seed": 200,
+    "requested_IF": 5,
+    "actual_IF": 5.0,
+    "visible_counts": [
+      9,
+      5,
+      3,
+      15
+    ],
+    "label_budget": 32,
+    "source_label_index_sha256": "2ad452d998c751ed23dd055a166df3088774627e23cba99288ad94bfbad81850",
+    "source_y_sha256": "fd673706f0b9a27a23aa907549a7e006bea2dbab1f5cf3667549edcc0a1093ee"
+  },
+  {
+    "graph": "airport_brazil",
+    "seed": 201,
+    "requested_IF": 5,
+    "actual_IF": 5.0,
+    "visible_counts": [
+      9,
+      5,
+      3,
+      15
+    ],
+    "label_budget": 32,
+    "source_label_index_sha256": "31e6e315e9e6b404150104d9c4292fc6eb03184561e094c5868164f551d5ea60",
+    "source_y_sha256": "fd673706f0b9a27a23aa907549a7e006bea2dbab1f5cf3667549edcc0a1093ee"
+  },
+  {
+    "graph": "airport_brazil",
+    "seed": 202,
+    "requested_IF": 5,
+    "actual_IF": 5.0,
+    "visible_counts": [
+      9,
+      5,
+      3,
+      15
+    ],
+    "label_budget": 32,
+    "source_label_index_sha256": "696c510dcd7a532483911b725703bff97a68699e7a58261b72dd2174b42c4a70",
+    "source_y_sha256": "fd673706f0b9a27a23aa907549a7e006bea2dbab1f5cf3667549edcc0a1093ee"
+  },
+  {
+    "graph": "airport_brazil",
+    "seed": 200,
+    "requested_IF": 10,
+    "actual_IF": 9.0,
+    "visible_counts": [
+      8,
+      4,
+      2,
+      18
+    ],
+    "label_budget": 32,
+    "source_label_index_sha256": "45a4c71968d84a1690d7633fb2a7e2ee50f89b0a74cf851fce33ec9c633dab95",
+    "source_y_sha256": "fd673706f0b9a27a23aa907549a7e006bea2dbab1f5cf3667549edcc0a1093ee"
+  },
+  {
+    "graph": "airport_brazil",
+    "seed": 201,
+    "requested_IF": 10,
+    "actual_IF": 9.0,
+    "visible_counts": [
+      8,
+      4,
+      2,
+      18
+    ],
+    "label_budget": 32,
+    "source_label_index_sha256": "c9eaa47b1a6f21f498c184e8a55896502eff7a7724345e92e6bf019eb19c2e1f",
+    "source_y_sha256": "fd673706f0b9a27a23aa907549a7e006bea2dbab1f5cf3667549edcc0a1093ee"
+  },
+  {
+    "graph": "airport_brazil",
+    "seed": 202,
+    "requested_IF": 10,
+    "actual_IF": 9.0,
+    "visible_counts": [
+      8,
+      4,
+      2,
+      18
+    ],
+    "label_budget": 32,
+    "source_label_index_sha256": "b8d0c369fec85c2c585aa3a336dbcff0ee32e5c9e536964ae39e45ad3922e878",
+    "source_y_sha256": "fd673706f0b9a27a23aa907549a7e006bea2dbab1f5cf3667549edcc0a1093ee"
+  },
+  {
+    "graph": "airport_brazil",
+    "seed": 200,
+    "requested_IF": 20,
+    "actual_IF": 21.0,
+    "visible_counts": [
+      7,
+      3,
+      1,
+      21
+    ],
+    "label_budget": 32,
+    "source_label_index_sha256": "f01e7b5b10f0d90ee0f6aeb711708e86e769c64458528ba2981a7de3bcd4de0b",
+    "source_y_sha256": "fd673706f0b9a27a23aa907549a7e006bea2dbab1f5cf3667549edcc0a1093ee"
+  },
+  {
+    "graph": "airport_brazil",
+    "seed": 201,
+    "requested_IF": 20,
+    "actual_IF": 21.0,
+    "visible_counts": [
+      7,
+      3,
+      1,
+      21
+    ],
+    "label_budget": 32,
+    "source_label_index_sha256": "2f8bff0590bc4596d11243640c216ac6425004f7011a486fb2d80195abd8fbce",
+    "source_y_sha256": "fd673706f0b9a27a23aa907549a7e006bea2dbab1f5cf3667549edcc0a1093ee"
+  },
+  {
+    "graph": "airport_brazil",
+    "seed": 202,
+    "requested_IF": 20,
+    "actual_IF": 21.0,
+    "visible_counts": [
+      7,
+      3,
+      1,
+      21
+    ],
+    "label_budget": 32,
+    "source_label_index_sha256": "445b136da0ad94fbf5dae6e69e9ef23281f51656f7d7f82300b5a18088de082c",
+    "source_y_sha256": "fd673706f0b9a27a23aa907549a7e006bea2dbab1f5cf3667549edcc0a1093ee"
+  },
+  {
+    "graph": "airport_europe",
+    "seed": 200,
+    "requested_IF": 1,
+    "actual_IF": 1.0,
+    "visible_counts": [
+      8,
+      8,
+      8,
+      8
+    ],
+    "label_budget": 32,
+    "source_label_index_sha256": "ae920635c13b365b9a1fdff05660890ada38ccea14d142cbe3b15e7f87386ace",
+    "source_y_sha256": "0dadea0d0fdaef200f85e2b1680c127a28236eb5d3fb3bd1223f9ad5b3c5c85c"
+  },
+  {
+    "graph": "airport_europe",
+    "seed": 201,
+    "requested_IF": 1,
+    "actual_IF": 1.0,
+    "visible_counts": [
+      8,
+      8,
+      8,
+      8
+    ],
+    "label_budget": 32,
+    "source_label_index_sha256": "9bbf5af5f6085877fb4657a5f96237ec98a766865a18bd8d84486816e04e4c92",
+    "source_y_sha256": "0dadea0d0fdaef200f85e2b1680c127a28236eb5d3fb3bd1223f9ad5b3c5c85c"
+  },
+  {
+    "graph": "airport_europe",
+    "seed": 202,
+    "requested_IF": 1,
+    "actual_IF": 1.0,
+    "visible_counts": [
+      8,
+      8,
+      8,
+      8
+    ],
+    "label_budget": 32,
+    "source_label_index_sha256": "bb712040604132cd4e53684f8f50ac2a81a7fb41c0abb4418910caf7a3117359",
+    "source_y_sha256": "0dadea0d0fdaef200f85e2b1680c127a28236eb5d3fb3bd1223f9ad5b3c5c85c"
+  },
+  {
+    "graph": "airport_europe",
+    "seed": 200,
+    "requested_IF": 5,
+    "actual_IF": 5.0,
+    "visible_counts": [
+      9,
+      5,
+      3,
+      15
+    ],
+    "label_budget": 32,
+    "source_label_index_sha256": "251c110db59910b1d547af4e3b67ad9f24a991826f366d337b18860d5fcba83a",
+    "source_y_sha256": "0dadea0d0fdaef200f85e2b1680c127a28236eb5d3fb3bd1223f9ad5b3c5c85c"
+  },
+  {
+    "graph": "airport_europe",
+    "seed": 201,
+    "requested_IF": 5,
+    "actual_IF": 5.0,
+    "visible_counts": [
+      9,
+      5,
+      3,
+      15
+    ],
+    "label_budget": 32,
+    "source_label_index_sha256": "a2e18debfac989ca125f35e0398e86ba2cf0065e843c573b8d651a4a56d1fec7",
+    "source_y_sha256": "0dadea0d0fdaef200f85e2b1680c127a28236eb5d3fb3bd1223f9ad5b3c5c85c"
+  },
+  {
+    "graph": "airport_europe",
+    "seed": 202,
+    "requested_IF": 5,
+    "actual_IF": 5.0,
+    "visible_counts": [
+      9,
+      5,
+      3,
+      15
+    ],
+    "label_budget": 32,
+    "source_label_index_sha256": "8b02262a8191e26c6c467fc2f058650dde1bee361105c8fbaf2819ef38930f2b",
+    "source_y_sha256": "0dadea0d0fdaef200f85e2b1680c127a28236eb5d3fb3bd1223f9ad5b3c5c85c"
+  },
+  {
+    "graph": "airport_europe",
+    "seed": 200,
+    "requested_IF": 10,
+    "actual_IF": 9.0,
+    "visible_counts": [
+      8,
+      4,
+      2,
+      18
+    ],
+    "label_budget": 32,
+    "source_label_index_sha256": "dbff6124c02a2a57971d6f2cfc0338240844f73e71dd15c7556dbe574c48cb2f",
+    "source_y_sha256": "0dadea0d0fdaef200f85e2b1680c127a28236eb5d3fb3bd1223f9ad5b3c5c85c"
+  },
+  {
+    "graph": "airport_europe",
+    "seed": 201,
+    "requested_IF": 10,
+    "actual_IF": 9.0,
+    "visible_counts": [
+      8,
+      4,
+      2,
+      18
+    ],
+    "label_budget": 32,
+    "source_label_index_sha256": "5f9e1fedfb88cec7f9da1f63c5f09c5b735ad8c224440a2c04fface40108c9b1",
+    "source_y_sha256": "0dadea0d0fdaef200f85e2b1680c127a28236eb5d3fb3bd1223f9ad5b3c5c85c"
+  },
+  {
+    "graph": "airport_europe",
+    "seed": 202,
+    "requested_IF": 10,
+    "actual_IF": 9.0,
+    "visible_counts": [
+      8,
+      4,
+      2,
+      18
+    ],
+    "label_budget": 32,
+    "source_label_index_sha256": "796d32f8ae9521f082ae2ccc2529a23ebb5b3e79b24f14ffb641c5e8c0486f14",
+    "source_y_sha256": "0dadea0d0fdaef200f85e2b1680c127a28236eb5d3fb3bd1223f9ad5b3c5c85c"
+  },
+  {
+    "graph": "airport_europe",
+    "seed": 200,
+    "requested_IF": 20,
+    "actual_IF": 21.0,
+    "visible_counts": [
+      7,
+      3,
+      1,
+      21
+    ],
+    "label_budget": 32,
+    "source_label_index_sha256": "bea96cb45b4ca53d3ec8bb5724bfa93afe0d2acb172d1dff26a5cb01d742123e",
+    "source_y_sha256": "0dadea0d0fdaef200f85e2b1680c127a28236eb5d3fb3bd1223f9ad5b3c5c85c"
+  },
+  {
+    "graph": "airport_europe",
+    "seed": 201,
+    "requested_IF": 20,
+    "actual_IF": 21.0,
+    "visible_counts": [
+      7,
+      3,
+      1,
+      21
+    ],
+    "label_budget": 32,
+    "source_label_index_sha256": "35f1384a0b10e171dab7296fcbb97cdb1e86713c179393c970c9e49ce27a8bc3",
+    "source_y_sha256": "0dadea0d0fdaef200f85e2b1680c127a28236eb5d3fb3bd1223f9ad5b3c5c85c"
+  },
+  {
+    "graph": "airport_europe",
+    "seed": 202,
+    "requested_IF": 20,
+    "actual_IF": 21.0,
+    "visible_counts": [
+      7,
+      3,
+      1,
+      21
+    ],
+    "label_budget": 32,
+    "source_label_index_sha256": "5018896d6c01dfc9799fc989404f7a257b790dd944eb8acc2b7084b5a82710c8",
+    "source_y_sha256": "0dadea0d0fdaef200f85e2b1680c127a28236eb5d3fb3bd1223f9ad5b3c5c85c"
+  },
+  {
+    "graph": "airport_usa",
+    "seed": 200,
+    "requested_IF": 1,
+    "actual_IF": 1.0,
+    "visible_counts": [
+      8,
+      8,
+      8,
+      8
+    ],
+    "label_budget": 32,
+    "source_label_index_sha256": "993c03783a1499f22c59fcf208a2e138bad4b219231927a66ae10f8a9371aaf6",
+    "source_y_sha256": "2a6357c5b454d6e50850486f5b1a70bfc2642226d626d51561362b81af8c3d26"
+  },
+  {
+    "graph": "airport_usa",
+    "seed": 201,
+    "requested_IF": 1,
+    "actual_IF": 1.0,
+    "visible_counts": [
+      8,
+      8,
+      8,
+      8
+    ],
+    "label_budget": 32,
+    "source_label_index_sha256": "6eb3bfc35ce573056984572fc2512ebadd2f7f79cf180f5051c4668ed447de89",
+    "source_y_sha256": "2a6357c5b454d6e50850486f5b1a70bfc2642226d626d51561362b81af8c3d26"
+  },
+  {
+    "graph": "airport_usa",
+    "seed": 202,
+    "requested_IF": 1,
+    "actual_IF": 1.0,
+    "visible_counts": [
+      8,
+      8,
+      8,
+      8
+    ],
+    "label_budget": 32,
+    "source_label_index_sha256": "b59429ac563df5297017f54d074dbdea827b6b0bdff086909613c481ef808cec",
+    "source_y_sha256": "2a6357c5b454d6e50850486f5b1a70bfc2642226d626d51561362b81af8c3d26"
+  },
+  {
+    "graph": "airport_usa",
+    "seed": 200,
+    "requested_IF": 5,
+    "actual_IF": 5.0,
+    "visible_counts": [
+      9,
+      5,
+      3,
+      15
+    ],
+    "label_budget": 32,
+    "source_label_index_sha256": "db809fdeb3b6a3cc2ef8180a48359737c990340d45d2af06f7c6578e4c4aabbc",
+    "source_y_sha256": "2a6357c5b454d6e50850486f5b1a70bfc2642226d626d51561362b81af8c3d26"
+  },
+  {
+    "graph": "airport_usa",
+    "seed": 201,
+    "requested_IF": 5,
+    "actual_IF": 5.0,
+    "visible_counts": [
+      9,
+      5,
+      3,
+      15
+    ],
+    "label_budget": 32,
+    "source_label_index_sha256": "37083375976e76427f94a3afcdbb4872465865478a3af385bff06e0bef53cb80",
+    "source_y_sha256": "2a6357c5b454d6e50850486f5b1a70bfc2642226d626d51561362b81af8c3d26"
+  },
+  {
+    "graph": "airport_usa",
+    "seed": 202,
+    "requested_IF": 5,
+    "actual_IF": 5.0,
+    "visible_counts": [
+      9,
+      5,
+      3,
+      15
+    ],
+    "label_budget": 32,
+    "source_label_index_sha256": "7220b1a423d112e20ff8a7f185d7a8d429391b09212e5f70dc036bedaeab0d9b",
+    "source_y_sha256": "2a6357c5b454d6e50850486f5b1a70bfc2642226d626d51561362b81af8c3d26"
+  },
+  {
+    "graph": "airport_usa",
+    "seed": 200,
+    "requested_IF": 10,
+    "actual_IF": 9.0,
+    "visible_counts": [
+      8,
+      4,
+      2,
+      18
+    ],
+    "label_budget": 32,
+    "source_label_index_sha256": "029be016ac14d532442c8bc0f7c570eb019852582a915e815dc81f579ae6fb45",
+    "source_y_sha256": "2a6357c5b454d6e50850486f5b1a70bfc2642226d626d51561362b81af8c3d26"
+  },
+  {
+    "graph": "airport_usa",
+    "seed": 201,
+    "requested_IF": 10,
+    "actual_IF": 9.0,
+    "visible_counts": [
+      8,
+      4,
+      2,
+      18
+    ],
+    "label_budget": 32,
+    "source_label_index_sha256": "3d345ca6b3b1c4139fd33055aaec8bb9b44b57485072e66a491f6ae0330e3db4",
+    "source_y_sha256": "2a6357c5b454d6e50850486f5b1a70bfc2642226d626d51561362b81af8c3d26"
+  },
+  {
+    "graph": "airport_usa",
+    "seed": 202,
+    "requested_IF": 10,
+    "actual_IF": 9.0,
+    "visible_counts": [
+      8,
+      4,
+      2,
+      18
+    ],
+    "label_budget": 32,
+    "source_label_index_sha256": "3a615b831e22cfd64424fbe6a704f7a61e1be7d23acca36520b4c48ca0637132",
+    "source_y_sha256": "2a6357c5b454d6e50850486f5b1a70bfc2642226d626d51561362b81af8c3d26"
+  },
+  {
+    "graph": "airport_usa",
+    "seed": 200,
+    "requested_IF": 20,
+    "actual_IF": 21.0,
+    "visible_counts": [
+      7,
+      3,
+      1,
+      21
+    ],
+    "label_budget": 32,
+    "source_label_index_sha256": "5605b3802a9c5a4fdd11443f825fb8659f9a5e1f42800e09b68f135c838f230d",
+    "source_y_sha256": "2a6357c5b454d6e50850486f5b1a70bfc2642226d626d51561362b81af8c3d26"
+  },
+  {
+    "graph": "airport_usa",
+    "seed": 201,
+    "requested_IF": 20,
+    "actual_IF": 21.0,
+    "visible_counts": [
+      7,
+      3,
+      1,
+      21
+    ],
+    "label_budget": 32,
+    "source_label_index_sha256": "5c16e98819646e2184aae0f786a390ec2fe1ff985453dedf465c257f5f85bb72",
+    "source_y_sha256": "2a6357c5b454d6e50850486f5b1a70bfc2642226d626d51561362b81af8c3d26"
+  },
+  {
+    "graph": "airport_usa",
+    "seed": 202,
+    "requested_IF": 20,
+    "actual_IF": 21.0,
+    "visible_counts": [
+      7,
+      3,
+      1,
+      21
+    ],
+    "label_budget": 32,
+    "source_label_index_sha256": "c157d9d5e85cd6eb0496be47fd7af2649bfdd32f3b28ded8d806834635465792",
+    "source_y_sha256": "2a6357c5b454d6e50850486f5b1a70bfc2642226d626d51561362b81af8c3d26"
+  }
+]

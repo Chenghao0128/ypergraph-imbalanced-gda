@@ -1,0 +1,25 @@
+{
+  "variant": "rebuilt_cache",
+  "epochs": 50,
+  "metrics": {
+    "accuracy": 0.6182428651371012,
+    "macro_f1": 0.5129462644389,
+    "balanced_accuracy": 0.5919702380629367,
+    "per_class_recall": [
+      0.9385499557913352,
+      0.0008609556607834697,
+      0.8607784431137725,
+      0.25507246376811593,
+      0.9045893719806763
+    ],
+    "source_tail_recall": 0.6994039305133759,
+    "predicted_counts": [
+      3248,
+      2,
+      2713,
+      241,
+      2731
+    ]
+  },
+  "note": "fixed50 weights, dropout disabled only in posthoc inference; no retraining or selection"
+}

@@ -1,0 +1,24 @@
+{
+  "status": "complete",
+  "training_processes": "none after completion check",
+  "author_final_conditions": 4,
+  "our_final_conditions": 6,
+  "source_sampling_and_initialization_verified": true,
+  "probabilities_and_metrics_independently_recomputed": true,
+  "corrected_checkpoint_replay_errors": {
+    "rebuilt_cache": 0.0,
+    "rebuilt_null": 0.0,
+    "rebuilt_hyper": 0.0
+  },
+  "public_checkpoint_replay": "unavailable: pre-eval RNG not saved; independent probability metrics verified",
+  "deterministic_repeated_predictions_exact": true,
+  "visuals_inspected": [
+    "summary/author200_comparison.png",
+    "summary/author_results_rebuilt200_corrected_rebuilt_hyper_classes.png",
+    "summary_stage1/our_results_30_comparison.png",
+    "diagnostic_figures/numeric_runtime.png"
+  ],
+  "git_commit": false,
+  "git_push": false,
+  "remaining": "No remaining work in this batch; multi-seed/full-direction, ordinary-edge controls and new semantic hyperedges are future experiments."
+}

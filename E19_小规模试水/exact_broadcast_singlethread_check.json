@@ -1,0 +1,113 @@
+[
+  {
+    "shape": [
+      4,
+      8
+    ],
+    "expected": 8,
+    "einsum_float": 8.0,
+    "broadcast_float": 8.0,
+    "einsum_list": [
+      8.0,
+      8.0,
+      8.0
+    ],
+    "broadcast_list": [
+      8.0,
+      8.0,
+      8.0
+    ],
+    "p_head": [
+      1.0,
+      1.0,
+      1.0
+    ],
+    "sum_head": [
+      8.0,
+      8.0,
+      8.0
+    ],
+    "einsum_shape": [
+      4,
+      8
+    ],
+    "broadcast_shape": [
+      4,
+      8
+    ]
+  },
+  {
+    "shape": [
+      100,
+      512
+    ],
+    "expected": 512,
+    "einsum_float": 512.0,
+    "broadcast_float": 512.0,
+    "einsum_list": [
+      512.0,
+      512.0,
+      512.0
+    ],
+    "broadcast_list": [
+      512.0,
+      512.0,
+      512.0
+    ],
+    "p_head": [
+      1.0,
+      1.0,
+      1.0
+    ],
+    "sum_head": [
+      512.0,
+      512.0,
+      512.0
+    ],
+    "einsum_shape": [
+      100,
+      512
+    ],
+    "broadcast_shape": [
+      100,
+      512
+    ]
+  },
+  {
+    "shape": [
+      200,
+      512
+    ],
+    "expected": 512,
+    "einsum_float": 512.0,
+    "broadcast_float": 512.0,
+    "einsum_list": [
+      512.0,
+      512.0,
+      512.0
+    ],
+    "broadcast_list": [
+      512.0,
+      512.0,
+      512.0
+    ],
+    "p_head": [
+      1.0,
+      1.0,
+      1.0
+    ],
+    "sum_head": [
+      512.0,
+      512.0,
+      512.0
+    ],
+    "einsum_shape": [
+      200,
+      512
+    ],
+    "broadcast_shape": [
+      200,
+      512
+    ]
+  }
+]

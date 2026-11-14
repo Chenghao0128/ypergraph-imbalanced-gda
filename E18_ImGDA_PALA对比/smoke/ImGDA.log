@@ -1,0 +1,9 @@
+Traceback (most recent call last):
+  File "C:\Users\Lenovo\Desktop\知识图谱图的域迁移问题\实验\E18_ImGDA_PALA对比\runtime\ImGDA\cpu_entry.py", line 5, in <module>
+    runpy.run_path(str(Path(__file__).with_name('main.py')),run_name='__main__')
+  File "<frozen runpy>", line 291, in run_path
+  File "<frozen runpy>", line 98, in _run_module_code
+  File "<frozen runpy>", line 88, in _run_code
+  File "C:\Users\Lenovo\Desktop\知识图谱图的域迁移问题\实验\E18_ImGDA_PALA对比\runtime\ImGDA\main.py", line 2, in <module>
+    from args import getargs
+ModuleNotFoundError: No module named 'args'

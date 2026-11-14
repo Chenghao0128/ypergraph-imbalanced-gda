@@ -1,0 +1,15 @@
+# E18 ImGDA、PALA与超图对比启动
+
+2026-11-12。作者代码/数据已固定下载到E18 reference（不改），版本JSON记录commit及zip哈希。两个作者版本随附ACMv9/Citationv1 processed/data.pt逐字节一致，分别hash ac569172a56e...、bec57590a193...；全哈希可据归档重算。原系统Python3.14缺PyG/scatter，独立Python3.11/Torch2.4CPU/PyG2.6.1安装中，保留旧环境。
+
+实际流程：先2轮CPU检查，随后IF20双向seed0固定200轮作者4次+我们baseline/eta0/Top5/两两相似0.5在source/full下16次。共20次首批。作者分类512维和我们128→16不同，须报告参数/预算不假称骨干匹配。后续再扩共同IF10/20/50与三种子，先冻结扩展protocol。
+
+源样本必须用作者实际诱导图，两种模型及我们的超图共用；不能用ASN已筛单标签子集和E17 Airport32标签mask冒充作者任务。source/full对照保留。作者main中target-best改固定末轮，CPU硬编码适配有记录，所有额外改动保留到runtime不触及reference；现阶段尚未完成训练，不报告成绩。
+
+E18日志setup_stdout.log/setup_stderr.log，smoke为两轮可运行验证；initial_author_results和initial_hypergraph_results为固定200轮正式首批目录。PPMI缓存除尺寸需额外核查节点排序与采样，不能仅凭max_index合法宣称精确匹配。失败完整保留。用户授权不自动Git操作，继续遵守。
+
+## 最小验证修正记录
+
+独立依赖环境已完成。首轮embedded Python路径漏args模块已通过显式sys.path修复，原日志保留smoke。smoke_v2：ImGDA两轮成功；PALA首轮损失非有限。原作者表达式证据完整保留，不算正式结果。runtime_v3只将PALA prototype contrastive标量sum-exp组合改为代数等价logsumexp/logaddexp/softplus；未改三维归一化轴、prototype广播、损失系数或随机数消耗。test_log_reduction.py双精度值/梯度一致及大数有限性通过，结果log_reduction_verification.json。smoke_v3检查后自动进入initial_author_results_v3与initial_hypergraph_results_v3；两轮验证不是正式比较成绩。
+
+PALA smoke_v3稳定标量改写后仍出现非有限损失，不能将首因确定为该标量溢出，尚在分项诊断。原失败已保留；runtime_diagnostic只打印prototype/alignment/classification/ELR及表示有限性，不改变优化。独立核查两作者输入图与缓存均有限，节点数和原输入hash一致；作者缓存包含负权重，这是其发布行为，不擅自裁剪。诊断后先运行已通过两轮检查的ImGDA双向200轮及同图超图对照，PALA不标为完成，不将其失败转换成可比较成绩。当前未出现经过核验的正式比较结果。

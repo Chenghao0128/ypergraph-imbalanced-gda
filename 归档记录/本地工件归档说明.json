@@ -1,0 +1,8 @@
+{
+  "date": "2026-11-14",
+  "scope": "E11-E21 ignored scientific binary artifacts; installed dependencies excluded",
+  "local_artifact_count": 237,
+  "local_artifact_bytes": 9279179176,
+  "sha256_verified": 15,
+  "note": "Blank SHA256 means listed, not hashed. Files remain on this workstation. Model weights and captured dense graphs are not stored in Git. Small E21 rebuilt cache and canonical source-index NPZ are tracked separately."
+}

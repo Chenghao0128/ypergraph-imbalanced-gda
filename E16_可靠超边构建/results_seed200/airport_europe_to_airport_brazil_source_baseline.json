@@ -1,0 +1,198 @@
+{
+  "group_stats": {},
+  "hypergraph_updates": [],
+  "source": "airport_europe",
+  "target": "airport_brazil",
+  "seed": 200,
+  "variant": "baseline",
+  "recipe": "source",
+  "imbalance_setting": 10,
+  "source_counts": [
+    47,
+    21,
+    10,
+    102
+  ],
+  "tail_classes_from_source": [
+    1,
+    2
+  ],
+  "metrics": {
+    "accuracy": 0.4732824427480916,
+    "macro_f1": 0.4188113183712999,
+    "balanced_accuracy": 0.4609375,
+    "per_class_recall": [
+      0.5625,
+      0.21875,
+      0.0625,
+      1.0
+    ],
+    "source_tail_recall": 0.140625,
+    "predicted_counts": [
+      19,
+      12,
+      8,
+      92
+    ]
+  },
+  "all_metrics": {
+    "source_train": {
+      "accuracy": 0.9777777777777777,
+      "macro_f1": 0.9521460423634337,
+      "balanced_accuracy": 0.9392857142857143,
+      "per_class_recall": [
+        1.0,
+        0.8571428571428571,
+        0.9,
+        1.0
+      ],
+      "source_tail_recall": 0.8785714285714286,
+      "predicted_counts": [
+        47,
+        18,
+        10,
+        105
+      ]
+    },
+    "source_without_h": {
+      "accuracy": 0.9777777777777777,
+      "macro_f1": 0.9521460423634337,
+      "balanced_accuracy": 0.9392857142857143,
+      "per_class_recall": [
+        1.0,
+        0.8571428571428571,
+        0.9,
+        1.0
+      ],
+      "source_tail_recall": 0.8785714285714286,
+      "predicted_counts": [
+        47,
+        18,
+        10,
+        105
+      ]
+    },
+    "target": {
+      "accuracy": 0.4732824427480916,
+      "macro_f1": 0.4188113183712999,
+      "balanced_accuracy": 0.4609375,
+      "per_class_recall": [
+        0.5625,
+        0.21875,
+        0.0625,
+        1.0
+      ],
+      "source_tail_recall": 0.140625,
+      "predicted_counts": [
+        19,
+        12,
+        8,
+        92
+      ]
+    },
+    "target_without_h": {
+      "accuracy": 0.4732824427480916,
+      "macro_f1": 0.4188113183712999,
+      "balanced_accuracy": 0.4609375,
+      "per_class_recall": [
+        0.5625,
+        0.21875,
+        0.0625,
+        1.0
+      ],
+      "source_tail_recall": 0.140625,
+      "predicted_counts": [
+        19,
+        12,
+        8,
+        92
+      ]
+    },
+    "target_with_h": {
+      "accuracy": 0.4732824427480916,
+      "macro_f1": 0.4188113183712999,
+      "balanced_accuracy": 0.4609375,
+      "per_class_recall": [
+        0.5625,
+        0.21875,
+        0.0625,
+        1.0
+      ],
+      "source_tail_recall": 0.140625,
+      "predicted_counts": [
+        19,
+        12,
+        8,
+        92
+      ]
+    }
+  },
+  "history": [
+    {
+      "epoch": 1,
+      "source_ce": 1.4990060329437256,
+      "domain_ce": 1.4115684032440186,
+      "target_entropy": 1.3732894659042358
+    },
+    {
+      "epoch": 25,
+      "source_ce": 1.001027226448059,
+      "domain_ce": 1.4097312688827515,
+      "target_entropy": 0.9571839570999146
+    },
+    {
+      "epoch": 50,
+      "source_ce": 0.5801953077316284,
+      "domain_ce": 1.4252969026565552,
+      "target_entropy": 0.7563342452049255
+    },
+    {
+      "epoch": 75,
+      "source_ce": 0.3630616068840027,
+      "domain_ce": 1.4601929187774658,
+      "target_entropy": 0.5992437601089478
+    },
+    {
+      "epoch": 100,
+      "source_ce": 0.23965083062648773,
+      "domain_ce": 1.4771009683609009,
+      "target_entropy": 0.45293834805488586
+    },
+    {
+      "epoch": 125,
+      "source_ce": 0.17495881021022797,
+      "domain_ce": 1.481955885887146,
+      "target_entropy": 0.4007264971733093
+    },
+    {
+      "epoch": 150,
+      "source_ce": 0.12189659476280212,
+      "domain_ce": 1.4846112728118896,
+      "target_entropy": 0.3423095643520355
+    },
+    {
+      "epoch": 175,
+      "source_ce": 0.09857552498579025,
+      "domain_ce": 1.4962103366851807,
+      "target_entropy": 0.2935712933540344
+    },
+    {
+      "epoch": 200,
+      "source_ce": 0.06333654373884201,
+      "domain_ce": 1.5200004577636719,
+      "target_entropy": 0.24945592880249023
+    }
+  ],
+  "loss_recipe": "source / no mean / diagnostic",
+  "epochs": 200,
+  "eta": 0,
+  "seconds": 2.3849616050720215,
+  "initial_parameter_sha256": "3f36010b37bcfad9ed9c0395ed33fa924a24d8d2453118e7d840a6a747fb89ee",
+  "source_index_sha256": "cf734f1b99f68844126bf18b1a324a6a1b11a53427fcc60e94efd74a20d8dc3e",
+  "training_code_sha256": "a262a96bbe55e1b0a7e72b88bcc5a86c04a3dd2dbd7bc91dde29f85eaf7f34ad",
+  "core_sha256": "149f21343165a228e9bac1738146f87952a17fa5d359e5e47fce299a5ae8bb37",
+  "protocol_sha256": "5f0a8c2fc6964cf9e96b78fa6740287841f7cdd0b0375c8fc3f9cd0985506454",
+  "full_loss_replay_passed": false,
+  "source_metrics_scope": "training fit only; no source held-out validation",
+  "target_h_scope": "source-only hypergraph training; target standard path; target_with_h frozen diagnostic uses original Top5 target H"
+}

@@ -1,0 +1,8 @@
+{
+  "trainings": 72,
+  "source_sampling_hash_match": true,
+  "initialization_hash_match": true,
+  "core_hash_match": true,
+  "epochs_match": true,
+  "ppmi": "same core ppmi(a, seed), fixed adjacency and paired seed; cache recipe unchanged; operator hash not saved in original outputs"
+}

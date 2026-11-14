@@ -1,0 +1,10 @@
+{
+  "issue": "Embedded Python omits script directory from sys.path; ModuleNotFoundError args in first smoke",
+  "fix": "Explicit runtime parent inserted into sys.path in CPU entry; no model formula changes",
+  "evidence": "smoke original logs retained; second trial writes smoke_v2",
+  "state": "ImGDA smoke_v2 running; source4069/target8935 features6775; source cache max4068 target8934; source index SHA in smoke_v2/ImGDA_audit.json",
+  "runtime_entry_hashes": {
+    "ImGDA": "f17688fc5f3c220f2dfd3da4d8bb823f3731a1e76af3b4e96c74541c8e0d8ef3",
+    "PALA": "f17688fc5f3c220f2dfd3da4d8bb823f3731a1e76af3b4e96c74541c8e0d8ef3"
+  }
+}

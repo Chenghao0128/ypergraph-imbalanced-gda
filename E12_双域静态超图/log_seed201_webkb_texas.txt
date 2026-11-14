@@ -1,0 +1,4 @@
+DONE webkb_texas_to_webkb_wisconsin_source_null target 37.62 source_fit 99.33 sec 7.7
+DONE webkb_texas_to_webkb_wisconsin_source_generator target 40.23 source_fit 99.33 sec 4.8
+DONE webkb_texas_to_webkb_wisconsin_full_null target 19.96 source_fit 100.0 sec 4.5
+DONE webkb_texas_to_webkb_wisconsin_full_generator target 10.36 source_fit 100.0 sec 5.0

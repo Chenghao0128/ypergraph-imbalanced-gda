@@ -1,0 +1,24 @@
+{
+  "reference": "native author GNN, step51 directly from saved post-eval RNG, no extra forward",
+  "fast_resume_first_step": {
+    "epoch": 51,
+    "loss": 7.799947261810303,
+    "source_ce": 0.26611843705177307,
+    "cross_branch": 7.527197360992432,
+    "cross_domain": 0.006631169933825731,
+    "seconds": 6.014350414276123
+  },
+  "native_values": {
+    "loss": 7.799947261810303,
+    "source_ce": 0.26611846685409546,
+    "cross_branch": 7.527197360992432,
+    "cross_domain": 0.006631169933825731
+  },
+  "absolute_errors": {
+    "loss": 0.0,
+    "source_ce": 2.9802322387695312e-08,
+    "cross_branch": 0.0,
+    "cross_domain": 0.0
+  },
+  "pass_": true
+}

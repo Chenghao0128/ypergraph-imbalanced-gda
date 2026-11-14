@@ -1,0 +1,101 @@
+PREPARING dblp acm 200
+EPOCH dblp_to_acm_source_null 1
+EPOCH dblp_to_acm_source_null 25
+EPOCH dblp_to_acm_source_null 50
+EPOCH dblp_to_acm_source_null 75
+EPOCH dblp_to_acm_source_null 100
+EPOCH dblp_to_acm_source_null 125
+EPOCH dblp_to_acm_source_null 150
+EPOCH dblp_to_acm_source_null 175
+EPOCH dblp_to_acm_source_null 200
+DONE dblp_to_acm_source_null target 58.09 source_fit 99.85 sec 81.4
+EPOCH dblp_to_acm_source_source_static 1
+EPOCH dblp_to_acm_source_source_static 25
+EPOCH dblp_to_acm_source_source_static 50
+EPOCH dblp_to_acm_source_source_static 75
+EPOCH dblp_to_acm_source_source_static 100
+EPOCH dblp_to_acm_source_source_static 125
+EPOCH dblp_to_acm_source_source_static 150
+EPOCH dblp_to_acm_source_source_static 175
+EPOCH dblp_to_acm_source_source_static 200
+DONE dblp_to_acm_source_source_static target 59.74 source_fit 99.93 sec 76.1
+EPOCH dblp_to_acm_source_both_static 1
+EPOCH dblp_to_acm_source_both_static 25
+EPOCH dblp_to_acm_source_both_static 50
+EPOCH dblp_to_acm_source_both_static 75
+EPOCH dblp_to_acm_source_both_static 100
+EPOCH dblp_to_acm_source_both_static 125
+EPOCH dblp_to_acm_source_both_static 150
+EPOCH dblp_to_acm_source_both_static 175
+EPOCH dblp_to_acm_source_both_static 200
+DONE dblp_to_acm_source_both_static target 60.29 source_fit 99.93 sec 75.8
+EPOCH dblp_to_acm_source_both_reliable 1
+EPOCH dblp_to_acm_source_both_reliable 25
+EPOCH dblp_to_acm_source_both_reliable 50
+EPOCH dblp_to_acm_source_both_reliable 75
+EPOCH dblp_to_acm_source_both_reliable 100
+EPOCH dblp_to_acm_source_both_reliable 125
+EPOCH dblp_to_acm_source_both_reliable 150
+EPOCH dblp_to_acm_source_both_reliable 175
+EPOCH dblp_to_acm_source_both_reliable 200
+DONE dblp_to_acm_source_both_reliable target 60.3 source_fit 99.89 sec 74.7
+EPOCH dblp_to_acm_source_both_dynamic 1
+EPOCH dblp_to_acm_source_both_dynamic 25
+EPOCH dblp_to_acm_source_both_dynamic 50
+EPOCH dblp_to_acm_source_both_dynamic 75
+EPOCH dblp_to_acm_source_both_dynamic 100
+EPOCH dblp_to_acm_source_both_dynamic 125
+EPOCH dblp_to_acm_source_both_dynamic 150
+EPOCH dblp_to_acm_source_both_dynamic 175
+EPOCH dblp_to_acm_source_both_dynamic 200
+DONE dblp_to_acm_source_both_dynamic target 58.37 source_fit 99.85 sec 79.7
+EPOCH dblp_to_acm_full_null 1
+EPOCH dblp_to_acm_full_null 25
+EPOCH dblp_to_acm_full_null 50
+EPOCH dblp_to_acm_full_null 75
+EPOCH dblp_to_acm_full_null 100
+EPOCH dblp_to_acm_full_null 125
+EPOCH dblp_to_acm_full_null 150
+EPOCH dblp_to_acm_full_null 175
+EPOCH dblp_to_acm_full_null 200
+DONE dblp_to_acm_full_null target 47.1 source_fit 99.85 sec 76.1
+EPOCH dblp_to_acm_full_source_static 1
+EPOCH dblp_to_acm_full_source_static 25
+EPOCH dblp_to_acm_full_source_static 50
+EPOCH dblp_to_acm_full_source_static 75
+EPOCH dblp_to_acm_full_source_static 100
+EPOCH dblp_to_acm_full_source_static 125
+EPOCH dblp_to_acm_full_source_static 150
+EPOCH dblp_to_acm_full_source_static 175
+EPOCH dblp_to_acm_full_source_static 200
+DONE dblp_to_acm_full_source_static target 48.39 source_fit 99.96 sec 74.4
+EPOCH dblp_to_acm_full_both_static 1
+EPOCH dblp_to_acm_full_both_static 25
+EPOCH dblp_to_acm_full_both_static 50
+EPOCH dblp_to_acm_full_both_static 75
+EPOCH dblp_to_acm_full_both_static 100
+EPOCH dblp_to_acm_full_both_static 125
+EPOCH dblp_to_acm_full_both_static 150
+EPOCH dblp_to_acm_full_both_static 175
+EPOCH dblp_to_acm_full_both_static 200
+DONE dblp_to_acm_full_both_static target 44.98 source_fit 99.93 sec 60.4
+EPOCH dblp_to_acm_full_both_reliable 1
+EPOCH dblp_to_acm_full_both_reliable 25
+EPOCH dblp_to_acm_full_both_reliable 50
+EPOCH dblp_to_acm_full_both_reliable 75
+EPOCH dblp_to_acm_full_both_reliable 100
+EPOCH dblp_to_acm_full_both_reliable 125
+EPOCH dblp_to_acm_full_both_reliable 150
+EPOCH dblp_to_acm_full_both_reliable 175
+EPOCH dblp_to_acm_full_both_reliable 200
+DONE dblp_to_acm_full_both_reliable target 45.76 source_fit 99.93 sec 55.5
+EPOCH dblp_to_acm_full_both_dynamic 1
+EPOCH dblp_to_acm_full_both_dynamic 25
+EPOCH dblp_to_acm_full_both_dynamic 50
+EPOCH dblp_to_acm_full_both_dynamic 75
+EPOCH dblp_to_acm_full_both_dynamic 100
+EPOCH dblp_to_acm_full_both_dynamic 125
+EPOCH dblp_to_acm_full_both_dynamic 150
+EPOCH dblp_to_acm_full_both_dynamic 175
+EPOCH dblp_to_acm_full_both_dynamic 200
+DONE dblp_to_acm_full_both_dynamic target 45.46 source_fit 99.85 sec 81.0

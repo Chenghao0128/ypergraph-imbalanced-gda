@@ -1,0 +1,15 @@
+{
+  "source_counts": [
+    491,
+    2198,
+    1039,
+    109,
+    232
+  ],
+  "source_indices_sha256": "cd814b624f36abf14c894be4c61dd013afd745cd34e486edd6c2b8950f005338",
+  "source_nodes": 4069,
+  "target_nodes": 8935,
+  "features": 6775,
+  "cache_max_source": 4068,
+  "cache_max_target": 8934
+}

@@ -1,0 +1,30 @@
+{
+  "direction": "ACMv9 to Citationv1",
+  "IF": 20,
+  "seed": 0,
+  "author_epochs": 200,
+  "our_epochs": 30,
+  "author_variants": [
+    "released_cache",
+    "rebuilt_cache",
+    "rebuilt_null",
+    "rebuilt_hyper"
+  ],
+  "our_variants": [
+    "baseline_ce",
+    "null_ce",
+    "hyper_ce",
+    "baseline_logit",
+    "null_logit",
+    "hyper_logit"
+  ],
+  "author_settings": "public defaults:512x512,Adam lr .01 wd .001,dropout .1,k200,gamma .5; all public losses including existing implementation discrepancies retained",
+  "author_hyper": "source global embedding=(1-eta)*global+eta*H; H encoder shares existing weights,source compensation, original binary+input cosineTop5 groups; eta0/.25; local and target unchanged",
+  "our_settings": "existing modern128-16 attention; Adam .003,source CE only; same source/target graphs; rebuilt source cache; existing Top5 H source fusion .25",
+  "our_improvement": "paper Eq13: CE(logits+log(source counts), source y), inference raw logits; no target labels",
+  "selection": "fixed epoch200 author /30 our, no target-best epoch; author existing eval forward retained solely for RNG schedule, no per-epoch target metrics used",
+  "runtime": "system Python3.14 Torch2.10CPU, copied pure PyG2.6.1 with typing-only compatibility adapter; CPU native scatter replaces extension; equivalent sparse encoder tested output and gradient",
+  "scope": "single pair/seed not full reproduction; 200 epochs predeclared author budget, no seed/IF sweep",
+  "old_evidence": "E18 Torch2.4CPU singlethread also has incorrect graph aggregation; previous short author numbers invalid method evidence",
+  "paper_url": "https://proceedings.neurips.cc/paper_files/paper/2025/file/455b24e256981fb97f7a650993c35c98-Paper-Conference.pdf"
+}

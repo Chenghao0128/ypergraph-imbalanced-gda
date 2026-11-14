@@ -1,0 +1,80 @@
+{
+  "date": "2026-11-10",
+  "pairs": [
+    [
+      "airport_brazil",
+      "airport_europe"
+    ],
+    [
+      "airport_brazil",
+      "airport_usa"
+    ],
+    [
+      "airport_europe",
+      "airport_brazil"
+    ],
+    [
+      "airport_europe",
+      "airport_usa"
+    ],
+    [
+      "airport_usa",
+      "airport_brazil"
+    ],
+    [
+      "airport_usa",
+      "airport_europe"
+    ],
+    [
+      "webkb_cornell",
+      "webkb_texas"
+    ],
+    [
+      "webkb_cornell",
+      "webkb_wisconsin"
+    ],
+    [
+      "webkb_texas",
+      "webkb_cornell"
+    ],
+    [
+      "webkb_texas",
+      "webkb_wisconsin"
+    ],
+    [
+      "webkb_wisconsin",
+      "webkb_cornell"
+    ],
+    [
+      "webkb_wisconsin",
+      "webkb_texas"
+    ]
+  ],
+  "seeds": [
+    200,
+    201,
+    202
+  ],
+  "epochs": 200,
+  "variants": [
+    "baseline",
+    "null",
+    "source_static",
+    "source_mutual",
+    "source_coherent",
+    "source_weighted"
+  ],
+  "losses": [
+    "source",
+    "full"
+  ],
+  "training_count": 432,
+  "source_sampling": "fixed seed200 Airport IF10 / WebKB natural aligned labels",
+  "eta": 0.25,
+  "k": 5,
+  "mutual": "positive cosine and reciprocal Top5",
+  "coherent": "greedy cosine ordered additions; all members pairwise cosine>=0.5; singleton allowed",
+  "weighted": "original Top5 groups weighted by clipped mean pairwise cosine [0.001,1]; original edges stay weight1; B=Dv^-1/2 H W^1/2 De^-1/2",
+  "selection": "fixed epoch; thresholds predetermined without target truth",
+  "scope": "source H only to isolate construction; no dynamic or target-path training changes; modern UDAGCN-style code, not official reproduction"
+}

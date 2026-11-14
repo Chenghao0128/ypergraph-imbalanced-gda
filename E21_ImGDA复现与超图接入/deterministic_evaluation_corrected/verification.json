@@ -1,0 +1,198 @@
+[
+  {
+    "variant": "released_cache",
+    "epochs": 200,
+    "checkpoint_replay_max_error": null,
+    "checkpoint_replay_available": false,
+    "saved_rng_position": "post eval only; original draw cannot be replayed",
+    "deterministic_repeat_exact": true,
+    "metrics": {
+      "accuracy": 0.7425853385562395,
+      "macro_f1": 0.629868155127739,
+      "balanced_accuracy": 0.6535403493600509,
+      "per_class_recall": [
+        0.9239610963748894,
+        0.6396900559621179,
+        0.7899201596806387,
+        0.0391304347826087,
+        0.875
+      ],
+      "source_tail_recall": 0.6126971770524994,
+      "predicted_counts": [
+        2785,
+        1998,
+        1952,
+        36,
+        2164
+      ]
+    },
+    "public_eval_metrics": {
+      "accuracy": 0.7402350307778399,
+      "macro_f1": 0.6323093875023206,
+      "balanced_accuracy": 0.653192901825953,
+      "per_class_recall": [
+        0.9199823165340407,
+        0.6371071889797676,
+        0.7859281437125748,
+        0.05217391304347826,
+        0.8707729468599034
+      ],
+      "source_tail_recall": 0.6143097254791408,
+      "predicted_counts": [
+        2787,
+        2013,
+        1953,
+        48,
+        2134
+      ]
+    },
+    "note": "post-training only: disable list-held Dropout for deterministic inference; no retraining, no checkpoint/parameter selection"
+  },
+  {
+    "variant": "rebuilt_cache",
+    "epochs": 200,
+    "checkpoint_replay_max_error": 0.0,
+    "checkpoint_replay_available": true,
+    "saved_rng_position": "pre and post eval",
+    "deterministic_repeat_exact": true,
+    "metrics": {
+      "accuracy": 0.7666480134303302,
+      "macro_f1": 0.7387203557892044,
+      "balanced_accuracy": 0.748651594509884,
+      "per_class_recall": [
+        0.9058355437665783,
+        0.5238915195867413,
+        0.9471057884231537,
+        0.5971014492753624,
+        0.7693236714975845
+      ],
+      "source_tail_recall": 0.7574202215131751,
+      "predicted_counts": [
+        2537,
+        1402,
+        2780,
+        720,
+        1496
+      ]
+    },
+    "public_eval_metrics": {
+      "accuracy": 0.7612758813654169,
+      "macro_f1": 0.7326452874133584,
+      "balanced_accuracy": 0.7435410559857731,
+      "per_class_recall": [
+        0.9036251105216623,
+        0.5226000860955661,
+        0.9411177644710579,
+        0.5985507246376811,
+        0.7518115942028986
+      ],
+      "source_tail_recall": 0.7513291431207473,
+      "predicted_counts": [
+        2531,
+        1406,
+        2776,
+        747,
+        1475
+      ]
+    },
+    "note": "post-training only: disable list-held Dropout for deterministic inference; no retraining, no checkpoint/parameter selection"
+  },
+  {
+    "variant": "rebuilt_null",
+    "epochs": 200,
+    "checkpoint_replay_max_error": 0.0,
+    "checkpoint_replay_available": true,
+    "saved_rng_position": "pre and post eval",
+    "deterministic_repeat_exact": true,
+    "metrics": {
+      "accuracy": 0.7356463346390599,
+      "macro_f1": 0.7071106637300993,
+      "balanced_accuracy": 0.7257832432259804,
+      "per_class_recall": [
+        0.8978779840848806,
+        0.404218682737839,
+        0.9585828343313373,
+        0.6043478260869565,
+        0.7638888888888888
+      ],
+      "source_tail_recall": 0.7553715663535753,
+      "predicted_counts": [
+        2552,
+        1064,
+        3082,
+        766,
+        1471
+      ]
+    },
+    "public_eval_metrics": {
+      "accuracy": 0.7302742025741467,
+      "macro_f1": 0.697831035177362,
+      "balanced_accuracy": 0.7172033953934219,
+      "per_class_recall": [
+        0.8969938107869142,
+        0.40464916056823075,
+        0.9530938123752495,
+        0.5782608695652174,
+        0.7530193236714976
+      ],
+      "source_tail_recall": 0.7427580013412097,
+      "predicted_counts": [
+        2561,
+        1059,
+        3056,
+        793,
+        1466
+      ]
+    },
+    "note": "post-training only: disable list-held Dropout for deterministic inference; no retraining, no checkpoint/parameter selection"
+  },
+  {
+    "variant": "rebuilt_hyper",
+    "epochs": 200,
+    "checkpoint_replay_max_error": 0.0,
+    "checkpoint_replay_available": true,
+    "saved_rng_position": "pre and post eval",
+    "deterministic_repeat_exact": true,
+    "metrics": {
+      "accuracy": 0.7509792949076665,
+      "macro_f1": 0.7152993660956349,
+      "balanced_accuracy": 0.7230739236516008,
+      "per_class_recall": [
+        0.9252873563218391,
+        0.4524321997417133,
+        0.9346307385229541,
+        0.4811594202898551,
+        0.8218599033816425
+      ],
+      "source_tail_recall": 0.7427688933311122,
+      "predicted_counts": [
+        2755,
+        1216,
+        2697,
+        508,
+        1759
+      ]
+    },
+    "public_eval_metrics": {
+      "accuracy": 0.7468382764409625,
+      "macro_f1": 0.7073903600009274,
+      "balanced_accuracy": 0.7159566636295025,
+      "per_class_recall": [
+        0.9244031830238727,
+        0.4459750322858373,
+        0.935129740518962,
+        0.45362318840579713,
+        0.8206521739130435
+      ],
+      "source_tail_recall": 0.7328928484475711,
+      "predicted_counts": [
+        2784,
+        1193,
+        2692,
+        498,
+        1768
+      ]
+    },
+    "note": "post-training only: disable list-held Dropout for deterministic inference; no retraining, no checkpoint/parameter selection"
+  }
+]

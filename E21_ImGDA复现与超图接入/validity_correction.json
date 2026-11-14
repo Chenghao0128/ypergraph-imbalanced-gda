@@ -1,0 +1,16 @@
+{
+  "reason": "Torch2.4CPU single-thread graph scatter and sparse.mm disagree with independent SciPy by order 10^3; base GEMM is correct. Thread1 alone is insufficient.",
+  "invalid_as_method_evidence": [
+    "E18/smoke_singlethread",
+    "E18/short_singlethread10",
+    "E19/summary_author_short author metrics"
+  ],
+  "unaffected": "E19/E20 system Torch2.10 internal results remain numerical evidence, but all used mismatched source-global cache; their method conclusions are conditional on that invalid graph pairing.",
+  "reference_checks": [
+    "scatter_2.4.0_cpu_unset.json",
+    "scatter_2.10.0_cpu_unset.json",
+    "numeric_probe.json",
+    "numeric_probe_modern.json"
+  ],
+  "cache": "released source graph edge coverage .00697 vs target .98285; rebuilt source .99672. Strong evidence of cache/node-mapping incompatibility, original author index identity unavailable."
+}

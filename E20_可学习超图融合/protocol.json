@@ -1,0 +1,24 @@
+{
+  "source": "ACMv9",
+  "target": "Citationv1",
+  "imbalance": 20,
+  "seed": 0,
+  "epochs": 30,
+  "loss": "source cross entropy only",
+  "optimizer": "Adam lr .003",
+  "variants": [
+    "baseline",
+    "null",
+    "fixed025",
+    "learned"
+  ],
+  "construction": "unchanged original binary edges plus centered input-cosine Top5 groups",
+  "gate": "eta=.5 sigmoid(MLP8(concat normalized base and H embeddings, detached)); final layer zero initialized => eta=.25",
+  "target_path": "original local/global encoder, no hypergraph",
+  "training_target_forward": false,
+  "selection": "fixed final epoch; target labels evaluation only",
+  "implementation": "modern UDAGCN-style reimplementation, not official UDAGCN",
+  "limitations": "provided author global cache identity not independently proven; single direction/seed/budget; source training fit is not validation",
+  "threads": 2,
+  "python": "D:/Python/python.exe"
+}

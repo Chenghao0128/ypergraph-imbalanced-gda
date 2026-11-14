@@ -1,0 +1,8 @@
+{
+  "torch": "2.4.0+cpu",
+  "einsum_finite": true,
+  "reference_finite": true,
+  "reference_max": 183.45835876464844,
+  "einsum_max": 209.6667022705078,
+  "max_error": 59.80274963378906
+}

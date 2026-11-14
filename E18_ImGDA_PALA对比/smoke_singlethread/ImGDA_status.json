@@ -1,0 +1,8 @@
+{
+  "method": "ImGDA",
+  "returncode": 0,
+  "epochs": 2,
+  "seconds": 30.491723775863647,
+  "scope": "numerically validated single-thread env smoke; not formal ranking",
+  "pala_original_loss_restored": true
+}

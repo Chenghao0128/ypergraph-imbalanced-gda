@@ -1,0 +1,11 @@
+{
+  "reference": "modern Torch2.10 public GNNEncoder with native PyG scatter, 10 epochs",
+  "candidate": "equivalent sparse FastEncoder, first10 of public-cache200",
+  "max_absolute_difference": {
+    "loss": 1.9073486328125e-06,
+    "source_ce": 2.1457672119140625e-06,
+    "cross_branch": 9.5367431640625e-07,
+    "cross_domain": 1.862645149230957e-09
+  },
+  "within_1e_3": true
+}

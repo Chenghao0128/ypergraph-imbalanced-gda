@@ -1,0 +1,21 @@
+PREPARING dblp acm 202
+EPOCH dblp_to_acm_source_baseline 1
+EPOCH dblp_to_acm_source_baseline 25
+EPOCH dblp_to_acm_source_baseline 50
+EPOCH dblp_to_acm_source_baseline 75
+EPOCH dblp_to_acm_source_baseline 100
+EPOCH dblp_to_acm_source_baseline 125
+EPOCH dblp_to_acm_source_baseline 150
+EPOCH dblp_to_acm_source_baseline 175
+EPOCH dblp_to_acm_source_baseline 200
+DONE dblp_to_acm_source_baseline target 53.84 source_fit 99.85 sec 38.3
+EPOCH dblp_to_acm_full_baseline 1
+EPOCH dblp_to_acm_full_baseline 25
+EPOCH dblp_to_acm_full_baseline 50
+EPOCH dblp_to_acm_full_baseline 75
+EPOCH dblp_to_acm_full_baseline 100
+EPOCH dblp_to_acm_full_baseline 125
+EPOCH dblp_to_acm_full_baseline 150
+EPOCH dblp_to_acm_full_baseline 175
+EPOCH dblp_to_acm_full_baseline 200
+DONE dblp_to_acm_full_baseline target 53.36 source_fit 99.85 sec 35.7

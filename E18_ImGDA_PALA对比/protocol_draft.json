@@ -1,0 +1,71 @@
+{
+  "date": "2026-11-12",
+  "status": "environment_install_and_two_epoch_smoke_in_progress",
+  "references": {
+    "ImGDA": {
+      "repo": "maxin88scu/ImGDA",
+      "commit": "d4237cdb142a4618057090b6d23af0ff85aa6ae9",
+      "archive_sha256": "8c17fd957c42aba4b181ba90285aa1bdccc18f36b93bfa548baf95d2ab8afa18"
+    },
+    "PALA": {
+      "repo": "maxin88scu/PALA",
+      "commit": "612b35d059c23b96b4878a6c5e4420bfc6845d11",
+      "archive_sha256": "d086ee65a77a2a8742f48b72b85e0ed6432acfb7b1ff7c9e0126f8ee778560c6"
+    }
+  },
+  "data": "author released ACMv9 and Citationv1; not ASN single-label subset or old six-class UDAGCN unless audited equal",
+  "initial_pilot": {
+    "pairs": [
+      [
+        "ACMv9",
+        "Citationv1"
+      ],
+      [
+        "Citationv1",
+        "ACMv9"
+      ]
+    ],
+    "IF": 20,
+    "training_seed": 0,
+    "epochs": 200
+  },
+  "expansion": {
+    "IF": [
+      10,
+      20,
+      50
+    ],
+    "training_seeds": [
+      0,
+      1,
+      2
+    ],
+    "condition": "after author smoke, shared graph/cache-node-order audit and numerical finiteness checks"
+  },
+  "methods": [
+    "ImGDA_author_CPU_adaptation",
+    "PALA_author_CPU_adaptation",
+    "UDAGCN_style_baseline",
+    "UDAGCN_style_eta0_control",
+    "UDAGCN_style_source_Top5_H",
+    "UDAGCN_style_source_pairwise05_H"
+  ],
+  "hypergraph": "shared GCN128->16 from existing core; source 0.75 original+0.25 H; original edges plus Top5 groups; pairwise05 ablation; source/full losses separately",
+  "selection": "fixed epoch200 for every model; no target-best selection; author existing prediction RNG forwards preserved",
+  "sampling": "author induced-source longtail; same indices all methods, fixed preparation seed0 and identical source graph; verify provided processed train masks and PPMI cache dimensions/node identity before results count",
+  "metrics": [
+    "Accuracy",
+    "Macro-F1",
+    "balanced accuracy",
+    "per-class precision recall F1",
+    "source tail recall",
+    "prediction distributions",
+    "three-seed sample-SD"
+  ],
+  "limitations": [
+    "CPU-adapted author code not bitwise GPU replay",
+    "backbones/parameter counts differ; report per-model budget",
+    "official original target-best paper scores separate from fixed-final evaluation"
+  ],
+  "git": "no commit/push"
+}

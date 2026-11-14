@@ -1,0 +1,27 @@
+{
+  "date": "2026-11-13",
+  "purpose": "bounded feasibility diagnosis, not final method ranking",
+  "source": "ACMv9",
+  "target": "Citationv1",
+  "IF": 20,
+  "seed": 0,
+  "epochs": 30,
+  "trainings": 8,
+  "variants": [
+    "baseline",
+    "null",
+    "source_static",
+    "source_coherent"
+  ],
+  "losses": [
+    "source",
+    "full"
+  ],
+  "loss_schedule": "original epoch/200 schedule retained; 10 epochs is cap, not new adaptation hyperparameters",
+  "data": "exact E18 author sampled graph and global-cache tensors; no re-sampling",
+  "selection": "fixed10; no target-driven selection",
+  "authors": "reuse existing ImGDA200-run logged early trajectory as diagnostic, no new full run; PALA one-step failure trace, not normal score",
+  "scope": "no further IF or seed expansion; no Git",
+  "status": "bounded extension of all8 configurations; source-fit too low at10, not target-result selection",
+  "environment": "existing system Python3.14/Torch2.10/SciPy1.16 for hypergraph pilots; author isolated env NumPy/SciPy conversion crashed with native access violation; not bitwise matched environment"
+}

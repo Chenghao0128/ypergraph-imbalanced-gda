@@ -1,0 +1,13 @@
+{
+  "method": "ImGDA",
+  "changes": [
+    "CPU hardcoding portability",
+    "CPU remap serialized tensor storage",
+    "seed0 before deterministic data preparation",
+    "fixed final epoch replaces target-best epoch",
+    "capture existing forward logits without extra RNG",
+    "source-defined class count for PALA ELR"
+  ],
+  "original_main_sha256": "242f53a16d68a5a256b00b5f613ebc10082507fdf5a9cef681dfe7ba166480f7",
+  "adapted_main_sha256": "6f91d7120a8dbb7df16700b04d8a61bbe03508c1a743c084bee3299b43bf4d47"
+}

@@ -1,0 +1,9 @@
+{
+  "construction": "public PPMIConv.norm unchanged:40 random walks,max length5, signed PMI retained (not paper nonnegative clamp)",
+  "numpy_seed": 0,
+  "source_indices_sha256": "cd814b624f36abf14c894be4c61dd013afd745cd34e486edd6c2b8950f005338",
+  "source_edges_sha256": "bf6bc07c678dbf27022a90ced4b6a463b064b9940ae8659449d5fb784c0ab400",
+  "edges": 71953,
+  "negative_weights": 156,
+  "direct_edge_coverage": 0.9967202361429977
+}

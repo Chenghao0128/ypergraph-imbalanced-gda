@@ -1,0 +1,13 @@
+{
+  "fixed200": true,
+  "metrics_independently_recomputed": true,
+  "logits_sha256": "09ccf20494bf64673c3052b3c36f044db4f275667e03f200673b4ce07c922675",
+  "predicted_counts": [
+    0,
+    4867,
+    3943,
+    0,
+    125
+  ],
+  "limitation": "CPU-adapted author run; cached source operator node identity not yet proven from metadata; not evidence of paper reproduction success"
+}

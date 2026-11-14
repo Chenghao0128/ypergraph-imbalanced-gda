@@ -1,0 +1,155 @@
+{
+  "source": "twitch_es",
+  "target": "twitch_pt",
+  "seed": 201,
+  "variant": "null",
+  "recipe": "full",
+  "imbalance_setting": 10,
+  "source_counts": [
+    3288,
+    328
+  ],
+  "tail_classes_from_source": [
+    1
+  ],
+  "metrics": {
+    "accuracy": 0.34623430962343094,
+    "macro_f1": 0.25779716683477505,
+    "balanced_accuracy": 0.5003996802557954,
+    "per_class_recall": [
+      0.0007993605115907274,
+      1.0
+    ],
+    "source_tail_recall": 1.0,
+    "predicted_counts": [
+      1,
+      1911
+    ]
+  },
+  "all_metrics": {
+    "source_train": {
+      "accuracy": 0.9098451327433629,
+      "macro_f1": 0.5472639567394844,
+      "balanced_accuracy": 0.5373568334223489,
+      "per_class_recall": [
+        0.9923965936739659,
+        0.08231707317073171
+      ],
+      "source_tail_recall": 0.08231707317073171,
+      "predicted_counts": [
+        3564,
+        52
+      ]
+    },
+    "source_without_h": {
+      "accuracy": 0.9098451327433629,
+      "macro_f1": 0.5472639567394844,
+      "balanced_accuracy": 0.5373568334223489,
+      "per_class_recall": [
+        0.9923965936739659,
+        0.08231707317073171
+      ],
+      "source_tail_recall": 0.08231707317073171,
+      "predicted_counts": [
+        3564,
+        52
+      ]
+    },
+    "target": {
+      "accuracy": 0.34623430962343094,
+      "macro_f1": 0.25779716683477505,
+      "balanced_accuracy": 0.5003996802557954,
+      "per_class_recall": [
+        0.0007993605115907274,
+        1.0
+      ],
+      "source_tail_recall": 1.0,
+      "predicted_counts": [
+        1,
+        1911
+      ]
+    },
+    "target_with_h": {
+      "accuracy": 0.34623430962343094,
+      "macro_f1": 0.25779716683477505,
+      "balanced_accuracy": 0.5003996802557954,
+      "per_class_recall": [
+        0.0007993605115907274,
+        1.0
+      ],
+      "source_tail_recall": 1.0,
+      "predicted_counts": [
+        1,
+        1911
+      ]
+    }
+  },
+  "history": [
+    {
+      "epoch": 1,
+      "source_ce": 0.7721706628799438,
+      "domain_ce": 1.3909831047058105,
+      "target_entropy": 0.6887820363044739
+    },
+    {
+      "epoch": 25,
+      "source_ce": 0.331203430891037,
+      "domain_ce": 1.3868052959442139,
+      "target_entropy": 0.40881213545799255
+    },
+    {
+      "epoch": 50,
+      "source_ce": 0.3093157708644867,
+      "domain_ce": 1.4547500610351562,
+      "target_entropy": 0.33800268173217773
+    },
+    {
+      "epoch": 75,
+      "source_ce": 0.2926046848297119,
+      "domain_ce": 1.4212344884872437,
+      "target_entropy": 0.36832576990127563
+    },
+    {
+      "epoch": 100,
+      "source_ce": 0.26773345470428467,
+      "domain_ce": 1.3370954990386963,
+      "target_entropy": 0.30246415734291077
+    },
+    {
+      "epoch": 125,
+      "source_ce": 0.26788514852523804,
+      "domain_ce": 2.697775363922119,
+      "target_entropy": 0.05000069737434387
+    },
+    {
+      "epoch": 150,
+      "source_ce": 0.26741576194763184,
+      "domain_ce": 7.7865400314331055,
+      "target_entropy": 0.25941652059555054
+    },
+    {
+      "epoch": 175,
+      "source_ce": 0.34493666887283325,
+      "domain_ce": 24.71463394165039,
+      "target_entropy": 0.0002769678831100464
+    },
+    {
+      "epoch": 200,
+      "source_ce": 0.33131569623947144,
+      "domain_ce": 0.2842457592487335,
+      "target_entropy": 9.38852008403046e-06
+    }
+  ],
+  "loss_recipe": "full / no mean / diagnostic",
+  "epochs": 200,
+  "eta": 0,
+  "seconds": 74.98585820198059,
+  "initial_parameter_sha256": "d3e9e446a8751d9cc1a2803f57c04cb6ff8a9a8268d5b2dcd74b5294500d2a69",
+  "source_index_sha256": "b41b9279c72982ef324f6f71c97dc549df13a8c1a8377c9b6461595bdec0200e",
+  "training_code_sha256": "7f17573dd7dc2827957a1f60f29bb391446a8eed5e4d6c44f2815d428c6ae147",
+  "core_sha256": "149f21343165a228e9bac1738146f87952a17fa5d359e5e47fce299a5ae8bb37",
+  "protocol_sha256": "5ebb3330e494d1ec888c217df0adf4dff10c0c884077df249d9cc748c3f61a07",
+  "full_loss_replay_passed": false,
+  "source_metrics_scope": "training fit only; no source held-out validation",
+  "target_h_scope": "target H used during training; label-free construction; fixed eta"
+}

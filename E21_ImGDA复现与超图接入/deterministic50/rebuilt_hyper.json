@@ -1,0 +1,25 @@
+{
+  "variant": "rebuilt_hyper",
+  "epochs": 50,
+  "metrics": {
+    "accuracy": 0.608170117515389,
+    "macro_f1": 0.5054492561210137,
+    "balanced_accuracy": 0.5845275780657191,
+    "per_class_recall": [
+      0.8846153846153846,
+      0.0,
+      0.8667664670658682,
+      0.25217391304347825,
+      0.9190821256038647
+    ],
+    "source_tail_recall": 0.6852904744209091,
+    "predicted_counts": [
+      2716,
+      0,
+      2907,
+      248,
+      3064
+    ]
+  },
+  "note": "fixed50 weights, dropout disabled only in posthoc inference; no retraining or selection"
+}

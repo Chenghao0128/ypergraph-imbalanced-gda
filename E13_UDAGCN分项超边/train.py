@@ -34,6 +34,7 @@ def weights_hash(model):
 
 def run(s,t):
     torch.set_num_threads(2)
+    print("PREPARING",s,t,SEED,flush=True)
     x,a,y,idx=sample(s);xt,at,yt=load(t)
     counts=np.bincount(y);c=len(counts);tail=np.flatnonzero(counts<counts.mean());imb=10 if s=='acm' else 20
 
@@ -73,6 +74,7 @@ def run(s,t):
                 loss=lc+ld*int(use_adversarial)+le*(epoch/200*.01)*int(use_entropy)
                 assert torch.isfinite(loss);loss.backward();opt.step()
                 if epoch%25==0 or epoch==1:
+                    print("EPOCH",name,epoch,flush=True)
                     hist.append(dict(epoch=epoch,source_ce=float(lc.detach()),domain_ce=float(ld.detach()),target_entropy=float(le.detach())))
             model.eval()
             with torch.no_grad():
@@ -80,7 +82,8 @@ def run(s,t):
                     'source_train':model.cls(model.encode(sx,sl,sg,h,eta)),
                     'source_without_h':model.cls(model.encode(sx,sl,sg)),
                     'target':model.cls(model.encode(tx,tl,tg,th,0 if variant=='source_static' else eta)),
-                    'target_with_h':model.cls(model.encode(tx,tl,tg,th,0 if variant=='source_static' else eta))}
+                    'target_without_h':model.cls(model.encode(tx,tl,tg)),
+                    'target_with_h':model.cls(model.encode(tx,tl,tg,th,eta))}
             predictions={k:v.argmax(-1).numpy() for k,v in logits.items()}
             ms={k:e.metrics(predictions[k],y if k.startswith('source') else yt,c,tail) for k in logits}
             result=dict(hypergraph_updates=updates,source=s,target=t,seed=SEED,variant=variant,recipe=recipe,imbalance_setting=imb,

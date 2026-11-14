@@ -1,0 +1,7 @@
+{
+  "torch": "2.4.0+cpu",
+  "capability": "unset",
+  "message_max_error": 0.0,
+  "scatter_max_error": 1383.3963623046875,
+  "sparse_mm_error": 2348.919677734375
+}

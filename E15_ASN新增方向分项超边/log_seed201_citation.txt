@@ -1,0 +1,242 @@
+PREPARING citation acm 201
+EPOCH citation_to_acm_source_baseline 1
+EPOCH citation_to_acm_source_baseline 25
+EPOCH citation_to_acm_source_baseline 50
+EPOCH citation_to_acm_source_baseline 75
+EPOCH citation_to_acm_source_baseline 100
+EPOCH citation_to_acm_source_baseline 125
+EPOCH citation_to_acm_source_baseline 150
+EPOCH citation_to_acm_source_baseline 175
+EPOCH citation_to_acm_source_baseline 200
+DONE citation_to_acm_source_baseline target 32.41 source_fit 98.89 sec 90.9
+EPOCH citation_to_acm_source_null 1
+EPOCH citation_to_acm_source_null 25
+EPOCH citation_to_acm_source_null 50
+EPOCH citation_to_acm_source_null 75
+EPOCH citation_to_acm_source_null 100
+EPOCH citation_to_acm_source_null 125
+EPOCH citation_to_acm_source_null 150
+EPOCH citation_to_acm_source_null 175
+EPOCH citation_to_acm_source_null 200
+DONE citation_to_acm_source_null target 32.43 source_fit 98.95 sec 118.7
+EPOCH citation_to_acm_source_source_static 1
+EPOCH citation_to_acm_source_source_static 25
+EPOCH citation_to_acm_source_source_static 50
+EPOCH citation_to_acm_source_source_static 75
+EPOCH citation_to_acm_source_source_static 100
+EPOCH citation_to_acm_source_source_static 125
+EPOCH citation_to_acm_source_source_static 150
+EPOCH citation_to_acm_source_source_static 175
+EPOCH citation_to_acm_source_source_static 200
+DONE citation_to_acm_source_source_static target 38.22 source_fit 99.63 sec 119.3
+EPOCH citation_to_acm_source_both_static 1
+EPOCH citation_to_acm_source_both_static 25
+EPOCH citation_to_acm_source_both_static 50
+EPOCH citation_to_acm_source_both_static 75
+EPOCH citation_to_acm_source_both_static 100
+EPOCH citation_to_acm_source_both_static 125
+EPOCH citation_to_acm_source_both_static 150
+EPOCH citation_to_acm_source_both_static 175
+EPOCH citation_to_acm_source_both_static 200
+DONE citation_to_acm_source_both_static target 35.53 source_fit 99.63 sec 120.4
+EPOCH citation_to_acm_source_both_reliable 1
+EPOCH citation_to_acm_source_both_reliable 25
+EPOCH citation_to_acm_source_both_reliable 50
+EPOCH citation_to_acm_source_both_reliable 75
+EPOCH citation_to_acm_source_both_reliable 100
+EPOCH citation_to_acm_source_both_reliable 125
+EPOCH citation_to_acm_source_both_reliable 150
+EPOCH citation_to_acm_source_both_reliable 175
+EPOCH citation_to_acm_source_both_reliable 200
+DONE citation_to_acm_source_both_reliable target 35.53 source_fit 99.63 sec 118.5
+EPOCH citation_to_acm_source_both_dynamic 1
+EPOCH citation_to_acm_source_both_dynamic 25
+EPOCH citation_to_acm_source_both_dynamic 50
+EPOCH citation_to_acm_source_both_dynamic 75
+EPOCH citation_to_acm_source_both_dynamic 100
+EPOCH citation_to_acm_source_both_dynamic 125
+EPOCH citation_to_acm_source_both_dynamic 150
+EPOCH citation_to_acm_source_both_dynamic 175
+EPOCH citation_to_acm_source_both_dynamic 200
+DONE citation_to_acm_source_both_dynamic target 31.73 source_fit 98.88 sec 130.7
+EPOCH citation_to_acm_full_baseline 1
+EPOCH citation_to_acm_full_baseline 25
+EPOCH citation_to_acm_full_baseline 50
+EPOCH citation_to_acm_full_baseline 75
+EPOCH citation_to_acm_full_baseline 100
+EPOCH citation_to_acm_full_baseline 125
+EPOCH citation_to_acm_full_baseline 150
+EPOCH citation_to_acm_full_baseline 175
+EPOCH citation_to_acm_full_baseline 200
+DONE citation_to_acm_full_baseline target 8.5 source_fit 97.24 sec 89.5
+EPOCH citation_to_acm_full_null 1
+EPOCH citation_to_acm_full_null 25
+EPOCH citation_to_acm_full_null 50
+EPOCH citation_to_acm_full_null 75
+EPOCH citation_to_acm_full_null 100
+EPOCH citation_to_acm_full_null 125
+EPOCH citation_to_acm_full_null 150
+EPOCH citation_to_acm_full_null 175
+EPOCH citation_to_acm_full_null 200
+DONE citation_to_acm_full_null target 16.67 source_fit 98.05 sec 123.4
+EPOCH citation_to_acm_full_source_static 1
+EPOCH citation_to_acm_full_source_static 25
+EPOCH citation_to_acm_full_source_static 50
+EPOCH citation_to_acm_full_source_static 75
+EPOCH citation_to_acm_full_source_static 100
+EPOCH citation_to_acm_full_source_static 125
+EPOCH citation_to_acm_full_source_static 150
+EPOCH citation_to_acm_full_source_static 175
+EPOCH citation_to_acm_full_source_static 200
+DONE citation_to_acm_full_source_static target 10.49 source_fit 99.1 sec 120.1
+EPOCH citation_to_acm_full_both_static 1
+EPOCH citation_to_acm_full_both_static 25
+EPOCH citation_to_acm_full_both_static 50
+EPOCH citation_to_acm_full_both_static 75
+EPOCH citation_to_acm_full_both_static 100
+EPOCH citation_to_acm_full_both_static 125
+EPOCH citation_to_acm_full_both_static 150
+EPOCH citation_to_acm_full_both_static 175
+EPOCH citation_to_acm_full_both_static 200
+DONE citation_to_acm_full_both_static target 6.71 source_fit 99.14 sec 120.0
+EPOCH citation_to_acm_full_both_reliable 1
+EPOCH citation_to_acm_full_both_reliable 25
+EPOCH citation_to_acm_full_both_reliable 50
+EPOCH citation_to_acm_full_both_reliable 75
+EPOCH citation_to_acm_full_both_reliable 100
+EPOCH citation_to_acm_full_both_reliable 125
+EPOCH citation_to_acm_full_both_reliable 150
+EPOCH citation_to_acm_full_both_reliable 175
+EPOCH citation_to_acm_full_both_reliable 200
+DONE citation_to_acm_full_both_reliable target 6.71 source_fit 99.14 sec 123.7
+EPOCH citation_to_acm_full_both_dynamic 1
+EPOCH citation_to_acm_full_both_dynamic 25
+EPOCH citation_to_acm_full_both_dynamic 50
+EPOCH citation_to_acm_full_both_dynamic 75
+EPOCH citation_to_acm_full_both_dynamic 100
+EPOCH citation_to_acm_full_both_dynamic 125
+EPOCH citation_to_acm_full_both_dynamic 150
+EPOCH citation_to_acm_full_both_dynamic 175
+EPOCH citation_to_acm_full_both_dynamic 200
+DONE citation_to_acm_full_both_dynamic target 7.08 source_fit 98.7 sec 127.4
+PREPARING citation dblp 201
+EPOCH citation_to_dblp_source_baseline 1
+EPOCH citation_to_dblp_source_baseline 25
+EPOCH citation_to_dblp_source_baseline 50
+EPOCH citation_to_dblp_source_baseline 75
+EPOCH citation_to_dblp_source_baseline 100
+EPOCH citation_to_dblp_source_baseline 125
+EPOCH citation_to_dblp_source_baseline 150
+EPOCH citation_to_dblp_source_baseline 175
+EPOCH citation_to_dblp_source_baseline 200
+DONE citation_to_dblp_source_baseline target 39.76 source_fit 98.9 sec 69.3
+EPOCH citation_to_dblp_source_null 1
+EPOCH citation_to_dblp_source_null 25
+EPOCH citation_to_dblp_source_null 50
+EPOCH citation_to_dblp_source_null 75
+EPOCH citation_to_dblp_source_null 100
+EPOCH citation_to_dblp_source_null 125
+EPOCH citation_to_dblp_source_null 150
+EPOCH citation_to_dblp_source_null 175
+EPOCH citation_to_dblp_source_null 200
+DONE citation_to_dblp_source_null target 39.81 source_fit 98.96 sec 89.5
+EPOCH citation_to_dblp_source_source_static 1
+EPOCH citation_to_dblp_source_source_static 25
+EPOCH citation_to_dblp_source_source_static 50
+EPOCH citation_to_dblp_source_source_static 75
+EPOCH citation_to_dblp_source_source_static 100
+EPOCH citation_to_dblp_source_source_static 125
+EPOCH citation_to_dblp_source_source_static 150
+EPOCH citation_to_dblp_source_source_static 175
+EPOCH citation_to_dblp_source_source_static 200
+DONE citation_to_dblp_source_source_static target 43.7 source_fit 99.67 sec 86.5
+EPOCH citation_to_dblp_source_both_static 1
+EPOCH citation_to_dblp_source_both_static 25
+EPOCH citation_to_dblp_source_both_static 50
+EPOCH citation_to_dblp_source_both_static 75
+EPOCH citation_to_dblp_source_both_static 100
+EPOCH citation_to_dblp_source_both_static 125
+EPOCH citation_to_dblp_source_both_static 150
+EPOCH citation_to_dblp_source_both_static 175
+EPOCH citation_to_dblp_source_both_static 200
+DONE citation_to_dblp_source_both_static target 41.93 source_fit 99.67 sec 88.0
+EPOCH citation_to_dblp_source_both_reliable 1
+EPOCH citation_to_dblp_source_both_reliable 25
+EPOCH citation_to_dblp_source_both_reliable 50
+EPOCH citation_to_dblp_source_both_reliable 75
+EPOCH citation_to_dblp_source_both_reliable 100
+EPOCH citation_to_dblp_source_both_reliable 125
+EPOCH citation_to_dblp_source_both_reliable 150
+EPOCH citation_to_dblp_source_both_reliable 175
+EPOCH citation_to_dblp_source_both_reliable 200
+DONE citation_to_dblp_source_both_reliable target 41.93 source_fit 99.67 sec 88.0
+EPOCH citation_to_dblp_source_both_dynamic 1
+EPOCH citation_to_dblp_source_both_dynamic 25
+EPOCH citation_to_dblp_source_both_dynamic 50
+EPOCH citation_to_dblp_source_both_dynamic 75
+EPOCH citation_to_dblp_source_both_dynamic 100
+EPOCH citation_to_dblp_source_both_dynamic 125
+EPOCH citation_to_dblp_source_both_dynamic 150
+EPOCH citation_to_dblp_source_both_dynamic 175
+EPOCH citation_to_dblp_source_both_dynamic 200
+DONE citation_to_dblp_source_both_dynamic target 38.61 source_fit 98.93 sec 91.9
+EPOCH citation_to_dblp_full_baseline 1
+EPOCH citation_to_dblp_full_baseline 25
+EPOCH citation_to_dblp_full_baseline 50
+EPOCH citation_to_dblp_full_baseline 75
+EPOCH citation_to_dblp_full_baseline 100
+EPOCH citation_to_dblp_full_baseline 125
+EPOCH citation_to_dblp_full_baseline 150
+EPOCH citation_to_dblp_full_baseline 175
+EPOCH citation_to_dblp_full_baseline 200
+DONE citation_to_dblp_full_baseline target 16.37 source_fit 98.65 sec 64.7
+EPOCH citation_to_dblp_full_null 1
+EPOCH citation_to_dblp_full_null 25
+EPOCH citation_to_dblp_full_null 50
+EPOCH citation_to_dblp_full_null 75
+EPOCH citation_to_dblp_full_null 100
+EPOCH citation_to_dblp_full_null 125
+EPOCH citation_to_dblp_full_null 150
+EPOCH citation_to_dblp_full_null 175
+EPOCH citation_to_dblp_full_null 200
+DONE citation_to_dblp_full_null target 11.25 source_fit 98.77 sec 88.9
+EPOCH citation_to_dblp_full_source_static 1
+EPOCH citation_to_dblp_full_source_static 25
+EPOCH citation_to_dblp_full_source_static 50
+EPOCH citation_to_dblp_full_source_static 75
+EPOCH citation_to_dblp_full_source_static 100
+EPOCH citation_to_dblp_full_source_static 125
+EPOCH citation_to_dblp_full_source_static 150
+EPOCH citation_to_dblp_full_source_static 175
+EPOCH citation_to_dblp_full_source_static 200
+DONE citation_to_dblp_full_source_static target 2.27 source_fit 99.03 sec 86.1
+EPOCH citation_to_dblp_full_both_static 1
+EPOCH citation_to_dblp_full_both_static 25
+EPOCH citation_to_dblp_full_both_static 50
+EPOCH citation_to_dblp_full_both_static 75
+EPOCH citation_to_dblp_full_both_static 100
+EPOCH citation_to_dblp_full_both_static 125
+EPOCH citation_to_dblp_full_both_static 150
+EPOCH citation_to_dblp_full_both_static 175
+EPOCH citation_to_dblp_full_both_static 200
+DONE citation_to_dblp_full_both_static target 7.14 source_fit 98.84 sec 86.9
+EPOCH citation_to_dblp_full_both_reliable 1
+EPOCH citation_to_dblp_full_both_reliable 25
+EPOCH citation_to_dblp_full_both_reliable 50
+EPOCH citation_to_dblp_full_both_reliable 75
+EPOCH citation_to_dblp_full_both_reliable 100
+EPOCH citation_to_dblp_full_both_reliable 125
+EPOCH citation_to_dblp_full_both_reliable 150
+EPOCH citation_to_dblp_full_both_reliable 175
+EPOCH citation_to_dblp_full_both_reliable 200
+DONE citation_to_dblp_full_both_reliable target 7.14 source_fit 98.84 sec 87.6
+EPOCH citation_to_dblp_full_both_dynamic 1
+EPOCH citation_to_dblp_full_both_dynamic 25
+EPOCH citation_to_dblp_full_both_dynamic 50
+EPOCH citation_to_dblp_full_both_dynamic 75
+EPOCH citation_to_dblp_full_both_dynamic 100
+EPOCH citation_to_dblp_full_both_dynamic 125
+EPOCH citation_to_dblp_full_both_dynamic 150
+EPOCH citation_to_dblp_full_both_dynamic 175
+EPOCH citation_to_dblp_full_both_dynamic 200
+DONE citation_to_dblp_full_both_dynamic target 7.16 source_fit 98.49 sec 92.0

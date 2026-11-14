@@ -1,0 +1,18 @@
+[
+  {
+    "tag": "previous_cpu24_singlethread10",
+    "valid_as_method_evidence": false,
+    "epochs": 10,
+    "accuracy": 0.2242865137101287,
+    "macro_f1": 0.07328579264947888,
+    "largest_predicted_fraction": 0.999888080581981
+  },
+  {
+    "tag": "modern_native10",
+    "valid_as_method_evidence": true,
+    "epochs": 10,
+    "accuracy": 0.18533855623950757,
+    "macro_f1": 0.06254366915305448,
+    "largest_predicted_fraction": 1.0
+  }
+]

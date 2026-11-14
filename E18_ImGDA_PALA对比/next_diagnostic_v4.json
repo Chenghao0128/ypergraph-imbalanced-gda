@@ -1,0 +1,6 @@
+{
+  "status": "prepared, not launched to avoid concurrent Torch memory with formal ImGDA",
+  "purpose": "trace exact loaded function and per-class log-reduction scalars; stable rewrite remains nonfinite; do not label as fixed",
+  "current_formal": "ImGDA_ACMv9_to_Citationv1_if20_seed0; 12 of200 losses recorded; no error",
+  "preserve": "smoke,smoke_v2,smoke_v3,smoke_diagnostic retained"
+}

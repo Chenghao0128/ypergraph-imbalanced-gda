@@ -1,0 +1,102 @@
+[
+  {
+    "variant": "released_cache",
+    "epochs": 50,
+    "metrics": {
+      "accuracy": 0.3084499160604365,
+      "macro_f1": 0.21682830350847423,
+      "balanced_accuracy": 0.37755531208146825,
+      "per_class_recall": [
+        0.8682581786030061,
+        0.002152389151958674,
+        0.0029940119760479044,
+        0.9304347826086956,
+        0.08393719806763285
+      ],
+      "source_tail_recall": 0.6275433864264449,
+      "predicted_counts": [
+        3067,
+        6,
+        20,
+        4969,
+        873
+      ]
+    },
+    "note": "fixed50 weights, dropout disabled only in posthoc inference; no retraining or selection"
+  },
+  {
+    "variant": "rebuilt_cache",
+    "epochs": 50,
+    "metrics": {
+      "accuracy": 0.6182428651371012,
+      "macro_f1": 0.5129462644389,
+      "balanced_accuracy": 0.5919702380629367,
+      "per_class_recall": [
+        0.9385499557913352,
+        0.0008609556607834697,
+        0.8607784431137725,
+        0.25507246376811593,
+        0.9045893719806763
+      ],
+      "source_tail_recall": 0.6994039305133759,
+      "predicted_counts": [
+        3248,
+        2,
+        2713,
+        241,
+        2731
+      ]
+    },
+    "note": "fixed50 weights, dropout disabled only in posthoc inference; no retraining or selection"
+  },
+  {
+    "variant": "rebuilt_null",
+    "epochs": 50,
+    "metrics": {
+      "accuracy": 0.6174594292109681,
+      "macro_f1": 0.5073457408238254,
+      "balanced_accuracy": 0.5881928944301317,
+      "per_class_recall": [
+        0.9358974358974359,
+        0.0008609556607834697,
+        0.8667664670658682,
+        0.23043478260869565,
+        0.9070048309178744
+      ],
+      "source_tail_recall": 0.691112349808002,
+      "predicted_counts": [
+        3204,
+        2,
+        2764,
+        221,
+        2744
+      ]
+    },
+    "note": "fixed50 weights, dropout disabled only in posthoc inference; no retraining or selection"
+  },
+  {
+    "variant": "rebuilt_hyper",
+    "epochs": 50,
+    "metrics": {
+      "accuracy": 0.608170117515389,
+      "macro_f1": 0.5054492561210137,
+      "balanced_accuracy": 0.5845275780657191,
+      "per_class_recall": [
+        0.8846153846153846,
+        0.0,
+        0.8667664670658682,
+        0.25217391304347825,
+        0.9190821256038647
+      ],
+      "source_tail_recall": 0.6852904744209091,
+      "predicted_counts": [
+        2716,
+        0,
+        2907,
+        248,
+        3064
+      ]
+    },
+    "note": "fixed50 weights, dropout disabled only in posthoc inference; no retraining or selection"
+  }
+]

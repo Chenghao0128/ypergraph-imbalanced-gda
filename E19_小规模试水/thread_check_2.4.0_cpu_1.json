@@ -1,0 +1,127 @@
+{
+  "torch": "2.4.0+cpu",
+  "python": "3.11.9 (tags/v3.11.9:de54cf5, Apr  2 2024, 10:12:12) [MSC v.1938 64 bit (AMD64)]",
+  "threads_requested": 1,
+  "threads_reported": 1,
+  "matrix_multiply_correct": true,
+  "gradient_correct": true,
+  "records": [
+    {
+      "n": 4,
+      "d": 8,
+      "repeat": 0,
+      "sum_correct": true,
+      "einsum_correct": true,
+      "broadcast_correct": true,
+      "observed_sum_head": [
+        8.0,
+        8.0,
+        8.0
+      ]
+    },
+    {
+      "n": 4,
+      "d": 8,
+      "repeat": 1,
+      "sum_correct": true,
+      "einsum_correct": true,
+      "broadcast_correct": true,
+      "observed_sum_head": [
+        8.0,
+        8.0,
+        8.0
+      ]
+    },
+    {
+      "n": 4,
+      "d": 8,
+      "repeat": 2,
+      "sum_correct": true,
+      "einsum_correct": true,
+      "broadcast_correct": true,
+      "observed_sum_head": [
+        8.0,
+        8.0,
+        8.0
+      ]
+    },
+    {
+      "n": 100,
+      "d": 512,
+      "repeat": 0,
+      "sum_correct": true,
+      "einsum_correct": true,
+      "broadcast_correct": true,
+      "observed_sum_head": [
+        512.0,
+        512.0,
+        512.0
+      ]
+    },
+    {
+      "n": 100,
+      "d": 512,
+      "repeat": 1,
+      "sum_correct": true,
+      "einsum_correct": true,
+      "broadcast_correct": true,
+      "observed_sum_head": [
+        512.0,
+        512.0,
+        512.0
+      ]
+    },
+    {
+      "n": 100,
+      "d": 512,
+      "repeat": 2,
+      "sum_correct": true,
+      "einsum_correct": true,
+      "broadcast_correct": true,
+      "observed_sum_head": [
+        512.0,
+        512.0,
+        512.0
+      ]
+    },
+    {
+      "n": 200,
+      "d": 512,
+      "repeat": 0,
+      "sum_correct": true,
+      "einsum_correct": true,
+      "broadcast_correct": true,
+      "observed_sum_head": [
+        512.0,
+        512.0,
+        512.0
+      ]
+    },
+    {
+      "n": 200,
+      "d": 512,
+      "repeat": 1,
+      "sum_correct": true,
+      "einsum_correct": true,
+      "broadcast_correct": true,
+      "observed_sum_head": [
+        512.0,
+        512.0,
+        512.0
+      ]
+    },
+    {
+      "n": 200,
+      "d": 512,
+      "repeat": 2,
+      "sum_correct": true,
+      "einsum_correct": true,
+      "broadcast_correct": true,
+      "observed_sum_head": [
+        512.0,
+        512.0,
+        512.0
+      ]
+    }
+  ]
+}

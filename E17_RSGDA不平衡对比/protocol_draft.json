@@ -1,0 +1,65 @@
+{
+  "date": "2026-11-12",
+  "status": "data_preparation_only_RSGDA_official_code_not_verified",
+  "data": "Airport Brazil/Europe/USA; complete graphs fixed across IF",
+  "pairs": [
+    [
+      "airport_brazil",
+      "airport_europe"
+    ],
+    [
+      "airport_brazil",
+      "airport_usa"
+    ],
+    [
+      "airport_europe",
+      "airport_brazil"
+    ],
+    [
+      "airport_europe",
+      "airport_usa"
+    ],
+    [
+      "airport_usa",
+      "airport_brazil"
+    ],
+    [
+      "airport_usa",
+      "airport_europe"
+    ]
+  ],
+  "requested_IF": [
+    1,
+    5,
+    10,
+    20
+  ],
+  "label_budget": 32,
+  "seeds": [
+    200,
+    201,
+    202
+  ],
+  "imbalance": "change only source visible-label mask; retain every node and original edge; no target-label sampling",
+  "sampling": "exponential class allocation with largest remainder, all classes>=1, rank by source natural counts stable tie; save requested/actual IF and source-visible indices",
+  "methods": [
+    "RSGDA_official_pending",
+    "UDAGCN_style_baseline",
+    "UDAGCN_style_plus_source_Top5_H",
+    "UDAGCN_style_plus_source_pairwise05_H"
+  ],
+  "hypergraph": "original binary edges plus feature cosine Top5 groups, original0.75/H0.25 shared GCN weights; pairwise05 additional named ablation; no diffusion, no dynamic, target training H off",
+  "training": "must audit RSGDA official selection/validation, losses and hyperparameters before final freeze; never choose by target test",
+  "metrics": [
+    "target Accuracy",
+    "Macro-F1",
+    "balanced accuracy",
+    "per-class precision/recall/F1",
+    "source-tail recall",
+    "prediction distribution",
+    "three-seed mean/sample-SD"
+  ],
+  "webkb": "defer first controlled IF sweep: Texas has one staff node, balanced all-class source-label budget would be at most5; do not invent missing labeled nodes",
+  "natural_reference": "separate full-label natural reference; different label budget, not part of fixed-budget IF causal comparison",
+  "git": "no commit/push without explicit request"
+}

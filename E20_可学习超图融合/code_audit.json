@@ -1,0 +1,16 @@
+{
+  "python": "3.14.5 (tags/v3.14.5:5607950, May 10 2026, 10:43:50) [MSC v.1944 64 bit (AMD64)]",
+  "torch": "2.10.0+cpu",
+  "numpy": "2.3.5",
+  "git_head": "c48a7c3a0cb2770ac2cb64385d2bb4da1fd6ab71",
+  "files_sha256": {
+    "实验\\E20_可学习超图融合\\model.py": "114d5983f90a512b98277a54ade684f7258cd2488b590cf2a90de37898cfa459",
+    "实验\\E20_可学习超图融合\\run.py": "1507846f8b7fc398fb36547175cfa0af1ab68af6a6b3a0c4b96607b33c16ea66",
+    "实验\\E20_可学习超图融合\\summarize.py": "abb5cf9cc63da1e7de552d01a38486f978708144ecbe7c274e3f2912be63ae8c",
+    "实验\\E20_可学习超图融合\\test_model.py": "4aa6de94e3b8ca52f3ae58f2c3b75f6a80ba01a78a05dfe0952ab2ca6366ffc5",
+    "实验\\E20_可学习超图融合\\protocol.json": "091cc2804431759f66e13ba6ce183645217fdf9e4cc661535be51d7000b19dcc",
+    "实验\\UDAGCN_超图实验\\run_experiment.py": "149f21343165a228e9bac1738146f87952a17fa5d359e5e47fce299a5ae8bb37"
+  },
+  "git_note": "worktree already dirty; no commit/push; file hashes define this experiment",
+  "tests": "test_model.py passed; summary independently recomputed saved probabilities and metrics"
+}

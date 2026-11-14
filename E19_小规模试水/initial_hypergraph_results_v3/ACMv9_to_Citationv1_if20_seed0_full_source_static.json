@@ -1,0 +1,103 @@
+{
+  "source_training_fit": {
+    "accuracy": 0.6249692799213566,
+    "macro_f1": 0.2482546648887139,
+    "balanced_accuracy": 0.267323518361692,
+    "per_class_recall": [
+      0.0,
+      0.9959053685168335,
+      0.34071222329162654,
+      0.0,
+      0.0
+    ],
+    "source_tail_recall": 0.0,
+    "predicted_counts": [
+      0,
+      3683,
+      386,
+      0,
+      0
+    ]
+  },
+  "source": "ACMv9",
+  "target": "Citationv1",
+  "seed": 0,
+  "variant": "source_static",
+  "recipe": "full",
+  "metrics": {
+    "accuracy": 0.27588136541689984,
+    "macro_f1": 0.11319703146964351,
+    "balanced_accuracy": 0.21452798234783127,
+    "per_class_recall": [
+      0.0,
+      0.9888075764098149,
+      0.08383233532934131,
+      0.0,
+      0.0
+    ],
+    "source_tail_recall": 0.0,
+    "predicted_counts": [
+      0,
+      8670,
+      265,
+      0,
+      0
+    ]
+  },
+  "source_counts": [
+    491,
+    2198,
+    1039,
+    109,
+    232
+  ],
+  "tail_classes_from_source": [
+    0,
+    3,
+    4
+  ],
+  "history": [
+    {
+      "epoch": 1,
+      "source_ce": 1.7399101257324219,
+      "domain_ce": 1.3869028091430664,
+      "target_entropy": 1.5973901748657227
+    },
+    {
+      "epoch": 2,
+      "source_ce": 1.5543099641799927,
+      "domain_ce": 1.4077262878417969,
+      "target_entropy": 1.599734902381897
+    },
+    {
+      "epoch": 4,
+      "source_ce": 1.2845510244369507,
+      "domain_ce": 1.4411611557006836,
+      "target_entropy": 1.4620033502578735
+    },
+    {
+      "epoch": 6,
+      "source_ce": 1.2295156717300415,
+      "domain_ce": 1.432391881942749,
+      "target_entropy": 1.2467175722122192
+    },
+    {
+      "epoch": 8,
+      "source_ce": 1.1690114736557007,
+      "domain_ce": 1.434403419494629,
+      "target_entropy": 1.2591874599456787
+    },
+    {
+      "epoch": 10,
+      "source_ce": 1.1358956098556519,
+      "domain_ce": 1.416856288909912,
+      "target_entropy": 1.298346996307373
+    }
+  ],
+  "imbalance_setting": 20,
+  "loss_recipe": "full /10-epoch feasibility; original 200-epoch loss schedule retained",
+  "epochs": 10,
+  "source_index_sha256": "cd814b624f36abf14c894be4c61dd013afd745cd34e486edd6c2b8950f005338",
+  "parameter_count": 870256,
+  "backbone": "existing modern UDAGCN128-16; author exact source graph and provided global cache"
+}

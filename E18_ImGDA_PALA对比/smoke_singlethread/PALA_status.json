@@ -1,0 +1,8 @@
+{
+  "method": "PALA",
+  "returncode": 0,
+  "epochs": 2,
+  "seconds": 32.28600573539734,
+  "scope": "numerically validated single-thread env smoke; not formal ranking",
+  "pala_original_loss_restored": true
+}

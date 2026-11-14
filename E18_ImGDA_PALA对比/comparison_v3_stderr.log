@@ -1,0 +1,5 @@
+Traceback (most recent call last):
+  File "C:\Users\Lenovo\Desktop\知识图谱图的域迁移问题\实验\E18_ImGDA_PALA对比\run_smoke_v3.py", line 9, in <module>
+    if p.returncode:raise RuntimeError('PALA stable smoke failed; keep evidence')
+                    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+RuntimeError: PALA stable smoke failed; keep evidence
