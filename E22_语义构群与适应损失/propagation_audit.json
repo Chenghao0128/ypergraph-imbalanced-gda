@@ -1,0 +1,58 @@
+{
+  "top5": {
+    "weighted_projection_nnz": 118231,
+    "off_diagonal_same_class_mass_fraction": 0.5490251633016214,
+    "diagonal_mass_fraction": 0.2936356129187574,
+    "per_source_class": [
+      {
+        "class_id": 0,
+        "off_diagonal_same_class_mass_fraction": 0.3892306006396778
+      },
+      {
+        "class_id": 1,
+        "off_diagonal_same_class_mass_fraction": 0.6506326362116259
+      },
+      {
+        "class_id": 2,
+        "off_diagonal_same_class_mass_fraction": 0.468440697639156
+      },
+      {
+        "class_id": 3,
+        "off_diagonal_same_class_mass_fraction": 0.42932527264405546
+      },
+      {
+        "class_id": 4,
+        "off_diagonal_same_class_mass_fraction": 0.3367637037085681
+      }
+    ],
+    "note": "Source labels used only for posthoc operator audit; P=B BT. Original binary groups retained, so even label-constrained H is not a perfectly class-block-diagonal operator."
+  },
+  "semantic": {
+    "weighted_projection_nnz": 113073,
+    "off_diagonal_same_class_mass_fraction": 0.9523199472977664,
+    "diagonal_mass_fraction": 0.29315929700024607,
+    "per_source_class": [
+      {
+        "class_id": 0,
+        "off_diagonal_same_class_mass_fraction": 0.9674593214528936
+      },
+      {
+        "class_id": 1,
+        "off_diagonal_same_class_mass_fraction": 0.9588450524055129
+      },
+      {
+        "class_id": 2,
+        "off_diagonal_same_class_mass_fraction": 0.9273662219582387
+      },
+      {
+        "class_id": 3,
+        "off_diagonal_same_class_mass_fraction": 0.9654883272139726
+      },
+      {
+        "class_id": 4,
+        "off_diagonal_same_class_mass_fraction": 0.960103378912056
+      }
+    ],
+    "note": "Source labels used only for posthoc operator audit; P=B BT. Original binary groups retained, so even label-constrained H is not a perfectly class-block-diagonal operator."
+  }
+}

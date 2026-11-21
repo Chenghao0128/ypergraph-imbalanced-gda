@@ -1,0 +1,98 @@
+{
+  "git_head_before_batch": "94f2dc2bba9fefff92bed44a1bb6cfc1c41224ac",
+  "training_protocol": {
+    "date": "2026-11-14",
+    "direction": "ACMv9 to Citationv1",
+    "IF": 20,
+    "seed": 0,
+    "epochs": 200,
+    "structures": [
+      "baseline",
+      "top5",
+      "semantic"
+    ],
+    "recipes": [
+      "source",
+      "full"
+    ],
+    "num_trainings": 6,
+    "backbone": "ImGDA public512x512 shared local/global GCN and per-source-node compensation unchanged",
+    "losses": {
+      "source": "ordinary source CE only",
+      "full": "same CE + public cross-branch prototype loss + public cross-domain contrastive loss"
+    },
+    "source_hyper_fusion": 0.25,
+    "target_hyper": false,
+    "semantic": "same original binary groups; centered input-cosine Top5 selected only among same-label source TRAIN nodes; no target labels",
+    "other_settings": {
+      "lr": 0.01,
+      "weight_decay": 0.001,
+      "dropout": 0.1,
+      "k": 200,
+      "gamma": 0.5,
+      "threads_per_worker": 2
+    },
+    "temperature_counts": "public full-source counts retained for all full conditions, separate from sampled-source counts",
+    "evaluation": "register Dropout modules, eval only at fixed final200, no target-best selection",
+    "rng": "same init and common local/target/global forward schedule across all six; H dropout isolated via fork_rng and deterministic epoch seed",
+    "null_control": "eta0 vs baseline must match full parameter/optimizer/RNG trajectory in short actual-data check; no redundant200 null run if exact",
+    "ordinary_graph_control": "verify fixed B(BT X) equals precomputed weighted adjacency (B BT)X including shared two-layer forward/backward; no duplicate training for algebraically identical operator",
+    "sampling": "reuse exact source indices and rebuilt source-global operator from E21",
+    "scope": "single pair single seed mechanism exploration, not five-seed reproduction or method significance",
+    "git": "no automatic commit/push; user approval in previous turn applied to previous archive only",
+    "not_changed": "no class-count logit correction in this batch; no target pseudo-label hyperedges, no dynamic membership updates"
+  },
+  "code_sha256": {
+    "common.py": "74bd030b683c0175c9a3354bdaea7a7fb61e509271e08097bb78ac68ebd0ea1d",
+    "train.py": "f3a91f86bfd22cb8851107eeb4ce1e9c04d1fa6006105f6d78bb6bc4f7b32b30",
+    "prepare_groups.py": "365bbf01a6d787524243355bebc2ddb904e3761dca2063b829a55cd65c836990",
+    "verify_protocol.py": "d981a36e0c19e6d1cc0188bbd2a588f6ca43b89c7ebabbdcf81e6bf2bc17cd5c"
+  },
+  "protocol_verification": {
+    "null_equivalence": [
+      {
+        "recipe": "source",
+        "steps": 3,
+        "losses": [
+          2.128824472427368,
+          5.303995132446289,
+          2.8099820613861084
+        ],
+        "parameters_bitwise_equal": true,
+        "main_rng_identical": true,
+        "eval_deterministic": true,
+        "initial_hash": "df09e6d444537e859fba6f49e3b571169076a85adc8ba3ef22079f0eb0b0db37"
+      },
+      {
+        "recipe": "full",
+        "steps": 3,
+        "losses": [
+          14.51265811920166,
+          13.612649917602539,
+          11.118736267089844
+        ],
+        "parameters_bitwise_equal": true,
+        "main_rng_identical": true,
+        "eval_deterministic": true,
+        "initial_hash": "df09e6d444537e859fba6f49e3b571169076a85adc8ba3ef22079f0eb0b0db37"
+      }
+    ],
+    "graph_projection": [
+      {
+        "structure": "top5",
+        "weighted_adjacency_nnz": 118231,
+        "max_two_layer_forward_error": 4.76837158203125e-07,
+        "max_gradient_error": 4.656612873077393e-10,
+        "note": "P=B BT directly, no extra renormalization or added self loops; algebraic equivalence, not an independently trained control"
+      },
+      {
+        "structure": "semantic",
+        "weighted_adjacency_nnz": 113073,
+        "max_two_layer_forward_error": 4.76837158203125e-07,
+        "max_gradient_error": 9.313225746154785e-10,
+        "note": "P=B BT directly, no extra renormalization or added self loops; algebraic equivalence, not an independently trained control"
+      }
+    ]
+  },
+  "git_note": "Previous archive94f2dc2 already pushed; this new batch remains uncommitted by user preference."
+}

@@ -1,0 +1,42 @@
+{
+  "date": "2026-11-14",
+  "direction": "ACMv9 to Citationv1",
+  "IF": 20,
+  "seed": 0,
+  "epochs": 200,
+  "structures": [
+    "baseline",
+    "top5",
+    "semantic"
+  ],
+  "recipes": [
+    "source",
+    "full"
+  ],
+  "num_trainings": 6,
+  "backbone": "ImGDA public512x512 shared local/global GCN and per-source-node compensation unchanged",
+  "losses": {
+    "source": "ordinary source CE only",
+    "full": "same CE + public cross-branch prototype loss + public cross-domain contrastive loss"
+  },
+  "source_hyper_fusion": 0.25,
+  "target_hyper": false,
+  "semantic": "same original binary groups; centered input-cosine Top5 selected only among same-label source TRAIN nodes; no target labels",
+  "other_settings": {
+    "lr": 0.01,
+    "weight_decay": 0.001,
+    "dropout": 0.1,
+    "k": 200,
+    "gamma": 0.5,
+    "threads_per_worker": 2
+  },
+  "temperature_counts": "public full-source counts retained for all full conditions, separate from sampled-source counts",
+  "evaluation": "register Dropout modules, eval only at fixed final200, no target-best selection",
+  "rng": "same init and common local/target/global forward schedule across all six; H dropout isolated via fork_rng and deterministic epoch seed",
+  "null_control": "eta0 vs baseline must match full parameter/optimizer/RNG trajectory in short actual-data check; no redundant200 null run if exact",
+  "ordinary_graph_control": "verify fixed B(BT X) equals precomputed weighted adjacency (B BT)X including shared two-layer forward/backward; no duplicate training for algebraically identical operator",
+  "sampling": "reuse exact source indices and rebuilt source-global operator from E21",
+  "scope": "single pair single seed mechanism exploration, not five-seed reproduction or method significance",
+  "git": "no automatic commit/push; user approval in previous turn applied to previous archive only",
+  "not_changed": "no class-count logit correction in this batch; no target pseudo-label hyperedges, no dynamic membership updates"
+}

@@ -1,0 +1,18 @@
+{
+  "top5": {
+    "generated_groups": 4064,
+    "mean_pairwise_input_cosine": 0.05928371056149589,
+    "median_group_mean_cosine": 0.052791793845484686,
+    "mean_min_pairwise_cosine": 0.007436523966204604,
+    "p10_group_mean_cosine": 0.03750244286011732,
+    "note": "Source features only; generated six-node groups, original binary groups excluded; no threshold selection"
+  },
+  "semantic": {
+    "generated_groups": 4052,
+    "mean_pairwise_input_cosine": 0.055636428487954435,
+    "median_group_mean_cosine": 0.05032007447457096,
+    "mean_min_pairwise_cosine": 0.007866185280783172,
+    "p10_group_mean_cosine": 0.03167381553481441,
+    "note": "Source features only; generated six-node groups, original binary groups excluded; no threshold selection"
+  }
+}

@@ -1,0 +1,132 @@
+{
+  "python": "3.14.5 (tags/v3.14.5:5607950, May 10 2026, 10:43:50) [MSC v.1944 64 bit (AMD64)]",
+  "torch": "2.10.0+cpu",
+  "numpy": "2.3.5",
+  "git_head_before_batch": "94f2dc2bba9fefff92bed44a1bb6cfc1c41224ac",
+  "training_code_unchanged_from_setup": true,
+  "code_hashes": {
+    "audit_feature_similarity.py": "0be0a823b65c597689317bea14010bdae0a5b7b3c745124cf9bee31150431ba3",
+    "audit_propagation.py": "d3f8138ff3708256ed764489523f6563caf10631fd9264d6423e5120cbf5e1d2",
+    "common.py": "74bd030b683c0175c9a3354bdaea7a7fb61e509271e08097bb78ac68ebd0ea1d",
+    "finish_when_complete.py": "b222cbace7556bde81b6c5ab9711dec9c1a7ae3f7542296012163b9486aa2744",
+    "gradient_audit.py": "b75a08c6f6bf6ab44b9c9a13d62fc82a56cffce86a71dff4bc1174a86b37b1c6",
+    "plot_construction.py": "ba96a66f90663e02ad60587c2ce0e18bd7e9d67e82f4842e059f4f5f7beaf99c",
+    "prepare_groups.py": "365bbf01a6d787524243355bebc2ddb904e3761dca2063b829a55cd65c836990",
+    "progress.py": "7e929822c7296679e8d3f92fa4e97b957ecef406d533aeb405f876a0ad7659c5",
+    "summarize.py": "993fb213bb45dc02ce6f6848fff820113915b2fcb2cd342fd9dbc9d3d9aafe78",
+    "train.py": "f3a91f86bfd22cb8851107eeb4ce1e9c04d1fa6006105f6d78bb6bc4f7b32b30",
+    "verify_protocol.py": "d981a36e0c19e6d1cc0188bbd2a588f6ca43b89c7ebabbdcf81e6bf2bc17cd5c",
+    "verify_results.py": "0ef07c0310417d2d97ec17f480d2b9e4ec14a498c4eb8d7aa9e24498d56d4b38"
+  },
+  "data_operator_hashes": {
+    "prepared\\semantic.json": "761bda337004d0436411f76b49e4da081a3882fcc95cabf85b7008aa931973fa",
+    "prepared\\semantic.npz": "ef632d11f97df416519c9997c232719874c52675fc4df20002954fb0629529e8",
+    "prepared\\top5.json": "442865a7df69bd4946ff42ec277db97c53a2f94f2e6e4e7744a3688f212f546d",
+    "prepared\\top5.npz": "54c1ea6cacb8fe3bb538816c411dab71c40fa8a288037232561eaaf8552a8407"
+  },
+  "checkpoint_verification": [
+    {
+      "name": "baseline_source",
+      "checkpoint_probability_replay_max_error": 0.0,
+      "final_parameters_hash_match": true,
+      "optimizer_steps": [
+        200.0
+      ],
+      "construction_hash_pass": true,
+      "eval_rng_unchanged": true
+    },
+    {
+      "name": "baseline_full",
+      "checkpoint_probability_replay_max_error": 0.0,
+      "final_parameters_hash_match": true,
+      "optimizer_steps": [
+        200.0
+      ],
+      "construction_hash_pass": true,
+      "eval_rng_unchanged": true
+    },
+    {
+      "name": "top5_source",
+      "checkpoint_probability_replay_max_error": 0.0,
+      "final_parameters_hash_match": true,
+      "optimizer_steps": [
+        200.0
+      ],
+      "construction_hash_pass": true,
+      "eval_rng_unchanged": true
+    },
+    {
+      "name": "top5_full",
+      "checkpoint_probability_replay_max_error": 0.0,
+      "final_parameters_hash_match": true,
+      "optimizer_steps": [
+        200.0
+      ],
+      "construction_hash_pass": true,
+      "eval_rng_unchanged": true
+    },
+    {
+      "name": "semantic_source",
+      "checkpoint_probability_replay_max_error": 0.0,
+      "final_parameters_hash_match": true,
+      "optimizer_steps": [
+        200.0
+      ],
+      "construction_hash_pass": true,
+      "eval_rng_unchanged": true
+    },
+    {
+      "name": "semantic_full",
+      "checkpoint_probability_replay_max_error": 0.0,
+      "final_parameters_hash_match": true,
+      "optimizer_steps": [
+        200.0
+      ],
+      "construction_hash_pass": true,
+      "eval_rng_unchanged": true
+    }
+  ],
+  "protocol": {
+    "date": "2026-11-14",
+    "direction": "ACMv9 to Citationv1",
+    "IF": 20,
+    "seed": 0,
+    "epochs": 200,
+    "structures": [
+      "baseline",
+      "top5",
+      "semantic"
+    ],
+    "recipes": [
+      "source",
+      "full"
+    ],
+    "num_trainings": 6,
+    "backbone": "ImGDA public512x512 shared local/global GCN and per-source-node compensation unchanged",
+    "losses": {
+      "source": "ordinary source CE only",
+      "full": "same CE + public cross-branch prototype loss + public cross-domain contrastive loss"
+    },
+    "source_hyper_fusion": 0.25,
+    "target_hyper": false,
+    "semantic": "same original binary groups; centered input-cosine Top5 selected only among same-label source TRAIN nodes; no target labels",
+    "other_settings": {
+      "lr": 0.01,
+      "weight_decay": 0.001,
+      "dropout": 0.1,
+      "k": 200,
+      "gamma": 0.5,
+      "threads_per_worker": 2
+    },
+    "temperature_counts": "public full-source counts retained for all full conditions, separate from sampled-source counts",
+    "evaluation": "register Dropout modules, eval only at fixed final200, no target-best selection",
+    "rng": "same init and common local/target/global forward schedule across all six; H dropout isolated via fork_rng and deterministic epoch seed",
+    "null_control": "eta0 vs baseline must match full parameter/optimizer/RNG trajectory in short actual-data check; no redundant200 null run if exact",
+    "ordinary_graph_control": "verify fixed B(BT X) equals precomputed weighted adjacency (B BT)X including shared two-layer forward/backward; no duplicate training for algebraically identical operator",
+    "sampling": "reuse exact source indices and rebuilt source-global operator from E21",
+    "scope": "single pair single seed mechanism exploration, not five-seed reproduction or method significance",
+    "git": "no automatic commit/push; user approval in previous turn applied to previous archive only",
+    "not_changed": "no class-count logit correction in this batch; no target pseudo-label hyperedges, no dynamic membership updates"
+  },
+  "git_note": "No commit/push; previous archive remains94f2dc2."
+}

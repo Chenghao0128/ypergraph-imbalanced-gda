@@ -1,0 +1,101 @@
+{
+  "new_training_runs": 8,
+  "reused_seed0_models": 4,
+  "total_models": 12,
+  "evaluation_paths": 108,
+  "seeds": [
+    0,
+    1,
+    2
+  ],
+  "epochs": 200,
+  "all_checkpoint_or_prior_E34_replays": true,
+  "independent_sklearn_metric_checks": true,
+  "checks": [
+    {
+      "task": "airport_usa_to_airport_europe",
+      "variant": "original",
+      "seed": 0,
+      "source": "E34 verified output",
+      "exact_replay": true
+    },
+    {
+      "task": "airport_usa_to_airport_europe",
+      "variant": "original",
+      "seed": 1,
+      "source": "E35 checkpoint",
+      "exact_replay": true
+    },
+    {
+      "task": "airport_usa_to_airport_europe",
+      "variant": "original",
+      "seed": 2,
+      "source": "E35 checkpoint",
+      "exact_replay": true
+    },
+    {
+      "task": "airport_usa_to_airport_europe",
+      "variant": "reduced",
+      "seed": 0,
+      "source": "E34 verified output",
+      "exact_replay": true
+    },
+    {
+      "task": "airport_usa_to_airport_europe",
+      "variant": "reduced",
+      "seed": 1,
+      "source": "E35 checkpoint",
+      "exact_replay": true
+    },
+    {
+      "task": "airport_usa_to_airport_europe",
+      "variant": "reduced",
+      "seed": 2,
+      "source": "E35 checkpoint",
+      "exact_replay": true
+    },
+    {
+      "task": "twitch_es_to_twitch_de",
+      "variant": "original",
+      "seed": 0,
+      "source": "E34 verified output",
+      "exact_replay": true
+    },
+    {
+      "task": "twitch_es_to_twitch_de",
+      "variant": "original",
+      "seed": 1,
+      "source": "E35 checkpoint",
+      "exact_replay": true
+    },
+    {
+      "task": "twitch_es_to_twitch_de",
+      "variant": "original",
+      "seed": 2,
+      "source": "E35 checkpoint",
+      "exact_replay": true
+    },
+    {
+      "task": "twitch_es_to_twitch_de",
+      "variant": "reduced",
+      "seed": 0,
+      "source": "E34 verified output",
+      "exact_replay": true
+    },
+    {
+      "task": "twitch_es_to_twitch_de",
+      "variant": "reduced",
+      "seed": 1,
+      "source": "E35 checkpoint",
+      "exact_replay": true
+    },
+    {
+      "task": "twitch_es_to_twitch_de",
+      "variant": "reduced",
+      "seed": 2,
+      "source": "E35 checkpoint",
+      "exact_replay": true
+    }
+  ],
+  "replicate_sha256": "42923ef49fca657f46f5559ca9a6996f3c38de7cfc649fe2e98371ea24aa0b94"
+}

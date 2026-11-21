@@ -1,0 +1,113 @@
+[
+  {
+    "IF": 10,
+    "counts": [
+      695,
+      2198,
+      1236,
+      219,
+      390
+    ],
+    "source_nodes": 4738,
+    "original_edges": 14448,
+    "global_edges": 86936,
+    "direct_edge_coverage": 0.9961240310077519,
+    "predicted_classes": {
+      "baseline": [
+        2538,
+        18,
+        4238,
+        1960,
+        181
+      ],
+      "fixed": [
+        2544,
+        14,
+        4251,
+        1949,
+        177
+      ],
+      "adaptive": [
+        2573,
+        16,
+        4221,
+        1948,
+        177
+      ]
+    }
+  },
+  {
+    "IF": 20,
+    "counts": [
+      491,
+      2198,
+      1039,
+      109,
+      232
+    ],
+    "source_nodes": 4069,
+    "original_edges": 12196,
+    "global_edges": 71953,
+    "direct_edge_coverage": 0.9967202361429977,
+    "predicted_classes": {
+      "baseline": [
+        1739,
+        0,
+        1327,
+        3152,
+        2717
+      ],
+      "fixed": [
+        1712,
+        0,
+        501,
+        4732,
+        1990
+      ],
+      "adaptive": [
+        1795,
+        0,
+        936,
+        4034,
+        2170
+      ]
+    }
+  },
+  {
+    "IF": 50,
+    "counts": [
+      310,
+      2198,
+      826,
+      43,
+      116
+    ],
+    "source_nodes": 3493,
+    "original_edges": 10128,
+    "global_edges": 58383,
+    "direct_edge_coverage": 0.9968404423380727,
+    "predicted_classes": {
+      "baseline": [
+        21,
+        16,
+        20,
+        8878,
+        0
+      ],
+      "fixed": [
+        19,
+        16,
+        9,
+        8891,
+        0
+      ],
+      "adaptive": [
+        19,
+        18,
+        9,
+        8889,
+        0
+      ]
+    }
+  }
+]

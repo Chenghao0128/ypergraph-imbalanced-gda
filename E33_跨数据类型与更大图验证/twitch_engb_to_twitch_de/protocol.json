@@ -1,0 +1,21 @@
+{
+  "source": "twitch_engb",
+  "target": "twitch_de",
+  "IF": 10,
+  "seed": 0,
+  "epochs": 200,
+  "loss": "public CE+CB+CD; temperatures retain full source counts",
+  "source_nodes": 4276,
+  "target_nodes": 9498,
+  "target_edges": 153138,
+  "features": 3170,
+  "classes": 2,
+  "alphas": [
+    0,
+    0.1,
+    0.25
+  ],
+  "target_labels": "final evaluation only",
+  "model_parameter_count": 6265858,
+  "code_hash": "b5370d0c55cc3519ccfd7ab806d7bf0945d202e5dde56c563f0c6a650b3b71fa"
+}

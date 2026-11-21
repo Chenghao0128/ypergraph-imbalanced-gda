@@ -1,0 +1,22 @@
+[
+  {
+    "Hash": "4F7D3CD6526C68EBFCA67DA9F22ED82E2AC4CD1531A4A2A874FD9552398E4523",
+    "Path": "C:\\Users\\Lenovo\\Desktop\\知识图谱图的域迁移问题\\实验\\E23_适应损失短程干预\\run.py"
+  },
+  {
+    "Hash": "74BD030B683C0175C9A3354BDAEA7A7FB61E509271E08097BB78AC68EBD0EA1D",
+    "Path": "C:\\Users\\Lenovo\\Desktop\\知识图谱图的域迁移问题\\实验\\E22_语义构群与适应损失\\common.py"
+  },
+  {
+    "Hash": "DD56ECBAD394825893F0D3CAECC3213EFEACAFC6101AFA6EA467B6CB69CDF72E",
+    "Path": "C:\\Users\\Lenovo\\Desktop\\知识图谱图的域迁移问题\\实验\\E22_语义构群与适应损失\\results\\baseline_source\\checkpoint_epoch0050.pt"
+  },
+  {
+    "Hash": "405F4361A97142E54AD1E1592CA626D54F1274D6211AA6F15E84C8A81B8DD0F3",
+    "Path": "C:\\Users\\Lenovo\\Desktop\\知识图谱图的域迁移问题\\实验\\E22_语义构群与适应损失\\results\\semantic_source\\checkpoint_epoch0050.pt"
+  },
+  {
+    "Hash": "EF632D11F97DF416519C9997C232719874C52675FC4DF20002954FB0629529E8",
+    "Path": "C:\\Users\\Lenovo\\Desktop\\知识图谱图的域迁移问题\\实验\\E22_语义构群与适应损失\\prepared\\semantic.npz"
+  }
+]

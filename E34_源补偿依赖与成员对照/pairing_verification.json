@@ -1,0 +1,28 @@
+[
+  {
+    "task": "airport_usa_to_airport_europe",
+    "first_loss_exact": true,
+    "loss": 7.879636764526367,
+    "ce": 1.6035881042480469,
+    "cb": 6.262768268585205,
+    "cd": 0.01328036468476057,
+    "initial_hash": "6629e059f168d3b1195a1c7b4403ff99da9f81788ac8d4c2081da80744afca44",
+    "first_step_compensation_gradient_norm": 0.024179836735129356,
+    "first_step_convolution_gradient_norm": 0.5712484121322632,
+    "compensation_parameters": 542720,
+    "all_parameters": 930308
+  },
+  {
+    "task": "twitch_es_to_twitch_de",
+    "first_loss_exact": true,
+    "loss": 8.964834213256836,
+    "ce": 0.7747458219528198,
+    "cb": 8.189530372619629,
+    "cd": 0.0005579274147748947,
+    "initial_hash": "bfd9b1fe2548e1652a31df46653040213b47d8e947e2c4b3ef18b349b6ee097f",
+    "first_step_compensation_gradient_norm": 0.007732716854661703,
+    "first_step_convolution_gradient_norm": 0.6301198601722717,
+    "compensation_parameters": 3702784,
+    "all_parameters": 5590018
+  }
+]

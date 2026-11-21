@@ -1,0 +1,21 @@
+{
+  "status": "complete",
+  "conditions": 6,
+  "epochs": 200,
+  "seed": 0,
+  "source_indices_sha256": "cd814b624f36abf14c894be4c61dd013afd745cd34e486edd6c2b8950f005338",
+  "initial_hashes_equal": true,
+  "code_fingerprints_equal": true,
+  "checkpoint_replay_all_exact": true,
+  "independent_probability_metrics_pass": true,
+  "protocol_null_and_projection_checks_pass": true,
+  "source_only_label_construct": true,
+  "target_label_model_selection": false,
+  "visuals_reviewed": [
+    "summary/interaction.png",
+    "summary/class_recall.png",
+    "construction_figures/construction_comparison.png"
+  ],
+  "git_commit": false,
+  "git_push": false
+}

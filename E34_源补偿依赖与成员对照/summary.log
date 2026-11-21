@@ -1,0 +1,75 @@
+                         task  variant  scale     method  alpha  accuracy    macro  source_tail_recall  target_tail_recall  max_prediction
+airport_usa_to_airport_europe original    1.0   baseline   0.00  0.305764 0.214286            0.484848            0.370370        0.894737
+airport_usa_to_airport_europe original    1.0     binary   0.10  0.273183 0.155007            0.484848            0.323232        0.944862
+airport_usa_to_airport_europe original    1.0     binary   0.25  0.273183 0.154137            0.484848            0.323232        0.949875
+airport_usa_to_airport_europe original    1.0       top5   0.10  0.275689 0.158643            0.484848            0.323232        0.939850
+airport_usa_to_airport_europe original    1.0       top5   0.25  0.293233 0.181152            0.489899            0.326599        0.924812
+airport_usa_to_airport_europe original    1.0   random10   0.10  0.275689 0.158176            0.484848            0.323232        0.939850
+airport_usa_to_airport_europe original    1.0   random10   0.25  0.300752 0.190953            0.500000            0.333333        0.917293
+airport_usa_to_airport_europe original    1.0 coherent10   0.10  0.275689 0.158643            0.484848            0.323232        0.939850
+airport_usa_to_airport_europe original    1.0 coherent10   0.25  0.293233 0.181152            0.489899            0.326599        0.924812
+airport_usa_to_airport_europe  reduced    0.1   baseline   0.00  0.363409 0.315414            0.126263            0.185185        0.686717
+airport_usa_to_airport_europe  reduced    0.1     binary   0.10  0.350877 0.301214            0.136364            0.168350        0.666667
+airport_usa_to_airport_europe  reduced    0.1     binary   0.25  0.313283 0.237712            0.156566            0.117845        0.636591
+airport_usa_to_airport_europe  reduced    0.1       top5   0.10  0.350877 0.302095            0.131313            0.168350        0.661654
+airport_usa_to_airport_europe  reduced    0.1       top5   0.25  0.323308 0.247066            0.166667            0.124579        0.624060
+airport_usa_to_airport_europe  reduced    0.1   random10   0.10  0.345865 0.295775            0.126263            0.161616        0.661654
+airport_usa_to_airport_europe  reduced    0.1   random10   0.25  0.323308 0.248549            0.171717            0.127946        0.619048
+airport_usa_to_airport_europe  reduced    0.1 coherent10   0.10  0.350877 0.302095            0.131313            0.168350        0.661654
+airport_usa_to_airport_europe  reduced    0.1 coherent10   0.25  0.323308 0.247066            0.166667            0.124579        0.624060
+airport_usa_to_airport_europe disabled    0.0   baseline   0.00  0.303258 0.186082            0.000000            0.063973        0.947368
+airport_usa_to_airport_europe disabled    0.0     binary   0.10  0.273183 0.137527            0.000000            0.023569        0.967419
+airport_usa_to_airport_europe disabled    0.0     binary   0.25  0.263158 0.119861            0.000000            0.010101        0.959900
+airport_usa_to_airport_europe disabled    0.0       top5   0.10  0.270677 0.133080            0.000000            0.020202        0.967419
+airport_usa_to_airport_europe disabled    0.0       top5   0.25  0.263158 0.119839            0.005051            0.010101        0.954887
+airport_usa_to_airport_europe disabled    0.0   random10   0.10  0.270677 0.132866            0.000000            0.020202        0.969925
+airport_usa_to_airport_europe disabled    0.0   random10   0.25  0.260652 0.115056            0.000000            0.006734        0.959900
+airport_usa_to_airport_europe disabled    0.0 coherent10   0.10  0.270677 0.133080            0.000000            0.020202        0.967419
+airport_usa_to_airport_europe disabled    0.0 coherent10   0.25  0.263158 0.119839            0.005051            0.010101        0.954887
+       twitch_es_to_twitch_de original    1.0   baseline   0.00  0.627711 0.549857            0.863114            0.267838        0.811329
+       twitch_es_to_twitch_de original    1.0     binary   0.10  0.630659 0.548581            0.874260            0.258253        0.821857
+       twitch_es_to_twitch_de original    1.0     binary   0.25  0.634449 0.548809            0.885057            0.251331        0.831122
+       twitch_es_to_twitch_de original    1.0       top5   0.10  0.630659 0.549568            0.872518            0.260916        0.819752
+       twitch_es_to_twitch_de original    1.0       top5   0.25  0.632554 0.548807            0.879485            0.255059        0.826279
+       twitch_es_to_twitch_de original    1.0   random10   0.10  0.631817 0.550539            0.874260            0.261182        0.820699
+       twitch_es_to_twitch_de original    1.0   random10   0.25  0.632449 0.547108            0.882097            0.250799        0.829543
+       twitch_es_to_twitch_de original    1.0 coherent10   0.10  0.630659 0.549862            0.871996            0.261715        0.819120
+       twitch_es_to_twitch_de original    1.0 coherent10   0.25  0.633397 0.550442            0.879136            0.257721        0.825016
+       twitch_es_to_twitch_de  reduced    0.1   baseline   0.00  0.567277 0.566286            0.429641            0.777689        0.652348
+       twitch_es_to_twitch_de  reduced    0.1     binary   0.10  0.578332 0.578231            0.465517            0.750799        0.620025
+       twitch_es_to_twitch_de  reduced    0.1     binary   0.25  0.592230 0.591927            0.512365            0.714324        0.577279
+       twitch_es_to_twitch_de  reduced    0.1       top5   0.10  0.578122 0.578015            0.464995            0.751065        0.620446
+       twitch_es_to_twitch_de  reduced    0.1       top5   0.25  0.591072 0.590802            0.510101            0.714856        0.578859
+       twitch_es_to_twitch_de  reduced    0.1   random10   0.10  0.577911 0.577796            0.464298            0.751597        0.621078
+       twitch_es_to_twitch_de  reduced    0.1   random10   0.25  0.590651 0.590415            0.508359            0.716454        0.580543
+       twitch_es_to_twitch_de  reduced    0.1 coherent10   0.10  0.577701 0.577588            0.464298            0.751065        0.620868
+       twitch_es_to_twitch_de  reduced    0.1 coherent10   0.25  0.591282 0.590994            0.510972            0.714058        0.578016
+       twitch_es_to_twitch_de disabled    0.0   baseline   0.00  0.440409 0.372575            0.092302            0.972577        0.933354
+       twitch_es_to_twitch_de disabled    0.0     binary   0.10  0.442409 0.376025            0.096134            0.971778        0.930722
+       twitch_es_to_twitch_de disabled    0.0     binary   0.25  0.446410 0.383133            0.104319            0.969382        0.924826
+       twitch_es_to_twitch_de disabled    0.0       top5   0.10  0.442198 0.375404            0.095263            0.972577        0.931565
+       twitch_es_to_twitch_de disabled    0.0       top5   0.25  0.446410 0.382761            0.103622            0.970447        0.925669
+       twitch_es_to_twitch_de disabled    0.0   random10   0.10  0.442198 0.375404            0.095263            0.972577        0.931565
+       twitch_es_to_twitch_de disabled    0.0   random10   0.25  0.446410 0.382668            0.103448            0.970714        0.925879
+       twitch_es_to_twitch_de disabled    0.0 coherent10   0.10  0.442198 0.375501            0.095437            0.972311        0.931354
+       twitch_es_to_twitch_de disabled    0.0 coherent10   0.25  0.446831 0.383417            0.104319            0.970447        0.925247
+                         task  variant  compensation_enabled  accuracy    macro                                                               recalls
+airport_usa_to_airport_europe original                  True  1.000000 1.000000                                                  [1.0, 1.0, 1.0, 1.0]
+airport_usa_to_airport_europe original                 False  0.475472 0.347872  [0.057971014492753624, 0.75, 0.4482758620689655, 0.6120401337792643]
+airport_usa_to_airport_europe  reduced                  True  0.988679 0.990597                    [0.9927536231884058, 1.0, 1.0, 0.9832775919732442]
+airport_usa_to_airport_europe  reduced                 False  0.773585 0.698987 [0.6594202898550725, 0.90625, 0.6206896551724138, 0.8127090301003345]
+airport_usa_to_airport_europe disabled                  True  0.932075 0.900949    [0.9057971014492754, 0.75, 0.8620689655172413, 0.9899665551839465]
+airport_usa_to_airport_europe disabled                 False  0.932075 0.900949    [0.9057971014492754, 0.75, 0.8620689655172413, 0.9899665551839465]
+       twitch_es_to_twitch_de original                  True  0.933628 0.693933                                             [1.0, 0.2682926829268293]
+       twitch_es_to_twitch_de original                 False  0.331582 0.315928                              [0.2655109489051095, 0.9939024390243902]
+       twitch_es_to_twitch_de  reduced                  True  0.917588 0.592225                              [0.995742092457421, 0.13414634146341464]
+       twitch_es_to_twitch_de  reduced                 False  0.824115 0.688883                              [0.8156934306569343, 0.9085365853658537]
+       twitch_es_to_twitch_de disabled                  True  0.918142 0.602722                             [0.9948296836982968, 0.14939024390243902]
+       twitch_es_to_twitch_de disabled                 False  0.918142 0.602722                             [0.9948296836982968, 0.14939024390243902]
+                         task  variant  first_signal_norm  first_effective_compensation_norm
+airport_usa_to_airport_europe original           2.547443                           9.541293
+airport_usa_to_airport_europe  reduced           0.794830                           0.953907
+airport_usa_to_airport_europe disabled           0.765514                           0.000000
+       twitch_es_to_twitch_de original           3.160852                           9.493425
+       twitch_es_to_twitch_de  reduced           7.024867                           0.949339
+       twitch_es_to_twitch_de disabled           5.936902                           0.000000

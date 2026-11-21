@@ -1,0 +1,38 @@
+[
+  {
+    "fixed_hard_query_loss": 0.9302473664283752,
+    "objective": "uniform",
+    "initial_soft_query_loss": 0.9307568073272705,
+    "final_soft_query_loss": 0.9266123175621033,
+    "final_hard_query_loss": 0.9250717759132385,
+    "max_soft_mass_error": 1.9073486328125e-06,
+    "gradient": [
+      -6.99023948982358e-05,
+      0.0001973688486032188,
+      -0.0007191997719928622
+    ],
+    "finite_difference": [
+      -7.748603820800781e-05,
+      0.00020563602447509766,
+      -0.0007241964340209961
+    ]
+  },
+  {
+    "fixed_hard_query_loss": 1.7230123281478882,
+    "objective": "balanced",
+    "initial_soft_query_loss": 1.7261505126953125,
+    "final_soft_query_loss": 1.7198562622070312,
+    "final_hard_query_loss": 1.7192533016204834,
+    "max_soft_mass_error": 1.430511474609375e-06,
+    "gradient": [
+      1.1145166354253888e-05,
+      0.0007839768659323454,
+      -0.00013066547398921102
+    ],
+    "finite_difference": [
+      0.0,
+      0.0007808208465576172,
+      -0.00013709068298339844
+    ]
+  }
+]

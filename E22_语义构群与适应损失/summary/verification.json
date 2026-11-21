@@ -1,0 +1,97 @@
+{
+  "runs": [
+    {
+      "name": "baseline_source",
+      "probabilities_metrics_pass": true,
+      "source_indices_sha256": "cd814b624f36abf14c894be4c61dd013afd745cd34e486edd6c2b8950f005338",
+      "initial_hash": "df09e6d444537e859fba6f49e3b571169076a85adc8ba3ef22079f0eb0b0db37",
+      "code_fingerprint": "690e5f55add181d1cb38196a1807bbd913ab85a933fedcb20da319530a1e61fc"
+    },
+    {
+      "name": "baseline_full",
+      "probabilities_metrics_pass": true,
+      "source_indices_sha256": "cd814b624f36abf14c894be4c61dd013afd745cd34e486edd6c2b8950f005338",
+      "initial_hash": "df09e6d444537e859fba6f49e3b571169076a85adc8ba3ef22079f0eb0b0db37",
+      "code_fingerprint": "690e5f55add181d1cb38196a1807bbd913ab85a933fedcb20da319530a1e61fc"
+    },
+    {
+      "name": "top5_source",
+      "probabilities_metrics_pass": true,
+      "source_indices_sha256": "cd814b624f36abf14c894be4c61dd013afd745cd34e486edd6c2b8950f005338",
+      "initial_hash": "df09e6d444537e859fba6f49e3b571169076a85adc8ba3ef22079f0eb0b0db37",
+      "code_fingerprint": "690e5f55add181d1cb38196a1807bbd913ab85a933fedcb20da319530a1e61fc"
+    },
+    {
+      "name": "top5_full",
+      "probabilities_metrics_pass": true,
+      "source_indices_sha256": "cd814b624f36abf14c894be4c61dd013afd745cd34e486edd6c2b8950f005338",
+      "initial_hash": "df09e6d444537e859fba6f49e3b571169076a85adc8ba3ef22079f0eb0b0db37",
+      "code_fingerprint": "690e5f55add181d1cb38196a1807bbd913ab85a933fedcb20da319530a1e61fc"
+    },
+    {
+      "name": "semantic_source",
+      "probabilities_metrics_pass": true,
+      "source_indices_sha256": "cd814b624f36abf14c894be4c61dd013afd745cd34e486edd6c2b8950f005338",
+      "initial_hash": "df09e6d444537e859fba6f49e3b571169076a85adc8ba3ef22079f0eb0b0db37",
+      "code_fingerprint": "690e5f55add181d1cb38196a1807bbd913ab85a933fedcb20da319530a1e61fc"
+    },
+    {
+      "name": "semantic_full",
+      "probabilities_metrics_pass": true,
+      "source_indices_sha256": "cd814b624f36abf14c894be4c61dd013afd745cd34e486edd6c2b8950f005338",
+      "initial_hash": "df09e6d444537e859fba6f49e3b571169076a85adc8ba3ef22079f0eb0b0db37",
+      "code_fingerprint": "690e5f55add181d1cb38196a1807bbd913ab85a933fedcb20da319530a1e61fc"
+    }
+  ],
+  "probabilities_and_metrics_independently_verified": true,
+  "initialization_and_sampling_equal": true,
+  "code_fingerprint_equal": true,
+  "fixed_final_epoch": 200,
+  "selection": "No target-based checkpoint/parameter/seed selection",
+  "protocol_checks": {
+    "null_equivalence": [
+      {
+        "recipe": "source",
+        "steps": 3,
+        "losses": [
+          2.128824472427368,
+          5.303995132446289,
+          2.8099820613861084
+        ],
+        "parameters_bitwise_equal": true,
+        "main_rng_identical": true,
+        "eval_deterministic": true,
+        "initial_hash": "df09e6d444537e859fba6f49e3b571169076a85adc8ba3ef22079f0eb0b0db37"
+      },
+      {
+        "recipe": "full",
+        "steps": 3,
+        "losses": [
+          14.51265811920166,
+          13.612649917602539,
+          11.118736267089844
+        ],
+        "parameters_bitwise_equal": true,
+        "main_rng_identical": true,
+        "eval_deterministic": true,
+        "initial_hash": "df09e6d444537e859fba6f49e3b571169076a85adc8ba3ef22079f0eb0b0db37"
+      }
+    ],
+    "graph_projection": [
+      {
+        "structure": "top5",
+        "weighted_adjacency_nnz": 118231,
+        "max_two_layer_forward_error": 4.76837158203125e-07,
+        "max_gradient_error": 4.656612873077393e-10,
+        "note": "P=B BT directly, no extra renormalization or added self loops; algebraic equivalence, not an independently trained control"
+      },
+      {
+        "structure": "semantic",
+        "weighted_adjacency_nnz": 113073,
+        "max_two_layer_forward_error": 4.76837158203125e-07,
+        "max_gradient_error": 9.313225746154785e-10,
+        "note": "P=B BT directly, no extra renormalization or added self loops; algebraic equivalence, not an independently trained control"
+      }
+    ]
+  }
+}

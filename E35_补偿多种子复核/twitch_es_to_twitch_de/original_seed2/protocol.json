@@ -1,0 +1,27 @@
+{
+  "task": "twitch_es_to_twitch_de",
+  "variant": "original",
+  "scale": 1.0,
+  "seed": 2,
+  "epochs": 200,
+  "IF": 10,
+  "loss": "CE+CB+CD; full original source class counts; E33 nonnegative PPMI",
+  "source_indices_sha256": "7da5187e731f9144a2623073be776e2007e2844dc0d33256d06383ffe856f895",
+  "initial_parameters_sha256": "a9301f96bfb9c2098621c39967844dda7909922cc452245d00ff01180e7ba482",
+  "anchor_hashes": [
+    "0ed37d611a4539225e59551450b5f24f8a2805b04116086b0c968365cb4371d7",
+    "2012896c9c193cd63575e1597dbaf3161336ea6d42a2cc01480929fb82c84e9c"
+  ],
+  "run_sha256": "42923ef49fca657f46f5559ca9a6996f3c38de7cfc649fe2e98371ea24aa0b94",
+  "target_labels": "final reporting only",
+  "target_structures": [
+    "binary",
+    "top5",
+    "random10",
+    "coherent10"
+  ],
+  "target_alphas": [
+    0.1,
+    0.25
+  ]
+}

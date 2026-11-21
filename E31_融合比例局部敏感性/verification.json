@@ -1,0 +1,33 @@
+{
+  "model": "E30 alpha0 fixed205",
+  "linear_classifier_log_probability_interpolation": true,
+  "checks": [
+    {
+      "alpha": 0,
+      "max_probability_error": 2.0777588261022828e-07,
+      "predictions_identical": true
+    },
+    {
+      "alpha": 0.1,
+      "max_probability_error": 4.782582209150732e-07,
+      "predictions_identical": true
+    },
+    {
+      "alpha": 0.25,
+      "max_probability_error": 1.9283333074771036e-07,
+      "predictions_identical": true
+    },
+    {
+      "alpha": 0.5,
+      "max_probability_error": 7.538340894286399e-07,
+      "predictions_identical": true
+    },
+    {
+      "alpha": 1.0,
+      "max_probability_error": 2.488395551059064e-06,
+      "predictions_identical": true
+    }
+  ],
+  "target_labels_used": "evaluation only; descriptive local sensitivity",
+  "new_training": false
+}

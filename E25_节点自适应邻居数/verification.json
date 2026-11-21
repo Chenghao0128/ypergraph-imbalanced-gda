@@ -1,0 +1,8 @@
+{
+  "checked": 4,
+  "code_and_inputs": {
+    "run.py": "4cea57c4def8fa38824f75a0abbc7f52cab95f509d0fc2c74863446ce2e83502",
+    "ranking.npz": "f9bcd7db4d2ec56c30a5fb5c9b257f593454ccde776d7a9d9055e465ce2fad1a",
+    "checkpoint_epoch0050.pt": "dd56ecbad394825893f0d3caecc3213efeacafc6101afa6ea467b6cb69cdf72e"
+  }
+}

@@ -1,0 +1,150 @@
+{
+  "metrics": [
+    {
+      "name": "baseline_source",
+      "structure": "baseline",
+      "recipe": "source",
+      "method": "不加超图",
+      "loss_recipe": "仅源分类损失",
+      "accuracy": 0.6813654168998321,
+      "macro_f1": 0.6414659333725229,
+      "balanced_accuracy": 0.667801682162751,
+      "tail_recall": 0.737890136128517,
+      "source_training_macro_f1": 0.96961877346816,
+      "source_without_compensation_macro_f1": 0.7538198043954855,
+      "max_predicted_fraction": 0.32143256855064356,
+      "zero_recall_classes": 0,
+      "epochs": 200,
+      "seed": 0
+    },
+    {
+      "name": "baseline_full",
+      "structure": "baseline",
+      "recipe": "full",
+      "method": "不加超图",
+      "loss_recipe": "完整ImGDA损失",
+      "accuracy": 0.78735310576385,
+      "macro_f1": 0.7540628146817357,
+      "balanced_accuracy": 0.7498500889868499,
+      "tail_recall": 0.7335526681103893,
+      "source_training_macro_f1": 0.9388713406309662,
+      "source_without_compensation_macro_f1": 0.8523371693617243,
+      "max_predicted_fraction": 0.2716284275321768,
+      "zero_recall_classes": 0,
+      "epochs": 200,
+      "seed": 0
+    },
+    {
+      "name": "top5_source",
+      "structure": "top5",
+      "recipe": "source",
+      "method": "原特征Top5超图",
+      "loss_recipe": "仅源分类损失",
+      "accuracy": 0.6363738108561835,
+      "macro_f1": 0.5822825670443127,
+      "balanced_accuracy": 0.606368597480428,
+      "tail_recall": 0.691697420520509,
+      "source_training_macro_f1": 0.9613464954409358,
+      "source_without_compensation_macro_f1": 0.7005469796692283,
+      "max_predicted_fraction": 0.38757694459988806,
+      "zero_recall_classes": 0,
+      "epochs": 200,
+      "seed": 0
+    },
+    {
+      "name": "top5_full",
+      "structure": "top5",
+      "recipe": "full",
+      "method": "原特征Top5超图",
+      "loss_recipe": "完整ImGDA损失",
+      "accuracy": 0.7496362618914382,
+      "macro_f1": 0.7197351779826041,
+      "balanced_accuracy": 0.7310762042281531,
+      "tail_recall": 0.7607891567036994,
+      "source_training_macro_f1": 0.9709723985913449,
+      "source_without_compensation_macro_f1": 0.7987422230561506,
+      "max_predicted_fraction": 0.31583659764969224,
+      "zero_recall_classes": 0,
+      "epochs": 200,
+      "seed": 0
+    },
+    {
+      "name": "semantic_source",
+      "structure": "semantic",
+      "recipe": "source",
+      "method": "源标签约束Top5超图",
+      "loss_recipe": "仅源分类损失",
+      "accuracy": 0.613206491326245,
+      "macro_f1": 0.545092181568772,
+      "balanced_accuracy": 0.5670017160235336,
+      "tail_recall": 0.6523925003310311,
+      "source_training_macro_f1": 0.9960682945168301,
+      "source_without_compensation_macro_f1": 0.7317009871453193,
+      "max_predicted_fraction": 0.43637381085618354,
+      "zero_recall_classes": 0,
+      "epochs": 200,
+      "seed": 0
+    },
+    {
+      "name": "semantic_full",
+      "structure": "semantic",
+      "recipe": "full",
+      "method": "源标签约束Top5超图",
+      "loss_recipe": "完整ImGDA损失",
+      "accuracy": 0.7855623950755456,
+      "macro_f1": 0.7473859473445701,
+      "balanced_accuracy": 0.7390757787013825,
+      "tail_recall": 0.7183118910630156,
+      "source_training_macro_f1": 0.9796384723723554,
+      "source_without_compensation_macro_f1": 0.9195538070338817,
+      "max_predicted_fraction": 0.28628987129266925,
+      "zero_recall_classes": 0,
+      "epochs": 200,
+      "seed": 0
+    }
+  ],
+  "effects": [
+    {
+      "metric": "macro_f1",
+      "structure": "top5",
+      "effect_source": -0.059183366328210196,
+      "effect_full": -0.034327636699131636,
+      "interaction_full_minus_source": 0.02485572962907856
+    },
+    {
+      "metric": "macro_f1",
+      "structure": "semantic",
+      "effect_source": -0.09637375180375085,
+      "effect_full": -0.0066768673371656595,
+      "interaction_full_minus_source": 0.08969688446658519
+    },
+    {
+      "metric": "tail_recall",
+      "structure": "top5",
+      "effect_source": -0.04619271560800797,
+      "effect_full": 0.02723648859331007,
+      "interaction_full_minus_source": 0.07342920420131804
+    },
+    {
+      "metric": "tail_recall",
+      "structure": "semantic",
+      "effect_source": -0.08549763579748582,
+      "effect_full": -0.0152407770473737,
+      "interaction_full_minus_source": 0.07025685875011212
+    },
+    {
+      "metric": "accuracy",
+      "structure": "top5",
+      "effect_source": -0.0449916060436486,
+      "effect_full": -0.03771684387241181,
+      "interaction_full_minus_source": 0.007274762171236793
+    },
+    {
+      "metric": "accuracy",
+      "structure": "semantic",
+      "effect_source": -0.06815892557358705,
+      "effect_full": -0.0017907106883043866,
+      "interaction_full_minus_source": 0.06636821488528266
+    }
+  ]
+}

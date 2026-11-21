@@ -1,0 +1,8 @@
+{
+  "conditions": 5,
+  "paired_initial_parameters": true,
+  "candidate_pool_checked": true,
+  "fixed_k_all_conditions": true,
+  "run_sha256": "5f1f3efa2dde24d50f9fe5d0d0337c788a044fd8d4a1e2d4398318329e57f9bd",
+  "baseline_and_fixed_exact_E27_replay": true
+}

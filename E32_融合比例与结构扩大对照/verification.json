@@ -1,0 +1,73 @@
+{
+  "paths": 606,
+  "seed": 0,
+  "IF": 20,
+  "checkpoint205_matches_E30": true,
+  "linear_classifier_mixture": true,
+  "direct_prediction_checks": [
+    {
+      "epoch": 200,
+      "alpha": 0.0,
+      "max_error": 2.0241422971079004e-07
+    },
+    {
+      "epoch": 200,
+      "alpha": 0.1,
+      "max_error": 4.951203955716466e-07
+    },
+    {
+      "epoch": 200,
+      "alpha": 0.25,
+      "max_error": 5.497482625793637e-07
+    },
+    {
+      "epoch": 200,
+      "alpha": 0.5,
+      "max_error": 3.2270526434396984e-07
+    },
+    {
+      "epoch": 200,
+      "alpha": 1.0,
+      "max_error": 1.7220218573310575e-07
+    },
+    {
+      "epoch": 205,
+      "alpha": 0.0,
+      "max_error": 2.0891250251953153e-07
+    },
+    {
+      "epoch": 205,
+      "alpha": 0.1,
+      "max_error": 5.625916752460824e-07
+    },
+    {
+      "epoch": 205,
+      "alpha": 0.25,
+      "max_error": 3.924018012746444e-07
+    },
+    {
+      "epoch": 205,
+      "alpha": 0.5,
+      "max_error": 3.5501763295808786e-07
+    },
+    {
+      "epoch": 205,
+      "alpha": 1.0,
+      "max_error": 2.118762396641216e-07
+    }
+  ],
+  "construction": {
+    "binary": {
+      "groups": 15098,
+      "singletons": 0,
+      "incidences": 30196
+    },
+    "random10": {
+      "groups": 24033,
+      "singletons": 0,
+      "incidences": 83806
+    }
+  },
+  "run_sha256": "deddb5165560915d1f4a372f0b438dc7398c8701f9f08b28a2ea45171063151f",
+  "purpose": "posthoc sensitivity and mechanism controls; not selecting weights or epochs"
+}

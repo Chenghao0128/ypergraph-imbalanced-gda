@@ -1,0 +1,17 @@
+{
+  "seed": 0,
+  "IF": 20,
+  "warmup": 50,
+  "intervention": 5,
+  "meta_steps": 60,
+  "features": [
+    "embedding cosine",
+    "candidate coherence",
+    "support prototype agreement"
+  ],
+  "split": "lowest-degree 20 percent within each source class is outer query",
+  "final_fit": "all source labels equally available to all five conditions",
+  "proxy": "frozen 32D embedding, soft incidence, one linear-head inner update",
+  "hardening": "rank ten candidates and select exactly five; differentiable mass is fixed at five; no budget penalty",
+  "run_sha256": "5f1f3efa2dde24d50f9fe5d0d0337c788a044fd8d4a1e2d4398318329e57f9bd"
+}

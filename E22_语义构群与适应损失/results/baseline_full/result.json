@@ -1,0 +1,1980 @@
+{
+  "name": "baseline_full",
+  "structure": "baseline",
+  "recipe": "full",
+  "seed": 0,
+  "epochs": 200,
+  "attempt": 1,
+  "code_fingerprint": "690e5f55add181d1cb38196a1807bbd913ab85a933fedcb20da319530a1e61fc",
+  "code_hashes": {
+    "E22_\u8bed\u4e49\u6784\u7fa4\u4e0e\u9002\u5e94\u635f\u5931\\common.py": "74bd030b683c0175c9a3354bdaea7a7fb61e509271e08097bb78ac68ebd0ea1d",
+    "E22_\u8bed\u4e49\u6784\u7fa4\u4e0e\u9002\u5e94\u635f\u5931\\train.py": "f3a91f86bfd22cb8851107eeb4ce1e9c04d1fa6006105f6d78bb6bc4f7b32b30",
+    "E22_\u8bed\u4e49\u6784\u7fa4\u4e0e\u9002\u5e94\u635f\u5931\\protocol.json": "b88fa699de544eaeb7ef73f8a4bebfe896cd816b534c03efc7ae87bbad350589",
+    "E21_ImGDA\u590d\u73b0\u4e0e\u8d85\u56fe\u63a5\u5165\\fast_encoder.py": "666842e383aa3fddfc5845868a9345aef7658dede5b302abcef8ee45194d11fd",
+    "E21_ImGDA\u590d\u73b0\u4e0e\u8d85\u56fe\u63a5\u5165\\author_modern\\Models.py": "4c2045cf167a4c115c557417977174574102247a803f87154b750ef4a7fdf0bc",
+    "E21_ImGDA\u590d\u73b0\u4e0e\u8d85\u56fe\u63a5\u5165\\author_modern\\utils.py": "c809a6100232375567fb06453663ef18136e92faba02831a134101613c88c15f",
+    "E21_ImGDA\u590d\u73b0\u4e0e\u8d85\u56fe\u63a5\u5165\\vendor\\torch_geometric\\inspector.py": "dfe17fed94c20b56ca7bb476f171e7291566e337e6535b7304426785e825ae72"
+  },
+  "source_indices_sha256": "cd814b624f36abf14c894be4c61dd013afd745cd34e486edd6c2b8950f005338",
+  "initial_parameter_sha256": "df09e6d444537e859fba6f49e3b571169076a85adc8ba3ef22079f0eb0b0db37",
+  "hypergraph_sha256": null,
+  "anchor_counts": [
+    [
+      200,
+      200,
+      200,
+      109,
+      200
+    ],
+    [
+      200,
+      200,
+      200,
+      109,
+      200
+    ]
+  ],
+  "loss_recipe": "CE+public_CB+public_CD",
+  "eval": "registered Dropout disabled in eval; final epoch only",
+  "start_epoch": 0,
+  "metrics": {
+    "accuracy": 0.78735310576385,
+    "macro_f1": 0.7540628146817357,
+    "balanced_accuracy": 0.7498500889868499,
+    "per_class_recall": [
+      0.896551724137931,
+      0.7072750753336203,
+      0.8413173652694611,
+      0.4985507246376812,
+      0.8055555555555556
+    ],
+    "source_tail_recall": 0.7335526681103893,
+    "predicted_counts": [
+      2427,
+      2132,
+      2145,
+      547,
+      1684
+    ]
+  },
+  "target_per_class": [
+    {
+      "class_id": 0,
+      "precision": 0.8355995055624228,
+      "recall": 0.896551724137931,
+      "f1": 0.8650031989763276,
+      "support": 2262,
+      "predicted_count": 2427
+    },
+    {
+      "class_id": 1,
+      "precision": 0.7706378986866792,
+      "recall": 0.7072750753336203,
+      "f1": 0.7375982042648709,
+      "support": 2323,
+      "predicted_count": 2132
+    },
+    {
+      "class_id": 2,
+      "precision": 0.786013986013986,
+      "recall": 0.8413173652694611,
+      "f1": 0.8127259580621836,
+      "support": 2004,
+      "predicted_count": 2145
+    },
+    {
+      "class_id": 3,
+      "precision": 0.6288848263254113,
+      "recall": 0.4985507246376812,
+      "f1": 0.5561843168957155,
+      "support": 690,
+      "predicted_count": 547
+    },
+    {
+      "class_id": 4,
+      "precision": 0.7921615201900237,
+      "recall": 0.8055555555555556,
+      "f1": 0.7988023952095809,
+      "support": 1656,
+      "predicted_count": 1684
+    }
+  ],
+  "source_training_fit": {
+    "accuracy": 0.9230769230769231,
+    "macro_f1": 0.9388713406309662,
+    "balanced_accuracy": 0.9205394393478216,
+    "per_class_recall": [
+      0.90020366598778,
+      0.9909008189262967,
+      0.78055822906641,
+      1.0,
+      0.9310344827586207
+    ],
+    "source_tail_recall": 0.9437460495821335,
+    "predicted_counts": [
+      452,
+      2465,
+      822,
+      110,
+      220
+    ]
+  },
+  "source_without_h_fit": {
+    "accuracy": 0.9230769230769231,
+    "macro_f1": 0.9388713406309662,
+    "balanced_accuracy": 0.9205394393478216,
+    "per_class_recall": [
+      0.90020366598778,
+      0.9909008189262967,
+      0.78055822906641,
+      1.0,
+      0.9310344827586207
+    ],
+    "source_tail_recall": 0.9437460495821335,
+    "predicted_counts": [
+      452,
+      2465,
+      822,
+      110,
+      220
+    ]
+  },
+  "source_without_compensation_fit": {
+    "accuracy": 0.8289506021135414,
+    "macro_f1": 0.8523371693617243,
+    "balanced_accuracy": 0.9017297170766664,
+    "per_class_recall": [
+      0.955193482688391,
+      0.7170154686078253,
+      0.9797882579403272,
+      0.981651376146789,
+      0.875
+    ],
+    "source_tail_recall": 0.9372816196117267,
+    "predicted_counts": [
+      598,
+      1616,
+      1496,
+      133,
+      226
+    ]
+  },
+  "source_counts": [
+    491,
+    2198,
+    1039,
+    109,
+    232
+  ],
+  "tail_classes": [
+    0,
+    3,
+    4
+  ],
+  "history": [
+    {
+      "epoch": 1,
+      "loss": 14.51265811920166,
+      "source_ce": 2.128824472427368,
+      "cross_branch": 8.306496620178223,
+      "cross_domain": 4.077337265014648,
+      "attempt": 1,
+      "attempt_seconds": 6.0053064823150635
+    },
+    {
+      "epoch": 2,
+      "loss": 13.612649917602539,
+      "source_ce": 5.309916019439697,
+      "cross_branch": 8.302141189575195,
+      "cross_domain": 0.0005932229105383158,
+      "attempt": 1,
+      "attempt_seconds": 11.141211032867432
+    },
+    {
+      "epoch": 3,
+      "loss": 11.118736267089844,
+      "source_ce": 2.811953067779541,
+      "cross_branch": 8.30618953704834,
+      "cross_domain": 0.0005932403728365898,
+      "attempt": 1,
+      "attempt_seconds": 16.28549337387085
+    },
+    {
+      "epoch": 4,
+      "loss": 12.576982498168945,
+      "source_ce": 4.268606185913086,
+      "cross_branch": 8.307783126831055,
+      "cross_domain": 0.0005932522471994162,
+      "attempt": 1,
+      "attempt_seconds": 21.398130893707275
+    },
+    {
+      "epoch": 5,
+      "loss": 11.610706329345703,
+      "source_ce": 3.3019700050354004,
+      "cross_branch": 8.30814266204834,
+      "cross_domain": 0.0005932737840339541,
+      "attempt": 1,
+      "attempt_seconds": 26.506563663482666
+    },
+    {
+      "epoch": 6,
+      "loss": 10.758315086364746,
+      "source_ce": 2.449293375015259,
+      "cross_branch": 8.308428764343262,
+      "cross_domain": 0.0005933024222031236,
+      "attempt": 1,
+      "attempt_seconds": 31.586758613586426
+    },
+    {
+      "epoch": 7,
+      "loss": 10.593199729919434,
+      "source_ce": 2.2830264568328857,
+      "cross_branch": 8.309579849243164,
+      "cross_domain": 0.0005933798383921385,
+      "attempt": 1,
+      "attempt_seconds": 36.72414493560791
+    },
+    {
+      "epoch": 8,
+      "loss": 10.717720031738281,
+      "source_ce": 2.4058313369750977,
+      "cross_branch": 8.311295509338379,
+      "cross_domain": 0.0005935721565037966,
+      "attempt": 1,
+      "attempt_seconds": 41.86663317680359
+    },
+    {
+      "epoch": 9,
+      "loss": 10.139934539794922,
+      "source_ce": 1.831708312034607,
+      "cross_branch": 8.307632446289062,
+      "cross_domain": 0.0005940792616456747,
+      "attempt": 1,
+      "attempt_seconds": 47.005892276763916
+    },
+    {
+      "epoch": 10,
+      "loss": 10.183237075805664,
+      "source_ce": 1.9090505838394165,
+      "cross_branch": 8.273591995239258,
+      "cross_domain": 0.0005941153503954411,
+      "attempt": 1,
+      "attempt_seconds": 52.084083557128906
+    },
+    {
+      "epoch": 11,
+      "loss": 9.775479316711426,
+      "source_ce": 1.5281219482421875,
+      "cross_branch": 8.246763229370117,
+      "cross_domain": 0.0005941393319517374,
+      "attempt": 1,
+      "attempt_seconds": 57.18825340270996
+    },
+    {
+      "epoch": 12,
+      "loss": 9.270503044128418,
+      "source_ce": 1.0420432090759277,
+      "cross_branch": 8.227865219116211,
+      "cross_domain": 0.0005941971903666854,
+      "attempt": 1,
+      "attempt_seconds": 62.33967638015747
+    },
+    {
+      "epoch": 13,
+      "loss": 10.539655685424805,
+      "source_ce": 1.0111231803894043,
+      "cross_branch": 8.198320388793945,
+      "cross_domain": 1.330212116241455,
+      "attempt": 1,
+      "attempt_seconds": 67.55572962760925
+    },
+    {
+      "epoch": 14,
+      "loss": 9.111618041992188,
+      "source_ce": 0.9801604151725769,
+      "cross_branch": 8.130863189697266,
+      "cross_domain": 0.000594580837059766,
+      "attempt": 1,
+      "attempt_seconds": 72.7006368637085
+    },
+    {
+      "epoch": 15,
+      "loss": 9.011515617370605,
+      "source_ce": 0.9573800563812256,
+      "cross_branch": 8.053540229797363,
+      "cross_domain": 0.0005950009799562395,
+      "attempt": 1,
+      "attempt_seconds": 77.8205304145813
+    },
+    {
+      "epoch": 16,
+      "loss": 8.888959884643555,
+      "source_ce": 0.8955053687095642,
+      "cross_branch": 7.992859840393066,
+      "cross_domain": 0.000595303310547024,
+      "attempt": 1,
+      "attempt_seconds": 82.96784019470215
+    },
+    {
+      "epoch": 17,
+      "loss": 8.712690353393555,
+      "source_ce": 0.7631813883781433,
+      "cross_branch": 7.94891357421875,
+      "cross_domain": 0.000595505116507411,
+      "attempt": 1,
+      "attempt_seconds": 88.10627746582031
+    },
+    {
+      "epoch": 18,
+      "loss": 8.578749656677246,
+      "source_ce": 0.6580002307891846,
+      "cross_branch": 7.9201531410217285,
+      "cross_domain": 0.0005956788663752377,
+      "attempt": 1,
+      "attempt_seconds": 93.26340174674988
+    },
+    {
+      "epoch": 19,
+      "loss": 8.483772277832031,
+      "source_ce": 0.5876158475875854,
+      "cross_branch": 7.895560264587402,
+      "cross_domain": 0.0005959001136943698,
+      "attempt": 1,
+      "attempt_seconds": 98.44476890563965
+    },
+    {
+      "epoch": 20,
+      "loss": 8.471853256225586,
+      "source_ce": 0.600193977355957,
+      "cross_branch": 7.871063232421875,
+      "cross_domain": 0.0005961096612736583,
+      "attempt": 1,
+      "attempt_seconds": 103.58388805389404
+    },
+    {
+      "epoch": 21,
+      "loss": 8.455098152160645,
+      "source_ce": 0.608616292476654,
+      "cross_branch": 7.84588623046875,
+      "cross_domain": 0.0005962417926639318,
+      "attempt": 1,
+      "attempt_seconds": 108.70317387580872
+    },
+    {
+      "epoch": 22,
+      "loss": 8.48238468170166,
+      "source_ce": 0.5347909927368164,
+      "cross_branch": 7.826086521148682,
+      "cross_domain": 0.12150689214468002,
+      "attempt": 1,
+      "attempt_seconds": 113.86536645889282
+    },
+    {
+      "epoch": 23,
+      "loss": 8.26949691772461,
+      "source_ce": 0.46137332916259766,
+      "cross_branch": 7.805672645568848,
+      "cross_domain": 0.002450849860906601,
+      "attempt": 1,
+      "attempt_seconds": 119.16762709617615
+    },
+    {
+      "epoch": 24,
+      "loss": 8.22566032409668,
+      "source_ce": 0.43156951665878296,
+      "cross_branch": 7.789341926574707,
+      "cross_domain": 0.004749459680169821,
+      "attempt": 1,
+      "attempt_seconds": 124.50937032699585
+    },
+    {
+      "epoch": 25,
+      "loss": 8.203612327575684,
+      "source_ce": 0.42161205410957336,
+      "cross_branch": 7.773964881896973,
+      "cross_domain": 0.00803524162620306,
+      "attempt": 1,
+      "attempt_seconds": 129.7488088607788
+    },
+    {
+      "epoch": 26,
+      "loss": 8.179285049438477,
+      "source_ce": 0.4150426387786865,
+      "cross_branch": 7.7600531578063965,
+      "cross_domain": 0.004189131315797567,
+      "attempt": 1,
+      "attempt_seconds": 134.99286580085754
+    },
+    {
+      "epoch": 27,
+      "loss": 8.153648376464844,
+      "source_ce": 0.4060254991054535,
+      "cross_branch": 7.745139122009277,
+      "cross_domain": 0.0024838054087013006,
+      "attempt": 1,
+      "attempt_seconds": 140.24160814285278
+    },
+    {
+      "epoch": 28,
+      "loss": 8.116631507873535,
+      "source_ce": 0.3788444399833679,
+      "cross_branch": 7.735313415527344,
+      "cross_domain": 0.002474121982231736,
+      "attempt": 1,
+      "attempt_seconds": 145.56425976753235
+    },
+    {
+      "epoch": 29,
+      "loss": 8.748230934143066,
+      "source_ce": 0.3515056371688843,
+      "cross_branch": 7.730813026428223,
+      "cross_domain": 0.665912389755249,
+      "attempt": 1,
+      "attempt_seconds": 150.89745330810547
+    },
+    {
+      "epoch": 30,
+      "loss": 8.503875732421875,
+      "source_ce": 0.340469092130661,
+      "cross_branch": 7.726992607116699,
+      "cross_domain": 0.43641361594200134,
+      "attempt": 1,
+      "attempt_seconds": 156.29891324043274
+    },
+    {
+      "epoch": 31,
+      "loss": 8.171924591064453,
+      "source_ce": 0.33984506130218506,
+      "cross_branch": 7.719729423522949,
+      "cross_domain": 0.11235051602125168,
+      "attempt": 1,
+      "attempt_seconds": 161.72872972488403
+    },
+    {
+      "epoch": 32,
+      "loss": 8.07015323638916,
+      "source_ce": 0.33740201592445374,
+      "cross_branch": 7.702912330627441,
+      "cross_domain": 0.029838815331459045,
+      "attempt": 1,
+      "attempt_seconds": 167.0877616405487
+    },
+    {
+      "epoch": 33,
+      "loss": 8.0353422164917,
+      "source_ce": 0.3401526212692261,
+      "cross_branch": 7.685184478759766,
+      "cross_domain": 0.010004576295614243,
+      "attempt": 1,
+      "attempt_seconds": 172.44497179985046
+    },
+    {
+      "epoch": 34,
+      "loss": 8.021485328674316,
+      "source_ce": 0.3401157259941101,
+      "cross_branch": 7.673577308654785,
+      "cross_domain": 0.007792382501065731,
+      "attempt": 1,
+      "attempt_seconds": 177.89668583869934
+    },
+    {
+      "epoch": 35,
+      "loss": 7.998371124267578,
+      "source_ce": 0.32023221254348755,
+      "cross_branch": 7.670846462249756,
+      "cross_domain": 0.007292401976883411,
+      "attempt": 1,
+      "attempt_seconds": 183.52932333946228
+    },
+    {
+      "epoch": 36,
+      "loss": 7.9885687828063965,
+      "source_ce": 0.30735284090042114,
+      "cross_branch": 7.674009799957275,
+      "cross_domain": 0.007205737289041281,
+      "attempt": 1,
+      "attempt_seconds": 188.9826111793518
+    },
+    {
+      "epoch": 37,
+      "loss": 7.973786354064941,
+      "source_ce": 0.2993696331977844,
+      "cross_branch": 7.6673688888549805,
+      "cross_domain": 0.007047416642308235,
+      "attempt": 1,
+      "attempt_seconds": 194.37409806251526
+    },
+    {
+      "epoch": 38,
+      "loss": 7.956390857696533,
+      "source_ce": 0.2974983751773834,
+      "cross_branch": 7.651869773864746,
+      "cross_domain": 0.00702263880521059,
+      "attempt": 1,
+      "attempt_seconds": 199.7325837612152
+    },
+    {
+      "epoch": 39,
+      "loss": 7.941798686981201,
+      "source_ce": 0.30304551124572754,
+      "cross_branch": 7.6315016746521,
+      "cross_domain": 0.007251461036503315,
+      "attempt": 1,
+      "attempt_seconds": 205.08241963386536
+    },
+    {
+      "epoch": 40,
+      "loss": 7.922636032104492,
+      "source_ce": 0.29504308104515076,
+      "cross_branch": 7.6206817626953125,
+      "cross_domain": 0.006911506410688162,
+      "attempt": 1,
+      "attempt_seconds": 210.48946952819824
+    },
+    {
+      "epoch": 41,
+      "loss": 7.908268928527832,
+      "source_ce": 0.29102838039398193,
+      "cross_branch": 7.610665798187256,
+      "cross_domain": 0.006574821658432484,
+      "attempt": 1,
+      "attempt_seconds": 215.87739849090576
+    },
+    {
+      "epoch": 42,
+      "loss": 7.889203071594238,
+      "source_ce": 0.28970733284950256,
+      "cross_branch": 7.593071937561035,
+      "cross_domain": 0.006423986051231623,
+      "attempt": 1,
+      "attempt_seconds": 221.29697227478027
+    },
+    {
+      "epoch": 43,
+      "loss": 7.878826141357422,
+      "source_ce": 0.29480111598968506,
+      "cross_branch": 7.577188014984131,
+      "cross_domain": 0.0068368553183972836,
+      "attempt": 1,
+      "attempt_seconds": 226.734032869339
+    },
+    {
+      "epoch": 44,
+      "loss": 7.866559982299805,
+      "source_ce": 0.2888852655887604,
+      "cross_branch": 7.571288108825684,
+      "cross_domain": 0.006386854220181704,
+      "attempt": 1,
+      "attempt_seconds": 232.11972427368164
+    },
+    {
+      "epoch": 45,
+      "loss": 7.855121612548828,
+      "source_ce": 0.28593331575393677,
+      "cross_branch": 7.562771797180176,
+      "cross_domain": 0.006416372489184141,
+      "attempt": 1,
+      "attempt_seconds": 237.52927446365356
+    },
+    {
+      "epoch": 46,
+      "loss": 7.840247631072998,
+      "source_ce": 0.28515374660491943,
+      "cross_branch": 7.548113822937012,
+      "cross_domain": 0.006979884579777718,
+      "attempt": 1,
+      "attempt_seconds": 243.09568214416504
+    },
+    {
+      "epoch": 47,
+      "loss": 7.831223487854004,
+      "source_ce": 0.2822105884552002,
+      "cross_branch": 7.542130470275879,
+      "cross_domain": 0.0068826982751488686,
+      "attempt": 1,
+      "attempt_seconds": 248.55795097351074
+    },
+    {
+      "epoch": 48,
+      "loss": 7.826174259185791,
+      "source_ce": 0.2759859263896942,
+      "cross_branch": 7.543847560882568,
+      "cross_domain": 0.006341160275042057,
+      "attempt": 1,
+      "attempt_seconds": 254.01609301567078
+    },
+    {
+      "epoch": 49,
+      "loss": 7.812275409698486,
+      "source_ce": 0.27119529247283936,
+      "cross_branch": 7.533692836761475,
+      "cross_domain": 0.0073870266787707806,
+      "attempt": 1,
+      "attempt_seconds": 259.5647933483124
+    },
+    {
+      "epoch": 50,
+      "loss": 7.8084211349487305,
+      "source_ce": 0.27489984035491943,
+      "cross_branch": 7.525527000427246,
+      "cross_domain": 0.00799414049834013,
+      "attempt": 1,
+      "attempt_seconds": 264.9442322254181
+    },
+    {
+      "epoch": 51,
+      "loss": 9.126947402954102,
+      "source_ce": 0.2685709595680237,
+      "cross_branch": 7.526795864105225,
+      "cross_domain": 1.3315808773040771,
+      "attempt": 1,
+      "attempt_seconds": 270.8088130950928
+    },
+    {
+      "epoch": 52,
+      "loss": 8.848786354064941,
+      "source_ce": 0.26334330439567566,
+      "cross_branch": 7.517708778381348,
+      "cross_domain": 1.0677343606948853,
+      "attempt": 1,
+      "attempt_seconds": 276.2917401790619
+    },
+    {
+      "epoch": 53,
+      "loss": 7.790390491485596,
+      "source_ce": 0.2706145942211151,
+      "cross_branch": 7.508949279785156,
+      "cross_domain": 0.010826406069099903,
+      "attempt": 1,
+      "attempt_seconds": 281.66086196899414
+    },
+    {
+      "epoch": 54,
+      "loss": 11.096800804138184,
+      "source_ce": 0.2655715048313141,
+      "cross_branch": 7.51201868057251,
+      "cross_domain": 3.3192102909088135,
+      "attempt": 1,
+      "attempt_seconds": 287.1536068916321
+    },
+    {
+      "epoch": 55,
+      "loss": 7.773104667663574,
+      "source_ce": 0.2630729377269745,
+      "cross_branch": 7.499075412750244,
+      "cross_domain": 0.01095621194690466,
+      "attempt": 1,
+      "attempt_seconds": 292.5960581302643
+    },
+    {
+      "epoch": 56,
+      "loss": 7.7617506980896,
+      "source_ce": 0.256100058555603,
+      "cross_branch": 7.496158599853516,
+      "cross_domain": 0.009491787292063236,
+      "attempt": 1,
+      "attempt_seconds": 297.9774191379547
+    },
+    {
+      "epoch": 57,
+      "loss": 9.744863510131836,
+      "source_ce": 0.25131452083587646,
+      "cross_branch": 7.498262882232666,
+      "cross_domain": 1.9952858686447144,
+      "attempt": 1,
+      "attempt_seconds": 303.38624334335327
+    },
+    {
+      "epoch": 58,
+      "loss": 9.524124145507812,
+      "source_ce": 0.25405195355415344,
+      "cross_branch": 7.491446495056152,
+      "cross_domain": 1.778625249862671,
+      "attempt": 1,
+      "attempt_seconds": 308.8220820426941
+    },
+    {
+      "epoch": 59,
+      "loss": 8.628342628479004,
+      "source_ce": 0.24560625851154327,
+      "cross_branch": 7.49127197265625,
+      "cross_domain": 0.8914639353752136,
+      "attempt": 1,
+      "attempt_seconds": 314.2068169116974
+    },
+    {
+      "epoch": 60,
+      "loss": 13.039312362670898,
+      "source_ce": 0.2453133910894394,
+      "cross_branch": 7.482897758483887,
+      "cross_domain": 5.31110143661499,
+      "attempt": 1,
+      "attempt_seconds": 319.6861460208893
+    },
+    {
+      "epoch": 61,
+      "loss": 8.616934776306152,
+      "source_ce": 0.24195364117622375,
+      "cross_branch": 7.480276584625244,
+      "cross_domain": 0.8947045803070068,
+      "attempt": 1,
+      "attempt_seconds": 325.11879682540894
+    },
+    {
+      "epoch": 62,
+      "loss": 9.495429992675781,
+      "source_ce": 0.23990535736083984,
+      "cross_branch": 7.47722864151001,
+      "cross_domain": 1.7782959938049316,
+      "attempt": 1,
+      "attempt_seconds": 330.5418071746826
+    },
+    {
+      "epoch": 63,
+      "loss": 9.056495666503906,
+      "source_ce": 0.2409439980983734,
+      "cross_branch": 7.472957611083984,
+      "cross_domain": 1.3425946235656738,
+      "attempt": 1,
+      "attempt_seconds": 336.01479053497314
+    },
+    {
+      "epoch": 64,
+      "loss": 8.258833885192871,
+      "source_ce": 0.24006395041942596,
+      "cross_branch": 7.473991394042969,
+      "cross_domain": 0.5447784662246704,
+      "attempt": 1,
+      "attempt_seconds": 341.445588350296
+    },
+    {
+      "epoch": 65,
+      "loss": 10.39828109741211,
+      "source_ce": 0.25334784388542175,
+      "cross_branch": 7.464626312255859,
+      "cross_domain": 2.6803064346313477,
+      "attempt": 1,
+      "attempt_seconds": 346.83182644844055
+    },
+    {
+      "epoch": 66,
+      "loss": 7.937174320220947,
+      "source_ce": 0.26307931542396545,
+      "cross_branch": 7.475553035736084,
+      "cross_domain": 0.1985420435667038,
+      "attempt": 1,
+      "attempt_seconds": 352.3184881210327
+    },
+    {
+      "epoch": 67,
+      "loss": 9.101804733276367,
+      "source_ce": 0.2760487198829651,
+      "cross_branch": 7.460885524749756,
+      "cross_domain": 1.3648706674575806,
+      "attempt": 1,
+      "attempt_seconds": 357.7142572402954
+    },
+    {
+      "epoch": 68,
+      "loss": 7.8943047523498535,
+      "source_ce": 0.23485936224460602,
+      "cross_branch": 7.468237400054932,
+      "cross_domain": 0.19120797514915466,
+      "attempt": 1,
+      "attempt_seconds": 363.19173192977905
+    },
+    {
+      "epoch": 69,
+      "loss": 7.981428146362305,
+      "source_ce": 0.22560809552669525,
+      "cross_branch": 7.4668755531311035,
+      "cross_domain": 0.2889448404312134,
+      "attempt": 1,
+      "attempt_seconds": 368.55807065963745
+    },
+    {
+      "epoch": 70,
+      "loss": 13.033832550048828,
+      "source_ce": 0.25237923860549927,
+      "cross_branch": 7.457256317138672,
+      "cross_domain": 5.324196815490723,
+      "attempt": 1,
+      "attempt_seconds": 373.9766917228699
+    },
+    {
+      "epoch": 71,
+      "loss": 7.897027015686035,
+      "source_ce": 0.2266109436750412,
+      "cross_branch": 7.464587211608887,
+      "cross_domain": 0.20582856237888336,
+      "attempt": 1,
+      "attempt_seconds": 379.3789076805115
+    },
+    {
+      "epoch": 72,
+      "loss": 7.86435079574585,
+      "source_ce": 0.22371342778205872,
+      "cross_branch": 7.462327480316162,
+      "cross_domain": 0.1783100813627243,
+      "attempt": 1,
+      "attempt_seconds": 384.85816836357117
+    },
+    {
+      "epoch": 73,
+      "loss": 9.571792602539062,
+      "source_ce": 0.24172993004322052,
+      "cross_branch": 7.45245885848999,
+      "cross_domain": 1.8776041269302368,
+      "attempt": 1,
+      "attempt_seconds": 390.2805263996124
+    },
+    {
+      "epoch": 74,
+      "loss": 7.894239902496338,
+      "source_ce": 0.22046108543872833,
+      "cross_branch": 7.457479953765869,
+      "cross_domain": 0.2162991464138031,
+      "attempt": 1,
+      "attempt_seconds": 395.7796812057495
+    },
+    {
+      "epoch": 75,
+      "loss": 8.043052673339844,
+      "source_ce": 0.21830587089061737,
+      "cross_branch": 7.455152988433838,
+      "cross_domain": 0.3695935308933258,
+      "attempt": 1,
+      "attempt_seconds": 401.1862208843231
+    },
+    {
+      "epoch": 76,
+      "loss": 8.473051071166992,
+      "source_ce": 0.2308257818222046,
+      "cross_branch": 7.450777530670166,
+      "cross_domain": 0.7914478778839111,
+      "attempt": 1,
+      "attempt_seconds": 406.6669054031372
+    },
+    {
+      "epoch": 77,
+      "loss": 7.84871768951416,
+      "source_ce": 0.2220829278230667,
+      "cross_branch": 7.453479766845703,
+      "cross_domain": 0.17315474152565002,
+      "attempt": 1,
+      "attempt_seconds": 412.1446635723114
+    },
+    {
+      "epoch": 78,
+      "loss": 7.93363094329834,
+      "source_ce": 0.2150314748287201,
+      "cross_branch": 7.447287082672119,
+      "cross_domain": 0.27131208777427673,
+      "attempt": 1,
+      "attempt_seconds": 417.58396768569946
+    },
+    {
+      "epoch": 79,
+      "loss": 8.159332275390625,
+      "source_ce": 0.22584249079227448,
+      "cross_branch": 7.443631172180176,
+      "cross_domain": 0.489858478307724,
+      "attempt": 1,
+      "attempt_seconds": 423.0737271308899
+    },
+    {
+      "epoch": 80,
+      "loss": 7.747323036193848,
+      "source_ce": 0.23435139656066895,
+      "cross_branch": 7.449272155761719,
+      "cross_domain": 0.06369982659816742,
+      "attempt": 1,
+      "attempt_seconds": 428.4837718009949
+    },
+    {
+      "epoch": 81,
+      "loss": 8.21401309967041,
+      "source_ce": 0.23463940620422363,
+      "cross_branch": 7.439812660217285,
+      "cross_domain": 0.5395615696907043,
+      "attempt": 1,
+      "attempt_seconds": 433.83849024772644
+    },
+    {
+      "epoch": 82,
+      "loss": 7.784008979797363,
+      "source_ce": 0.21379904448986053,
+      "cross_branch": 7.442636013031006,
+      "cross_domain": 0.1275739073753357,
+      "attempt": 1,
+      "attempt_seconds": 439.2785918712616
+    },
+    {
+      "epoch": 83,
+      "loss": 7.7440104484558105,
+      "source_ce": 0.21572735905647278,
+      "cross_branch": 7.4421796798706055,
+      "cross_domain": 0.08610355854034424,
+      "attempt": 1,
+      "attempt_seconds": 444.74439764022827
+    },
+    {
+      "epoch": 84,
+      "loss": 8.102253913879395,
+      "source_ce": 0.23595669865608215,
+      "cross_branch": 7.435801029205322,
+      "cross_domain": 0.4304962754249573,
+      "attempt": 1,
+      "attempt_seconds": 450.17777371406555
+    },
+    {
+      "epoch": 85,
+      "loss": 7.718804359436035,
+      "source_ce": 0.22573716938495636,
+      "cross_branch": 7.441999912261963,
+      "cross_domain": 0.051067251712083817,
+      "attempt": 1,
+      "attempt_seconds": 455.6745138168335
+    },
+    {
+      "epoch": 86,
+      "loss": 7.785982608795166,
+      "source_ce": 0.21156780421733856,
+      "cross_branch": 7.435146331787109,
+      "cross_domain": 0.1392684280872345,
+      "attempt": 1,
+      "attempt_seconds": 461.15222358703613
+    },
+    {
+      "epoch": 87,
+      "loss": 7.765124320983887,
+      "source_ce": 0.21204906702041626,
+      "cross_branch": 7.435830593109131,
+      "cross_domain": 0.1172449141740799,
+      "attempt": 1,
+      "attempt_seconds": 466.6627359390259
+    },
+    {
+      "epoch": 88,
+      "loss": 7.709066867828369,
+      "source_ce": 0.22019034624099731,
+      "cross_branch": 7.437086582183838,
+      "cross_domain": 0.05178976058959961,
+      "attempt": 1,
+      "attempt_seconds": 472.10258769989014
+    },
+    {
+      "epoch": 89,
+      "loss": 7.8847575187683105,
+      "source_ce": 0.22954730689525604,
+      "cross_branch": 7.431313514709473,
+      "cross_domain": 0.22389663755893707,
+      "attempt": 1,
+      "attempt_seconds": 477.6146900653839
+    },
+    {
+      "epoch": 90,
+      "loss": 7.698339462280273,
+      "source_ce": 0.21386322379112244,
+      "cross_branch": 7.434374809265137,
+      "cross_domain": 0.05010126903653145,
+      "attempt": 1,
+      "attempt_seconds": 483.13427352905273
+    },
+    {
+      "epoch": 91,
+      "loss": 7.7308454513549805,
+      "source_ce": 0.2051413506269455,
+      "cross_branch": 7.4299492835998535,
+      "cross_domain": 0.0957544818520546,
+      "attempt": 1,
+      "attempt_seconds": 488.6988308429718
+    },
+    {
+      "epoch": 92,
+      "loss": 7.728705883026123,
+      "source_ce": 0.205378919839859,
+      "cross_branch": 7.427773475646973,
+      "cross_domain": 0.09555353969335556,
+      "attempt": 1,
+      "attempt_seconds": 494.127995967865
+    },
+    {
+      "epoch": 93,
+      "loss": 7.685859680175781,
+      "source_ce": 0.2093186229467392,
+      "cross_branch": 7.430914878845215,
+      "cross_domain": 0.04562613368034363,
+      "attempt": 1,
+      "attempt_seconds": 499.5588140487671
+    },
+    {
+      "epoch": 94,
+      "loss": 7.739749431610107,
+      "source_ce": 0.2107984572649002,
+      "cross_branch": 7.42572546005249,
+      "cross_domain": 0.10322583466768265,
+      "attempt": 1,
+      "attempt_seconds": 504.9852840900421
+    },
+    {
+      "epoch": 95,
+      "loss": 7.686302185058594,
+      "source_ce": 0.20449715852737427,
+      "cross_branch": 7.429476261138916,
+      "cross_domain": 0.0523286908864975,
+      "attempt": 1,
+      "attempt_seconds": 510.4303357601166
+    },
+    {
+      "epoch": 96,
+      "loss": 7.694570541381836,
+      "source_ce": 0.19980038702487946,
+      "cross_branch": 7.427755832672119,
+      "cross_domain": 0.06701397895812988,
+      "attempt": 1,
+      "attempt_seconds": 515.8760328292847
+    },
+    {
+      "epoch": 97,
+      "loss": 7.70446252822876,
+      "source_ce": 0.20084479451179504,
+      "cross_branch": 7.425443172454834,
+      "cross_domain": 0.07817474752664566,
+      "attempt": 1,
+      "attempt_seconds": 521.2651994228363
+    },
+    {
+      "epoch": 98,
+      "loss": 7.679749488830566,
+      "source_ce": 0.20251542329788208,
+      "cross_branch": 7.4267754554748535,
+      "cross_domain": 0.05045855790376663,
+      "attempt": 1,
+      "attempt_seconds": 526.7383399009705
+    },
+    {
+      "epoch": 99,
+      "loss": 7.757597923278809,
+      "source_ce": 0.21614760160446167,
+      "cross_branch": 7.423948764801025,
+      "cross_domain": 0.11750191450119019,
+      "attempt": 1,
+      "attempt_seconds": 532.2212281227112
+    },
+    {
+      "epoch": 100,
+      "loss": 7.692342281341553,
+      "source_ce": 0.2344495952129364,
+      "cross_branch": 7.429756164550781,
+      "cross_domain": 0.028136935085058212,
+      "attempt": 1,
+      "attempt_seconds": 537.7413895130157
+    },
+    {
+      "epoch": 101,
+      "loss": 7.907857894897461,
+      "source_ce": 0.27301305532455444,
+      "cross_branch": 7.421172142028809,
+      "cross_domain": 0.21367275714874268,
+      "attempt": 1,
+      "attempt_seconds": 543.2828295230865
+    },
+    {
+      "epoch": 102,
+      "loss": 7.688518524169922,
+      "source_ce": 0.2331274002790451,
+      "cross_branch": 7.431955814361572,
+      "cross_domain": 0.023435354232788086,
+      "attempt": 1,
+      "attempt_seconds": 548.7599396705627
+    },
+    {
+      "epoch": 103,
+      "loss": 7.665329456329346,
+      "source_ce": 0.19562041759490967,
+      "cross_branch": 7.426177024841309,
+      "cross_domain": 0.04353184998035431,
+      "attempt": 1,
+      "attempt_seconds": 554.2284486293793
+    },
+    {
+      "epoch": 104,
+      "loss": 7.7252278327941895,
+      "source_ce": 0.2284071147441864,
+      "cross_branch": 7.422791481018066,
+      "cross_domain": 0.07402937114238739,
+      "attempt": 1,
+      "attempt_seconds": 559.6996665000916
+    },
+    {
+      "epoch": 105,
+      "loss": 7.65678596496582,
+      "source_ce": 0.20080022513866425,
+      "cross_branch": 7.428898811340332,
+      "cross_domain": 0.02708686701953411,
+      "attempt": 1,
+      "attempt_seconds": 565.155880689621
+    },
+    {
+      "epoch": 106,
+      "loss": 7.65353536605835,
+      "source_ce": 0.19842128455638885,
+      "cross_branch": 7.4271087646484375,
+      "cross_domain": 0.028005342930555344,
+      "attempt": 1,
+      "attempt_seconds": 570.6407585144043
+    },
+    {
+      "epoch": 107,
+      "loss": 7.705027103424072,
+      "source_ce": 0.21661001443862915,
+      "cross_branch": 7.421278476715088,
+      "cross_domain": 0.06713870912790298,
+      "attempt": 1,
+      "attempt_seconds": 576.0983803272247
+    },
+    {
+      "epoch": 108,
+      "loss": 7.652770519256592,
+      "source_ce": 0.19140329957008362,
+      "cross_branch": 7.421894073486328,
+      "cross_domain": 0.039472855627536774,
+      "attempt": 1,
+      "attempt_seconds": 581.5718624591827
+    },
+    {
+      "epoch": 109,
+      "loss": 7.6574859619140625,
+      "source_ce": 0.20453447103500366,
+      "cross_branch": 7.424414157867432,
+      "cross_domain": 0.028537152335047722,
+      "attempt": 1,
+      "attempt_seconds": 587.1213939189911
+    },
+    {
+      "epoch": 110,
+      "loss": 7.683429718017578,
+      "source_ce": 0.20179803669452667,
+      "cross_branch": 7.4174652099609375,
+      "cross_domain": 0.06416673958301544,
+      "attempt": 1,
+      "attempt_seconds": 592.5077655315399
+    },
+    {
+      "epoch": 111,
+      "loss": 7.659905433654785,
+      "source_ce": 0.19027864933013916,
+      "cross_branch": 7.418089389801025,
+      "cross_domain": 0.05153738707304001,
+      "attempt": 1,
+      "attempt_seconds": 598.0316915512085
+    },
+    {
+      "epoch": 112,
+      "loss": 7.65553092956543,
+      "source_ce": 0.20090912282466888,
+      "cross_branch": 7.421173095703125,
+      "cross_domain": 0.03344887122511864,
+      "attempt": 1,
+      "attempt_seconds": 603.5978178977966
+    },
+    {
+      "epoch": 113,
+      "loss": 7.690761566162109,
+      "source_ce": 0.19905580580234528,
+      "cross_branch": 7.416552543640137,
+      "cross_domain": 0.07515354454517365,
+      "attempt": 1,
+      "attempt_seconds": 609.0815169811249
+    },
+    {
+      "epoch": 114,
+      "loss": 7.64848518371582,
+      "source_ce": 0.18732641637325287,
+      "cross_branch": 7.416444301605225,
+      "cross_domain": 0.044714514166116714,
+      "attempt": 1,
+      "attempt_seconds": 614.4955813884735
+    },
+    {
+      "epoch": 115,
+      "loss": 7.64385986328125,
+      "source_ce": 0.19837722182273865,
+      "cross_branch": 7.4177069664001465,
+      "cross_domain": 0.027775924652814865,
+      "attempt": 1,
+      "attempt_seconds": 619.8871133327484
+    },
+    {
+      "epoch": 116,
+      "loss": 7.706307411193848,
+      "source_ce": 0.20738999545574188,
+      "cross_branch": 7.413393497467041,
+      "cross_domain": 0.08552418649196625,
+      "attempt": 1,
+      "attempt_seconds": 625.3161721229553
+    },
+    {
+      "epoch": 117,
+      "loss": 7.6323699951171875,
+      "source_ce": 0.186532124876976,
+      "cross_branch": 7.4148664474487305,
+      "cross_domain": 0.030971383675932884,
+      "attempt": 1,
+      "attempt_seconds": 630.8594708442688
+    },
+    {
+      "epoch": 118,
+      "loss": 7.629289150238037,
+      "source_ce": 0.18507929146289825,
+      "cross_branch": 7.416534423828125,
+      "cross_domain": 0.027675535529851913,
+      "attempt": 1,
+      "attempt_seconds": 636.356737613678
+    },
+    {
+      "epoch": 119,
+      "loss": 7.658589839935303,
+      "source_ce": 0.19795586168766022,
+      "cross_branch": 7.410674095153809,
+      "cross_domain": 0.0499596893787384,
+      "attempt": 1,
+      "attempt_seconds": 641.7787251472473
+    },
+    {
+      "epoch": 120,
+      "loss": 7.626497745513916,
+      "source_ce": 0.1867525577545166,
+      "cross_branch": 7.4148077964782715,
+      "cross_domain": 0.024936959147453308,
+      "attempt": 1,
+      "attempt_seconds": 647.2503483295441
+    },
+    {
+      "epoch": 121,
+      "loss": 7.6258015632629395,
+      "source_ce": 0.182700976729393,
+      "cross_branch": 7.412664890289307,
+      "cross_domain": 0.030435701832175255,
+      "attempt": 1,
+      "attempt_seconds": 652.8140490055084
+    },
+    {
+      "epoch": 122,
+      "loss": 7.653036117553711,
+      "source_ce": 0.19399100542068481,
+      "cross_branch": 7.408971309661865,
+      "cross_domain": 0.05007367581129074,
+      "attempt": 1,
+      "attempt_seconds": 658.2651398181915
+    },
+    {
+      "epoch": 123,
+      "loss": 7.628537654876709,
+      "source_ce": 0.1946307271718979,
+      "cross_branch": 7.412056922912598,
+      "cross_domain": 0.021850137040019035,
+      "attempt": 1,
+      "attempt_seconds": 663.7196877002716
+    },
+    {
+      "epoch": 124,
+      "loss": 7.636443138122559,
+      "source_ce": 0.18776880204677582,
+      "cross_branch": 7.408530235290527,
+      "cross_domain": 0.040144044905900955,
+      "attempt": 1,
+      "attempt_seconds": 669.1937499046326
+    },
+    {
+      "epoch": 125,
+      "loss": 7.623373031616211,
+      "source_ce": 0.18085798621177673,
+      "cross_branch": 7.408219337463379,
+      "cross_domain": 0.03429558128118515,
+      "attempt": 1,
+      "attempt_seconds": 674.6951539516449
+    },
+    {
+      "epoch": 126,
+      "loss": 7.621725082397461,
+      "source_ce": 0.1882048398256302,
+      "cross_branch": 7.408915042877197,
+      "cross_domain": 0.02460508793592453,
+      "attempt": 1,
+      "attempt_seconds": 680.1397383213043
+    },
+    {
+      "epoch": 127,
+      "loss": 7.651490211486816,
+      "source_ce": 0.19783560931682587,
+      "cross_branch": 7.403122901916504,
+      "cross_domain": 0.050531864166259766,
+      "attempt": 1,
+      "attempt_seconds": 685.5543885231018
+    },
+    {
+      "epoch": 128,
+      "loss": 7.615438938140869,
+      "source_ce": 0.1842111349105835,
+      "cross_branch": 7.408865451812744,
+      "cross_domain": 0.02236221171915531,
+      "attempt": 1,
+      "attempt_seconds": 690.9603259563446
+    },
+    {
+      "epoch": 129,
+      "loss": 7.607329368591309,
+      "source_ce": 0.1770155280828476,
+      "cross_branch": 7.404511451721191,
+      "cross_domain": 0.025802403688430786,
+      "attempt": 1,
+      "attempt_seconds": 696.4524071216583
+    },
+    {
+      "epoch": 130,
+      "loss": 7.621585369110107,
+      "source_ce": 0.1843205690383911,
+      "cross_branch": 7.4030914306640625,
+      "cross_domain": 0.03417368605732918,
+      "attempt": 1,
+      "attempt_seconds": 701.9318428039551
+    },
+    {
+      "epoch": 131,
+      "loss": 7.6161699295043945,
+      "source_ce": 0.1893339455127716,
+      "cross_branch": 7.407343864440918,
+      "cross_domain": 0.01949194446206093,
+      "attempt": 1,
+      "attempt_seconds": 707.4123260974884
+    },
+    {
+      "epoch": 132,
+      "loss": 7.63098669052124,
+      "source_ce": 0.192757248878479,
+      "cross_branch": 7.400681972503662,
+      "cross_domain": 0.03754742816090584,
+      "attempt": 1,
+      "attempt_seconds": 712.8311562538147
+    },
+    {
+      "epoch": 133,
+      "loss": 7.602458477020264,
+      "source_ce": 0.1782321184873581,
+      "cross_branch": 7.403157711029053,
+      "cross_domain": 0.02106853388249874,
+      "attempt": 1,
+      "attempt_seconds": 718.3113305568695
+    },
+    {
+      "epoch": 134,
+      "loss": 7.601349353790283,
+      "source_ce": 0.1750039905309677,
+      "cross_branch": 7.403138637542725,
+      "cross_domain": 0.02320650964975357,
+      "attempt": 1,
+      "attempt_seconds": 723.8388617038727
+    },
+    {
+      "epoch": 135,
+      "loss": 7.62424373626709,
+      "source_ce": 0.1880803108215332,
+      "cross_branch": 7.401155948638916,
+      "cross_domain": 0.035007260739803314,
+      "attempt": 1,
+      "attempt_seconds": 729.3120255470276
+    },
+    {
+      "epoch": 136,
+      "loss": 7.613556385040283,
+      "source_ce": 0.19103382527828217,
+      "cross_branch": 7.404716491699219,
+      "cross_domain": 0.01780608855187893,
+      "attempt": 1,
+      "attempt_seconds": 734.7211377620697
+    },
+    {
+      "epoch": 137,
+      "loss": 7.621621131896973,
+      "source_ce": 0.1912391632795334,
+      "cross_branch": 7.397953033447266,
+      "cross_domain": 0.032428622245788574,
+      "attempt": 1,
+      "attempt_seconds": 740.1965634822845
+    },
+    {
+      "epoch": 138,
+      "loss": 7.5966057777404785,
+      "source_ce": 0.17421622574329376,
+      "cross_branch": 7.402284145355225,
+      "cross_domain": 0.02010541781783104,
+      "attempt": 1,
+      "attempt_seconds": 745.7007961273193
+    },
+    {
+      "epoch": 139,
+      "loss": 7.594372749328613,
+      "source_ce": 0.1728428155183792,
+      "cross_branch": 7.400146484375,
+      "cross_domain": 0.021383298560976982,
+      "attempt": 1,
+      "attempt_seconds": 751.1712946891785
+    },
+    {
+      "epoch": 140,
+      "loss": 7.602697849273682,
+      "source_ce": 0.1782960444688797,
+      "cross_branch": 7.39739465713501,
+      "cross_domain": 0.027007093653082848,
+      "attempt": 1,
+      "attempt_seconds": 756.6203339099884
+    },
+    {
+      "epoch": 141,
+      "loss": 7.594088077545166,
+      "source_ce": 0.17489387094974518,
+      "cross_branch": 7.400534152984619,
+      "cross_domain": 0.0186602883040905,
+      "attempt": 1,
+      "attempt_seconds": 762.0708372592926
+    },
+    {
+      "epoch": 142,
+      "loss": 7.5963335037231445,
+      "source_ce": 0.17262224853038788,
+      "cross_branch": 7.398227691650391,
+      "cross_domain": 0.025483569130301476,
+      "attempt": 1,
+      "attempt_seconds": 767.5481231212616
+    },
+    {
+      "epoch": 143,
+      "loss": 7.589019775390625,
+      "source_ce": 0.16953694820404053,
+      "cross_branch": 7.397706031799316,
+      "cross_domain": 0.021776890382170677,
+      "attempt": 1,
+      "attempt_seconds": 773.0471875667572
+    },
+    {
+      "epoch": 144,
+      "loss": 7.588846683502197,
+      "source_ce": 0.17051918804645538,
+      "cross_branch": 7.398901462554932,
+      "cross_domain": 0.019426042214035988,
+      "attempt": 1,
+      "attempt_seconds": 778.5285804271698
+    },
+    {
+      "epoch": 145,
+      "loss": 7.598969459533691,
+      "source_ce": 0.17569436132907867,
+      "cross_branch": 7.39606237411499,
+      "cross_domain": 0.027212847024202347,
+      "attempt": 1,
+      "attempt_seconds": 784.0279788970947
+    },
+    {
+      "epoch": 146,
+      "loss": 7.593017578125,
+      "source_ce": 0.17806939780712128,
+      "cross_branch": 7.397535800933838,
+      "cross_domain": 0.017412394285202026,
+      "attempt": 1,
+      "attempt_seconds": 789.4941210746765
+    },
+    {
+      "epoch": 147,
+      "loss": 7.609799385070801,
+      "source_ce": 0.18823735415935516,
+      "cross_branch": 7.39215087890625,
+      "cross_domain": 0.02941116876900196,
+      "attempt": 1,
+      "attempt_seconds": 795.0073702335358
+    },
+    {
+      "epoch": 148,
+      "loss": 7.602797985076904,
+      "source_ce": 0.19032207131385803,
+      "cross_branch": 7.396897792816162,
+      "cross_domain": 0.015578333288431168,
+      "attempt": 1,
+      "attempt_seconds": 800.432050704956
+    },
+    {
+      "epoch": 149,
+      "loss": 7.620044708251953,
+      "source_ce": 0.19808678328990936,
+      "cross_branch": 7.392752170562744,
+      "cross_domain": 0.02920597791671753,
+      "attempt": 1,
+      "attempt_seconds": 805.7963175773621
+    },
+    {
+      "epoch": 150,
+      "loss": 7.599872589111328,
+      "source_ce": 0.18545164167881012,
+      "cross_branch": 7.39877986907959,
+      "cross_domain": 0.01564108394086361,
+      "attempt": 1,
+      "attempt_seconds": 811.2647793292999
+    },
+    {
+      "epoch": 151,
+      "loss": 7.58610200881958,
+      "source_ce": 0.17212943732738495,
+      "cross_branch": 7.392458438873291,
+      "cross_domain": 0.021513868123292923,
+      "attempt": 1,
+      "attempt_seconds": 816.9083490371704
+    },
+    {
+      "epoch": 152,
+      "loss": 7.581295967102051,
+      "source_ce": 0.16739422082901,
+      "cross_branch": 7.393693447113037,
+      "cross_domain": 0.02020854689180851,
+      "attempt": 1,
+      "attempt_seconds": 822.4583806991577
+    },
+    {
+      "epoch": 153,
+      "loss": 7.5861310958862305,
+      "source_ce": 0.17483730614185333,
+      "cross_branch": 7.3954572677612305,
+      "cross_domain": 0.015836888924241066,
+      "attempt": 1,
+      "attempt_seconds": 827.9656610488892
+    },
+    {
+      "epoch": 154,
+      "loss": 7.589904308319092,
+      "source_ce": 0.1751640886068344,
+      "cross_branch": 7.391040802001953,
+      "cross_domain": 0.02369948849081993,
+      "attempt": 1,
+      "attempt_seconds": 833.5477592945099
+    },
+    {
+      "epoch": 155,
+      "loss": 7.578034400939941,
+      "source_ce": 0.1648506373167038,
+      "cross_branch": 7.393398284912109,
+      "cross_domain": 0.019785337150096893,
+      "attempt": 1,
+      "attempt_seconds": 839.2086880207062
+    },
+    {
+      "epoch": 156,
+      "loss": 7.579465866088867,
+      "source_ce": 0.16973334550857544,
+      "cross_branch": 7.393769264221191,
+      "cross_domain": 0.015963084995746613,
+      "attempt": 1,
+      "attempt_seconds": 845.3059306144714
+    },
+    {
+      "epoch": 157,
+      "loss": 7.600870132446289,
+      "source_ce": 0.18466874957084656,
+      "cross_branch": 7.388915061950684,
+      "cross_domain": 0.027286678552627563,
+      "attempt": 1,
+      "attempt_seconds": 850.8380122184753
+    },
+    {
+      "epoch": 158,
+      "loss": 7.579044342041016,
+      "source_ce": 0.1698809415102005,
+      "cross_branch": 7.392518520355225,
+      "cross_domain": 0.016645174473524094,
+      "attempt": 1,
+      "attempt_seconds": 856.2878680229187
+    },
+    {
+      "epoch": 159,
+      "loss": 7.5726518630981445,
+      "source_ce": 0.1642308384180069,
+      "cross_branch": 7.388951301574707,
+      "cross_domain": 0.019469870254397392,
+      "attempt": 1,
+      "attempt_seconds": 861.727000951767
+    },
+    {
+      "epoch": 160,
+      "loss": 7.590662479400635,
+      "source_ce": 0.17919713258743286,
+      "cross_branch": 7.389026641845703,
+      "cross_domain": 0.022438306361436844,
+      "attempt": 1,
+      "attempt_seconds": 867.2294874191284
+    },
+    {
+      "epoch": 161,
+      "loss": 7.591048717498779,
+      "source_ce": 0.18533650040626526,
+      "cross_branch": 7.391660213470459,
+      "cross_domain": 0.014052126556634903,
+      "attempt": 1,
+      "attempt_seconds": 872.6537177562714
+    },
+    {
+      "epoch": 162,
+      "loss": 7.596414566040039,
+      "source_ce": 0.18602238595485687,
+      "cross_branch": 7.385519981384277,
+      "cross_domain": 0.024872221052646637,
+      "attempt": 1,
+      "attempt_seconds": 878.029797077179
+    },
+    {
+      "epoch": 163,
+      "loss": 7.568668365478516,
+      "source_ce": 0.1652921885251999,
+      "cross_branch": 7.387831211090088,
+      "cross_domain": 0.0155448317527771,
+      "attempt": 1,
+      "attempt_seconds": 883.4607696533203
+    },
+    {
+      "epoch": 164,
+      "loss": 7.570966720581055,
+      "source_ce": 0.16594982147216797,
+      "cross_branch": 7.389349937438965,
+      "cross_domain": 0.015666969120502472,
+      "attempt": 1,
+      "attempt_seconds": 888.8705968856812
+    },
+    {
+      "epoch": 165,
+      "loss": 7.588016510009766,
+      "source_ce": 0.18088588118553162,
+      "cross_branch": 7.386080741882324,
+      "cross_domain": 0.021050196141004562,
+      "attempt": 1,
+      "attempt_seconds": 894.3169829845428
+    },
+    {
+      "epoch": 166,
+      "loss": 7.571192264556885,
+      "source_ce": 0.1668354719877243,
+      "cross_branch": 7.389330863952637,
+      "cross_domain": 0.015026320703327656,
+      "attempt": 1,
+      "attempt_seconds": 899.7073624134064
+    },
+    {
+      "epoch": 167,
+      "loss": 7.560002326965332,
+      "source_ce": 0.15854470431804657,
+      "cross_branch": 7.385734558105469,
+      "cross_domain": 0.01572323590517044,
+      "attempt": 1,
+      "attempt_seconds": 905.2251946926117
+    },
+    {
+      "epoch": 168,
+      "loss": 7.579876899719238,
+      "source_ce": 0.17474453151226044,
+      "cross_branch": 7.3847975730896,
+      "cross_domain": 0.02033473551273346,
+      "attempt": 1,
+      "attempt_seconds": 910.7208061218262
+    },
+    {
+      "epoch": 169,
+      "loss": 7.570621967315674,
+      "source_ce": 0.16828042268753052,
+      "cross_branch": 7.387718200683594,
+      "cross_domain": 0.0146230049431324,
+      "attempt": 1,
+      "attempt_seconds": 916.1320037841797
+    },
+    {
+      "epoch": 170,
+      "loss": 7.563023567199707,
+      "source_ce": 0.15947169065475464,
+      "cross_branch": 7.385439395904541,
+      "cross_domain": 0.01811249926686287,
+      "attempt": 1,
+      "attempt_seconds": 921.517790555954
+    },
+    {
+      "epoch": 171,
+      "loss": 7.572576999664307,
+      "source_ce": 0.16900275647640228,
+      "cross_branch": 7.38430643081665,
+      "cross_domain": 0.01926819048821926,
+      "attempt": 1,
+      "attempt_seconds": 926.9870193004608
+    },
+    {
+      "epoch": 172,
+      "loss": 7.581489086151123,
+      "source_ce": 0.1792958825826645,
+      "cross_branch": 7.388700008392334,
+      "cross_domain": 0.013493203558027744,
+      "attempt": 1,
+      "attempt_seconds": 932.4442701339722
+    },
+    {
+      "epoch": 173,
+      "loss": 7.579024791717529,
+      "source_ce": 0.18053922057151794,
+      "cross_branch": 7.380007743835449,
+      "cross_domain": 0.01847809925675392,
+      "attempt": 1,
+      "attempt_seconds": 937.9922409057617
+    },
+    {
+      "epoch": 174,
+      "loss": 7.559329509735107,
+      "source_ce": 0.16049829125404358,
+      "cross_branch": 7.384156227111816,
+      "cross_domain": 0.014675094746053219,
+      "attempt": 1,
+      "attempt_seconds": 943.4201374053955
+    },
+    {
+      "epoch": 175,
+      "loss": 7.555466651916504,
+      "source_ce": 0.15861475467681885,
+      "cross_branch": 7.3826003074646,
+      "cross_domain": 0.014251790940761566,
+      "attempt": 1,
+      "attempt_seconds": 948.9226505756378
+    },
+    {
+      "epoch": 176,
+      "loss": 7.568569183349609,
+      "source_ce": 0.1705397516489029,
+      "cross_branch": 7.379361152648926,
+      "cross_domain": 0.01866818219423294,
+      "attempt": 1,
+      "attempt_seconds": 954.4678905010223
+    },
+    {
+      "epoch": 177,
+      "loss": 7.555954933166504,
+      "source_ce": 0.15930373966693878,
+      "cross_branch": 7.382204532623291,
+      "cross_domain": 0.014446557499468327,
+      "attempt": 1,
+      "attempt_seconds": 960.0152099132538
+    },
+    {
+      "epoch": 178,
+      "loss": 7.552429676055908,
+      "source_ce": 0.15631155669689178,
+      "cross_branch": 7.38057804107666,
+      "cross_domain": 0.015540214255452156,
+      "attempt": 1,
+      "attempt_seconds": 965.459704875946
+    },
+    {
+      "epoch": 179,
+      "loss": 7.559604644775391,
+      "source_ce": 0.16474971175193787,
+      "cross_branch": 7.3772993087768555,
+      "cross_domain": 0.01755584217607975,
+      "attempt": 1,
+      "attempt_seconds": 970.8692829608917
+    },
+    {
+      "epoch": 180,
+      "loss": 7.55639123916626,
+      "source_ce": 0.16106531023979187,
+      "cross_branch": 7.381304740905762,
+      "cross_domain": 0.014021391049027443,
+      "attempt": 1,
+      "attempt_seconds": 976.3904585838318
+    },
+    {
+      "epoch": 181,
+      "loss": 7.54885196685791,
+      "source_ce": 0.15433724224567413,
+      "cross_branch": 7.378661155700684,
+      "cross_domain": 0.015853622928261757,
+      "attempt": 1,
+      "attempt_seconds": 981.9019048213959
+    },
+    {
+      "epoch": 182,
+      "loss": 7.551231861114502,
+      "source_ce": 0.15677829086780548,
+      "cross_branch": 7.378488063812256,
+      "cross_domain": 0.015965664759278297,
+      "attempt": 1,
+      "attempt_seconds": 987.3412916660309
+    },
+    {
+      "epoch": 183,
+      "loss": 7.556417465209961,
+      "source_ce": 0.16083231568336487,
+      "cross_branch": 7.381936550140381,
+      "cross_domain": 0.013648723252117634,
+      "attempt": 1,
+      "attempt_seconds": 992.7398042678833
+    },
+    {
+      "epoch": 184,
+      "loss": 7.560554504394531,
+      "source_ce": 0.1673014909029007,
+      "cross_branch": 7.377139091491699,
+      "cross_domain": 0.016113558784127235,
+      "attempt": 1,
+      "attempt_seconds": 998.1926999092102
+    },
+    {
+      "epoch": 185,
+      "loss": 7.553557395935059,
+      "source_ce": 0.1605534553527832,
+      "cross_branch": 7.379992485046387,
+      "cross_domain": 0.013011329807341099,
+      "attempt": 1,
+      "attempt_seconds": 1003.6136150360107
+    },
+    {
+      "epoch": 186,
+      "loss": 7.552577972412109,
+      "source_ce": 0.15941062569618225,
+      "cross_branch": 7.376537322998047,
+      "cross_domain": 0.016630209982395172,
+      "attempt": 1,
+      "attempt_seconds": 1009.1038546562195
+    },
+    {
+      "epoch": 187,
+      "loss": 7.545057773590088,
+      "source_ce": 0.15530933439731598,
+      "cross_branch": 7.375586032867432,
+      "cross_domain": 0.014162454754114151,
+      "attempt": 1,
+      "attempt_seconds": 1014.4980337619781
+    },
+    {
+      "epoch": 188,
+      "loss": 7.545299053192139,
+      "source_ce": 0.15513885021209717,
+      "cross_branch": 7.375316619873047,
+      "cross_domain": 0.014843258075416088,
+      "attempt": 1,
+      "attempt_seconds": 1019.9798707962036
+    },
+    {
+      "epoch": 189,
+      "loss": 7.540980339050293,
+      "source_ce": 0.15125487744808197,
+      "cross_branch": 7.374969482421875,
+      "cross_domain": 0.014755972661077976,
+      "attempt": 1,
+      "attempt_seconds": 1025.5177173614502
+    },
+    {
+      "epoch": 190,
+      "loss": 7.543231010437012,
+      "source_ce": 0.15383028984069824,
+      "cross_branch": 7.3756866455078125,
+      "cross_domain": 0.013713754713535309,
+      "attempt": 1,
+      "attempt_seconds": 1030.9404873847961
+    },
+    {
+      "epoch": 191,
+      "loss": 7.548530578613281,
+      "source_ce": 0.15948081016540527,
+      "cross_branch": 7.372867584228516,
+      "cross_domain": 0.01618199422955513,
+      "attempt": 1,
+      "attempt_seconds": 1036.367092847824
+    },
+    {
+      "epoch": 192,
+      "loss": 7.548463344573975,
+      "source_ce": 0.15832777321338654,
+      "cross_branch": 7.37717342376709,
+      "cross_domain": 0.012962352484464645,
+      "attempt": 1,
+      "attempt_seconds": 1041.8763511180878
+    },
+    {
+      "epoch": 193,
+      "loss": 7.550928115844727,
+      "source_ce": 0.16183975338935852,
+      "cross_branch": 7.373675346374512,
+      "cross_domain": 0.015412998385727406,
+      "attempt": 1,
+      "attempt_seconds": 1047.4313008785248
+    },
+    {
+      "epoch": 194,
+      "loss": 7.542888641357422,
+      "source_ce": 0.15569289028644562,
+      "cross_branch": 7.374510288238525,
+      "cross_domain": 0.012685163877904415,
+      "attempt": 1,
+      "attempt_seconds": 1052.9413764476776
+    },
+    {
+      "epoch": 195,
+      "loss": 7.53853702545166,
+      "source_ce": 0.1521347016096115,
+      "cross_branch": 7.371951103210449,
+      "cross_domain": 0.014451093040406704,
+      "attempt": 1,
+      "attempt_seconds": 1058.3847482204437
+    },
+    {
+      "epoch": 196,
+      "loss": 7.533819198608398,
+      "source_ce": 0.14746825397014618,
+      "cross_branch": 7.372428894042969,
+      "cross_domain": 0.013922294601798058,
+      "attempt": 1,
+      "attempt_seconds": 1063.9122905731201
+    },
+    {
+      "epoch": 197,
+      "loss": 7.5344719886779785,
+      "source_ce": 0.15070347487926483,
+      "cross_branch": 7.370828151702881,
+      "cross_domain": 0.012940224260091782,
+      "attempt": 1,
+      "attempt_seconds": 1069.3974781036377
+    },
+    {
+      "epoch": 198,
+      "loss": 7.540844917297363,
+      "source_ce": 0.1560421735048294,
+      "cross_branch": 7.370235443115234,
+      "cross_domain": 0.014567296020686626,
+      "attempt": 1,
+      "attempt_seconds": 1074.9160833358765
+    },
+    {
+      "epoch": 199,
+      "loss": 7.542827129364014,
+      "source_ce": 0.1567496955394745,
+      "cross_branch": 7.373574733734131,
+      "cross_domain": 0.012502494268119335,
+      "attempt": 1,
+      "attempt_seconds": 1080.398734331131
+    },
+    {
+      "epoch": 200,
+      "loss": 7.554580211639404,
+      "source_ce": 0.1696797013282776,
+      "cross_branch": 7.369220733642578,
+      "cross_domain": 0.015679804608225822,
+      "attempt": 1,
+      "attempt_seconds": 1086.3691775798798
+    }
+  ],
+  "final_parameter_sha256": "714684038e48520dff515d9c9cbeeee64edab746ca5fd305a69e83143da00233",
+  "deterministic_eval_exact": true,
+  "attempt_seconds": 1088.640602350235,
+  "parameter_count": 7901189
+}

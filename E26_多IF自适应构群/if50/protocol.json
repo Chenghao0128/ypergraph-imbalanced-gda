@@ -1,0 +1,15 @@
+{
+  "IF": 50,
+  "source_counts": [
+    310,
+    2198,
+    826,
+    43,
+    116
+  ],
+  "source_edges": 10128,
+  "source_indices_sha256": "2f754f9387dccf62bac67c67fadd7b27943780aaea7b61b719f49742a6a52f0d",
+  "isolated": 278,
+  "ppmi": "public norm, numpy seed0",
+  "target_y_used": "evaluation only"
+}

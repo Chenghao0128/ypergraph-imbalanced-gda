@@ -1,0 +1,40 @@
+{
+  "name": "top5_source",
+  "structure": "top5",
+  "recipe": "source",
+  "seed": 0,
+  "epochs": 200,
+  "attempt": 1,
+  "code_fingerprint": "690e5f55add181d1cb38196a1807bbd913ab85a933fedcb20da319530a1e61fc",
+  "code_hashes": {
+    "E22_\u8bed\u4e49\u6784\u7fa4\u4e0e\u9002\u5e94\u635f\u5931\\common.py": "74bd030b683c0175c9a3354bdaea7a7fb61e509271e08097bb78ac68ebd0ea1d",
+    "E22_\u8bed\u4e49\u6784\u7fa4\u4e0e\u9002\u5e94\u635f\u5931\\train.py": "f3a91f86bfd22cb8851107eeb4ce1e9c04d1fa6006105f6d78bb6bc4f7b32b30",
+    "E22_\u8bed\u4e49\u6784\u7fa4\u4e0e\u9002\u5e94\u635f\u5931\\protocol.json": "b88fa699de544eaeb7ef73f8a4bebfe896cd816b534c03efc7ae87bbad350589",
+    "E21_ImGDA\u590d\u73b0\u4e0e\u8d85\u56fe\u63a5\u5165\\fast_encoder.py": "666842e383aa3fddfc5845868a9345aef7658dede5b302abcef8ee45194d11fd",
+    "E21_ImGDA\u590d\u73b0\u4e0e\u8d85\u56fe\u63a5\u5165\\author_modern\\Models.py": "4c2045cf167a4c115c557417977174574102247a803f87154b750ef4a7fdf0bc",
+    "E21_ImGDA\u590d\u73b0\u4e0e\u8d85\u56fe\u63a5\u5165\\author_modern\\utils.py": "c809a6100232375567fb06453663ef18136e92faba02831a134101613c88c15f",
+    "E21_ImGDA\u590d\u73b0\u4e0e\u8d85\u56fe\u63a5\u5165\\vendor\\torch_geometric\\inspector.py": "dfe17fed94c20b56ca7bb476f171e7291566e337e6535b7304426785e825ae72"
+  },
+  "source_indices_sha256": "cd814b624f36abf14c894be4c61dd013afd745cd34e486edd6c2b8950f005338",
+  "initial_parameter_sha256": "df09e6d444537e859fba6f49e3b571169076a85adc8ba3ef22079f0eb0b0db37",
+  "hypergraph_sha256": "a0991e41b5c91d778ba373eb75ef6307e0a01228dc2c74d47554bd7b2a531881",
+  "anchor_counts": [
+    [
+      200,
+      200,
+      200,
+      109,
+      200
+    ],
+    [
+      200,
+      200,
+      200,
+      109,
+      200
+    ]
+  ],
+  "loss_recipe": "CE",
+  "eval": "registered Dropout disabled in eval; final epoch only",
+  "start_epoch": 0
+}

@@ -1,0 +1,104 @@
+{
+  "top5": {
+    "original_binary_groups": 6098,
+    "generated": {
+      "count": 4064,
+      "all_same_fraction": 0.09768700787401575,
+      "mean_majority_fraction": 0.6554708005249343
+    },
+    "total_groups": 10162,
+    "incidences": 36580,
+    "generated_size_counts": {
+      "6": 4064
+    },
+    "source_counts": [
+      491,
+      2198,
+      1039,
+      109,
+      232
+    ],
+    "semantic_constraint": false,
+    "labels_used": "source training labels only in semantic membership; audits are posthoc",
+    "per_center_class": [
+      {
+        "class_id": 0,
+        "count": 491,
+        "same_class_member_fraction": 0.3940936863543788
+      },
+      {
+        "class_id": 1,
+        "count": 2198,
+        "same_class_member_fraction": 0.7107218683651804
+      },
+      {
+        "class_id": 2,
+        "count": 1039,
+        "same_class_member_fraction": 0.4764196342637151
+      },
+      {
+        "class_id": 3,
+        "count": 109,
+        "same_class_member_fraction": 0.2874617737003058
+      },
+      {
+        "class_id": 4,
+        "count": 232,
+        "same_class_member_fraction": 0.36925287356321834
+      }
+    ],
+    "source_indices_sha256": "cd814b624f36abf14c894be4c61dd013afd745cd34e486edd6c2b8950f005338",
+    "B_sha256": "31cdad40553eaa7a68471f1840fb7bdd736c435a20819b703b58dc1989e41bc3"
+  },
+  "semantic": {
+    "original_binary_groups": 6098,
+    "generated": {
+      "count": 4052,
+      "all_same_fraction": 1.0,
+      "mean_majority_fraction": 1.0
+    },
+    "total_groups": 10150,
+    "incidences": 36508,
+    "generated_size_counts": {
+      "6": 4052
+    },
+    "source_counts": [
+      491,
+      2198,
+      1039,
+      109,
+      232
+    ],
+    "semantic_constraint": true,
+    "labels_used": "source training labels only in semantic membership; audits are posthoc",
+    "per_center_class": [
+      {
+        "class_id": 0,
+        "count": 491,
+        "same_class_member_fraction": 1.0
+      },
+      {
+        "class_id": 1,
+        "count": 2198,
+        "same_class_member_fraction": 1.0
+      },
+      {
+        "class_id": 2,
+        "count": 1039,
+        "same_class_member_fraction": 1.0
+      },
+      {
+        "class_id": 3,
+        "count": 109,
+        "same_class_member_fraction": 1.0
+      },
+      {
+        "class_id": 4,
+        "count": 232,
+        "same_class_member_fraction": 1.0
+      }
+    ],
+    "source_indices_sha256": "cd814b624f36abf14c894be4c61dd013afd745cd34e486edd6c2b8950f005338",
+    "B_sha256": "44f016057556c08658a2799171d7edc5f447d6fb12b8e30633ce88c3ba736b68"
+  }
+}

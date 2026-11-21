@@ -1,0 +1,62 @@
+[
+  {
+    "name": "baseline_source",
+    "checkpoint_probability_replay_max_error": 0.0,
+    "final_parameters_hash_match": true,
+    "optimizer_steps": [
+      200.0
+    ],
+    "construction_hash_pass": true,
+    "eval_rng_unchanged": true
+  },
+  {
+    "name": "baseline_full",
+    "checkpoint_probability_replay_max_error": 0.0,
+    "final_parameters_hash_match": true,
+    "optimizer_steps": [
+      200.0
+    ],
+    "construction_hash_pass": true,
+    "eval_rng_unchanged": true
+  },
+  {
+    "name": "top5_source",
+    "checkpoint_probability_replay_max_error": 0.0,
+    "final_parameters_hash_match": true,
+    "optimizer_steps": [
+      200.0
+    ],
+    "construction_hash_pass": true,
+    "eval_rng_unchanged": true
+  },
+  {
+    "name": "top5_full",
+    "checkpoint_probability_replay_max_error": 0.0,
+    "final_parameters_hash_match": true,
+    "optimizer_steps": [
+      200.0
+    ],
+    "construction_hash_pass": true,
+    "eval_rng_unchanged": true
+  },
+  {
+    "name": "semantic_source",
+    "checkpoint_probability_replay_max_error": 0.0,
+    "final_parameters_hash_match": true,
+    "optimizer_steps": [
+      200.0
+    ],
+    "construction_hash_pass": true,
+    "eval_rng_unchanged": true
+  },
+  {
+    "name": "semantic_full",
+    "checkpoint_probability_replay_max_error": 0.0,
+    "final_parameters_hash_match": true,
+    "optimizer_steps": [
+      200.0
+    ],
+    "construction_hash_pass": true,
+    "eval_rng_unchanged": true
+  }
+]

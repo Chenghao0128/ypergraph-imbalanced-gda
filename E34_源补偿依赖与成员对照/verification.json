@@ -1,0 +1,61 @@
+{
+  "new_training_runs": 4,
+  "reused_training_runs": 2,
+  "evaluation_paths": 54,
+  "seed": 0,
+  "epochs": 200,
+  "independent_sklearn_checks": true,
+  "paired_initial_source_and_anchors": true,
+  "checkpoints": [
+    {
+      "task": "airport_usa_to_airport_europe",
+      "variant": "original",
+      "epoch": 200,
+      "source_indices_match": true,
+      "initial_hash_match": true,
+      "target_and_hyper_logits_exact_replay": true
+    },
+    {
+      "task": "airport_usa_to_airport_europe",
+      "variant": "reduced",
+      "epoch": 200,
+      "source_indices_match": true,
+      "initial_hash_match": true,
+      "target_and_hyper_logits_exact_replay": true
+    },
+    {
+      "task": "airport_usa_to_airport_europe",
+      "variant": "disabled",
+      "epoch": 200,
+      "source_indices_match": true,
+      "initial_hash_match": true,
+      "target_and_hyper_logits_exact_replay": true
+    },
+    {
+      "task": "twitch_es_to_twitch_de",
+      "variant": "original",
+      "epoch": 200,
+      "source_indices_match": true,
+      "initial_hash_match": true,
+      "target_and_hyper_logits_exact_replay": true
+    },
+    {
+      "task": "twitch_es_to_twitch_de",
+      "variant": "reduced",
+      "epoch": 200,
+      "source_indices_match": true,
+      "initial_hash_match": true,
+      "target_and_hyper_logits_exact_replay": true
+    },
+    {
+      "task": "twitch_es_to_twitch_de",
+      "variant": "disabled",
+      "epoch": 200,
+      "source_indices_match": true,
+      "initial_hash_match": true,
+      "target_and_hyper_logits_exact_replay": true
+    }
+  ],
+  "study_sha256": "6f06a1f7ae3e811a2a0a15238fca4f6870d698ef06662d2d05ab48b0c42a68b7",
+  "original_first_training_loss_exact_replay": true
+}

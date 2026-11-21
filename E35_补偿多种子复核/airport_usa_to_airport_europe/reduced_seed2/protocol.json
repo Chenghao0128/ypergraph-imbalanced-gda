@@ -1,0 +1,27 @@
+{
+  "task": "airport_usa_to_airport_europe",
+  "variant": "reduced",
+  "scale": 0.1,
+  "seed": 2,
+  "epochs": 200,
+  "IF": 10,
+  "loss": "CE+CB+CD; full original source class counts; E33 nonnegative PPMI",
+  "source_indices_sha256": "f1e4e294f87d3aff49c7636b32d15b66b0b2ecdb0cc8915c4dbe7aaf6f587a53",
+  "initial_parameters_sha256": "01e0c1291914402280eeed93ad1d62fabe693da2f37558cff8adabdb2d9582df",
+  "anchor_hashes": [
+    "aa4d8669bc75422865fe60dd7e4bb4bec9230ffce178f5f220cb8b8ca0e027b5",
+    "413073de28a0983441a5d7c466647d585ade0fe303fa0df5282fd40278b6649b"
+  ],
+  "run_sha256": "42923ef49fca657f46f5559ca9a6996f3c38de7cfc649fe2e98371ea24aa0b94",
+  "target_labels": "final reporting only",
+  "target_structures": [
+    "binary",
+    "top5",
+    "random10",
+    "coherent10"
+  ],
+  "target_alphas": [
+    0.1,
+    0.25
+  ]
+}

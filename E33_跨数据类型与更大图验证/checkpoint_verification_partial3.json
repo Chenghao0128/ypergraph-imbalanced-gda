@@ -1,0 +1,44 @@
+[
+  {
+    "task": "airport_europe_to_airport_usa",
+    "target_logits_exact_replay": true,
+    "source_training_fit_only": {
+      "with_compensation": {
+        "accuracy": 1.0,
+        "macro": 1.0
+      },
+      "without_compensation": {
+        "accuracy": 0.5944444444444444,
+        "macro": 0.29361658456486045
+      }
+    }
+  },
+  {
+    "task": "airport_usa_to_airport_europe",
+    "target_logits_exact_replay": true,
+    "source_training_fit_only": {
+      "with_compensation": {
+        "accuracy": 1.0,
+        "macro": 1.0
+      },
+      "without_compensation": {
+        "accuracy": 0.47547169811320755,
+        "macro": 0.34787200303724664
+      }
+    }
+  },
+  {
+    "task": "twitch_es_to_twitch_de",
+    "target_logits_exact_replay": true,
+    "source_training_fit_only": {
+      "with_compensation": {
+        "accuracy": 0.9336283185840708,
+        "macro": 0.6939328277356447
+      },
+      "without_compensation": {
+        "accuracy": 0.33158185840707965,
+        "macro": 0.31592806557356007
+      }
+    }
+  }
+]

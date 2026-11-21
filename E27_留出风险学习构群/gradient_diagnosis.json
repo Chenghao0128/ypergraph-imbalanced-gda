@@ -1,0 +1,42 @@
+[
+  {
+    "objective": "uniform",
+    "stage": "initial",
+    "query_loss": 0.9305727481842041,
+    "budget_loss": 0.81959068775177,
+    "query_gradient": 0.0033812399487942457,
+    "weighted_budget_gradient": 0.024611106142401695,
+    "budget_to_query_ratio": 7.278722286224365,
+    "gradient_cosine": 0.03196479380130768
+  },
+  {
+    "objective": "uniform",
+    "stage": "final",
+    "query_loss": 0.9302089214324951,
+    "budget_loss": 0.02810278907418251,
+    "query_gradient": 0.0035366688389331102,
+    "weighted_budget_gradient": 0.0038381179329007864,
+    "budget_to_query_ratio": 1.085235357284546,
+    "gradient_cosine": -0.9704529643058777
+  },
+  {
+    "objective": "balanced",
+    "stage": "initial",
+    "query_loss": 1.7250289916992188,
+    "budget_loss": 0.81959068775177,
+    "query_gradient": 0.0071563576348125935,
+    "weighted_budget_gradient": 0.024611106142401695,
+    "budget_to_query_ratio": 3.4390547275543213,
+    "gradient_cosine": -0.12706851959228516
+  },
+  {
+    "objective": "balanced",
+    "stage": "final",
+    "query_loss": 1.7262344360351562,
+    "budget_loss": 0.0827462300658226,
+    "query_gradient": 0.0057501900009810925,
+    "weighted_budget_gradient": 0.005623432341963053,
+    "budget_to_query_ratio": 0.9779559373855591,
+    "gradient_cosine": -0.9953464269638062
+  }
+]

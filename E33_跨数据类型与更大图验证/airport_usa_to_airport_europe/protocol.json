@@ -1,0 +1,21 @@
+{
+  "source": "airport_usa",
+  "target": "airport_europe",
+  "IF": 10,
+  "seed": 0,
+  "epochs": 200,
+  "loss": "public CE+CB+CD; temperatures retain full source counts",
+  "source_nodes": 530,
+  "target_nodes": 399,
+  "target_edges": 5993,
+  "features": 239,
+  "classes": 4,
+  "alphas": [
+    0,
+    0.1,
+    0.25
+  ],
+  "target_labels": "final evaluation only",
+  "model_parameter_count": 930308,
+  "code_hash": "b5370d0c55cc3519ccfd7ab806d7bf0945d202e5dde56c563f0c6a650b3b71fa"
+}

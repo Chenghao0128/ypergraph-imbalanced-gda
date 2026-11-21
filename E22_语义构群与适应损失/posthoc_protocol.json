@@ -1,0 +1,6 @@
+{
+  "declared": "before final target metrics of any condition",
+  "gradient_audit": "At fixed final200 weights in eval mode, compute CE/CB/CD gradient norms and pairwise cosine on shared convolution weights for all six conditions; no updates, no target labels or parameter selection",
+  "construction_feature_audit": "Compare within-generated-group raw feature cosine as well as label consistency; same-class constraint does not guarantee higher feature cosine",
+  "interpretation": "Gradient conflict and source fit are diagnostic associations, not proof of causal transfer failure; single seed exploratory only"
+}

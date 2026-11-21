@@ -1,0 +1,10 @@
+{
+  "tasks": 4,
+  "baseline_training_runs": 4,
+  "evaluation_paths": 28,
+  "epochs": 200,
+  "seed": 0,
+  "probability_and_confusion_checks": true,
+  "run_sha256": "b5370d0c55cc3519ccfd7ab806d7bf0945d202e5dde56c563f0c6a650b3b71fa",
+  "ppmi_sha256": "8664712ff253bb6f0ae92ef49dcbc3b3ca620a5d56b7834f93d748e4a3355d61"
+}

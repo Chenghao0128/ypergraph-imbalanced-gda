@@ -1,0 +1,18 @@
+top5_source 25 loss 0.57264 seconds 73.6
+top5_source 50 loss 0.26261 seconds 146.5
+top5_source 75 loss 0.20839 seconds 220.5
+top5_source 100 loss 0.1939 seconds 293.1
+top5_source 125 loss 0.15953 seconds 366.2
+top5_source 150 loss 0.14679 seconds 439.2
+top5_source 175 loss 0.15992 seconds 512.8
+top5_source 200 loss 0.12906 seconds 586.5
+DONE top5_source {'accuracy': 0.6363738108561835, 'macro_f1': 0.5822825670443127, 'balanced_accuracy': 0.606368597480428, 'per_class_recall': [0.8740053050397878, 0.28110202324580286, 0.6756487025948104, 0.2971014492753623, 0.9039855072463768], 'source_tail_recall': 0.691697420520509, 'predicted_counts': [2530, 763, 1660, 519, 3463]}
+top5_full 25 loss 8.2902 seconds 148.8
+top5_full 50 loss 7.81093 seconds 301.6
+top5_full 75 loss 9.25393 seconds 456.3
+top5_full 100 loss 7.71732 seconds 610.9
+top5_full 125 loss 7.72914 seconds 766.4
+top5_full 150 loss 7.58472 seconds 922.0
+top5_full 175 loss 7.64281 seconds 1074.2
+top5_full 200 loss 7.52735 seconds 1225.7
+DONE top5_full {'accuracy': 0.7496362618914382, 'macro_f1': 0.7197351779826041, 'balanced_accuracy': 0.7310762042281531, 'per_class_recall': [0.9283819628647215, 0.4403788204907447, 0.9326347305389222, 0.5550724637681159, 0.7989130434782609], 'source_tail_recall': 0.7607891567036994, 'predicted_counts': [2822, 1182, 2663, 609, 1659]}

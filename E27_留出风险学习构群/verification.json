@@ -1,0 +1,7 @@
+{
+  "conditions": 5,
+  "paired_initial_parameters": true,
+  "candidate_pool_checked": true,
+  "permuted_k_histogram": true,
+  "run_sha256": "9f119b53e4ab9b5a37f293f416eccfd160a05bbc65313a60ab8abc4fd3ab73ad"
+}

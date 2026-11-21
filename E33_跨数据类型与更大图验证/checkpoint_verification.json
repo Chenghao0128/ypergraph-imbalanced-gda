@@ -1,0 +1,78 @@
+[
+  {
+    "task": "airport_europe_to_airport_usa",
+    "target_logits_exact_replay": true,
+    "source_training_fit_only": {
+      "with_compensation": {
+        "accuracy": 1.0,
+        "macro": 1.0
+      },
+      "without_compensation": {
+        "accuracy": 0.5944444444444444,
+        "macro": 0.29361658456486045
+      }
+    },
+    "source_component_norms": {
+      "first_global_signal": 3.881267547607422,
+      "first_node_compensation": 9.554662704467773,
+      "source_mean_feature_nnz": 1.0
+    }
+  },
+  {
+    "task": "airport_usa_to_airport_europe",
+    "target_logits_exact_replay": true,
+    "source_training_fit_only": {
+      "with_compensation": {
+        "accuracy": 1.0,
+        "macro": 1.0
+      },
+      "without_compensation": {
+        "accuracy": 0.47547169811320755,
+        "macro": 0.34787200303724664
+      }
+    },
+    "source_component_norms": {
+      "first_global_signal": 2.547443151473999,
+      "first_node_compensation": 9.541293144226074,
+      "source_mean_feature_nnz": 1.0
+    }
+  },
+  {
+    "task": "twitch_engb_to_twitch_de",
+    "target_logits_exact_replay": true,
+    "source_training_fit_only": {
+      "with_compensation": {
+        "accuracy": 0.9139382600561272,
+        "macro": 0.5264262876073809
+      },
+      "without_compensation": {
+        "accuracy": 0.09073900841908325,
+        "macro": 0.08319039451114923
+      }
+    },
+    "source_component_norms": {
+      "first_global_signal": 4.606418132781982,
+      "first_node_compensation": 9.502063751220703,
+      "source_mean_feature_nnz": 21.34869036482694
+    }
+  },
+  {
+    "task": "twitch_es_to_twitch_de",
+    "target_logits_exact_replay": true,
+    "source_training_fit_only": {
+      "with_compensation": {
+        "accuracy": 0.9336283185840708,
+        "macro": 0.6939328277356447
+      },
+      "without_compensation": {
+        "accuracy": 0.33158185840707965,
+        "macro": 0.31592806557356007
+      }
+    },
+    "source_component_norms": {
+      "first_global_signal": 3.1608519554138184,
+      "first_node_compensation": 9.493425369262695,
+      "source_mean_feature_nnz": 19.20575221238938
+    }
+  }
+]

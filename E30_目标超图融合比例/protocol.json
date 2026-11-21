@@ -1,0 +1,20 @@
+{
+  "seed": 0,
+  "IF": 20,
+  "alphas": [
+    0.0,
+    0.1,
+    0.25,
+    0.5,
+    1.0
+  ],
+  "epochs": [
+    201,
+    205
+  ],
+  "fixed_model": "alpha0 model at205, all five deployment ratios",
+  "training": "each alpha independently restores epoch200 complete-loss checkpoint; CE+CB+CD",
+  "eta_in_source": 0,
+  "target_labels": "fixed evaluations only, no selection",
+  "run_sha256": "d37d4e28e91ebf4bab936052e326bb8f6da6afd7366f6d23a17f55d17a8750ff"
+}

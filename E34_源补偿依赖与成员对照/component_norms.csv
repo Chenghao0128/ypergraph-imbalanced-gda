@@ -1,0 +1,7 @@
+task,variant,first_signal_norm,first_effective_compensation_norm
+airport_usa_to_airport_europe,original,2.547443151473999,9.541293144226074
+airport_usa_to_airport_europe,reduced,0.7948299646377563,0.9539072513580322
+airport_usa_to_airport_europe,disabled,0.7655141949653625,0.0
+twitch_es_to_twitch_de,original,3.1608519554138184,9.493425369262695
+twitch_es_to_twitch_de,reduced,7.024866580963135,0.9493393301963806
+twitch_es_to_twitch_de,disabled,5.936902046203613,0.0

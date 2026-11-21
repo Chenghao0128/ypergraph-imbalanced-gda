@@ -1,0 +1,54 @@
+{
+  "completed": 9,
+  "IF20_exact_replay": true,
+  "paired_start": true,
+  "probabilities_and_metrics": true,
+  "source_protocols": [
+    {
+      "IF": 10,
+      "source_counts": [
+        695,
+        2198,
+        1236,
+        219,
+        390
+      ],
+      "source_edges": 14448,
+      "source_indices_sha256": "10f6f0f9d4dd5488df05fb8b3ec3155425c8cd326ad32100ac7b86ee268f4aca",
+      "isolated": 243,
+      "ppmi": "public norm, numpy seed0",
+      "target_y_used": "evaluation only"
+    },
+    {
+      "IF": 20,
+      "source_counts": [
+        491,
+        2198,
+        1039,
+        109,
+        232
+      ],
+      "source_edges": 12196,
+      "source_indices_sha256": "cd814b624f36abf14c894be4c61dd013afd745cd34e486edd6c2b8950f005338",
+      "isolated": 259,
+      "ppmi": "public norm, numpy seed0",
+      "target_y_used": "evaluation only"
+    },
+    {
+      "IF": 50,
+      "source_counts": [
+        310,
+        2198,
+        826,
+        43,
+        116
+      ],
+      "source_edges": 10128,
+      "source_indices_sha256": "2f754f9387dccf62bac67c67fadd7b27943780aaea7b61b719f49742a6a52f0d",
+      "isolated": 278,
+      "ppmi": "public norm, numpy seed0",
+      "target_y_used": "evaluation only"
+    }
+  ],
+  "run_sha256": "cd29adeb04bd3d57aaa83585bc2484764a38c63bbd76646305edfe28bf51bfbd"
+}

@@ -1,0 +1,20 @@
+{
+  "seed": 0,
+  "IF": 20,
+  "checkpoint": "C:\\Users\\Lenovo\\Desktop\\\u77e5\u8bc6\u56fe\u8c31\u56fe\u7684\u57df\u8fc1\u79fb\u95ee\u9898\\\u5b9e\u9a8c\\E22_\u8bed\u4e49\u6784\u7fa4\u4e0e\u9002\u5e94\u635f\u5931\\results\\baseline_full\\checkpoint_epoch0200.pt",
+  "checkpoint_sha256": "69485a0d1454b25d937cc60efbdf1600da1ee9df0dada0c9a238cf981da567c3",
+  "epochs": [
+    201,
+    205
+  ],
+  "eta": 0.25,
+  "construction": "input cosine Top5, same rule in each domain, no labels",
+  "losses": [
+    "CE+CB",
+    "CE+CB+CD"
+  ],
+  "target_prediction": "global plus hyper only when target placement enabled",
+  "source_hyper_exact": true,
+  "E22_initial_prediction_exact": true,
+  "run_sha256": "ff85157e703fdca0caa8172e946b5232033b17a5ff8f48fa8a4ec0615f544ea9"
+}
