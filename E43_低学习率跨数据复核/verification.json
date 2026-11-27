@@ -1,0 +1,11 @@
+{
+  "run_directories": 18,
+  "evaluated_logit_paths": 54,
+  "per_class_rows": 162,
+  "all_logits_finite": true,
+  "probabilities_sum_to_one": true,
+  "sklearn_and_confusion_matrix_recalculation": true,
+  "paired_initialization_source_index_and_code_checks": true,
+  "fixed_endpoint_epoch": 50,
+  "target_labels_usage": "final evaluation and post-hoc audit only"
+}

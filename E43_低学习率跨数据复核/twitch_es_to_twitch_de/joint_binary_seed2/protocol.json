@@ -1,0 +1,12 @@
+{
+  "task": "twitch_es_to_twitch_de",
+  "seed": 2,
+  "variant": "joint_binary",
+  "epochs": 50,
+  "lr": 0.001,
+  "initial_hash": "a9301f96bfb9c2098621c39967844dda7909922cc452245d00ff01180e7ba482",
+  "source_indices_sha256": "7da5187e731f9144a2623073be776e2007e2844dc0d33256d06383ffe856f895",
+  "loss": "CE+CB+CD on binary propagation",
+  "target_labels_usage": "final evaluation only",
+  "run_sha256": "f496c6a61d82360f15e4af8512199c8980b0f5cd8f891a652bfd5d0470cfe308"
+}

@@ -1,0 +1,12 @@
+{
+  "task": "twitch_es_to_twitch_de",
+  "seed": 0,
+  "variant": "joint_top5",
+  "epochs": 50,
+  "lr": 0.001,
+  "initial_hash": "bfd9b1fe2548e1652a31df46653040213b47d8e947e2c4b3ef18b349b6ee097f",
+  "source_indices_sha256": "7da5187e731f9144a2623073be776e2007e2844dc0d33256d06383ffe856f895",
+  "loss": "CE+CB+CD on fixed Top5 propagation",
+  "target_labels_usage": "final evaluation only",
+  "run_sha256": "f496c6a61d82360f15e4af8512199c8980b0f5cd8f891a652bfd5d0470cfe308"
+}

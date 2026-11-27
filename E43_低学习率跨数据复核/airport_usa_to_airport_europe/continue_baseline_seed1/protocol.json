@@ -1,0 +1,12 @@
+{
+  "task": "airport_usa_to_airport_europe",
+  "seed": 1,
+  "variant": "continue_baseline",
+  "epochs": 50,
+  "lr": 0.001,
+  "initial_hash": "1d6943cd5156daf633ebdc87fc8c1e69d0b2ea5631db6867139be62e05995d73",
+  "source_indices_sha256": "f1e4e294f87d3aff49c7636b32d15b66b0b2ecdb0cc8915c4dbe7aaf6f587a53",
+  "loss": "original CE+CB+CD continuation",
+  "target_labels_usage": "final evaluation only",
+  "run_sha256": "f496c6a61d82360f15e4af8512199c8980b0f5cd8f891a652bfd5d0470cfe308"
+}
