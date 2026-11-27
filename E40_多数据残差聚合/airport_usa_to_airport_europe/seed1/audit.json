@@ -1,0 +1,138 @@
+{
+  "task": "airport_usa_to_airport_europe",
+  "seed": 1,
+  "mode": "reduced",
+  "source": "airport_usa",
+  "target": "airport_europe",
+  "initial_hash": "1d6943cd5156daf633ebdc87fc8c1e69d0b2ea5631db6867139be62e05995d73",
+  "source_indices_sha256": "f1e4e294f87d3aff49c7636b32d15b66b0b2ecdb0cc8915c4dbe7aaf6f587a53",
+  "gate_parameters": 193,
+  "target_gate_quantiles": [
+    0.01366225816309452,
+    0.026436986401677135,
+    0.040529992431402206,
+    0.09925806522369385,
+    0.531596839427948,
+    0.9620247483253479,
+    0.9998763799667358
+  ],
+  "target_gate_mean": 0.3176092803478241,
+  "target_gate_std": 0.3505043089389801,
+  "scalar_gate": 0.23176899552345276,
+  "history": [
+    {
+      "epoch": 1,
+      "node_loss": 0.9314015507698059,
+      "scalar_loss": 0.932192325592041,
+      "source_gate_mean": 0.42260077595710754,
+      "source_gate_std": 0.042092811316251755,
+      "scalar_gate": 0.5,
+      "node_cal_accuracy": 0.8971962332725525,
+      "scalar_cal_accuracy": 0.9065420627593994
+    },
+    {
+      "epoch": 20,
+      "node_loss": 0.9243085980415344,
+      "scalar_loss": 0.9314239621162415,
+      "source_gate_mean": 0.3646344244480133,
+      "source_gate_std": 0.214065819978714,
+      "scalar_gate": 0.453114777803421,
+      "node_cal_accuracy": 0.9065420627593994,
+      "scalar_cal_accuracy": 0.9065420627593994
+    },
+    {
+      "epoch": 40,
+      "node_loss": 0.9208930730819702,
+      "scalar_loss": 0.9307964444160461,
+      "source_gate_mean": 0.2608668804168701,
+      "source_gate_std": 0.23883414268493652,
+      "scalar_gate": 0.4074362814426422,
+      "node_cal_accuracy": 0.8971962332725525,
+      "scalar_cal_accuracy": 0.9065420627593994
+    },
+    {
+      "epoch": 60,
+      "node_loss": 0.9184685945510864,
+      "scalar_loss": 0.9303485751152039,
+      "source_gate_mean": 0.25994718074798584,
+      "source_gate_std": 0.255725234746933,
+      "scalar_gate": 0.36783474683761597,
+      "node_cal_accuracy": 0.8971962332725525,
+      "scalar_cal_accuracy": 0.8971962332725525
+    },
+    {
+      "epoch": 80,
+      "node_loss": 0.9163656234741211,
+      "scalar_loss": 0.9300430417060852,
+      "source_gate_mean": 0.2525266408920288,
+      "source_gate_std": 0.2606406509876251,
+      "scalar_gate": 0.33482781052589417,
+      "node_cal_accuracy": 0.8971962332725525,
+      "scalar_cal_accuracy": 0.8971962332725525
+    },
+    {
+      "epoch": 100,
+      "node_loss": 0.9152122735977173,
+      "scalar_loss": 0.9298388957977295,
+      "source_gate_mean": 0.2407175600528717,
+      "source_gate_std": 0.2708209753036499,
+      "scalar_gate": 0.3078558146953583,
+      "node_cal_accuracy": 0.8971962332725525,
+      "scalar_cal_accuracy": 0.8971962332725525
+    },
+    {
+      "epoch": 120,
+      "node_loss": 0.9147483706474304,
+      "scalar_loss": 0.9297035336494446,
+      "source_gate_mean": 0.2419140785932541,
+      "source_gate_std": 0.27180731296539307,
+      "scalar_gate": 0.28597578406333923,
+      "node_cal_accuracy": 0.8971962332725525,
+      "scalar_cal_accuracy": 0.8971962332725525
+    },
+    {
+      "epoch": 140,
+      "node_loss": 0.9144124388694763,
+      "scalar_loss": 0.9296132326126099,
+      "source_gate_mean": 0.23754693567752838,
+      "source_gate_std": 0.27039074897766113,
+      "scalar_gate": 0.2682267129421234,
+      "node_cal_accuracy": 0.8971962332725525,
+      "scalar_cal_accuracy": 0.8971962332725525
+    },
+    {
+      "epoch": 160,
+      "node_loss": 0.9141124486923218,
+      "scalar_loss": 0.9295527338981628,
+      "source_gate_mean": 0.23801414668560028,
+      "source_gate_std": 0.2700127959251404,
+      "scalar_gate": 0.2537746727466583,
+      "node_cal_accuracy": 0.8971962332725525,
+      "scalar_cal_accuracy": 0.8971962332725525
+    },
+    {
+      "epoch": 180,
+      "node_loss": 0.913896381855011,
+      "scalar_loss": 0.9295116066932678,
+      "source_gate_mean": 0.23890942335128784,
+      "source_gate_std": 0.2708004415035248,
+      "scalar_gate": 0.2419450879096985,
+      "node_cal_accuracy": 0.8971962332725525,
+      "scalar_cal_accuracy": 0.8971962332725525
+    },
+    {
+      "epoch": 200,
+      "node_loss": 0.9136731028556824,
+      "scalar_loss": 0.9294837713241577,
+      "source_gate_mean": 0.2361849844455719,
+      "source_gate_std": 0.27060049772262573,
+      "scalar_gate": 0.23220865428447723,
+      "node_cal_accuracy": 0.9065420627593994,
+      "scalar_cal_accuracy": 0.8971962332725525
+    }
+  ],
+  "epochs": 200,
+  "loss": "source class-balanced CE; fixed binary/top5 representations; no target labels",
+  "run_sha256": "f13789030d84a234389c12268bfe3fe1b2f9a429a908cacab3cb11ae41a49906",
+  "target_labels_usage": "final evaluation only"
+}

@@ -1,0 +1,138 @@
+{
+  "task": "twitch_es_to_twitch_de",
+  "seed": 0,
+  "mode": "reduced",
+  "source": "twitch_es",
+  "target": "twitch_de",
+  "initial_hash": "bfd9b1fe2548e1652a31df46653040213b47d8e947e2c4b3ef18b349b6ee097f",
+  "source_indices_sha256": "7da5187e731f9144a2623073be776e2007e2844dc0d33256d06383ffe856f895",
+  "gate_parameters": 193,
+  "target_gate_quantiles": [
+    0.00043546242523007095,
+    0.2758284091949463,
+    0.7180152982473373,
+    0.9071698188781738,
+    0.9565019756555557,
+    0.9756227433681488,
+    0.9991979002952576
+  ],
+  "target_gate_mean": 0.7805174589157104,
+  "target_gate_std": 0.2644234299659729,
+  "scalar_gate": 0.8346111178398132,
+  "history": [
+    {
+      "epoch": 1,
+      "node_loss": 0.8140914440155029,
+      "scalar_loss": 0.8130572438240051,
+      "source_gate_mean": 0.4380008280277252,
+      "source_gate_std": 0.06105552986264229,
+      "scalar_gate": 0.5,
+      "node_cal_accuracy": 0.5732043981552124,
+      "scalar_cal_accuracy": 0.5787292718887329
+    },
+    {
+      "epoch": 20,
+      "node_loss": 0.8078676462173462,
+      "scalar_loss": 0.8125486373901367,
+      "source_gate_mean": 0.6107004284858704,
+      "source_gate_std": 0.0776437520980835,
+      "scalar_gate": 0.547214925289154,
+      "node_cal_accuracy": 0.5842541456222534,
+      "scalar_cal_accuracy": 0.580110490322113
+    },
+    {
+      "epoch": 40,
+      "node_loss": 0.8010770678520203,
+      "scalar_loss": 0.8120570778846741,
+      "source_gate_mean": 0.7066527009010315,
+      "source_gate_std": 0.22025397419929504,
+      "scalar_gate": 0.5950819849967957,
+      "node_cal_accuracy": 0.5939226746559143,
+      "scalar_cal_accuracy": 0.580110490322113
+    },
+    {
+      "epoch": 60,
+      "node_loss": 0.7974848747253418,
+      "scalar_loss": 0.8116222023963928,
+      "source_gate_mean": 0.683506429195404,
+      "source_gate_std": 0.29772138595581055,
+      "scalar_gate": 0.6395273208618164,
+      "node_cal_accuracy": 0.5925414562225342,
+      "scalar_cal_accuracy": 0.5814917087554932
+    },
+    {
+      "epoch": 80,
+      "node_loss": 0.796490490436554,
+      "scalar_loss": 0.8112473487854004,
+      "source_gate_mean": 0.6852535009384155,
+      "source_gate_std": 0.31108635663986206,
+      "scalar_gate": 0.6796557903289795,
+      "node_cal_accuracy": 0.5939226746559143,
+      "scalar_cal_accuracy": 0.5814917087554932
+    },
+    {
+      "epoch": 100,
+      "node_loss": 0.7961865067481995,
+      "scalar_loss": 0.8109295964241028,
+      "source_gate_mean": 0.6802125573158264,
+      "source_gate_std": 0.31634703278541565,
+      "scalar_gate": 0.7151742577552795,
+      "node_cal_accuracy": 0.5939226746559143,
+      "scalar_cal_accuracy": 0.5759668350219727
+    },
+    {
+      "epoch": 120,
+      "node_loss": 0.7960841655731201,
+      "scalar_loss": 0.8106628656387329,
+      "source_gate_mean": 0.6780516505241394,
+      "source_gate_std": 0.3183023929595947,
+      "scalar_gate": 0.7462042570114136,
+      "node_cal_accuracy": 0.5939226746559143,
+      "scalar_cal_accuracy": 0.5773480534553528
+    },
+    {
+      "epoch": 140,
+      "node_loss": 0.7960489988327026,
+      "scalar_loss": 0.8104397058486938,
+      "source_gate_mean": 0.6767987012863159,
+      "source_gate_std": 0.3192480504512787,
+      "scalar_gate": 0.7731075286865234,
+      "node_cal_accuracy": 0.5939226746559143,
+      "scalar_cal_accuracy": 0.5787292718887329
+    },
+    {
+      "epoch": 160,
+      "node_loss": 0.7960385084152222,
+      "scalar_loss": 0.8102529048919678,
+      "source_gate_mean": 0.6766142845153809,
+      "source_gate_std": 0.3193982243537903,
+      "scalar_gate": 0.796353816986084,
+      "node_cal_accuracy": 0.5939226746559143,
+      "scalar_cal_accuracy": 0.580110490322113
+    },
+    {
+      "epoch": 180,
+      "node_loss": 0.796037495136261,
+      "scalar_loss": 0.8100961446762085,
+      "source_gate_mean": 0.6769249439239502,
+      "source_gate_std": 0.31911373138427734,
+      "scalar_gate": 0.8164327144622803,
+      "node_cal_accuracy": 0.5939226746559143,
+      "scalar_cal_accuracy": 0.580110490322113
+    },
+    {
+      "epoch": 200,
+      "node_loss": 0.796035647392273,
+      "scalar_loss": 0.8099640607833862,
+      "source_gate_mean": 0.6770126819610596,
+      "source_gate_std": 0.319088876247406,
+      "scalar_gate": 0.8338058590888977,
+      "node_cal_accuracy": 0.5939226746559143,
+      "scalar_cal_accuracy": 0.580110490322113
+    }
+  ],
+  "epochs": 200,
+  "loss": "source class-balanced CE; fixed binary/top5 representations; no target labels",
+  "run_sha256": "f13789030d84a234389c12268bfe3fe1b2f9a429a908cacab3cb11ae41a49906",
+  "target_labels_usage": "final evaluation only"
+}

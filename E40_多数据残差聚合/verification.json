@@ -1,0 +1,138 @@
+{
+  "runs": [
+    {
+      "task": "twitch_es_to_twitch_de",
+      "seed": 0
+    },
+    {
+      "task": "twitch_es_to_twitch_de",
+      "seed": 1
+    },
+    {
+      "task": "twitch_es_to_twitch_de",
+      "seed": 2
+    },
+    {
+      "task": "airport_usa_to_airport_europe",
+      "seed": 0
+    },
+    {
+      "task": "airport_usa_to_airport_europe",
+      "seed": 1
+    },
+    {
+      "task": "airport_usa_to_airport_europe",
+      "seed": 2
+    },
+    {
+      "task": "twitch_engb_to_twitch_de",
+      "seed": 0
+    },
+    {
+      "task": "airport_europe_to_airport_usa",
+      "seed": 0
+    }
+  ],
+  "evaluation_paths": 104,
+  "per_class_rows": 312,
+  "probability_and_sklearn_checks": true,
+  "exact_replay": [
+    {
+      "task": "twitch_es_to_twitch_de",
+      "seed": 0,
+      "global_logits": true,
+      "binary": true,
+      "top5": true,
+      "node_gate": true,
+      "scalar_gate": true,
+      "uniform_gate": true,
+      "shuffle_gate": true,
+      "target_gate": true
+    },
+    {
+      "task": "twitch_es_to_twitch_de",
+      "seed": 1,
+      "global_logits": true,
+      "binary": true,
+      "top5": true,
+      "node_gate": true,
+      "scalar_gate": true,
+      "uniform_gate": true,
+      "shuffle_gate": true,
+      "target_gate": true
+    },
+    {
+      "task": "twitch_es_to_twitch_de",
+      "seed": 2,
+      "global_logits": true,
+      "binary": true,
+      "top5": true,
+      "node_gate": true,
+      "scalar_gate": true,
+      "uniform_gate": true,
+      "shuffle_gate": true,
+      "target_gate": true
+    },
+    {
+      "task": "airport_usa_to_airport_europe",
+      "seed": 0,
+      "global_logits": true,
+      "binary": true,
+      "top5": true,
+      "node_gate": true,
+      "scalar_gate": true,
+      "uniform_gate": true,
+      "shuffle_gate": true,
+      "target_gate": true
+    },
+    {
+      "task": "airport_usa_to_airport_europe",
+      "seed": 1,
+      "global_logits": true,
+      "binary": true,
+      "top5": true,
+      "node_gate": true,
+      "scalar_gate": true,
+      "uniform_gate": true,
+      "shuffle_gate": true,
+      "target_gate": true
+    },
+    {
+      "task": "airport_usa_to_airport_europe",
+      "seed": 2,
+      "global_logits": true,
+      "binary": true,
+      "top5": true,
+      "node_gate": true,
+      "scalar_gate": true,
+      "uniform_gate": true,
+      "shuffle_gate": true,
+      "target_gate": true
+    },
+    {
+      "task": "twitch_engb_to_twitch_de",
+      "seed": 0,
+      "global_logits": true,
+      "binary": true,
+      "top5": true,
+      "node_gate": true,
+      "scalar_gate": true,
+      "uniform_gate": true,
+      "shuffle_gate": true,
+      "target_gate": true
+    },
+    {
+      "task": "airport_europe_to_airport_usa",
+      "seed": 0,
+      "global_logits": true,
+      "binary": true,
+      "top5": true,
+      "node_gate": true,
+      "scalar_gate": true,
+      "uniform_gate": true,
+      "shuffle_gate": true,
+      "target_gate": true
+    }
+  ],
+  "run_sha256": "f13789030d84a234389c12268bfe3fe1b2f9a429a908cacab3cb11ae41a49906"
+}
