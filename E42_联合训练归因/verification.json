@@ -1,0 +1,7 @@
+{
+  "evaluation_paths": 60,
+  "per_class_rows": 198,
+  "probability_and_sklearn_checks": true,
+  "fixed_epoch": 50,
+  "target_labels_usage": "final evaluation only"
+}

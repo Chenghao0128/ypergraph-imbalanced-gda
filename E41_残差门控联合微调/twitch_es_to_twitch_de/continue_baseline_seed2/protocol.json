@@ -1,0 +1,11 @@
+{
+  "task": "twitch_es_to_twitch_de",
+  "seed": 2,
+  "variant": "continue_baseline",
+  "epochs": 50,
+  "initial_hash": "a9301f96bfb9c2098621c39967844dda7909922cc452245d00ff01180e7ba482",
+  "source_indices_sha256": "7da5187e731f9144a2623073be776e2007e2844dc0d33256d06383ffe856f895",
+  "loss": "CE+CB+CD original continuation",
+  "target_labels_usage": "final evaluation only",
+  "run_sha256": "e7c6ac192886ce1c52e9d14aae2efe4deb15727cb4dc21b6e3d1147670a92d98"
+}

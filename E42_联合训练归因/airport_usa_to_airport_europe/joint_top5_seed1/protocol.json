@@ -1,0 +1,11 @@
+{
+  "task": "airport_usa_to_airport_europe",
+  "seed": 1,
+  "variant": "joint_top5",
+  "epochs": 50,
+  "initial_hash": "1d6943cd5156daf633ebdc87fc8c1e69d0b2ea5631db6867139be62e05995d73",
+  "source_indices_sha256": "f1e4e294f87d3aff49c7636b32d15b66b0b2ecdb0cc8915c4dbe7aaf6f587a53",
+  "loss": "CE+CB+CD on fixed Top5 propagation",
+  "target_labels_usage": "final evaluation only",
+  "run_sha256": "acb620a1f24ba371c1dd9df75f4e50153a6cb90ba23bde24bfc60b653fbc9e4e"
+}
