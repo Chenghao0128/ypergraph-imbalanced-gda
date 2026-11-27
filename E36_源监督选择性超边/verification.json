@@ -1,0 +1,34 @@
+{
+  "seeds": [
+    0,
+    1,
+    2
+  ],
+  "fixed_backbone_checkpoints": true,
+  "evaluation_paths": 33,
+  "probability_and_sklearn_checks": true,
+  "exact_replay": [
+    {
+      "seed": 0,
+      "checkpoint_global_logits_exact": true,
+      "learned_logits_exact": true,
+      "matched_random_logits_exact": true,
+      "membership_count_match": true
+    },
+    {
+      "seed": 1,
+      "checkpoint_global_logits_exact": true,
+      "learned_logits_exact": true,
+      "matched_random_logits_exact": true,
+      "membership_count_match": true
+    },
+    {
+      "seed": 2,
+      "checkpoint_global_logits_exact": true,
+      "learned_logits_exact": true,
+      "matched_random_logits_exact": true,
+      "membership_count_match": true
+    }
+  ],
+  "run_sha256": "9b4e600fec6c5d83eccb7d40a572e0d1e724bd9c216b0a3d223a6ce03a993662"
+}
