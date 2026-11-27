@@ -1,0 +1,4 @@
+seed,same_initial_hash,same_source_indices,random_uses_exact_base,top5_uses_exact_base,fixed_joint_budget
+0,True,True,True,True,True
+1,True,True,True,True,True
+2,True,True,True,True,True

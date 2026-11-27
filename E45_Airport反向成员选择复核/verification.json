@@ -1,0 +1,9 @@
+{
+  "runs": 9,
+  "evaluated_paths": 27,
+  "per_class_rows": 108,
+  "probability_and_metric_recalculation": true,
+  "paired_base_checkpoint_hash_checks": true,
+  "fixed_joint_endpoint": 50,
+  "target_labels_usage": "final evaluation and post-hoc audit only"
+}
