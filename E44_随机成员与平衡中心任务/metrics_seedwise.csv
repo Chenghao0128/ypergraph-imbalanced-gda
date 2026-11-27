@@ -1,0 +1,151 @@
+batch,task,variant,label,seed,method,formal,accuracy,macro_f1,max_prediction_fraction
+E43,airport_usa_to_airport_europe,continue_baseline,Continuation,0,global_logits,True,0.3458646616541353,0.2576967592592593,0.8270676691729323
+E43,airport_usa_to_airport_europe,continue_baseline,Continuation,0,binary,False,0.3157894736842105,0.23123378123378124,0.6716791979949874
+E43,airport_usa_to_airport_europe,continue_baseline,Continuation,0,top5,False,0.3208020050125313,0.23757705108511562,0.656641604010025
+E43,airport_usa_to_airport_europe,continue_baseline,Continuation,1,global_logits,True,0.3358395989974937,0.2543432523033808,0.8170426065162907
+E43,airport_usa_to_airport_europe,continue_baseline,Continuation,1,binary,False,0.3107769423558897,0.22720552077211326,0.6290726817042607
+E43,airport_usa_to_airport_europe,continue_baseline,Continuation,1,top5,False,0.2982456140350877,0.22270949950258112,0.5989974937343359
+E43,airport_usa_to_airport_europe,continue_baseline,Continuation,2,global_logits,True,0.3208020050125313,0.23468559439722236,0.8345864661654135
+E43,airport_usa_to_airport_europe,continue_baseline,Continuation,2,binary,False,0.3157894736842105,0.23241227152028124,0.6265664160401002
+E43,airport_usa_to_airport_europe,continue_baseline,Continuation,2,top5,False,0.3132832080200501,0.22950274462307826,0.6215538847117794
+E43,twitch_es_to_twitch_de,continue_baseline,Continuation,0,global_logits,True,0.5654874710465361,0.5645657040046252,0.6505580122130975
+E43,twitch_es_to_twitch_de,continue_baseline,Continuation,0,binary,False,0.6071804590440093,0.6054390190162556,0.5381132870077912
+E43,twitch_es_to_twitch_de,continue_baseline,Continuation,0,top5,False,0.6043377553169088,0.602510356996607,0.5367445778058538
+E43,twitch_es_to_twitch_de,continue_baseline,Continuation,1,global_logits,True,0.5721204464097704,0.5720193197772259,0.6199199831543483
+E43,twitch_es_to_twitch_de,continue_baseline,Continuation,1,binary,False,0.6137081490840177,0.6108001474190339,0.5181090755948621
+E43,twitch_es_to_twitch_de,continue_baseline,Continuation,1,top5,False,0.6127605811749842,0.6096193263534784,0.5148452305748579
+E43,twitch_es_to_twitch_de,continue_baseline,Continuation,2,global_logits,True,0.5629606232891134,0.5617991034031887,0.6560328490208465
+E43,twitch_es_to_twitch_de,continue_baseline,Continuation,2,binary,False,0.6061276058117498,0.6049297255707304,0.5494841019161929
+E43,twitch_es_to_twitch_de,continue_baseline,Continuation,2,top5,False,0.602126763529164,0.600971765891392,0.5507475257949042
+E43,airport_usa_to_airport_europe,joint_binary,Binary,0,global_logits,False,0.2531328320802005,0.12104165913772541,0.9197994987468672
+E43,airport_usa_to_airport_europe,joint_binary,Binary,0,binary,True,0.39097744360902253,0.3311395557303919,0.5839598997493735
+E43,airport_usa_to_airport_europe,joint_binary,Binary,0,top5,False,0.40100250626566414,0.3455550731632268,0.5588972431077694
+E43,airport_usa_to_airport_europe,joint_binary,Binary,1,global_logits,False,0.2556390977443609,0.1160242455791649,0.9573934837092731
+E43,airport_usa_to_airport_europe,joint_binary,Binary,1,binary,True,0.37092731829573933,0.3140258329854392,0.6115288220551378
+E43,airport_usa_to_airport_europe,joint_binary,Binary,1,top5,False,0.37092731829573933,0.3150534466145326,0.5914786967418546
+E43,airport_usa_to_airport_europe,joint_binary,Binary,2,global_logits,False,0.2531328320802005,0.1071999838020612,0.9699248120300752
+E43,airport_usa_to_airport_europe,joint_binary,Binary,2,binary,True,0.37092731829573933,0.3046667922889502,0.6090225563909775
+E43,airport_usa_to_airport_europe,joint_binary,Binary,2,top5,False,0.3684210526315789,0.3036407885047341,0.6040100250626567
+E43,twitch_es_to_twitch_de,joint_binary,Binary,0,global_logits,False,0.3954516740366393,0.2833861475780896,1.0
+E43,twitch_es_to_twitch_de,joint_binary,Binary,0,binary,True,0.4221941461360286,0.33483999926497465,0.9669404085070541
+E43,twitch_es_to_twitch_de,joint_binary,Binary,0,top5,False,0.4209307222573173,0.3331511122803033,0.9673615497999579
+E43,twitch_es_to_twitch_de,joint_binary,Binary,1,global_logits,False,0.3954516740366393,0.2833861475780896,1.0
+E43,twitch_es_to_twitch_de,joint_binary,Binary,1,binary,True,0.4313539692566856,0.35333919847296436,0.9518846072857444
+E43,twitch_es_to_twitch_de,joint_binary,Binary,1,top5,False,0.4304064013476521,0.3514506633698437,0.9534638871341335
+E43,twitch_es_to_twitch_de,joint_binary,Binary,2,global_logits,False,0.3954516740366393,0.2833861475780896,1.0
+E43,twitch_es_to_twitch_de,joint_binary,Binary,2,binary,True,0.40397978521794065,0.2997091330518156,0.9904190355864393
+E43,twitch_es_to_twitch_de,joint_binary,Binary,2,top5,False,0.403242787955359,0.29837387502570756,0.9911560328490209
+E43,airport_usa_to_airport_europe,joint_top5,Top5,0,global_logits,False,0.2656641604010025,0.1667170606560381,0.8170426065162907
+E43,airport_usa_to_airport_europe,joint_top5,Top5,0,binary,False,0.42355889724310775,0.385350897558562,0.48621553884711777
+E43,airport_usa_to_airport_europe,joint_top5,Top5,0,top5,True,0.42606516290726815,0.3905184391538694,0.47869674185463656
+E43,airport_usa_to_airport_europe,joint_top5,Top5,1,global_logits,False,0.2506265664160401,0.1427668347825171,0.8621553884711779
+E43,airport_usa_to_airport_europe,joint_top5,Top5,1,binary,False,0.43609022556390975,0.4039418639875261,0.47619047619047616
+E43,airport_usa_to_airport_europe,joint_top5,Top5,1,top5,True,0.43859649122807015,0.40908518587986464,0.46616541353383456
+E43,airport_usa_to_airport_europe,joint_top5,Top5,2,global_logits,False,0.2706766917293233,0.18991858237547893,0.7719298245614035
+E43,airport_usa_to_airport_europe,joint_top5,Top5,2,binary,False,0.40601503759398494,0.3676823965468246,0.46616541353383456
+E43,airport_usa_to_airport_europe,joint_top5,Top5,2,top5,True,0.41604010025062654,0.38299497444079006,0.45363408521303256
+E43,twitch_es_to_twitch_de,joint_top5,Top5,0,global_logits,False,0.3954516740366393,0.2833861475780896,1.0
+E43,twitch_es_to_twitch_de,joint_top5,Top5,0,binary,False,0.4268267003579701,0.3429242189066217,0.9618867129922088
+E43,twitch_es_to_twitch_de,joint_top5,Top5,0,top5,True,0.42640555906506633,0.3419868156015382,0.9627289955780164
+E43,twitch_es_to_twitch_de,joint_top5,Top5,1,global_logits,False,0.3954516740366393,0.2833861475780896,1.0
+E43,twitch_es_to_twitch_de,joint_top5,Top5,1,binary,False,0.45262160454832595,0.38964122436234233,0.9257738471257106
+E43,twitch_es_to_twitch_de,joint_top5,Top5,1,top5,True,0.4478837650031586,0.38234094875582053,0.9303011160244262
+E43,twitch_es_to_twitch_de,joint_top5,Top5,2,global_logits,False,0.3954516740366393,0.2833861475780896,1.0
+E43,twitch_es_to_twitch_de,joint_top5,Top5,2,binary,False,0.4505158980838071,0.38533270763083627,0.9301958307012003
+E43,twitch_es_to_twitch_de,joint_top5,Top5,2,top5,True,0.4469361970941251,0.3799906930866823,0.9331438197515266
+E44,airport_usa_to_airport_europe,joint_random5,Random5,0,global_logits,False,0.2807017543859649,0.18703053703053701,0.7644110275689223
+E44,airport_usa_to_airport_europe,joint_random5,Random5,0,binary,False,0.40601503759398494,0.3593003011307715,0.49122807017543857
+E44,airport_usa_to_airport_europe,joint_random5,Random5,0,top5,False,0.39598997493734334,0.35183039795085375,0.47368421052631576
+E44,airport_usa_to_airport_europe,joint_random5,Random5,0,random5,True,0.38596491228070173,0.3332607442140911,0.5338345864661654
+E44,airport_usa_to_airport_europe,joint_random5,Random5,1,global_logits,False,0.2556390977443609,0.18103313095573156,0.7443609022556391
+E44,airport_usa_to_airport_europe,joint_random5,Random5,1,binary,False,0.41604010025062654,0.38640481397786136,0.44862155388471175
+E44,airport_usa_to_airport_europe,joint_random5,Random5,1,top5,False,0.40601503759398494,0.3753667956096588,0.44110275689223055
+E44,airport_usa_to_airport_europe,joint_random5,Random5,1,random5,True,0.41854636591478694,0.3748302593047421,0.5363408521303258
+E44,airport_usa_to_airport_europe,joint_random5,Random5,2,global_logits,False,0.2932330827067669,0.20475785896346643,0.6842105263157895
+E44,airport_usa_to_airport_europe,joint_random5,Random5,2,binary,False,0.38847117794486213,0.3468638189327685,0.46616541353383456
+E44,airport_usa_to_airport_europe,joint_random5,Random5,2,top5,False,0.38345864661654133,0.34046022590452296,0.46115288220551376
+E44,airport_usa_to_airport_europe,joint_random5,Random5,2,random5,True,0.37593984962406013,0.3232765918268188,0.5087719298245614
+E44,twitch_es_to_twitch_de,joint_random5,Random5,0,global_logits,False,0.3954516740366393,0.2833861475780896,1.0
+E44,twitch_es_to_twitch_de,joint_random5,Random5,0,binary,False,0.4517793219625184,0.38870203024710837,0.9257738471257106
+E44,twitch_es_to_twitch_de,joint_random5,Random5,0,top5,False,0.4497789008212255,0.38530764272269297,0.9284059802063592
+E44,twitch_es_to_twitch_de,joint_random5,Random5,0,random5,True,0.4278795535902295,0.34536946348895414,0.9595704358812381
+E44,twitch_es_to_twitch_de,joint_random5,Random5,1,global_logits,False,0.3954516740366393,0.2833861475780896,1.0
+E44,twitch_es_to_twitch_de,joint_random5,Random5,1,binary,False,0.44177721625605393,0.37060162003004415,0.9408296483470204
+E44,twitch_es_to_twitch_de,joint_random5,Random5,1,top5,False,0.4392503684986313,0.36653421237700434,0.943356496104443
+E44,twitch_es_to_twitch_de,joint_random5,Random5,1,random5,True,0.4222994314592546,0.33455158812643626,0.9676774057696357
+E44,twitch_es_to_twitch_de,joint_random5,Random5,2,global_logits,False,0.3954516740366393,0.2833861475780896,1.0
+E44,twitch_es_to_twitch_de,joint_random5,Random5,2,binary,False,0.4481996209728364,0.38131103622813517,0.9333543903979785
+E44,twitch_es_to_twitch_de,joint_random5,Random5,2,top5,False,0.4443040640134765,0.37523624410262135,0.9370393767108866
+E44,twitch_es_to_twitch_de,joint_random5,Random5,2,random5,True,0.4257738471257107,0.3408053130065923,0.9635712781638239
+E44,airport_usa_to_airport_europe,balanced_continuation,Balanced continuation,0,global_logits,True,0.3483709273182957,0.2675093323504245,0.8045112781954887
+E44,airport_usa_to_airport_europe,balanced_continuation,Balanced continuation,0,binary,False,0.3182957393483709,0.23873216434125732,0.6441102756892231
+E44,airport_usa_to_airport_europe,balanced_continuation,Balanced continuation,0,top5,False,0.3057644110275689,0.23367875647668396,0.6215538847117794
+E44,airport_usa_to_airport_europe,balanced_continuation,Balanced continuation,0,random5,False,0.3233082706766917,0.2360316144400048,0.7192982456140351
+E44,airport_usa_to_airport_europe,balanced_continuation,Balanced continuation,1,global_logits,True,0.3609022556390977,0.30133124441821496,0.7017543859649122
+E44,airport_usa_to_airport_europe,balanced_continuation,Balanced continuation,1,binary,False,0.3283208020050125,0.25480551398003676,0.5363408521303258
+E44,airport_usa_to_airport_europe,balanced_continuation,Balanced continuation,1,top5,False,0.3107769423558897,0.24439939465284338,0.5037593984962406
+E44,airport_usa_to_airport_europe,balanced_continuation,Balanced continuation,1,random5,False,0.3132832080200501,0.2287195843466541,0.6190476190476191
+E44,airport_usa_to_airport_europe,balanced_continuation,Balanced continuation,2,global_logits,True,0.3558897243107769,0.28938108545509467,0.7393483709273183
+E44,airport_usa_to_airport_europe,balanced_continuation,Balanced continuation,2,binary,False,0.3258145363408521,0.24919455052433775,0.556390977443609
+E44,airport_usa_to_airport_europe,balanced_continuation,Balanced continuation,2,top5,False,0.3132832080200501,0.24053127384528622,0.5413533834586466
+E44,airport_usa_to_airport_europe,balanced_continuation,Balanced continuation,2,random5,False,0.3157894736842105,0.23179742278013798,0.6466165413533834
+E44,twitch_es_to_twitch_de,balanced_continuation,Balanced continuation,0,global_logits,True,0.5887555274794694,0.5863919297613462,0.5289534638871342
+E44,twitch_es_to_twitch_de,balanced_continuation,Balanced continuation,0,binary,False,0.6093914508317541,0.607070338258509,0.5276900400084228
+E44,twitch_es_to_twitch_de,balanced_continuation,Balanced continuation,0,top5,False,0.6105495893872395,0.6062981357627065,0.5006317119393556
+E44,twitch_es_to_twitch_de,balanced_continuation,Balanced continuation,0,random5,False,0.6109707306801432,0.6075324370712191,0.510949673615498
+E44,twitch_es_to_twitch_de,balanced_continuation,Balanced continuation,1,global_logits,True,0.5951779321962518,0.5914191214362279,0.5086333965045273
+E44,twitch_es_to_twitch_de,balanced_continuation,Balanced continuation,1,binary,False,0.6179195620130554,0.6139343497439689,0.5029479890503263
+E44,twitch_es_to_twitch_de,balanced_continuation,Balanced continuation,1,top5,False,0.6174984207201516,0.610479236316906,0.5296904611497157
+E44,twitch_es_to_twitch_de,balanced_continuation,Balanced continuation,1,random5,False,0.6183407033059591,0.6128116642456232,0.5149505158980838
+E44,twitch_es_to_twitch_de,balanced_continuation,Balanced continuation,2,global_logits,True,0.5855969677826911,0.5834745218842254,0.5331648768161719
+E44,twitch_es_to_twitch_de,balanced_continuation,Balanced continuation,2,binary,False,0.6071804590440093,0.6049668115959914,0.5296904611497157
+E44,twitch_es_to_twitch_de,balanced_continuation,Balanced continuation,2,top5,False,0.607706885660139,0.6028345339727267,0.5062118340703305
+E44,twitch_es_to_twitch_de,balanced_continuation,Balanced continuation,2,random5,False,0.6099178774478837,0.6064231664435751,0.5103179616761423
+E44,airport_usa_to_airport_europe,joint_top5_sqrt_ce,Top5 + sqrt CE,0,global_logits,False,0.2857142857142857,0.20975203095552056,0.7518796992481203
+E44,airport_usa_to_airport_europe,joint_top5_sqrt_ce,Top5 + sqrt CE,0,binary,False,0.43107769423558895,0.3965592358276333,0.46867167919799496
+E44,airport_usa_to_airport_europe,joint_top5_sqrt_ce,Top5 + sqrt CE,0,top5,True,0.42606516290726815,0.3900379591548192,0.46867167919799496
+E44,airport_usa_to_airport_europe,joint_top5_sqrt_ce,Top5 + sqrt CE,0,random5,False,0.43859649122807015,0.3969756267371295,0.49624060150375937
+E44,airport_usa_to_airport_europe,joint_top5_sqrt_ce,Top5 + sqrt CE,1,global_logits,False,0.2606516290726817,0.1524494179600887,0.87468671679198
+E44,airport_usa_to_airport_europe,joint_top5_sqrt_ce,Top5 + sqrt CE,1,binary,False,0.43358395989974935,0.3984146907227277,0.49122807017543857
+E44,airport_usa_to_airport_europe,joint_top5_sqrt_ce,Top5 + sqrt CE,1,top5,True,0.42105263157894735,0.3895876559353625,0.46867167919799496
+E44,airport_usa_to_airport_europe,joint_top5_sqrt_ce,Top5 + sqrt CE,1,random5,False,0.42857142857142855,0.3848449965258794,0.568922305764411
+E44,airport_usa_to_airport_europe,joint_top5_sqrt_ce,Top5 + sqrt CE,2,global_logits,False,0.2731829573934837,0.16336084777160292,0.8872180451127819
+E44,airport_usa_to_airport_europe,joint_top5_sqrt_ce,Top5 + sqrt CE,2,binary,False,0.40601503759398494,0.3596822416910026,0.5112781954887218
+E44,airport_usa_to_airport_europe,joint_top5_sqrt_ce,Top5 + sqrt CE,2,top5,True,0.41353383458646614,0.37074640224128813,0.49624060150375937
+E44,airport_usa_to_airport_europe,joint_top5_sqrt_ce,Top5 + sqrt CE,2,random5,False,0.37092731829573933,0.3066149924336896,0.5914786967418546
+E44,twitch_es_to_twitch_de,joint_top5_sqrt_ce,Top5 + sqrt CE,0,global_logits,False,0.3954516740366393,0.2833861475780896,1.0
+E44,twitch_es_to_twitch_de,joint_top5_sqrt_ce,Top5 + sqrt CE,0,binary,False,0.43946093914508316,0.36626053582801893,0.9444093493367025
+E44,twitch_es_to_twitch_de,joint_top5_sqrt_ce,Top5 + sqrt CE,0,top5,True,0.43651295009475677,0.36147472465555663,0.9473573383870288
+E44,twitch_es_to_twitch_de,joint_top5_sqrt_ce,Top5 + sqrt CE,0,random5,False,0.419667298378606,0.3302771315600199,0.9698883975573805
+E44,twitch_es_to_twitch_de,joint_top5_sqrt_ce,Top5 + sqrt CE,1,global_logits,False,0.3954516740366393,0.2833861475780896,1.0
+E44,twitch_es_to_twitch_de,joint_top5_sqrt_ce,Top5 + sqrt CE,1,binary,False,0.5044219835754896,0.4758106244740543,0.8381764582017267
+E44,twitch_es_to_twitch_de,joint_top5_sqrt_ce,Top5 + sqrt CE,1,top5,True,0.4990524320909665,0.4679047982366904,0.8464939987365762
+E44,twitch_es_to_twitch_de,joint_top5_sqrt_ce,Top5 + sqrt CE,1,random5,False,0.4727311012844809,0.4252477165533354,0.8919772583701832
+E44,twitch_es_to_twitch_de,joint_top5_sqrt_ce,Top5 + sqrt CE,2,global_logits,False,0.3954516740366393,0.2833861475780896,1.0
+E44,twitch_es_to_twitch_de,joint_top5_sqrt_ce,Top5 + sqrt CE,2,binary,False,0.48694461991998317,0.44779440690932126,0.8708149084017688
+E44,twitch_es_to_twitch_de,joint_top5_sqrt_ce,Top5 + sqrt CE,2,top5,True,0.48273320699094546,0.4419038130576164,0.8750263213308065
+E44,twitch_es_to_twitch_de,joint_top5_sqrt_ce,Top5 + sqrt CE,2,random5,False,0.45430616971994103,0.3947675319458489,0.9181933038534428
+E44,airport_usa_to_airport_europe,joint_top5_inverse_ce,Top5 + inverse CE,0,global_logits,False,0.3007518796992481,0.23262236848428233,0.7042606516290727
+E44,airport_usa_to_airport_europe,joint_top5_inverse_ce,Top5 + inverse CE,0,binary,False,0.41854636591478694,0.3854399873799058,0.44360902255639095
+E44,airport_usa_to_airport_europe,joint_top5_inverse_ce,Top5 + inverse CE,0,top5,True,0.41604010025062654,0.38206385162234435,0.43609022556390975
+E44,airport_usa_to_airport_europe,joint_top5_inverse_ce,Top5 + inverse CE,0,random5,False,0.44611528822055135,0.4088468201309498,0.47869674185463656
+E44,airport_usa_to_airport_europe,joint_top5_inverse_ce,Top5 + inverse CE,1,global_logits,False,0.2706766917293233,0.18179414563189017,0.7969924812030075
+E44,airport_usa_to_airport_europe,joint_top5_inverse_ce,Top5 + inverse CE,1,binary,False,0.43358395989974935,0.40313792376977764,0.46867167919799496
+E44,airport_usa_to_airport_europe,joint_top5_inverse_ce,Top5 + inverse CE,1,top5,True,0.42105263157894735,0.38910015701487133,0.45363408521303256
+E44,airport_usa_to_airport_europe,joint_top5_inverse_ce,Top5 + inverse CE,1,random5,False,0.43358395989974935,0.3966107304690911,0.5338345864661654
+E44,airport_usa_to_airport_europe,joint_top5_inverse_ce,Top5 + inverse CE,2,global_logits,False,0.2756892230576441,0.16868979890722696,0.8295739348370927
+E44,airport_usa_to_airport_europe,joint_top5_inverse_ce,Top5 + inverse CE,2,binary,False,0.39348370927318294,0.3545016316035187,0.47619047619047616
+E44,airport_usa_to_airport_europe,joint_top5_inverse_ce,Top5 + inverse CE,2,top5,True,0.39097744360902253,0.3510396026014294,0.46115288220551376
+E44,airport_usa_to_airport_europe,joint_top5_inverse_ce,Top5 + inverse CE,2,random5,False,0.38596491228070173,0.33296075176697365,0.5513784461152882
+E44,twitch_es_to_twitch_de,joint_top5_inverse_ce,Top5 + inverse CE,0,global_logits,False,0.3954516740366393,0.2833861475780896,1.0
+E44,twitch_es_to_twitch_de,joint_top5_inverse_ce,Top5 + inverse CE,0,binary,False,0.4984207201516109,0.4680349325099874,0.8435460096862497
+E44,twitch_es_to_twitch_de,joint_top5_inverse_ce,Top5 + inverse CE,0,top5,True,0.4915771741419246,0.45857361479402114,0.8514424089281954
+E44,twitch_es_to_twitch_de,joint_top5_inverse_ce,Top5 + inverse CE,0,random5,False,0.46978311223415453,0.42142171192080147,0.8936618235417982
+E44,twitch_es_to_twitch_de,joint_top5_inverse_ce,Top5 + inverse CE,1,global_logits,False,0.395978100652769,0.28436311295882244,0.9994735733838703
+E44,twitch_es_to_twitch_de,joint_top5_inverse_ce,Top5 + inverse CE,1,binary,False,0.5269530427458412,0.5096336454511944,0.7924826279216677
+E44,twitch_es_to_twitch_de,joint_top5_inverse_ce,Top5 + inverse CE,1,top5,True,0.5195830701200252,0.5001016824474296,0.8019583070120025
+E44,twitch_es_to_twitch_de,joint_top5_inverse_ce,Top5 + inverse CE,1,random5,False,0.4910507475257949,0.45798300161608746,0.8515476942514214
+E44,twitch_es_to_twitch_de,joint_top5_inverse_ce,Top5 + inverse CE,2,global_logits,False,0.3954516740366393,0.2833861475780896,1.0
+E44,twitch_es_to_twitch_de,joint_top5_inverse_ce,Top5 + inverse CE,2,binary,False,0.531059170351653,0.5147745461447439,0.7877447883765003
+E44,twitch_es_to_twitch_de,joint_top5_inverse_ce,Top5 + inverse CE,2,top5,True,0.5268477574226152,0.5097849802956219,0.7911139187197305
+E44,twitch_es_to_twitch_de,joint_top5_inverse_ce,Top5 + inverse CE,2,random5,False,0.4950515898083807,0.46230332969033094,0.8513371236049695

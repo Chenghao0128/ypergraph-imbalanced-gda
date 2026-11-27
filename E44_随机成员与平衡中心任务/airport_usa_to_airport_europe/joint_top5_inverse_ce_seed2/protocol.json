@@ -1,0 +1,26 @@
+{
+  "task": "airport_usa_to_airport_europe",
+  "seed": 2,
+  "variant": "joint_top5_inverse_ce",
+  "epochs": 50,
+  "lr": 0.001,
+  "weight_decay": 0.001,
+  "initial_hash": "01e0c1291914402280eeed93ad1d62fabe693da2f37558cff8adabdb2d9582df",
+  "source_indices_sha256": "f1e4e294f87d3aff49c7636b32d15b66b0b2ecdb0cc8915c4dbe7aaf6f587a53",
+  "source_counts": [
+    138,
+    64,
+    29,
+    299
+  ],
+  "class_weights": [
+    0.4775316119194031,
+    1.0296775102615356,
+    2.2723917961120605,
+    0.22039920091629028
+  ],
+  "formal_path": "top5",
+  "random_members": 5,
+  "target_labels_usage": "final evaluation only",
+  "run_sha256": "f82cfb0c10cead6fdc4e2e73e474d23231967d9c9d9c4bdb757c73372e026bf4"
+}

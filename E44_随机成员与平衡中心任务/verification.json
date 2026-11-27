@@ -1,0 +1,11 @@
+{
+  "new_e44_runs": 24,
+  "comparison_configs_including_e43": 7,
+  "evaluated_paths": 150,
+  "per_class_rows": 450,
+  "probability_and_metric_recalculation": true,
+  "paired_checkpoint_and_source_sample_checks": true,
+  "random5_matches_top5_member_count": true,
+  "fixed_endpoint_epoch": 50,
+  "target_labels_usage": "final evaluation and post-hoc audit only"
+}

@@ -1,0 +1,22 @@
+{
+  "task": "twitch_es_to_twitch_de",
+  "seed": 2,
+  "variant": "joint_top5_sqrt_ce",
+  "epochs": 50,
+  "lr": 0.001,
+  "weight_decay": 0.001,
+  "initial_hash": "a9301f96bfb9c2098621c39967844dda7909922cc452245d00ff01180e7ba482",
+  "source_indices_sha256": "7da5187e731f9144a2623073be776e2007e2844dc0d33256d06383ffe856f895",
+  "source_counts": [
+    3288,
+    328
+  ],
+  "class_weights": [
+    0.48006168007850647,
+    1.5199384689331055
+  ],
+  "formal_path": "top5",
+  "random_members": 5,
+  "target_labels_usage": "final evaluation only",
+  "run_sha256": "f82cfb0c10cead6fdc4e2e73e474d23231967d9c9d9c4bdb757c73372e026bf4"
+}
