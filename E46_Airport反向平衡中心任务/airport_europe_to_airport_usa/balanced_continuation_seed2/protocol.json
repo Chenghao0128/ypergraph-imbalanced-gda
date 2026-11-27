@@ -1,0 +1,23 @@
+{
+  "task": "airport_europe_to_airport_usa",
+  "seed": 2,
+  "variant": "balanced_continuation",
+  "source": "airport_europe",
+  "target": "airport_usa",
+  "IF": 10,
+  "compensation_scale": 0.1,
+  "epochs": 50,
+  "lr": 0.001,
+  "class_weights": [
+    0.4762539863586426,
+    1.0659018754959106,
+    2.238393783569336,
+    0.21945038437843323
+  ],
+  "formal_path": "global_logits",
+  "initial_hash": "cb57498a94bd332f4ce7c656b19a1e64447a1a117fff264765fff8976989c655",
+  "base_checkpoint_sha256": "e5bdafd1c13de481c5e6f6869923253244e96a8234b32607ebeea0414f6ab3a4",
+  "source_indices_sha256": "8291818711f38e4d0881cdd9528acc0cbeca2c06920ef1c79154700532a9d6ab",
+  "target_labels_usage": "final evaluation only",
+  "run_sha256": "8a99db0063190a30129cb192ecff3dcbef970a61354ad8574e54230794381f0c"
+}

@@ -1,0 +1,10 @@
+{
+  "new_runs": 6,
+  "comparison_configs": 5,
+  "evaluated_paths": 15,
+  "per_class_rows": 60,
+  "probability_and_metric_recalculation": true,
+  "exact_base_checkpoint_hash_checks": true,
+  "fixed_endpoint": 50,
+  "target_labels_usage": "final evaluation and post-hoc audit only"
+}
