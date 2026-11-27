@@ -1,0 +1,50 @@
+{
+  "seeds": [
+    0,
+    1,
+    2
+  ],
+  "fixed_backbone_checkpoints": true,
+  "evaluation_paths": 63,
+  "per_class_rows": 126,
+  "probability_and_sklearn_checks": true,
+  "exact_replay": [
+    {
+      "seed": 0,
+      "checkpoint_global_logits_exact": true,
+      "all_structure_logits_exact": true,
+      "membership_counts_exact": true,
+      "utility_binary": true,
+      "utility_binary_matched": true,
+      "utility_regression": true,
+      "utility_regression_matched": true,
+      "group_utility_count": true,
+      "group_utility_count_matched": true
+    },
+    {
+      "seed": 1,
+      "checkpoint_global_logits_exact": true,
+      "all_structure_logits_exact": true,
+      "membership_counts_exact": true,
+      "utility_binary": true,
+      "utility_binary_matched": true,
+      "utility_regression": true,
+      "utility_regression_matched": true,
+      "group_utility_count": true,
+      "group_utility_count_matched": true
+    },
+    {
+      "seed": 2,
+      "checkpoint_global_logits_exact": true,
+      "all_structure_logits_exact": true,
+      "membership_counts_exact": true,
+      "utility_binary": true,
+      "utility_binary_matched": true,
+      "utility_regression": true,
+      "utility_regression_matched": true,
+      "group_utility_count": true,
+      "group_utility_count_matched": true
+    }
+  ],
+  "run_sha256": "b5f81ed236320cfc544890e5d0eed70b630f7feb04d2d920cfce12b25e9130de"
+}

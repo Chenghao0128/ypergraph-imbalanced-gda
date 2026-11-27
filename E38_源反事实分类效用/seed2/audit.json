@@ -1,0 +1,220 @@
+{
+  "seed": 2,
+  "initial_hash": "a9301f96bfb9c2098621c39967844dda7909922cc452245d00ff01180e7ba482",
+  "source_indices_sha256": "7da5187e731f9144a2623073be776e2007e2844dc0d33256d06383ffe856f895",
+  "source_positive_utility_rate": 0.4200497787610619,
+  "source_utility_quantiles": [
+    -1.3525245189666748,
+    -0.43219364285469053,
+    -0.21701881289482117,
+    -0.04219472408294678,
+    0.09939490258693695,
+    0.26089222431182885,
+    1.0878444910049438
+  ],
+  "binary_threshold": {
+    "threshold": 0.75,
+    "per_class_positive_group_utility": {
+      "0": 0.9859154929577465,
+      "1": 0.5833333333333334
+    },
+    "minimum_class_positive_group_utility": 0.5833333333333334,
+    "selected_members": 1051,
+    "accepted_centers": 296,
+    "accepted_fraction": 0.4088397790055249
+  },
+  "binary_threshold_grid": [
+    {
+      "threshold": 0.5,
+      "per_class_positive_group_utility": {
+        "0": 0.7940691927512356,
+        "1": 0.42857142857142855
+      },
+      "minimum_class_positive_group_utility": 0.42857142857142855,
+      "selected_members": 2858,
+      "accepted_centers": 649,
+      "accepted_fraction": 0.8964088397790055
+    },
+    {
+      "threshold": 0.55,
+      "per_class_positive_group_utility": {
+        "0": 0.8242320819112628,
+        "1": 0.4634146341463415
+      },
+      "minimum_class_positive_group_utility": 0.4634146341463415,
+      "selected_members": 2689,
+      "accepted_centers": 627,
+      "accepted_fraction": 0.8660220994475138
+    },
+    {
+      "threshold": 0.6,
+      "per_class_positive_group_utility": {
+        "0": 0.8594594594594595,
+        "1": 0.4444444444444444
+      },
+      "minimum_class_positive_group_utility": 0.4444444444444444,
+      "selected_members": 2421,
+      "accepted_centers": 591,
+      "accepted_fraction": 0.8162983425414365
+    },
+    {
+      "threshold": 0.65,
+      "per_class_positive_group_utility": {
+        "0": 0.903353057199211,
+        "1": 0.4444444444444444
+      },
+      "minimum_class_positive_group_utility": 0.4444444444444444,
+      "selected_members": 2067,
+      "accepted_centers": 534,
+      "accepted_fraction": 0.7375690607734806
+    },
+    {
+      "threshold": 0.7,
+      "per_class_positive_group_utility": {
+        "0": 0.9451073985680191,
+        "1": 0.5714285714285714
+      },
+      "minimum_class_positive_group_utility": 0.5714285714285714,
+      "selected_members": 1633,
+      "accepted_centers": 440,
+      "accepted_fraction": 0.6077348066298343
+    },
+    {
+      "threshold": 0.75,
+      "per_class_positive_group_utility": {
+        "0": 0.9859154929577465,
+        "1": 0.5833333333333334
+      },
+      "minimum_class_positive_group_utility": 0.5833333333333334,
+      "selected_members": 1051,
+      "accepted_centers": 296,
+      "accepted_fraction": 0.4088397790055249
+    },
+    {
+      "threshold": 0.8,
+      "per_class_positive_group_utility": {
+        "0": 0.9825581395348837,
+        "1": 0.4444444444444444
+      },
+      "minimum_class_positive_group_utility": 0.4444444444444444,
+      "selected_members": 578,
+      "accepted_centers": 181,
+      "accepted_fraction": 0.25
+    },
+    {
+      "threshold": 0.85,
+      "per_class_positive_group_utility": {
+        "0": 1.0,
+        "1": 0.5
+      },
+      "minimum_class_positive_group_utility": 0.5,
+      "selected_members": 183,
+      "accepted_centers": 66,
+      "accepted_fraction": 0.09116022099447514
+    },
+    {
+      "threshold": 0.9,
+      "per_class_positive_group_utility": {
+        "0": 1.0,
+        "1": 0.0
+      },
+      "minimum_class_positive_group_utility": 0.0,
+      "selected_members": 12,
+      "accepted_centers": 5,
+      "accepted_fraction": 0.006906077348066298
+    },
+    {
+      "threshold": 0.95,
+      "per_class_positive_group_utility": {
+        "0": 0.0,
+        "1": 0.0
+      },
+      "minimum_class_positive_group_utility": 0.0,
+      "selected_members": 0,
+      "accepted_centers": 0,
+      "accepted_fraction": 0.0
+    }
+  ],
+  "binary_rule_satisfied": false,
+  "source_optimal_count_distribution": {
+    "0": 725,
+    "1": 0,
+    "2": 1706,
+    "3": 555,
+    "4": 295,
+    "5": 335
+  },
+  "source_positive_optimal_gain": 0.7995022123893806,
+  "target_predicted_count_distribution": {
+    "0": 1421,
+    "1": 0,
+    "2": 4824,
+    "3": 1739,
+    "4": 1074,
+    "5": 440
+  },
+  "variants": {
+    "utility_binary": {
+      "accepted_centers": 4169,
+      "accepted_fraction": 0.4389345125289535,
+      "selected_members": 14528,
+      "member_count_distribution": {
+        "0": 5329,
+        "1": 0,
+        "2": 1205,
+        "3": 968,
+        "4": 766,
+        "5": 1230
+      },
+      "groups": 157303,
+      "matched_groups": 157307,
+      "binary_groups": 153138,
+      "posthoc_member_same": 0.5545154185022027,
+      "posthoc_random_member_same": 0.5591960352422908,
+      "posthoc_group_all_same": 0.2038858239385944,
+      "posthoc_random_group_all_same": 0.18925401775005996
+    },
+    "utility_regression": {
+      "accepted_centers": 6998,
+      "accepted_fraction": 0.7367866919351442,
+      "selected_members": 27680,
+      "member_count_distribution": {
+        "0": 2500,
+        "1": 0,
+        "2": 1273,
+        "3": 1162,
+        "4": 1167,
+        "5": 3396
+      },
+      "groups": 160132,
+      "matched_groups": 160136,
+      "binary_groups": 153138,
+      "posthoc_member_same": 0.5514089595375723,
+      "posthoc_random_member_same": 0.557514450867052,
+      "posthoc_group_all_same": 0.15704486996284653,
+      "posthoc_random_group_all_same": 0.15518719634181194
+    },
+    "group_utility_count": {
+      "accepted_centers": 8077,
+      "accepted_fraction": 0.850389555695936,
+      "selected_members": 21361,
+      "member_count_distribution": {
+        "0": 1421,
+        "1": 0,
+        "2": 4824,
+        "3": 1739,
+        "4": 1074,
+        "5": 440
+      },
+      "groups": 161193,
+      "matched_groups": 161213,
+      "binary_groups": 153138,
+      "posthoc_member_same": 0.5500678807171949,
+      "posthoc_random_member_same": 0.5513318664856515,
+      "posthoc_group_all_same": 0.2630927324501671,
+      "posthoc_random_group_all_same": 0.25417853163303206
+    }
+  },
+  "target_labels_usage": "final reporting audit only",
+  "run_sha256": "b5f81ed236320cfc544890e5d0eed70b630f7feb04d2d920cfce12b25e9130de"
+}

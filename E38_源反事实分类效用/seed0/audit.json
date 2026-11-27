@@ -1,0 +1,220 @@
+{
+  "seed": 0,
+  "initial_hash": "bfd9b1fe2548e1652a31df46653040213b47d8e947e2c4b3ef18b349b6ee097f",
+  "source_indices_sha256": "7da5187e731f9144a2623073be776e2007e2844dc0d33256d06383ffe856f895",
+  "source_positive_utility_rate": 0.42383849557522124,
+  "source_utility_quantiles": [
+    -1.1496853828430176,
+    -0.33375662565231323,
+    -0.16354670375585556,
+    -0.028528228402137756,
+    0.07679709792137146,
+    0.20133859515190128,
+    1.0285301208496094
+  ],
+  "binary_threshold": {
+    "threshold": 0.65,
+    "per_class_positive_group_utility": {
+      "0": 0.6977687626774848,
+      "1": 0.7241379310344828
+    },
+    "minimum_class_positive_group_utility": 0.6977687626774848,
+    "selected_members": 1969,
+    "accepted_centers": 522,
+    "accepted_fraction": 0.7209944751381215
+  },
+  "binary_threshold_grid": [
+    {
+      "threshold": 0.5,
+      "per_class_positive_group_utility": {
+        "0": 0.6101141924959217,
+        "1": 0.6097560975609756
+      },
+      "minimum_class_positive_group_utility": 0.6097560975609756,
+      "selected_members": 2942,
+      "accepted_centers": 654,
+      "accepted_fraction": 0.9033149171270718
+    },
+    {
+      "threshold": 0.55,
+      "per_class_positive_group_utility": {
+        "0": 0.6439522998296422,
+        "1": 0.6410256410256411
+      },
+      "minimum_class_positive_group_utility": 0.6410256410256411,
+      "selected_members": 2720,
+      "accepted_centers": 626,
+      "accepted_fraction": 0.8646408839779005
+    },
+    {
+      "threshold": 0.6,
+      "per_class_positive_group_utility": {
+        "0": 0.6672760511882998,
+        "1": 0.6666666666666666
+      },
+      "minimum_class_positive_group_utility": 0.6666666666666666,
+      "selected_members": 2405,
+      "accepted_centers": 583,
+      "accepted_fraction": 0.8052486187845304
+    },
+    {
+      "threshold": 0.65,
+      "per_class_positive_group_utility": {
+        "0": 0.6977687626774848,
+        "1": 0.7241379310344828
+      },
+      "minimum_class_positive_group_utility": 0.6977687626774848,
+      "selected_members": 1969,
+      "accepted_centers": 522,
+      "accepted_fraction": 0.7209944751381215
+    },
+    {
+      "threshold": 0.7,
+      "per_class_positive_group_utility": {
+        "0": 0.6811224489795918,
+        "1": 0.7307692307692307
+      },
+      "minimum_class_positive_group_utility": 0.6811224489795918,
+      "selected_members": 1412,
+      "accepted_centers": 418,
+      "accepted_fraction": 0.5773480662983426
+    },
+    {
+      "threshold": 0.75,
+      "per_class_positive_group_utility": {
+        "0": 0.6231343283582089,
+        "1": 0.7647058823529411
+      },
+      "minimum_class_positive_group_utility": 0.6231343283582089,
+      "selected_members": 895,
+      "accepted_centers": 285,
+      "accepted_fraction": 0.393646408839779
+    },
+    {
+      "threshold": 0.8,
+      "per_class_positive_group_utility": {
+        "0": 0.5961538461538461,
+        "1": 0.7857142857142857
+      },
+      "minimum_class_positive_group_utility": 0.5961538461538461,
+      "selected_members": 489,
+      "accepted_centers": 170,
+      "accepted_fraction": 0.23480662983425415
+    },
+    {
+      "threshold": 0.85,
+      "per_class_positive_group_utility": {
+        "0": 0.4,
+        "1": 1.0
+      },
+      "minimum_class_positive_group_utility": 0.4,
+      "selected_members": 201,
+      "accepted_centers": 80,
+      "accepted_fraction": 0.11049723756906077
+    },
+    {
+      "threshold": 0.9,
+      "per_class_positive_group_utility": {
+        "0": 0.22727272727272727,
+        "1": 1.0
+      },
+      "minimum_class_positive_group_utility": 0.22727272727272727,
+      "selected_members": 56,
+      "accepted_centers": 25,
+      "accepted_fraction": 0.034530386740331494
+    },
+    {
+      "threshold": 0.95,
+      "per_class_positive_group_utility": {
+        "0": 0.0,
+        "1": 1.0
+      },
+      "minimum_class_positive_group_utility": 0.0,
+      "selected_members": 11,
+      "accepted_centers": 5,
+      "accepted_fraction": 0.006906077348066298
+    }
+  ],
+  "binary_rule_satisfied": false,
+  "source_optimal_count_distribution": {
+    "0": 802,
+    "1": 0,
+    "2": 1619,
+    "3": 590,
+    "4": 254,
+    "5": 351
+  },
+  "source_positive_optimal_gain": 0.7782079646017699,
+  "target_predicted_count_distribution": {
+    "0": 1923,
+    "1": 0,
+    "2": 4129,
+    "3": 2181,
+    "4": 824,
+    "5": 441
+  },
+  "variants": {
+    "utility_binary": {
+      "accepted_centers": 7036,
+      "accepted_fraction": 0.74078753421773,
+      "selected_members": 27059,
+      "member_count_distribution": {
+        "0": 2462,
+        "1": 0,
+        "2": 1385,
+        "3": 1387,
+        "4": 1192,
+        "5": 3072
+      },
+      "groups": 160170,
+      "matched_groups": 160174,
+      "binary_groups": 153138,
+      "posthoc_member_same": 0.5722310506670608,
+      "posthoc_random_member_same": 0.558852877046454,
+      "posthoc_group_all_same": 0.2050881182490051,
+      "posthoc_random_group_all_same": 0.16088686753837408
+    },
+    "utility_regression": {
+      "accepted_centers": 6610,
+      "accepted_fraction": 0.6959359865234787,
+      "selected_members": 25783,
+      "member_count_distribution": {
+        "0": 2888,
+        "1": 0,
+        "2": 1292,
+        "3": 1145,
+        "4": 1101,
+        "5": 3072
+      },
+      "groups": 159747,
+      "matched_groups": 159747,
+      "binary_groups": 153138,
+      "posthoc_member_same": 0.5538145289531862,
+      "posthoc_random_member_same": 0.5545126633828492,
+      "posthoc_group_all_same": 0.1697428139183056,
+      "posthoc_random_group_all_same": 0.16036308623298035
+    },
+    "group_utility_count": {
+      "accepted_centers": 7575,
+      "accepted_fraction": 0.7975363234365129,
+      "selected_members": 20302,
+      "member_count_distribution": {
+        "0": 1923,
+        "1": 0,
+        "2": 4129,
+        "3": 2181,
+        "4": 824,
+        "5": 441
+      },
+      "groups": 160703,
+      "matched_groups": 160713,
+      "binary_groups": 153138,
+      "posthoc_member_same": 0.5513742488424785,
+      "posthoc_random_member_same": 0.5487144123731652,
+      "posthoc_group_all_same": 0.2613861386138614,
+      "posthoc_random_group_all_same": 0.24884488448844885
+    }
+  },
+  "target_labels_usage": "final reporting audit only",
+  "run_sha256": "b5f81ed236320cfc544890e5d0eed70b630f7feb04d2d920cfce12b25e9130de"
+}
