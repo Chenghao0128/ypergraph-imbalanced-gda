@@ -1,0 +1,50 @@
+{
+  "seeds": [
+    0,
+    1,
+    2
+  ],
+  "fixed_backbone_checkpoints": true,
+  "evaluation_paths": 57,
+  "per_class_rows": 114,
+  "probability_and_sklearn_checks": true,
+  "exact_replay": [
+    {
+      "seed": 0,
+      "checkpoint_global_logits_exact": true,
+      "all_structure_logits_exact": true,
+      "membership_counts_exact": true,
+      "balanced_pair": true,
+      "balanced_pair_matched": true,
+      "within_center_rank": true,
+      "within_center_rank_matched": true,
+      "cardinality": true,
+      "cardinality_matched": true
+    },
+    {
+      "seed": 1,
+      "checkpoint_global_logits_exact": true,
+      "all_structure_logits_exact": true,
+      "membership_counts_exact": true,
+      "balanced_pair": true,
+      "balanced_pair_matched": true,
+      "within_center_rank": true,
+      "within_center_rank_matched": true,
+      "cardinality": true,
+      "cardinality_matched": true
+    },
+    {
+      "seed": 2,
+      "checkpoint_global_logits_exact": true,
+      "all_structure_logits_exact": true,
+      "membership_counts_exact": true,
+      "balanced_pair": true,
+      "balanced_pair_matched": true,
+      "within_center_rank": true,
+      "within_center_rank_matched": true,
+      "cardinality": true,
+      "cardinality_matched": true
+    }
+  ],
+  "run_sha256": "6c36ab3aa69a89b00e2656fc3e3031cba405c33546518ff409ab49d485619a97"
+}
