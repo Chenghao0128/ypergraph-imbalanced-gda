@@ -1,0 +1,20 @@
+{
+  "airport_usa_to_airport_europe": {
+    "full_counts": [
+      297,
+      297,
+      297,
+      299
+    ],
+    "source_file": "E:\\\u77e5\u8bc6\u56fe\u8c31\u56fe\u7684\u57df\u8fc1\u79fb\u95ee\u9898\\\u5b9e\u9a8c\\E33_\u8de8\u6570\u636e\u7c7b\u578b\u4e0e\u66f4\u5927\u56fe\u9a8c\u8bc1\\prepared\\airport_usa_if10.pt",
+    "source_sha256": "4057d2819093fc691374712e0820503021179e7adb44ed3519086f1762641701"
+  },
+  "twitch_es_to_twitch_de": {
+    "full_counts": [
+      3288,
+      1360
+    ],
+    "source_file": "E:\\\u77e5\u8bc6\u56fe\u8c31\u56fe\u7684\u57df\u8fc1\u79fb\u95ee\u9898\\\u5b9e\u9a8c\\E33_\u8de8\u6570\u636e\u7c7b\u578b\u4e0e\u66f4\u5927\u56fe\u9a8c\u8bc1\\prepared\\twitch_es_if10.pt",
+    "source_sha256": "e55542265cf6a55327a858710e1484ce0806eff100b1a67d13d72326abc29a90"
+  }
+}

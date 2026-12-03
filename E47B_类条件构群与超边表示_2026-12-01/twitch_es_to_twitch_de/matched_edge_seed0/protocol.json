@@ -1,0 +1,26 @@
+{
+  "task": "twitch_es_to_twitch_de",
+  "seed": 0,
+  "variant": "matched_edge",
+  "epochs": 50,
+  "lr": 0.001,
+  "weight_decay": 0.001,
+  "loss": "CE+CB+CD; unweighted CE; legacy CB full counts",
+  "base_parameter_hash": "01f9244027cc2248c99d0ddde0237a143414e216f30b366afcd2e75fb03c6c6d",
+  "extra_initial_hash": "83e98ff7d34c2739c5ab1dddba99d869c4141268a649c0cd0c75c865b4c582f3",
+  "base_checkpoint_sha256": "c847b0bf7a93b69a684474042ebfadd6b93f8769786511c0354555b1f06fae08",
+  "source_indices_sha256": "7da5187e731f9144a2623073be776e2007e2844dc0d33256d06383ffe856f895",
+  "source_support_sha256": "48aba6734f7bfa8e383c709b33d5fd74aceffbf63bb9f63d4775ebba90676953",
+  "source_calibration_sha256": "0b97c80cfe402ee50cb9fd6d8d4afe282c455282b55126c2d7482ecd8719b925",
+  "anchors_sha256": [
+    "0ed37d611a4539225e59551450b5f24f8a2805b04116086b0c968365cb4371d7",
+    "2012896c9c193cd63575e1597dbaf3161336ea6d42a2cc01480929fb82c84e9c"
+  ],
+  "trainable_parameters": 5623842,
+  "extra_trainable_parameters": 33824,
+  "rng_formula": "4710000+seed*10000+epoch*10+branch; fork_rng per source-local,target-local,source-structure,target-structure",
+  "module_initialization_seed": 4720000,
+  "preparation_manifest_sha256": "ce5cdcffe74a62b9cb8f409546f6a9842416d0b7e5e5c1e1a25a3aafc84665bf",
+  "run_sha256": "99ac268c0b68067e5660b3dd028619b1ee3f7a6fd35fb6a9cba288882e141644",
+  "target_labels_read": false
+}

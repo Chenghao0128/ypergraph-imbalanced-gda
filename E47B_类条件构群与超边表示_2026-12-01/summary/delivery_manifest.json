@@ -1,0 +1,26 @@
+{
+  "created_at": "2026-12-01T10:48:31.117813+08:00",
+  "files": {
+    "classes_seedwise.csv": "8a981b37596e32259ddf6d7f774e25223f56b6059f40ff54c650a5674be3e4e2",
+    "class_recall.png": "d576eece6e9041cb8e2de04354de2eef0874558b268cb40576caa183d5808d44",
+    "identity_checks.csv": "81860cd3e016da783f0869ecf622b8ef00ced45aa45be902de261a206aa1f2fe",
+    "main_comparison.png": "830cbc5447c42883a13d794bc8ec78756a955a9258ca8f71c0f2740eb2251963",
+    "message_statistics.csv": "8f5441013e33425a86cf775d35c2c38d64714023a0647a71222aa5e9647a2594",
+    "metrics_seedwise.csv": "e13f6095d1f417e3019f70da4bec77da1dba80701843bd0ebfb7aa565defd204",
+    "metrics_three_seed.csv": "3df5a6805ad526168324fd0e8d82c5e9f29a38a8752a0249382b9922488cdcc9",
+    "paired_effects.csv": "8b6a7449e0b5f2f9f74dd314aac1f60d8944c9c93856b2f1de12f305d0755296",
+    "paired_factorial_effects.png": "5de83970672d9e8b1491f74cb9d170f7e7eedd7a7a44ea3de5575a659a883298",
+    "posthoc_target_truth_and_source_support.csv": "23060b1c5fe4f8a11ebcdf7557d28099a2f5a1ebc62895f8c304a9156a4ed4dd",
+    "posthoc_target_truth_support.png": "1c20e883c9f27fe5a06c18993be661786faae68014ddfc78fc84ddfa95808b12",
+    "prediction_distribution.csv": "36a904ab11e4e53562dff20c99125f1830a0ed3e446a89a906c7944383584dde",
+    "prediction_distribution.png": "753e06397a2a6c10fd8507644adb07917f51ea78d976b4bbdfa0625dcdac56cd",
+    "source_class_support.png": "d42a1a5ea850a56ad8d8cb90273f72833775bb38d60889baa3ddb83ce220c56c",
+    "training_curves.png": "614e40c48c9c10ef0902a29ee9f7fcc4f6a61786a84c6f565114927578810f81",
+    "training_history.csv": "6ce4c47a4f8a43823ac99d1932a106aa7ee23934b8fe374f841228e96f12627b",
+    "verification.json": "79e04c20bcf7474b22306273613a9b4588590d8168c7a00bd59ea58dcff065ef",
+    "实验分析.md": "3cf9f80811409f07d7e416e6da153e0b97cd729b4bc3e49a230b60877a3e3121",
+    "实验结果.md": "8c615264f26b781f7751f7b0cc97b90d139769328c0617a1cb3e697cc6503815"
+  },
+  "run_sha256": "99ac268c0b68067e5660b3dd028619b1ee3f7a6fd35fb6a9cba288882e141644",
+  "plan_sha256": "4a0e26f5adaa5411778483276519ad02d2e8bab630e52b9d4a7b7ada368b7ecc"
+}

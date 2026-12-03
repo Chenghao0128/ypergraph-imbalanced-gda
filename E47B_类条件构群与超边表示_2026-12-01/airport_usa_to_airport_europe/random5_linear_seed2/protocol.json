@@ -1,0 +1,26 @@
+{
+  "task": "airport_usa_to_airport_europe",
+  "seed": 2,
+  "variant": "random5_linear",
+  "epochs": 50,
+  "lr": 0.001,
+  "weight_decay": 0.001,
+  "loss": "CE+CB+CD; unweighted CE; legacy CB full counts",
+  "base_parameter_hash": "9dbf4d35f2646f2393622b3b9b2a8d074813fa1e10ddefc68b129372e69f154b",
+  "extra_initial_hash": "c76cd3250c79198f1f8cfc7dac5ced54b7a6b5c2806791ceede13d11ad9a47a3",
+  "base_checkpoint_sha256": "a07715403c7795851f99e7bd8920dcb5852933f4bc07cc5f1a4df351414f4e2a",
+  "source_indices_sha256": "f1e4e294f87d3aff49c7636b32d15b66b0b2ecdb0cc8915c4dbe7aaf6f587a53",
+  "source_support_sha256": "c643457ed23f475145778d38413679be8f27a416b46ab98004d808adc65d92ab",
+  "source_calibration_sha256": "dd031a4a4b547d14c737aa2a27cab238c2a1d1b2ea24a703540bbe7201fa3253",
+  "anchors_sha256": [
+    "aa4d8669bc75422865fe60dd7e4bb4bec9230ffce178f5f220cb8b8ca0e027b5",
+    "413073de28a0983441a5d7c466647d585ade0fe303fa0df5282fd40278b6649b"
+  ],
+  "trainable_parameters": 930308,
+  "extra_trainable_parameters": 0,
+  "rng_formula": "4710000+seed*10000+epoch*10+branch; fork_rng per source-local,target-local,source-structure,target-structure",
+  "module_initialization_seed": 4720002,
+  "preparation_manifest_sha256": "927e5ac6e00333acd1c2d28c308cef0c08b8b32cbbd334a1ab8124b5c556f677",
+  "run_sha256": "99ac268c0b68067e5660b3dd028619b1ee3f7a6fd35fb6a9cba288882e141644",
+  "target_labels_read": false
+}

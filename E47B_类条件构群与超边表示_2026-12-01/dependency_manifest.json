@@ -1,0 +1,28 @@
+{
+  "created_at": "2026-12-01T00:55:18.023063+08:00",
+  "git_head": "caa53b135a62420b06a3b25216f9a1fbd89cb446",
+  "files": {
+    "E:\\知识图谱图的域迁移问题\\实验\\E21_ImGDA复现与超图接入\\author_modern\\GNN\\cached_gcn_conv.py": "4c4b95ad417e722bcb804e510aebe2d90f5372a4f43b36ce88c3605297e22fc9",
+    "E:\\知识图谱图的域迁移问题\\实验\\E21_ImGDA复现与超图接入\\author_modern\\GNN\\ppmi_conv.py": "5fa7e2feb337d82095f877e8bbc0e61e0d57a2a1afb9572835bb2910d2f59c1f",
+    "E:\\知识图谱图的域迁移问题\\实验\\E21_ImGDA复现与超图接入\\vendor\\torch_geometric\\nn\\conv\\fa_conv.py": "97b47441b806f869c44f9c2aed6e3979a54be951347e1fd4e55249d6ffafe4f6",
+    "E:\\知识图谱图的域迁移问题\\实验\\E21_ImGDA复现与超图接入\\vendor\\torch_geometric\\nn\\conv\\gat_conv.py": "a7b2353003394ab433f909c0dbd7e5a06b7ae1289939857245ae3062f1eb5901",
+    "E:\\知识图谱图的域迁移问题\\实验\\E21_ImGDA复现与超图接入\\vendor\\torch_geometric\\nn\\conv\\gatv2_conv.py": "fc732eeb03502738c712d8beed08e57222303ba2f415769f1fde2c0dfab48f2a",
+    "E:\\知识图谱图的域迁移问题\\实验\\E21_ImGDA复现与超图接入\\vendor\\torch_geometric\\nn\\conv\\gcn_conv.py": "036b464769ad1d98501c9fc18ff3132b507890b2c5cb41b3e6f9e1f22d4f57f6",
+    "E:\\知识图谱图的域迁移问题\\实验\\E21_ImGDA复现与超图接入\\vendor\\torch_geometric\\nn\\conv\\transformer_conv.py": "9041cffaacb6168d6c298d40a286e49d30730694fcc2723449e86c1604304f4b",
+    "E:\\知识图谱图的域迁移问题\\实验\\E21_ImGDA复现与超图接入\\vendor\\torch_geometric\\nn\\pool\\connect\\base.py": "083f0bfcf19b7fdb4e13a7078ed03b384b76478acd17c0bcd589153f6307d35b",
+    "E:\\知识图谱图的域迁移问题\\实验\\E21_ImGDA复现与超图接入\\vendor\\torch_geometric\\nn\\pool\\select\\base.py": "3a7ef16868cc7ff21246f0e6a41a49d24ad8a1fd1aefc5c4cd292afcdccb72a5",
+    "E:\\知识图谱图的域迁移问题\\实验\\E21_ImGDA复现与超图接入\\vendor\\torch_geometric\\utils\\_coalesce.py": "9b8b3f99a06189bd23072422e8277c75acf384556c8595cb7c1f5aca40994f68",
+    "E:\\知识图谱图的域迁移问题\\实验\\E21_ImGDA复现与超图接入\\vendor\\torch_geometric\\utils\\_sort_edge_index.py": "a0f4b50240263e6e40abcb12188f9ef8e91e5ce9d4e57e7c43ce9e6a61e2e200",
+    "E:\\知识图谱图的域迁移问题\\实验\\E21_ImGDA复现与超图接入\\vendor\\torch_geometric\\utils\\loop.py": "3145944bb6b91b1bb12ca942b51abde54d617373277726c086a283e4801ed916",
+    "E:\\知识图谱图的域迁移问题\\实验\\E21_ImGDA复现与超图接入\\vendor\\torch_geometric\\utils\\undirected.py": "1ff9dfa48d3f5a5b8e1ba55f8cfca576f7232f8c3951200a5aedb1e67500523c",
+    "E:\\知识图谱图的域迁移问题\\实验\\E22_语义构群与适应损失\\common.py": "74bd030b683c0175c9a3354bdaea7a7fb61e509271e08097bb78ac68ebd0ea1d",
+    "E:\\知识图谱图的域迁移问题\\实验\\E35_补偿多种子复核\\replicate.py": "42923ef49fca657f46f5559ca9a6996f3c38de7cfc649fe2e98371ea24aa0b94",
+    "E:\\知识图谱图的域迁移问题\\实验\\E36_源监督选择性超边\\run.py": "27a76b71162510a59d1c33795707161fdd8887d2ee7446ce88005ac62c4a5769",
+    "E:\\知识图谱图的域迁移问题\\实验\\E40_多数据残差聚合\\run.py": "f47275170062c4ee72bdab8ccc89c0c55d55a6f45d146002c64fead230ff02bc",
+    "E:\\知识图谱图的域迁移问题\\实验\\E47B_类条件构群与超边表示_2026-12-01\\run.py": "99ac268c0b68067e5660b3dd028619b1ee3f7a6fd35fb6a9cba288882e141644",
+    "E:\\知识图谱图的域迁移问题\\实验\\E47B_类条件构群与超边表示_2026-12-01\\summarize.py": "3148c8a6817c0f387f8db593b2cd825629d732131b170f27f3e2f2b59e954d70",
+    "E:\\知识图谱图的域迁移问题\\实验\\E47B_类条件构群与超边表示_2026-12-01\\实验方案.md": "4a0e26f5adaa5411778483276519ad02d2e8bab630e52b9d4a7b7ada368b7ecc",
+    "E:\\知识图谱图的域迁移问题\\实验\\E47B_类条件构群与超边表示_2026-12-01\\source_counts.json": "a1c690836ba347b26cf8385c872d1d2353b7f768a4fd9d55fa163af2fea957a5",
+    "E:\\知识图谱图的域迁移问题\\实验\\E47B_类条件构群与超边表示_2026-12-01\\environment.json": "4f946d61e664d98e47fdc46bee40e7e69368975de84051e99f246607ee194d64"
+  }
+}

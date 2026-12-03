@@ -1,0 +1,33 @@
+{
+  "source": {
+    "0": {
+      "units": 3616,
+      "input_norm_mean": 3.097606897354126,
+      "residual_norm_mean": 0.12485869228839874,
+      "relative_residual_mean": 0.04158114641904831
+    },
+    "1": {
+      "units": 3616,
+      "input_norm_mean": 3.555009126663208,
+      "residual_norm_mean": 0.19642634689807892,
+      "relative_residual_mean": 0.057830363512039185
+    }
+  },
+  "target": {
+    "0": {
+      "units": 9498,
+      "input_norm_mean": 2.954472780227661,
+      "residual_norm_mean": 0.12226676940917969,
+      "relative_residual_mean": 0.04244791343808174
+    },
+    "1": {
+      "units": 9498,
+      "input_norm_mean": 3.3780903816223145,
+      "residual_norm_mean": 0.18868842720985413,
+      "relative_residual_mean": 0.05775773897767067
+    }
+  },
+  "unit_basis": "node",
+  "extra_operator": "h+0.1 W2 ReLU(W1 h)",
+  "target_labels_read": false
+}

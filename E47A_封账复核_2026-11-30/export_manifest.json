@@ -1,0 +1,388 @@
+{
+  "completed_at": "2026-11-30T20:02:41.898201+08:00",
+  "target_labels_deserialized_during_export": true,
+  "export_is_not_stage1": true,
+  "source": "existing frozen E33 tensors and specified checkpoints; no training",
+  "inputs": {
+    "inputs\\airport_usa_to_airport_europe.pt": {
+      "sha256": "8f763184f5aa35ec19fef7f9cdefa32b88ca53c4e2a9424af7999438907aa9b5",
+      "source_original": "E:\\知识图谱图的域迁移问题\\实验\\E33_跨数据类型与更大图验证\\prepared\\airport_usa_if10.pt",
+      "source_original_sha256": "4057d2819093fc691374712e0820503021179e7adb44ed3519086f1762641701",
+      "target_original": "E:\\知识图谱图的域迁移问题\\实验\\E33_跨数据类型与更大图验证\\prepared\\airport_europe_full.pt",
+      "target_original_sha256": "aaba392c2d5d3c5469d18c6e5207228e08223c5b0b74767383d12274e2c34522",
+      "target_fields": [
+        "x",
+        "edges",
+        "global_edges",
+        "global_norm"
+      ],
+      "target_node_count": 399,
+      "source_indices_sha256": "f1e4e294f87d3aff49c7636b32d15b66b0b2ecdb0cc8915c4dbe7aaf6f587a53"
+    },
+    "inputs\\twitch_es_to_twitch_de.pt": {
+      "sha256": "a4397e1a39ddabb905d95277e23c910d092cafc62827ec00132c017a389b8e42",
+      "source_original": "E:\\知识图谱图的域迁移问题\\实验\\E33_跨数据类型与更大图验证\\prepared\\twitch_es_if10.pt",
+      "source_original_sha256": "e55542265cf6a55327a858710e1484ce0806eff100b1a67d13d72326abc29a90",
+      "target_original": "E:\\知识图谱图的域迁移问题\\实验\\E33_跨数据类型与更大图验证\\prepared\\twitch_de_full.pt",
+      "target_original_sha256": "9cc3c98a04c1b406580bac2e8cd5f365d25556d13479ff2ea2328782a2eb6bdb",
+      "target_fields": [
+        "x",
+        "edges",
+        "global_edges",
+        "global_norm"
+      ],
+      "target_node_count": 9498,
+      "source_indices_sha256": "7da5187e731f9144a2623073be776e2007e2844dc0d33256d06383ffe856f895"
+    },
+    "inputs\\airport_europe_to_airport_usa.pt": {
+      "sha256": "4a5ec9d01a00af03994a4f3bea907d8ad4400de0b12a0a38e92fb88a5db0c3ad",
+      "source_original": "E:\\知识图谱图的域迁移问题\\实验\\E33_跨数据类型与更大图验证\\prepared\\airport_europe_if10.pt",
+      "source_original_sha256": "55bd535ecdfd2a3861a941e07d90b055d9bc57caf7789326681e36efc2875ac2",
+      "target_original": "E:\\知识图谱图的域迁移问题\\实验\\E33_跨数据类型与更大图验证\\prepared\\airport_usa_full.pt",
+      "target_original_sha256": "e2c4dff8fef5b942c2d1b6b80e4bec5da71f37f61ed258e105fde3187720f88e",
+      "target_fields": [
+        "x",
+        "edges",
+        "global_edges",
+        "global_norm"
+      ],
+      "target_node_count": 1190,
+      "source_indices_sha256": "8291818711f38e4d0881cdd9528acc0cbeca2c06920ef1c79154700532a9d6ab"
+    }
+  },
+  "units": {
+    "airport_usa_to_airport_europe_seed0": {
+      "checkpoint_path": "E:\\知识图谱图的域迁移问题\\实验\\E34_源补偿依赖与成员对照\\airport_usa_to_airport_europe\\reduced\\checkpoint_0200.pt",
+      "checkpoint_sha256": "5a3e9d761e0f9be0e3a3613ab87388f3f25c85cd485fabc910b6bd3728490340",
+      "epoch": 200,
+      "exported_weights": "inputs\\airport_usa_to_airport_europe_seed0_weights.pt",
+      "exported_weights_sha256": "979c7caed68d549449d53a9bdd1e882b82c9eb077ee57510d37775a1b72ccb48",
+      "source_indices_sha256": "f1e4e294f87d3aff49c7636b32d15b66b0b2ecdb0cc8915c4dbe7aaf6f587a53",
+      "protocols": {
+        "E:\\知识图谱图的域迁移问题\\实验\\E34_源补偿依赖与成员对照\\airport_usa_to_airport_europe\\reduced\\protocol.json": "121fd6e0fb4b4aa6c1c1b187fe3a18616089269a1133307baaa585d45436cbea",
+        "E:\\知识图谱图的域迁移问题\\实验\\E44_随机成员与平衡中心任务\\airport_usa_to_airport_europe\\joint_random5_seed0\\protocol.json": "ce67aebb3afbbda43514dc2aebea973f12785184b2501bbede1b5c9c11d076fc",
+        "E:\\知识图谱图的域迁移问题\\实验\\E43_低学习率跨数据复核\\airport_usa_to_airport_europe\\joint_top5_seed0\\protocol.json": "4c7434c1359cb61ee0815dd68e363dade5a52da331fa238614677ec94bb2650e"
+      },
+      "members": {
+        "source": {
+          "pool_path": "E:\\知识图谱图的域迁移问题\\实验\\E44_随机成员与平衡中心任务\\airport_usa_to_airport_europe\\joint_random5_seed0\\source_pool_top10.npz",
+          "pool_sha256": "572fa1fd66738982871ea425da7694713fe7b32bcc350adbd6619d9b4ad80a38",
+          "top5_training_pool_path": "E:\\知识图谱图的域迁移问题\\实验\\E43_低学习率跨数据复核\\airport_usa_to_airport_europe\\joint_top5_seed0\\source_pool_top10.npz",
+          "top5_training_pool_sha256": "572fa1fd66738982871ea425da7694713fe7b32bcc350adbd6619d9b4ad80a38",
+          "pool_arrays_equal": true,
+          "random_path": "E:\\知识图谱图的域迁移问题\\实验\\E44_随机成员与平衡中心任务\\airport_usa_to_airport_europe\\joint_random5_seed0\\source_random5_members.npz",
+          "random_sha256": "6393402f15687f83d0d59eb1012c265fe811918853017c7623fc3a3156b53ac7",
+          "centers": 530
+        },
+        "target": {
+          "pool_path": "E:\\知识图谱图的域迁移问题\\实验\\E44_随机成员与平衡中心任务\\airport_usa_to_airport_europe\\joint_random5_seed0\\target_pool_top10.npz",
+          "pool_sha256": "0958bf555e746a7e6a9aa25236a5eb7b888068bb3f7f87102ac5d4acc766e2d1",
+          "top5_training_pool_path": "E:\\知识图谱图的域迁移问题\\实验\\E43_低学习率跨数据复核\\airport_usa_to_airport_europe\\joint_top5_seed0\\target_pool_top10.npz",
+          "top5_training_pool_sha256": "0958bf555e746a7e6a9aa25236a5eb7b888068bb3f7f87102ac5d4acc766e2d1",
+          "pool_arrays_equal": true,
+          "random_path": "E:\\知识图谱图的域迁移问题\\实验\\E44_随机成员与平衡中心任务\\airport_usa_to_airport_europe\\joint_random5_seed0\\target_random5_members.npz",
+          "random_sha256": "36bc74939a913b0e7934dd635f0e6349e9ed10792fa48706725865b800f4773d",
+          "centers": 399
+        }
+      },
+      "historical_checkpoint_hash_available": false,
+      "checkpoint_identity_evidence": "exact protocol path and epoch; E45 additionally historical base SHA; E34/E35 no retrospective proof of historical file bytes"
+    },
+    "airport_usa_to_airport_europe_seed1": {
+      "checkpoint_path": "E:\\知识图谱图的域迁移问题\\实验\\E35_补偿多种子复核\\airport_usa_to_airport_europe\\reduced_seed1\\checkpoint_0200.pt",
+      "checkpoint_sha256": "d13274f67328441bf02f08139ba2c402cc4a9ada849c49051e6e5f1fd58ad52a",
+      "epoch": 200,
+      "exported_weights": "inputs\\airport_usa_to_airport_europe_seed1_weights.pt",
+      "exported_weights_sha256": "7e2ccfff369a2006ece69095593009a43e2a9aa8f77d0d57213535f10339c847",
+      "source_indices_sha256": "f1e4e294f87d3aff49c7636b32d15b66b0b2ecdb0cc8915c4dbe7aaf6f587a53",
+      "protocols": {
+        "E:\\知识图谱图的域迁移问题\\实验\\E35_补偿多种子复核\\airport_usa_to_airport_europe\\reduced_seed1\\protocol.json": "e6b0407af37e5fbcdf97ed1b37ab0cbe44fdbbd75446a4e7883751e7ae1508fa",
+        "E:\\知识图谱图的域迁移问题\\实验\\E44_随机成员与平衡中心任务\\airport_usa_to_airport_europe\\joint_random5_seed1\\protocol.json": "1ef63280b758b7cd66fc4cb22f208cb02064a9c0c2134f8d322235ba4eabf236",
+        "E:\\知识图谱图的域迁移问题\\实验\\E43_低学习率跨数据复核\\airport_usa_to_airport_europe\\joint_top5_seed1\\protocol.json": "db775fc9e6033d8cbfc3e4913f5c6ea03e91fd3badb8c3cca208a7f93e62d177"
+      },
+      "members": {
+        "source": {
+          "pool_path": "E:\\知识图谱图的域迁移问题\\实验\\E44_随机成员与平衡中心任务\\airport_usa_to_airport_europe\\joint_random5_seed1\\source_pool_top10.npz",
+          "pool_sha256": "572fa1fd66738982871ea425da7694713fe7b32bcc350adbd6619d9b4ad80a38",
+          "top5_training_pool_path": "E:\\知识图谱图的域迁移问题\\实验\\E43_低学习率跨数据复核\\airport_usa_to_airport_europe\\joint_top5_seed1\\source_pool_top10.npz",
+          "top5_training_pool_sha256": "572fa1fd66738982871ea425da7694713fe7b32bcc350adbd6619d9b4ad80a38",
+          "pool_arrays_equal": true,
+          "random_path": "E:\\知识图谱图的域迁移问题\\实验\\E44_随机成员与平衡中心任务\\airport_usa_to_airport_europe\\joint_random5_seed1\\source_random5_members.npz",
+          "random_sha256": "f67b6d1d15de8bffef1697dd44c6960c2de802e22085ea9ce4d98241d5e19d49",
+          "centers": 530
+        },
+        "target": {
+          "pool_path": "E:\\知识图谱图的域迁移问题\\实验\\E44_随机成员与平衡中心任务\\airport_usa_to_airport_europe\\joint_random5_seed1\\target_pool_top10.npz",
+          "pool_sha256": "0958bf555e746a7e6a9aa25236a5eb7b888068bb3f7f87102ac5d4acc766e2d1",
+          "top5_training_pool_path": "E:\\知识图谱图的域迁移问题\\实验\\E43_低学习率跨数据复核\\airport_usa_to_airport_europe\\joint_top5_seed1\\target_pool_top10.npz",
+          "top5_training_pool_sha256": "0958bf555e746a7e6a9aa25236a5eb7b888068bb3f7f87102ac5d4acc766e2d1",
+          "pool_arrays_equal": true,
+          "random_path": "E:\\知识图谱图的域迁移问题\\实验\\E44_随机成员与平衡中心任务\\airport_usa_to_airport_europe\\joint_random5_seed1\\target_random5_members.npz",
+          "random_sha256": "9a540c80ba14710e3b4d6cc1738b444e930d6c9ca5db0972c692baf0eb90d928",
+          "centers": 399
+        }
+      },
+      "historical_checkpoint_hash_available": false,
+      "checkpoint_identity_evidence": "exact protocol path and epoch; E45 additionally historical base SHA; E34/E35 no retrospective proof of historical file bytes"
+    },
+    "airport_usa_to_airport_europe_seed2": {
+      "checkpoint_path": "E:\\知识图谱图的域迁移问题\\实验\\E35_补偿多种子复核\\airport_usa_to_airport_europe\\reduced_seed2\\checkpoint_0200.pt",
+      "checkpoint_sha256": "a07715403c7795851f99e7bd8920dcb5852933f4bc07cc5f1a4df351414f4e2a",
+      "epoch": 200,
+      "exported_weights": "inputs\\airport_usa_to_airport_europe_seed2_weights.pt",
+      "exported_weights_sha256": "0c1d12dc2a8af4770d49ca7062a9b649d7b5ef9682064badd66c645112615a2e",
+      "source_indices_sha256": "f1e4e294f87d3aff49c7636b32d15b66b0b2ecdb0cc8915c4dbe7aaf6f587a53",
+      "protocols": {
+        "E:\\知识图谱图的域迁移问题\\实验\\E35_补偿多种子复核\\airport_usa_to_airport_europe\\reduced_seed2\\protocol.json": "4eed61d852a0e78363f22c7d938e1268f3fbb62b02d30388ab63398bd7cb6154",
+        "E:\\知识图谱图的域迁移问题\\实验\\E44_随机成员与平衡中心任务\\airport_usa_to_airport_europe\\joint_random5_seed2\\protocol.json": "ea097fce9673d1bff70034cd29bb11e92d7f53ec334adc9a33a1e478a19c2be9",
+        "E:\\知识图谱图的域迁移问题\\实验\\E43_低学习率跨数据复核\\airport_usa_to_airport_europe\\joint_top5_seed2\\protocol.json": "e6e17c544ab99e5b8b33742f7c2532cc1b03b554e0038b581387135d9d003f3c"
+      },
+      "members": {
+        "source": {
+          "pool_path": "E:\\知识图谱图的域迁移问题\\实验\\E44_随机成员与平衡中心任务\\airport_usa_to_airport_europe\\joint_random5_seed2\\source_pool_top10.npz",
+          "pool_sha256": "572fa1fd66738982871ea425da7694713fe7b32bcc350adbd6619d9b4ad80a38",
+          "top5_training_pool_path": "E:\\知识图谱图的域迁移问题\\实验\\E43_低学习率跨数据复核\\airport_usa_to_airport_europe\\joint_top5_seed2\\source_pool_top10.npz",
+          "top5_training_pool_sha256": "572fa1fd66738982871ea425da7694713fe7b32bcc350adbd6619d9b4ad80a38",
+          "pool_arrays_equal": true,
+          "random_path": "E:\\知识图谱图的域迁移问题\\实验\\E44_随机成员与平衡中心任务\\airport_usa_to_airport_europe\\joint_random5_seed2\\source_random5_members.npz",
+          "random_sha256": "516abd24e2fcf56e548ac384bce8404580fd80b71ac0fda1fb5aeeee20daf32e",
+          "centers": 530
+        },
+        "target": {
+          "pool_path": "E:\\知识图谱图的域迁移问题\\实验\\E44_随机成员与平衡中心任务\\airport_usa_to_airport_europe\\joint_random5_seed2\\target_pool_top10.npz",
+          "pool_sha256": "0958bf555e746a7e6a9aa25236a5eb7b888068bb3f7f87102ac5d4acc766e2d1",
+          "top5_training_pool_path": "E:\\知识图谱图的域迁移问题\\实验\\E43_低学习率跨数据复核\\airport_usa_to_airport_europe\\joint_top5_seed2\\target_pool_top10.npz",
+          "top5_training_pool_sha256": "0958bf555e746a7e6a9aa25236a5eb7b888068bb3f7f87102ac5d4acc766e2d1",
+          "pool_arrays_equal": true,
+          "random_path": "E:\\知识图谱图的域迁移问题\\实验\\E44_随机成员与平衡中心任务\\airport_usa_to_airport_europe\\joint_random5_seed2\\target_random5_members.npz",
+          "random_sha256": "b408541cd3824980c7bc8d8ce1b674ffbf3c0daab7ea1e1ae186821c9fd4597c",
+          "centers": 399
+        }
+      },
+      "historical_checkpoint_hash_available": false,
+      "checkpoint_identity_evidence": "exact protocol path and epoch; E45 additionally historical base SHA; E34/E35 no retrospective proof of historical file bytes"
+    },
+    "twitch_es_to_twitch_de_seed0": {
+      "checkpoint_path": "E:\\知识图谱图的域迁移问题\\实验\\E34_源补偿依赖与成员对照\\twitch_es_to_twitch_de\\reduced\\checkpoint_0200.pt",
+      "checkpoint_sha256": "c847b0bf7a93b69a684474042ebfadd6b93f8769786511c0354555b1f06fae08",
+      "epoch": 200,
+      "exported_weights": "inputs\\twitch_es_to_twitch_de_seed0_weights.pt",
+      "exported_weights_sha256": "279f8ee8ee264058a7c7c8e7e7da6b1d9bc125b160d6ff58c30b2da3343cff3e",
+      "source_indices_sha256": "7da5187e731f9144a2623073be776e2007e2844dc0d33256d06383ffe856f895",
+      "protocols": {
+        "E:\\知识图谱图的域迁移问题\\实验\\E34_源补偿依赖与成员对照\\twitch_es_to_twitch_de\\reduced\\protocol.json": "99a7b7381e92d308c67ec4dd0b9d9d615df352092f03fcf876bd8bd34215f29c",
+        "E:\\知识图谱图的域迁移问题\\实验\\E44_随机成员与平衡中心任务\\twitch_es_to_twitch_de\\joint_random5_seed0\\protocol.json": "3e0082756da103335d80247164c8a7ed1c3a8c3d7b3dac6ff827ba37b272c6be",
+        "E:\\知识图谱图的域迁移问题\\实验\\E43_低学习率跨数据复核\\twitch_es_to_twitch_de\\joint_top5_seed0\\protocol.json": "da230e337655a5668f571cc57b83b713156288185d7a8fb15e09f3f13ec6bd36"
+      },
+      "members": {
+        "source": {
+          "pool_path": "E:\\知识图谱图的域迁移问题\\实验\\E44_随机成员与平衡中心任务\\twitch_es_to_twitch_de\\joint_random5_seed0\\source_pool_top10.npz",
+          "pool_sha256": "2d2d495996ccc3295d2a6de4fca1f88b8a95101abbe5d70ad207a67cc1875c8c",
+          "top5_training_pool_path": "E:\\知识图谱图的域迁移问题\\实验\\E43_低学习率跨数据复核\\twitch_es_to_twitch_de\\joint_top5_seed0\\source_pool_top10.npz",
+          "top5_training_pool_sha256": "2d2d495996ccc3295d2a6de4fca1f88b8a95101abbe5d70ad207a67cc1875c8c",
+          "pool_arrays_equal": true,
+          "random_path": "E:\\知识图谱图的域迁移问题\\实验\\E44_随机成员与平衡中心任务\\twitch_es_to_twitch_de\\joint_random5_seed0\\source_random5_members.npz",
+          "random_sha256": "0bbc8996549d8f4a8a491554452b89680cd79511f623a3bd3d9254406e48a450",
+          "centers": 3616
+        },
+        "target": {
+          "pool_path": "E:\\知识图谱图的域迁移问题\\实验\\E44_随机成员与平衡中心任务\\twitch_es_to_twitch_de\\joint_random5_seed0\\target_pool_top10.npz",
+          "pool_sha256": "8a7cc683926d5ad6427c800c8859c2f92daafa365d7ee9f782d17ee6928e64ad",
+          "top5_training_pool_path": "E:\\知识图谱图的域迁移问题\\实验\\E43_低学习率跨数据复核\\twitch_es_to_twitch_de\\joint_top5_seed0\\target_pool_top10.npz",
+          "top5_training_pool_sha256": "8a7cc683926d5ad6427c800c8859c2f92daafa365d7ee9f782d17ee6928e64ad",
+          "pool_arrays_equal": true,
+          "random_path": "E:\\知识图谱图的域迁移问题\\实验\\E44_随机成员与平衡中心任务\\twitch_es_to_twitch_de\\joint_random5_seed0\\target_random5_members.npz",
+          "random_sha256": "c5d50358192009cdc2dfbf00544876c80d5041665f7f1433cce75bb101b62a2a",
+          "centers": 9498
+        }
+      },
+      "historical_checkpoint_hash_available": false,
+      "checkpoint_identity_evidence": "exact protocol path and epoch; E45 additionally historical base SHA; E34/E35 no retrospective proof of historical file bytes"
+    },
+    "twitch_es_to_twitch_de_seed1": {
+      "checkpoint_path": "E:\\知识图谱图的域迁移问题\\实验\\E35_补偿多种子复核\\twitch_es_to_twitch_de\\reduced_seed1\\checkpoint_0200.pt",
+      "checkpoint_sha256": "41fffd3a781f075de302687981b5822f9daf90e1ff5fbe3d1e9f51c53ba98a2f",
+      "epoch": 200,
+      "exported_weights": "inputs\\twitch_es_to_twitch_de_seed1_weights.pt",
+      "exported_weights_sha256": "8cafdc9bed233e59323358a47ec1cbccac52905b1859771ac758e853796684fa",
+      "source_indices_sha256": "7da5187e731f9144a2623073be776e2007e2844dc0d33256d06383ffe856f895",
+      "protocols": {
+        "E:\\知识图谱图的域迁移问题\\实验\\E35_补偿多种子复核\\twitch_es_to_twitch_de\\reduced_seed1\\protocol.json": "1b2baad4f38e4523bd743966dc81b2c9b513de8c00b5ff262c6771cb0a0534ba",
+        "E:\\知识图谱图的域迁移问题\\实验\\E44_随机成员与平衡中心任务\\twitch_es_to_twitch_de\\joint_random5_seed1\\protocol.json": "4961674483b88a9271711f113b531a2de7e7e9b9fae872923ef1709745240797",
+        "E:\\知识图谱图的域迁移问题\\实验\\E43_低学习率跨数据复核\\twitch_es_to_twitch_de\\joint_top5_seed1\\protocol.json": "3397128fbdefd0e147e89cfd73ad47f1ecb790f0a964e2ff224d097d54f3a127"
+      },
+      "members": {
+        "source": {
+          "pool_path": "E:\\知识图谱图的域迁移问题\\实验\\E44_随机成员与平衡中心任务\\twitch_es_to_twitch_de\\joint_random5_seed1\\source_pool_top10.npz",
+          "pool_sha256": "2d2d495996ccc3295d2a6de4fca1f88b8a95101abbe5d70ad207a67cc1875c8c",
+          "top5_training_pool_path": "E:\\知识图谱图的域迁移问题\\实验\\E43_低学习率跨数据复核\\twitch_es_to_twitch_de\\joint_top5_seed1\\source_pool_top10.npz",
+          "top5_training_pool_sha256": "2d2d495996ccc3295d2a6de4fca1f88b8a95101abbe5d70ad207a67cc1875c8c",
+          "pool_arrays_equal": true,
+          "random_path": "E:\\知识图谱图的域迁移问题\\实验\\E44_随机成员与平衡中心任务\\twitch_es_to_twitch_de\\joint_random5_seed1\\source_random5_members.npz",
+          "random_sha256": "3931f556dca663deaa1753b17c06d8185fcedbafc953e0090362dcc88d58ce8c",
+          "centers": 3616
+        },
+        "target": {
+          "pool_path": "E:\\知识图谱图的域迁移问题\\实验\\E44_随机成员与平衡中心任务\\twitch_es_to_twitch_de\\joint_random5_seed1\\target_pool_top10.npz",
+          "pool_sha256": "8a7cc683926d5ad6427c800c8859c2f92daafa365d7ee9f782d17ee6928e64ad",
+          "top5_training_pool_path": "E:\\知识图谱图的域迁移问题\\实验\\E43_低学习率跨数据复核\\twitch_es_to_twitch_de\\joint_top5_seed1\\target_pool_top10.npz",
+          "top5_training_pool_sha256": "8a7cc683926d5ad6427c800c8859c2f92daafa365d7ee9f782d17ee6928e64ad",
+          "pool_arrays_equal": true,
+          "random_path": "E:\\知识图谱图的域迁移问题\\实验\\E44_随机成员与平衡中心任务\\twitch_es_to_twitch_de\\joint_random5_seed1\\target_random5_members.npz",
+          "random_sha256": "f60f495d941e28eeea90891258840b704d4493b4848395b39bc16d5a9aebf01b",
+          "centers": 9498
+        }
+      },
+      "historical_checkpoint_hash_available": false,
+      "checkpoint_identity_evidence": "exact protocol path and epoch; E45 additionally historical base SHA; E34/E35 no retrospective proof of historical file bytes"
+    },
+    "twitch_es_to_twitch_de_seed2": {
+      "checkpoint_path": "E:\\知识图谱图的域迁移问题\\实验\\E35_补偿多种子复核\\twitch_es_to_twitch_de\\reduced_seed2\\checkpoint_0200.pt",
+      "checkpoint_sha256": "0c602e51868f92fe600aaf9182ccc18dcbc3f05216816d66971137de36d42566",
+      "epoch": 200,
+      "exported_weights": "inputs\\twitch_es_to_twitch_de_seed2_weights.pt",
+      "exported_weights_sha256": "afd17e6056f7efd927c3c2e9a68aa460b534cabf699f8d479e758f174c0964fc",
+      "source_indices_sha256": "7da5187e731f9144a2623073be776e2007e2844dc0d33256d06383ffe856f895",
+      "protocols": {
+        "E:\\知识图谱图的域迁移问题\\实验\\E35_补偿多种子复核\\twitch_es_to_twitch_de\\reduced_seed2\\protocol.json": "eabc9e681b427e68527088197f2a3fbce74e6b3e40d001656c2e21a22985c435",
+        "E:\\知识图谱图的域迁移问题\\实验\\E44_随机成员与平衡中心任务\\twitch_es_to_twitch_de\\joint_random5_seed2\\protocol.json": "c7a963522bac79f54a58f4fc89eda359a2a6db2ae8264411718cd37082947e4d",
+        "E:\\知识图谱图的域迁移问题\\实验\\E43_低学习率跨数据复核\\twitch_es_to_twitch_de\\joint_top5_seed2\\protocol.json": "883a8532485b6debcaf97602fdbd45ba530c065c9f83a06496d0586b1d28c7f1"
+      },
+      "members": {
+        "source": {
+          "pool_path": "E:\\知识图谱图的域迁移问题\\实验\\E44_随机成员与平衡中心任务\\twitch_es_to_twitch_de\\joint_random5_seed2\\source_pool_top10.npz",
+          "pool_sha256": "2d2d495996ccc3295d2a6de4fca1f88b8a95101abbe5d70ad207a67cc1875c8c",
+          "top5_training_pool_path": "E:\\知识图谱图的域迁移问题\\实验\\E43_低学习率跨数据复核\\twitch_es_to_twitch_de\\joint_top5_seed2\\source_pool_top10.npz",
+          "top5_training_pool_sha256": "2d2d495996ccc3295d2a6de4fca1f88b8a95101abbe5d70ad207a67cc1875c8c",
+          "pool_arrays_equal": true,
+          "random_path": "E:\\知识图谱图的域迁移问题\\实验\\E44_随机成员与平衡中心任务\\twitch_es_to_twitch_de\\joint_random5_seed2\\source_random5_members.npz",
+          "random_sha256": "639efddd3fc85fb7b585f6b2586245b8cbbea470045bd01c8d193f7e048e1e19",
+          "centers": 3616
+        },
+        "target": {
+          "pool_path": "E:\\知识图谱图的域迁移问题\\实验\\E44_随机成员与平衡中心任务\\twitch_es_to_twitch_de\\joint_random5_seed2\\target_pool_top10.npz",
+          "pool_sha256": "8a7cc683926d5ad6427c800c8859c2f92daafa365d7ee9f782d17ee6928e64ad",
+          "top5_training_pool_path": "E:\\知识图谱图的域迁移问题\\实验\\E43_低学习率跨数据复核\\twitch_es_to_twitch_de\\joint_top5_seed2\\target_pool_top10.npz",
+          "top5_training_pool_sha256": "8a7cc683926d5ad6427c800c8859c2f92daafa365d7ee9f782d17ee6928e64ad",
+          "pool_arrays_equal": true,
+          "random_path": "E:\\知识图谱图的域迁移问题\\实验\\E44_随机成员与平衡中心任务\\twitch_es_to_twitch_de\\joint_random5_seed2\\target_random5_members.npz",
+          "random_sha256": "f1758c8319a9cbcef6b2f29da54269cfd84f8162780b838ef83761160c8fad99",
+          "centers": 9498
+        }
+      },
+      "historical_checkpoint_hash_available": false,
+      "checkpoint_identity_evidence": "exact protocol path and epoch; E45 additionally historical base SHA; E34/E35 no retrospective proof of historical file bytes"
+    },
+    "airport_europe_to_airport_usa_seed0": {
+      "checkpoint_path": "E:\\知识图谱图的域迁移问题\\实验\\E45_Airport反向成员选择复核\\airport_europe_to_airport_usa\\base_seed0\\checkpoint_0200.pt",
+      "checkpoint_sha256": "fe73a84b4123600bb14c307cbafbd6f23b5241622547465229400c356eb32b8f",
+      "epoch": 200,
+      "exported_weights": "inputs\\airport_europe_to_airport_usa_seed0_weights.pt",
+      "exported_weights_sha256": "e5cf83698f62a130e219b6f77a05eaf53291333cb34444cc59e0f770a2277fe8",
+      "source_indices_sha256": "8291818711f38e4d0881cdd9528acc0cbeca2c06920ef1c79154700532a9d6ab",
+      "protocols": {
+        "E:\\知识图谱图的域迁移问题\\实验\\E45_Airport反向成员选择复核\\airport_europe_to_airport_usa\\base_seed0\\protocol.json": "ec6e030db451200efc6e8643a6347a94108f83644d3bc495348ea7724279aed3",
+        "E:\\知识图谱图的域迁移问题\\实验\\E45_Airport反向成员选择复核\\airport_europe_to_airport_usa\\joint_random5_seed0\\protocol.json": "341d7301ebb9f34b85e980be2388431a957d537a37a87c54722545e9dcba2277",
+        "E:\\知识图谱图的域迁移问题\\实验\\E45_Airport反向成员选择复核\\airport_europe_to_airport_usa\\joint_top5_seed0\\protocol.json": "442798b4de3ef31741ff76b9cf8ecf5f559ea2a42072155f798513c49bbe55d2"
+      },
+      "members": {
+        "source": {
+          "pool_path": "E:\\知识图谱图的域迁移问题\\实验\\E45_Airport反向成员选择复核\\airport_europe_to_airport_usa\\joint_random5_seed0\\source_pool_top10.npz",
+          "pool_sha256": "6429f20c591eaf7ef334475c198664c0d8506fbe4c6ccfcbb96271d0c04262c0",
+          "top5_training_pool_path": "E:\\知识图谱图的域迁移问题\\实验\\E45_Airport反向成员选择复核\\airport_europe_to_airport_usa\\joint_top5_seed0\\source_pool_top10.npz",
+          "top5_training_pool_sha256": "6429f20c591eaf7ef334475c198664c0d8506fbe4c6ccfcbb96271d0c04262c0",
+          "pool_arrays_equal": true,
+          "random_path": "E:\\知识图谱图的域迁移问题\\实验\\E45_Airport反向成员选择复核\\airport_europe_to_airport_usa\\joint_random5_seed0\\source_random5_members.npz",
+          "random_sha256": "5e4e4a962e20447f94e14caedd104e486eaa1345548289cde745f15e57912689",
+          "centers": 180
+        },
+        "target": {
+          "pool_path": "E:\\知识图谱图的域迁移问题\\实验\\E45_Airport反向成员选择复核\\airport_europe_to_airport_usa\\joint_random5_seed0\\target_pool_top10.npz",
+          "pool_sha256": "e932405880ac5159d884430eb847e35679ded9609e441fe303f57fc2898fabd6",
+          "top5_training_pool_path": "E:\\知识图谱图的域迁移问题\\实验\\E45_Airport反向成员选择复核\\airport_europe_to_airport_usa\\joint_top5_seed0\\target_pool_top10.npz",
+          "top5_training_pool_sha256": "e932405880ac5159d884430eb847e35679ded9609e441fe303f57fc2898fabd6",
+          "pool_arrays_equal": true,
+          "random_path": "E:\\知识图谱图的域迁移问题\\实验\\E45_Airport反向成员选择复核\\airport_europe_to_airport_usa\\joint_random5_seed0\\target_random5_members.npz",
+          "random_sha256": "8cbeb661bbcd9ac94cdd3dadd4b5c69bdc567ae54d53bf15642b0b687936bb64",
+          "centers": 1190
+        }
+      },
+      "historical_checkpoint_hash_available": true,
+      "checkpoint_identity_evidence": "exact protocol path and epoch; E45 additionally historical base SHA; E34/E35 no retrospective proof of historical file bytes"
+    },
+    "airport_europe_to_airport_usa_seed1": {
+      "checkpoint_path": "E:\\知识图谱图的域迁移问题\\实验\\E45_Airport反向成员选择复核\\airport_europe_to_airport_usa\\base_seed1\\checkpoint_0200.pt",
+      "checkpoint_sha256": "49bf4c5ebb44219d63af037a9ecfefbef484e422de134c187f0b777bd0cc8ba4",
+      "epoch": 200,
+      "exported_weights": "inputs\\airport_europe_to_airport_usa_seed1_weights.pt",
+      "exported_weights_sha256": "847f7f6932c18ed40f896321ad50d724dab4763cd5c8ffae46c885317c3377f1",
+      "source_indices_sha256": "8291818711f38e4d0881cdd9528acc0cbeca2c06920ef1c79154700532a9d6ab",
+      "protocols": {
+        "E:\\知识图谱图的域迁移问题\\实验\\E45_Airport反向成员选择复核\\airport_europe_to_airport_usa\\base_seed1\\protocol.json": "5600c1e8c0144ccae29f0c4da277648bb39ef48a6c51a9c5e9ddece3012a7179",
+        "E:\\知识图谱图的域迁移问题\\实验\\E45_Airport反向成员选择复核\\airport_europe_to_airport_usa\\joint_random5_seed1\\protocol.json": "4f29da779bfb02a674ec408cc6a7c053b9221a2c8f78c4899df088aa2bbdbbde",
+        "E:\\知识图谱图的域迁移问题\\实验\\E45_Airport反向成员选择复核\\airport_europe_to_airport_usa\\joint_top5_seed1\\protocol.json": "a5c86888dc3ab01d932e5ba741e2bb1155f8dda32830da3f4b7ce9989351b2b1"
+      },
+      "members": {
+        "source": {
+          "pool_path": "E:\\知识图谱图的域迁移问题\\实验\\E45_Airport反向成员选择复核\\airport_europe_to_airport_usa\\joint_random5_seed1\\source_pool_top10.npz",
+          "pool_sha256": "6429f20c591eaf7ef334475c198664c0d8506fbe4c6ccfcbb96271d0c04262c0",
+          "top5_training_pool_path": "E:\\知识图谱图的域迁移问题\\实验\\E45_Airport反向成员选择复核\\airport_europe_to_airport_usa\\joint_top5_seed1\\source_pool_top10.npz",
+          "top5_training_pool_sha256": "6429f20c591eaf7ef334475c198664c0d8506fbe4c6ccfcbb96271d0c04262c0",
+          "pool_arrays_equal": true,
+          "random_path": "E:\\知识图谱图的域迁移问题\\实验\\E45_Airport反向成员选择复核\\airport_europe_to_airport_usa\\joint_random5_seed1\\source_random5_members.npz",
+          "random_sha256": "e5023823514f1855081f62a68e8a38c7bd22ad232b1ab33ac263e104690faf58",
+          "centers": 180
+        },
+        "target": {
+          "pool_path": "E:\\知识图谱图的域迁移问题\\实验\\E45_Airport反向成员选择复核\\airport_europe_to_airport_usa\\joint_random5_seed1\\target_pool_top10.npz",
+          "pool_sha256": "e932405880ac5159d884430eb847e35679ded9609e441fe303f57fc2898fabd6",
+          "top5_training_pool_path": "E:\\知识图谱图的域迁移问题\\实验\\E45_Airport反向成员选择复核\\airport_europe_to_airport_usa\\joint_top5_seed1\\target_pool_top10.npz",
+          "top5_training_pool_sha256": "e932405880ac5159d884430eb847e35679ded9609e441fe303f57fc2898fabd6",
+          "pool_arrays_equal": true,
+          "random_path": "E:\\知识图谱图的域迁移问题\\实验\\E45_Airport反向成员选择复核\\airport_europe_to_airport_usa\\joint_random5_seed1\\target_random5_members.npz",
+          "random_sha256": "ce98a1e79c4ca2f9072605282f3f89379e192b5ed786c04ba3bdcfa1f20941dd",
+          "centers": 1190
+        }
+      },
+      "historical_checkpoint_hash_available": true,
+      "checkpoint_identity_evidence": "exact protocol path and epoch; E45 additionally historical base SHA; E34/E35 no retrospective proof of historical file bytes"
+    },
+    "airport_europe_to_airport_usa_seed2": {
+      "checkpoint_path": "E:\\知识图谱图的域迁移问题\\实验\\E45_Airport反向成员选择复核\\airport_europe_to_airport_usa\\base_seed2\\checkpoint_0200.pt",
+      "checkpoint_sha256": "e5bdafd1c13de481c5e6f6869923253244e96a8234b32607ebeea0414f6ab3a4",
+      "epoch": 200,
+      "exported_weights": "inputs\\airport_europe_to_airport_usa_seed2_weights.pt",
+      "exported_weights_sha256": "23975278895ed190a9d4f358757deb10096f91faaa70ca38feee2e79f7cb3a52",
+      "source_indices_sha256": "8291818711f38e4d0881cdd9528acc0cbeca2c06920ef1c79154700532a9d6ab",
+      "protocols": {
+        "E:\\知识图谱图的域迁移问题\\实验\\E45_Airport反向成员选择复核\\airport_europe_to_airport_usa\\base_seed2\\protocol.json": "77060fd04f5d46ee893f3c70dc426e1cd9e8da9e731496962b660de97abef83b",
+        "E:\\知识图谱图的域迁移问题\\实验\\E45_Airport反向成员选择复核\\airport_europe_to_airport_usa\\joint_random5_seed2\\protocol.json": "a3cc546fcfed8fe65d91f818076e8be4a39ebcf8283f2e17ec472cd5b135231a",
+        "E:\\知识图谱图的域迁移问题\\实验\\E45_Airport反向成员选择复核\\airport_europe_to_airport_usa\\joint_top5_seed2\\protocol.json": "d383787605205fcb6fa3a34b832ed803b81913b55f3f7d54a4ba6910880f930f"
+      },
+      "members": {
+        "source": {
+          "pool_path": "E:\\知识图谱图的域迁移问题\\实验\\E45_Airport反向成员选择复核\\airport_europe_to_airport_usa\\joint_random5_seed2\\source_pool_top10.npz",
+          "pool_sha256": "6429f20c591eaf7ef334475c198664c0d8506fbe4c6ccfcbb96271d0c04262c0",
+          "top5_training_pool_path": "E:\\知识图谱图的域迁移问题\\实验\\E45_Airport反向成员选择复核\\airport_europe_to_airport_usa\\joint_top5_seed2\\source_pool_top10.npz",
+          "top5_training_pool_sha256": "6429f20c591eaf7ef334475c198664c0d8506fbe4c6ccfcbb96271d0c04262c0",
+          "pool_arrays_equal": true,
+          "random_path": "E:\\知识图谱图的域迁移问题\\实验\\E45_Airport反向成员选择复核\\airport_europe_to_airport_usa\\joint_random5_seed2\\source_random5_members.npz",
+          "random_sha256": "c5bd082fbc8e7313ecda89da19857c29e8a039671fd26c7e3aa284767e9aa80d",
+          "centers": 180
+        },
+        "target": {
+          "pool_path": "E:\\知识图谱图的域迁移问题\\实验\\E45_Airport反向成员选择复核\\airport_europe_to_airport_usa\\joint_random5_seed2\\target_pool_top10.npz",
+          "pool_sha256": "e932405880ac5159d884430eb847e35679ded9609e441fe303f57fc2898fabd6",
+          "top5_training_pool_path": "E:\\知识图谱图的域迁移问题\\实验\\E45_Airport反向成员选择复核\\airport_europe_to_airport_usa\\joint_top5_seed2\\target_pool_top10.npz",
+          "top5_training_pool_sha256": "e932405880ac5159d884430eb847e35679ded9609e441fe303f57fc2898fabd6",
+          "pool_arrays_equal": true,
+          "random_path": "E:\\知识图谱图的域迁移问题\\实验\\E45_Airport反向成员选择复核\\airport_europe_to_airport_usa\\joint_random5_seed2\\target_random5_members.npz",
+          "random_sha256": "fae0d8126aa722dc72752697b97f88f25b16a0cf5c9e852af2b3eceebb9dbb63",
+          "centers": 1190
+        }
+      },
+      "historical_checkpoint_hash_available": true,
+      "checkpoint_identity_evidence": "exact protocol path and epoch; E45 additionally historical base SHA; E34/E35 no retrospective proof of historical file bytes"
+    }
+  }
+}

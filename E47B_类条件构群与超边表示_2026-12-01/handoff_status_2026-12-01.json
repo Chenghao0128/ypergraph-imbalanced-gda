@@ -1,0 +1,503 @@
+{
+  "captured_at": "2026-12-01T09:49:29.359461+08:00",
+  "status": "training_complete_evaluation_pending_handed_to_DeepSeek",
+  "completed_runs": 60,
+  "optimizer_steps": 3000,
+  "target_metrics_computed_here": false,
+  "target_truth_read_here": false,
+  "training_manifest_sha256": "f0507f5df12dd886aa97e2aaaefa9147f9c59bdc6197f15afdb003891f6f773a",
+  "checks": [
+    {
+      "task": "airport_usa_to_airport_europe",
+      "seed": 0,
+      "variant": "baseline",
+      "epochs": 50,
+      "prediction_sha_match": true,
+      "protocol_sha_match": true
+    },
+    {
+      "task": "airport_usa_to_airport_europe",
+      "seed": 1,
+      "variant": "baseline",
+      "epochs": 50,
+      "prediction_sha_match": true,
+      "protocol_sha_match": true
+    },
+    {
+      "task": "airport_usa_to_airport_europe",
+      "seed": 2,
+      "variant": "baseline",
+      "epochs": 50,
+      "prediction_sha_match": true,
+      "protocol_sha_match": true
+    },
+    {
+      "task": "airport_usa_to_airport_europe",
+      "seed": 0,
+      "variant": "binary",
+      "epochs": 50,
+      "prediction_sha_match": true,
+      "protocol_sha_match": true
+    },
+    {
+      "task": "airport_usa_to_airport_europe",
+      "seed": 1,
+      "variant": "binary",
+      "epochs": 50,
+      "prediction_sha_match": true,
+      "protocol_sha_match": true
+    },
+    {
+      "task": "airport_usa_to_airport_europe",
+      "seed": 2,
+      "variant": "binary",
+      "epochs": 50,
+      "prediction_sha_match": true,
+      "protocol_sha_match": true
+    },
+    {
+      "task": "airport_usa_to_airport_europe",
+      "seed": 0,
+      "variant": "matched_edge",
+      "epochs": 50,
+      "prediction_sha_match": true,
+      "protocol_sha_match": true
+    },
+    {
+      "task": "airport_usa_to_airport_europe",
+      "seed": 1,
+      "variant": "matched_edge",
+      "epochs": 50,
+      "prediction_sha_match": true,
+      "protocol_sha_match": true
+    },
+    {
+      "task": "airport_usa_to_airport_europe",
+      "seed": 2,
+      "variant": "matched_edge",
+      "epochs": 50,
+      "prediction_sha_match": true,
+      "protocol_sha_match": true
+    },
+    {
+      "task": "airport_usa_to_airport_europe",
+      "seed": 0,
+      "variant": "matched_linear",
+      "epochs": 50,
+      "prediction_sha_match": true,
+      "protocol_sha_match": true
+    },
+    {
+      "task": "airport_usa_to_airport_europe",
+      "seed": 1,
+      "variant": "matched_linear",
+      "epochs": 50,
+      "prediction_sha_match": true,
+      "protocol_sha_match": true
+    },
+    {
+      "task": "airport_usa_to_airport_europe",
+      "seed": 2,
+      "variant": "matched_linear",
+      "epochs": 50,
+      "prediction_sha_match": true,
+      "protocol_sha_match": true
+    },
+    {
+      "task": "airport_usa_to_airport_europe",
+      "seed": 0,
+      "variant": "random5_linear",
+      "epochs": 50,
+      "prediction_sha_match": true,
+      "protocol_sha_match": true
+    },
+    {
+      "task": "airport_usa_to_airport_europe",
+      "seed": 1,
+      "variant": "random5_linear",
+      "epochs": 50,
+      "prediction_sha_match": true,
+      "protocol_sha_match": true
+    },
+    {
+      "task": "airport_usa_to_airport_europe",
+      "seed": 2,
+      "variant": "random5_linear",
+      "epochs": 50,
+      "prediction_sha_match": true,
+      "protocol_sha_match": true
+    },
+    {
+      "task": "airport_usa_to_airport_europe",
+      "seed": 0,
+      "variant": "rule_edge",
+      "epochs": 50,
+      "prediction_sha_match": true,
+      "protocol_sha_match": true
+    },
+    {
+      "task": "airport_usa_to_airport_europe",
+      "seed": 1,
+      "variant": "rule_edge",
+      "epochs": 50,
+      "prediction_sha_match": true,
+      "protocol_sha_match": true
+    },
+    {
+      "task": "airport_usa_to_airport_europe",
+      "seed": 2,
+      "variant": "rule_edge",
+      "epochs": 50,
+      "prediction_sha_match": true,
+      "protocol_sha_match": true
+    },
+    {
+      "task": "airport_usa_to_airport_europe",
+      "seed": 0,
+      "variant": "rule_linear",
+      "epochs": 50,
+      "prediction_sha_match": true,
+      "protocol_sha_match": true
+    },
+    {
+      "task": "airport_usa_to_airport_europe",
+      "seed": 1,
+      "variant": "rule_linear",
+      "epochs": 50,
+      "prediction_sha_match": true,
+      "protocol_sha_match": true
+    },
+    {
+      "task": "airport_usa_to_airport_europe",
+      "seed": 2,
+      "variant": "rule_linear",
+      "epochs": 50,
+      "prediction_sha_match": true,
+      "protocol_sha_match": true
+    },
+    {
+      "task": "airport_usa_to_airport_europe",
+      "seed": 0,
+      "variant": "top5_edge",
+      "epochs": 50,
+      "prediction_sha_match": true,
+      "protocol_sha_match": true
+    },
+    {
+      "task": "airport_usa_to_airport_europe",
+      "seed": 1,
+      "variant": "top5_edge",
+      "epochs": 50,
+      "prediction_sha_match": true,
+      "protocol_sha_match": true
+    },
+    {
+      "task": "airport_usa_to_airport_europe",
+      "seed": 2,
+      "variant": "top5_edge",
+      "epochs": 50,
+      "prediction_sha_match": true,
+      "protocol_sha_match": true
+    },
+    {
+      "task": "airport_usa_to_airport_europe",
+      "seed": 0,
+      "variant": "top5_linear",
+      "epochs": 50,
+      "prediction_sha_match": true,
+      "protocol_sha_match": true
+    },
+    {
+      "task": "airport_usa_to_airport_europe",
+      "seed": 1,
+      "variant": "top5_linear",
+      "epochs": 50,
+      "prediction_sha_match": true,
+      "protocol_sha_match": true
+    },
+    {
+      "task": "airport_usa_to_airport_europe",
+      "seed": 2,
+      "variant": "top5_linear",
+      "epochs": 50,
+      "prediction_sha_match": true,
+      "protocol_sha_match": true
+    },
+    {
+      "task": "airport_usa_to_airport_europe",
+      "seed": 0,
+      "variant": "top5_node",
+      "epochs": 50,
+      "prediction_sha_match": true,
+      "protocol_sha_match": true
+    },
+    {
+      "task": "airport_usa_to_airport_europe",
+      "seed": 1,
+      "variant": "top5_node",
+      "epochs": 50,
+      "prediction_sha_match": true,
+      "protocol_sha_match": true
+    },
+    {
+      "task": "airport_usa_to_airport_europe",
+      "seed": 2,
+      "variant": "top5_node",
+      "epochs": 50,
+      "prediction_sha_match": true,
+      "protocol_sha_match": true
+    },
+    {
+      "task": "twitch_es_to_twitch_de",
+      "seed": 0,
+      "variant": "baseline",
+      "epochs": 50,
+      "prediction_sha_match": true,
+      "protocol_sha_match": true
+    },
+    {
+      "task": "twitch_es_to_twitch_de",
+      "seed": 1,
+      "variant": "baseline",
+      "epochs": 50,
+      "prediction_sha_match": true,
+      "protocol_sha_match": true
+    },
+    {
+      "task": "twitch_es_to_twitch_de",
+      "seed": 2,
+      "variant": "baseline",
+      "epochs": 50,
+      "prediction_sha_match": true,
+      "protocol_sha_match": true
+    },
+    {
+      "task": "twitch_es_to_twitch_de",
+      "seed": 0,
+      "variant": "binary",
+      "epochs": 50,
+      "prediction_sha_match": true,
+      "protocol_sha_match": true
+    },
+    {
+      "task": "twitch_es_to_twitch_de",
+      "seed": 1,
+      "variant": "binary",
+      "epochs": 50,
+      "prediction_sha_match": true,
+      "protocol_sha_match": true
+    },
+    {
+      "task": "twitch_es_to_twitch_de",
+      "seed": 2,
+      "variant": "binary",
+      "epochs": 50,
+      "prediction_sha_match": true,
+      "protocol_sha_match": true
+    },
+    {
+      "task": "twitch_es_to_twitch_de",
+      "seed": 0,
+      "variant": "matched_edge",
+      "epochs": 50,
+      "prediction_sha_match": true,
+      "protocol_sha_match": true
+    },
+    {
+      "task": "twitch_es_to_twitch_de",
+      "seed": 1,
+      "variant": "matched_edge",
+      "epochs": 50,
+      "prediction_sha_match": true,
+      "protocol_sha_match": true
+    },
+    {
+      "task": "twitch_es_to_twitch_de",
+      "seed": 2,
+      "variant": "matched_edge",
+      "epochs": 50,
+      "prediction_sha_match": true,
+      "protocol_sha_match": true
+    },
+    {
+      "task": "twitch_es_to_twitch_de",
+      "seed": 0,
+      "variant": "matched_linear",
+      "epochs": 50,
+      "prediction_sha_match": true,
+      "protocol_sha_match": true
+    },
+    {
+      "task": "twitch_es_to_twitch_de",
+      "seed": 1,
+      "variant": "matched_linear",
+      "epochs": 50,
+      "prediction_sha_match": true,
+      "protocol_sha_match": true
+    },
+    {
+      "task": "twitch_es_to_twitch_de",
+      "seed": 2,
+      "variant": "matched_linear",
+      "epochs": 50,
+      "prediction_sha_match": true,
+      "protocol_sha_match": true
+    },
+    {
+      "task": "twitch_es_to_twitch_de",
+      "seed": 0,
+      "variant": "random5_linear",
+      "epochs": 50,
+      "prediction_sha_match": true,
+      "protocol_sha_match": true
+    },
+    {
+      "task": "twitch_es_to_twitch_de",
+      "seed": 1,
+      "variant": "random5_linear",
+      "epochs": 50,
+      "prediction_sha_match": true,
+      "protocol_sha_match": true
+    },
+    {
+      "task": "twitch_es_to_twitch_de",
+      "seed": 2,
+      "variant": "random5_linear",
+      "epochs": 50,
+      "prediction_sha_match": true,
+      "protocol_sha_match": true
+    },
+    {
+      "task": "twitch_es_to_twitch_de",
+      "seed": 0,
+      "variant": "rule_edge",
+      "epochs": 50,
+      "prediction_sha_match": true,
+      "protocol_sha_match": true
+    },
+    {
+      "task": "twitch_es_to_twitch_de",
+      "seed": 1,
+      "variant": "rule_edge",
+      "epochs": 50,
+      "prediction_sha_match": true,
+      "protocol_sha_match": true
+    },
+    {
+      "task": "twitch_es_to_twitch_de",
+      "seed": 2,
+      "variant": "rule_edge",
+      "epochs": 50,
+      "prediction_sha_match": true,
+      "protocol_sha_match": true
+    },
+    {
+      "task": "twitch_es_to_twitch_de",
+      "seed": 0,
+      "variant": "rule_linear",
+      "epochs": 50,
+      "prediction_sha_match": true,
+      "protocol_sha_match": true
+    },
+    {
+      "task": "twitch_es_to_twitch_de",
+      "seed": 1,
+      "variant": "rule_linear",
+      "epochs": 50,
+      "prediction_sha_match": true,
+      "protocol_sha_match": true
+    },
+    {
+      "task": "twitch_es_to_twitch_de",
+      "seed": 2,
+      "variant": "rule_linear",
+      "epochs": 50,
+      "prediction_sha_match": true,
+      "protocol_sha_match": true
+    },
+    {
+      "task": "twitch_es_to_twitch_de",
+      "seed": 0,
+      "variant": "top5_edge",
+      "epochs": 50,
+      "prediction_sha_match": true,
+      "protocol_sha_match": true
+    },
+    {
+      "task": "twitch_es_to_twitch_de",
+      "seed": 1,
+      "variant": "top5_edge",
+      "epochs": 50,
+      "prediction_sha_match": true,
+      "protocol_sha_match": true
+    },
+    {
+      "task": "twitch_es_to_twitch_de",
+      "seed": 2,
+      "variant": "top5_edge",
+      "epochs": 50,
+      "prediction_sha_match": true,
+      "protocol_sha_match": true
+    },
+    {
+      "task": "twitch_es_to_twitch_de",
+      "seed": 0,
+      "variant": "top5_linear",
+      "epochs": 50,
+      "prediction_sha_match": true,
+      "protocol_sha_match": true
+    },
+    {
+      "task": "twitch_es_to_twitch_de",
+      "seed": 1,
+      "variant": "top5_linear",
+      "epochs": 50,
+      "prediction_sha_match": true,
+      "protocol_sha_match": true
+    },
+    {
+      "task": "twitch_es_to_twitch_de",
+      "seed": 2,
+      "variant": "top5_linear",
+      "epochs": 50,
+      "prediction_sha_match": true,
+      "protocol_sha_match": true
+    },
+    {
+      "task": "twitch_es_to_twitch_de",
+      "seed": 0,
+      "variant": "top5_node",
+      "epochs": 50,
+      "prediction_sha_match": true,
+      "protocol_sha_match": true
+    },
+    {
+      "task": "twitch_es_to_twitch_de",
+      "seed": 1,
+      "variant": "top5_node",
+      "epochs": 50,
+      "prediction_sha_match": true,
+      "protocol_sha_match": true
+    },
+    {
+      "task": "twitch_es_to_twitch_de",
+      "seed": 2,
+      "variant": "top5_node",
+      "epochs": 50,
+      "prediction_sha_match": true,
+      "protocol_sha_match": true
+    }
+  ],
+  "identity_groups": 6,
+  "lightweight_checks_passed": true,
+  "pending": [
+    "full training/checkpoint/preparation SHA verification",
+    "all 60 final checkpoint replays",
+    "posthoc target truth metrics",
+    "CSV and plots",
+    "visual QA",
+    "final Chinese interpretation and record",
+    "final_verify.py"
+  ],
+  "note": "The old execution session is already closed; no experiment process was killed and no other Python process was touched."
+}

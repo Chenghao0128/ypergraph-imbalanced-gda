@@ -1,0 +1,29 @@
+{
+  "status": "completed_with_disclosed_protocol_deviations",
+  "completed_at": "2026-11-30T20:11:33.286767+08:00",
+  "base_verification_sha256": "71f81da5be1ab4a1632adb7ea2fa468aeaf1e9140d8b5f1f83a00ae29c699558",
+  "stage1_manifest_sha256": "564701db52105e62f0d75f932e972f390985fc7831e99dab8c14e49fa40948ba",
+  "stage1_seal_still_matches": true,
+  "legacy_evidence_unchanged": true,
+  "supplemental_full_probability_units": 9,
+  "supplemental_probabilities_equal_sealed_stage1_predictions_and_confidence": true,
+  "supplement_generated_after_stage2": true,
+  "target_labels_read_in_supplement": false,
+  "new_training_steps": 0,
+  "stage1_coverage_units": 36,
+  "posthoc_fixed_endpoint_evaluations": 27,
+  "all_plots_visually_reviewed": true,
+  "plot_count": 14,
+  "caveats": [
+    "Legacy Stage1 missing contemporaneous manifest and target labels deserialized by data loader",
+    "Export preprocessing deserialized target-label containers; only the separate replay Stage1 is label-free",
+    "E34/E35 lack historical base-checkpoint file SHA; exact specified path/epoch and current SHA verified",
+    "Forward/Twitch training RNG unpaired; reverse no_structure comparator is base200",
+    "Legacy prototype formula corrected only in new directory",
+    "Binary max-softmax<0.5 statistic degenerates to zero; no threshold selected"
+  ],
+  "source_and_target_full_probabilities_manifest_sha256": "9af03d028317b3aeba1e2c96888427edc6d37fbf4ca577b2e838f729cc0bcb54",
+  "git_committed": false,
+  "git_pushed": false,
+  "E47B_started": false
+}

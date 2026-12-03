@@ -1,0 +1,326 @@
+{
+  "completed_at": "2026-11-30T20:11:33.286767+08:00",
+  "stage1_seal_preserved": true,
+  "files": {
+    "audit.py": {
+      "sha256": "c1e73f7d6633f2e4cfb55e752ed60107d6b2f6474d249e5aa57714ae52f48c5b",
+      "size": 36850
+    },
+    "e47a_closeout.py": {
+      "sha256": "a9923d7b9f592c3ff29ff868c2bf4a44a8b0f9ef8bc05b90d1e20dd64f2734fd",
+      "size": 23526
+    },
+    "e47a_finalize.py": {
+      "sha256": "545c4be670d96ae3df4d16e39c73b3d51d019a58ff7e26474e51168746d5e590",
+      "size": 5500
+    },
+    "e47a_probability_evidence.py": {
+      "sha256": "d91de3261b7d4529c6593b942579a319fbc3fe2c83d6d475dded4132a84620f4",
+      "size": 4075
+    },
+    "e47a_report.py": {
+      "sha256": "475ba0350779d6c80411787992f2a8a5c9a4c816e94531b4451428d3a5ae7d74",
+      "size": 25105
+    },
+    "environment.json": {
+      "sha256": "bd7107bacbc503209d69f5684f3b7a8c887e36737628ecc77f4d0c162dc303d3",
+      "size": 251
+    },
+    "export_manifest.json": {
+      "sha256": "4ae96adadb64e8b69bd5ac30ef4f2c7ad7c5d30c257f53a136d5c14f10d13e8f",
+      "size": 34328
+    },
+    "inputs\\airport_europe_to_airport_usa.pt": {
+      "sha256": "4a5ec9d01a00af03994a4f3bea907d8ad4400de0b12a0a38e92fb88a5db0c3ad",
+      "size": 1414015
+    },
+    "inputs\\airport_europe_to_airport_usa_seed0_weights.pt": {
+      "sha256": "e5cf83698f62a130e219b6f77a05eaf53291333cb34444cc59e0f770a2277fe8",
+      "size": 2291149
+    },
+    "inputs\\airport_europe_to_airport_usa_seed1_weights.pt": {
+      "sha256": "847f7f6932c18ed40f896321ad50d724dab4763cd5c8ffae46c885317c3377f1",
+      "size": 2291149
+    },
+    "inputs\\airport_europe_to_airport_usa_seed2_weights.pt": {
+      "sha256": "23975278895ed190a9d4f358757deb10096f91faaa70ca38feee2e79f7cb3a52",
+      "size": 2291149
+    },
+    "inputs\\airport_usa_to_airport_europe.pt": {
+      "sha256": "8f763184f5aa35ec19fef7f9cdefa32b88ca53c4e2a9424af7999438907aa9b5",
+      "size": 783039
+    },
+    "inputs\\airport_usa_to_airport_europe_seed0_weights.pt": {
+      "sha256": "979c7caed68d549449d53a9bdd1e882b82c9eb077ee57510d37775a1b72ccb48",
+      "size": 3724749
+    },
+    "inputs\\airport_usa_to_airport_europe_seed1_weights.pt": {
+      "sha256": "7e2ccfff369a2006ece69095593009a43e2a9aa8f77d0d57213535f10339c847",
+      "size": 3724749
+    },
+    "inputs\\airport_usa_to_airport_europe_seed2_weights.pt": {
+      "sha256": "0c1d12dc2a8af4770d49ca7062a9b649d7b5ef9682064badd66c645112615a2e",
+      "size": 3724749
+    },
+    "inputs\\twitch_es_to_twitch_de.pt": {
+      "sha256": "a4397e1a39ddabb905d95277e23c910d092cafc62827ec00132c017a389b8e42",
+      "size": 31748031
+    },
+    "inputs\\twitch_es_to_twitch_de_seed0_weights.pt": {
+      "sha256": "279f8ee8ee264058a7c7c8e7e7da6b1d9bc125b160d6ff58c30b2da3343cff3e",
+      "size": 22363597
+    },
+    "inputs\\twitch_es_to_twitch_de_seed1_weights.pt": {
+      "sha256": "8cafdc9bed233e59323358a47ec1cbccac52905b1859771ac758e853796684fa",
+      "size": 22363597
+    },
+    "inputs\\twitch_es_to_twitch_de_seed2_weights.pt": {
+      "sha256": "afd17e6056f7efd927c3c2e9a68aa460b534cabf699f8d479e758f174c0964fc",
+      "size": 22363597
+    },
+    "legacy_snapshot.json": {
+      "sha256": "d4c08b43215869bfe19b31a36aff87646bf9dd0b5eea68d054e1f96e359cde7a",
+      "size": 5336
+    },
+    "README.md": {
+      "sha256": "6a4bf8ee6240a1f546f0392abe12f60fcae27b9d8c579c3c629bc8937a945683",
+      "size": 2327
+    },
+    "summary\\center_audit_airport_europe_to_airport_usa_seed0.npz": {
+      "sha256": "1760488581cab62477828ed8e9ec5d96b80981721a75d28d59a2bcd3fc058045",
+      "size": 162500
+    },
+    "summary\\center_audit_airport_europe_to_airport_usa_seed1.npz": {
+      "sha256": "d24e2e982e9fe7a69adec73a3d55bb291f64ec4882491ddfcb741a47d81508e7",
+      "size": 161044
+    },
+    "summary\\center_audit_airport_europe_to_airport_usa_seed2.npz": {
+      "sha256": "5d26b67a663b65680093db72d5f9829b6ff0864708ad620dd3ed160941897526",
+      "size": 161441
+    },
+    "summary\\center_audit_airport_usa_to_airport_europe_seed0.npz": {
+      "sha256": "e1ef0654f64376643600afa9ae296bb63667a880eba93b310a40c62d1393c85b",
+      "size": 132812
+    },
+    "summary\\center_audit_airport_usa_to_airport_europe_seed1.npz": {
+      "sha256": "7346f785736ecff20b39ae24bd6acd6eeced9d598096090371515aa0374f3e76",
+      "size": 132623
+    },
+    "summary\\center_audit_airport_usa_to_airport_europe_seed2.npz": {
+      "sha256": "93b1b0585354eee14775fd910541dd5bbdd8aa57f4fad07965369e350fa2fe69",
+      "size": 132393
+    },
+    "summary\\center_audit_twitch_es_to_twitch_de_seed0.npz": {
+      "sha256": "9b64c2576121f33118888d63bb0582698187369b47eff80bb3a78d3286057980",
+      "size": 1921403
+    },
+    "summary\\center_audit_twitch_es_to_twitch_de_seed1.npz": {
+      "sha256": "3000cc2bf341282e18ce227e6a70bb342b04aa497f3eda18c971f1a1519d5628",
+      "size": 1927362
+    },
+    "summary\\center_audit_twitch_es_to_twitch_de_seed2.npz": {
+      "sha256": "b78cc41ea65ef83fe20995dcb14dc73e7eb59ea19103fa47a17db55ae3c46daa",
+      "size": 1908901
+    },
+    "summary\\closeout_classwise_three_seed.csv": {
+      "sha256": "ea1a58520afc42c4d947757882e90ee8cd0fac7139a2c08c0ad56ceee1aa4ef1",
+      "size": 2064
+    },
+    "summary\\closeout_effect_context_descriptive.png": {
+      "sha256": "a7f7706aa6d2b3540f0ae2431609622cc1aabb85b713cfc846f3a5a7e48cd807",
+      "size": 58074
+    },
+    "summary\\closeout_geometry_and_proxy.png": {
+      "sha256": "907a56dce098a0cc2bd4d222ba9e1c760e120ea082b02bcc4e6710b65226573e",
+      "size": 64179
+    },
+    "summary\\closeout_prior_prediction_distribution.csv": {
+      "sha256": "b1a94d09b43eb25c8f3ccafeeef7b6bde59a0868e518b76cd72d685770c3e0c6",
+      "size": 2587
+    },
+    "summary\\closeout_prior_prediction_distribution.png": {
+      "sha256": "03956f2db125babff15c934067bb3becd97d9165b473a139504e33f89c195a1d",
+      "size": 37299
+    },
+    "summary\\closeout_source_classwise.png": {
+      "sha256": "1e6299f24c638478535a7c19540bb34ac81b915fa0a244bfe4becfdf4ff59842",
+      "size": 49138
+    },
+    "summary\\closeout_structure_three_seed.csv": {
+      "sha256": "104923629c1982bca03c59e2c484c260b14d05b7d57d2b4431a0950ed2dc2352",
+      "size": 1195
+    },
+    "summary\\closeout_verification.json": {
+      "sha256": "96bebf2c76db0c394607cbfa9a94d0610a8f5c7c29cd5690530fd8eccb13da8d",
+      "size": 1567
+    },
+    "summary\\effect_context.csv": {
+      "sha256": "670d2a3f82ef590fb7cb87b4177f86049ab336c3f3712495c71ea39e6eb7232a",
+      "size": 3416
+    },
+    "summary\\effect_context_descriptive.png": {
+      "sha256": "68a115b4d24f5e9925ea3be64f8ebcd1452bd9ecc13cfd1cadf19e96380460ec",
+      "size": 43962
+    },
+    "summary\\geometry_top5_vs_random5.png": {
+      "sha256": "fa6a8fe68eadd0c03000debda4221dccd082fac81b7b496ac64686afdc768b55",
+      "size": 41378
+    },
+    "summary\\identity_checks.csv": {
+      "sha256": "9e415effd9ffae1baf49c8bf093e233c97b1429e7f4f3a19f181dc12ffad7ca3",
+      "size": 1619
+    },
+    "summary\\legacy_replay_comparison.csv": {
+      "sha256": "b878e8b311bb311c910322d42054c480208f1e341dbf36c416f2220905b036ec",
+      "size": 87674
+    },
+    "summary\\no_target_metrics_seedwise.csv": {
+      "sha256": "6b57ebe1b62e37867c2a6f3ddd712f7b5c676473b97801ca6826ae75c033cfc3",
+      "size": 10369
+    },
+    "summary\\paired_reverse_only.csv": {
+      "sha256": "fc2e4cf0cbb91710f0ed330073b7617b716454273869ed72cc40f7964f5c0964",
+      "size": 1488
+    },
+    "summary\\posthoc_target_classwise.csv": {
+      "sha256": "30af21ef4f8823f7acf0a43bd9aa770d467480c68b044a4d23268b9ad55db746",
+      "size": 4443
+    },
+    "summary\\posthoc_target_truth.png": {
+      "sha256": "aabe5a26c85b76b55f7129f93fa1d2e01a5fe58ff4f8c1b0b701fcda421e6751",
+      "size": 36187
+    },
+    "summary\\posthoc_target_truth_class_recall.png": {
+      "sha256": "b6d1bbc22811e657793e34e1750033978371d5e581cc18afcd8c1711fe28b0b3",
+      "size": 40186
+    },
+    "summary\\posthoc_target_truth_classwise.csv": {
+      "sha256": "30af21ef4f8823f7acf0a43bd9aa770d467480c68b044a4d23268b9ad55db746",
+      "size": 4443
+    },
+    "summary\\posthoc_target_truth_classwise.png": {
+      "sha256": "d990f55b0381afc5bc0307b74c27e35b042a5669acbdc65b4e28501d83bbcf7b",
+      "size": 41446
+    },
+    "summary\\posthoc_target_truth_main_comparison.png": {
+      "sha256": "d9c0854bff3d4c56c1e8a7c045ac5ccf250b052604b1139513335c14db3e31a3",
+      "size": 53531
+    },
+    "summary\\posthoc_target_truth_performance.csv": {
+      "sha256": "f256cc214cabea4d0b4135fa37132baa3f8a2ac40ec6f97ca865d9911fb7dbf1",
+      "size": 3228
+    },
+    "summary\\posthoc_target_truth_performance_classwise.csv": {
+      "sha256": "a597a908b284e798134002b839083c7eedcbcdf455238df062331eb97d5721b9",
+      "size": 8973
+    },
+    "summary\\posthoc_target_truth_prediction_distribution.csv": {
+      "sha256": "c53728cb21ed41b5492596cbe2329d8e1a45e005e83adf398d50703ecc5b60e9",
+      "size": 8002
+    },
+    "summary\\posthoc_target_truth_prediction_distribution.png": {
+      "sha256": "0eb9629dac9f3b034b34b014d1a4cdd29eeb94eff84d63c17d85983a36d55c57",
+      "size": 49320
+    },
+    "summary\\posthoc_target_truth_seedwise.csv": {
+      "sha256": "ba3d833c29856eea60eb873fd3924cbc724e86c6fe9dc1bfae9902b3c2e13a03",
+      "size": 1472
+    },
+    "summary\\prior_shift.csv": {
+      "sha256": "9dc05c6e8de04eb822adf08857cad2bc48ca6ec9c1f3b131f1c6d50aa6f7a71c",
+      "size": 2235
+    },
+    "summary\\prior_shift_and_collapse.png": {
+      "sha256": "c767328c0deb7b54ada46edb47f812f0c18b937252cc7a078a038e66d07a05fb",
+      "size": 98732
+    },
+    "summary\\source_classwise.csv": {
+      "sha256": "072b5f3569e0b17a47ba20a7a81c1fe5fbde51cc28786c29b5894a53170f74b2",
+      "size": 4473
+    },
+    "summary\\source_purity_classwise.png": {
+      "sha256": "bbb210412a223136ece31f8ed4362e60d94b9d2491e20edf1b57da2334983cb7",
+      "size": 96684
+    },
+    "summary\\spearman_descriptive.csv": {
+      "sha256": "a6ebdea0d824ed0df9ff27e9d641e61d518d16504d2be6dda573b45b268c3733",
+      "size": 2034
+    },
+    "summary\\stage1_manifest.json": {
+      "sha256": "564701db52105e62f0d75f932e972f390985fc7831e99dab8c14e49fa40948ba",
+      "size": 43404
+    },
+    "summary\\stage1_runtime_evidence.json": {
+      "sha256": "ed99ffd93dcc7b31733edea57756626c4170f5b0a5834fc9825361aca88f1c2e",
+      "size": 107508
+    },
+    "summary\\supplementary_no_target_node_probabilities_airport_europe_to_airport_usa_seed0.npz": {
+      "sha256": "792799f40841e6fe1d0cb36cc9f6c5caabb1ea02db8dcbc7c0bfeed718afe30f",
+      "size": 25336
+    },
+    "summary\\supplementary_no_target_node_probabilities_airport_europe_to_airport_usa_seed1.npz": {
+      "sha256": "f340e25c6f190a39f22ad8ed70b9704c388dfb7c8c9c23a99a53e259858f9a6c",
+      "size": 25188
+    },
+    "summary\\supplementary_no_target_node_probabilities_airport_europe_to_airport_usa_seed2.npz": {
+      "sha256": "85a00aac79f7256272060a2906a5df29ec921887564e9a85983280f92036435f",
+      "size": 25246
+    },
+    "summary\\supplementary_no_target_node_probabilities_airport_usa_to_airport_europe_seed0.npz": {
+      "sha256": "3a6af26055ccbedda6b46ef13e9ec39c239facac831f6c6e805545f292d67efd",
+      "size": 23239
+    },
+    "summary\\supplementary_no_target_node_probabilities_airport_usa_to_airport_europe_seed1.npz": {
+      "sha256": "b1106ba209473ff80bf3b7461354ad34edb5cf89f75ce1a9134c7a795af19ad7",
+      "size": 23228
+    },
+    "summary\\supplementary_no_target_node_probabilities_airport_usa_to_airport_europe_seed2.npz": {
+      "sha256": "28c5ac64f04f0f1a03473e2723a5805ee73261779198ef93817ce94e4392c8c7",
+      "size": 23265
+    },
+    "summary\\supplementary_no_target_node_probabilities_twitch_es_to_twitch_de_seed0.npz": {
+      "sha256": "251fad5b31689bd311a38a736ab39c498d937c7c908baf2271d7210f642b9df0",
+      "size": 140004
+    },
+    "summary\\supplementary_no_target_node_probabilities_twitch_es_to_twitch_de_seed1.npz": {
+      "sha256": "e6c5f68a769d1175c64a66269f8750bb83f27f33f84424da05dafe85bc13d823",
+      "size": 141339
+    },
+    "summary\\supplementary_no_target_node_probabilities_twitch_es_to_twitch_de_seed2.npz": {
+      "sha256": "066c783c5f5d08c30d0e8dca9a4ef8efb63c3a703ec90e2438ca292ff46fd919",
+      "size": 140902
+    },
+    "summary\\supplementary_no_target_probability_manifest.json": {
+      "sha256": "9af03d028317b3aeba1e2c96888427edc6d37fbf4ca577b2e838f729cc0bcb54",
+      "size": 99478
+    },
+    "summary\\target_proxy_consistency.png": {
+      "sha256": "84f32c53621dba4791bbe49a86b81dec26c3a6c303a459bb5c440e9883742be5",
+      "size": 48133
+    },
+    "summary\\verification.json": {
+      "sha256": "71f81da5be1ab4a1632adb7ea2fa468aeaf1e9140d8b5f1f83a00ae29c699558",
+      "size": 23877
+    },
+    "summary\\verification_units.csv": {
+      "sha256": "30081b662151f621c574f4c6de5a51938a9ea60e03d869885a608bdac7b8db83",
+      "size": 2197
+    },
+    "summary\\实验分析.md": {
+      "sha256": "80b0409fd1c17876fb78b7dd4dba2a91f504506c9cfeeaeeb3faf24f756a275f",
+      "size": 7582
+    },
+    "summary\\实验结果.md": {
+      "sha256": "0dbc1ef3f7d9e2b140ad4a555c211d785f16a4e6aee7484252f90386396c98d3",
+      "size": 6021
+    },
+    "实验方案.md": {
+      "sha256": "143f8eb6cf8ae291e2e9c71145f2b2fd44eeb8d3019a080e7fb535f5460fa748",
+      "size": 2477
+    }
+  },
+  "external_files": {
+    "README.md": "f86e02b28dcaab60289508a8be27bda85c7d931e4b1a028c21169066ff1a41a4",
+    "实验记录\\47A_结构收益条件审计.md": "f6f220236a0a48a5cd7d7151a690b4e659d1173babfd56e2af36c2cd7dfe2a74"
+  }
+}

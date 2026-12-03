@@ -1,0 +1,887 @@
+{
+  "status": "completed_with_disclosed_protocol_deviations",
+  "verified_at": "2026-11-30T20:04:37.212592+08:00",
+  "coverage": "3 tasks x 3 seeds x 2 structures x 2 domains = 36",
+  "legacy_stage1_isolation_proven": false,
+  "legacy_target_labels_deserialized_by_loader": true,
+  "legacy_target_truth_use_in_metric_calculation_found": false,
+  "legacy_manifest_missing": true,
+  "legacy_files_unchanged": {
+    "audit.py": true,
+    "_first_check.py": true,
+    "_inspect.py": true,
+    "_test_figs.py": true,
+    "_write_manifest.py": true,
+    "实验方案.md": true,
+    "summary\\center_audit_airport_europe_to_airport_usa_seed0.npz": true,
+    "summary\\center_audit_airport_europe_to_airport_usa_seed1.npz": true,
+    "summary\\center_audit_airport_europe_to_airport_usa_seed2.npz": true,
+    "summary\\center_audit_airport_usa_to_airport_europe_seed0.npz": true,
+    "summary\\center_audit_airport_usa_to_airport_europe_seed1.npz": true,
+    "summary\\center_audit_airport_usa_to_airport_europe_seed2.npz": true,
+    "summary\\center_audit_twitch_es_to_twitch_de_seed0.npz": true,
+    "summary\\center_audit_twitch_es_to_twitch_de_seed1.npz": true,
+    "summary\\center_audit_twitch_es_to_twitch_de_seed2.npz": true,
+    "summary\\effect_context.csv": true,
+    "summary\\effect_context_descriptive.png": true,
+    "summary\\geometry_top5_vs_random5.png": true,
+    "summary\\no_target_metrics_seedwise.csv": true,
+    "summary\\prior_shift.csv": true,
+    "summary\\prior_shift_and_collapse.png": true,
+    "summary\\source_classwise.csv": true,
+    "summary\\source_purity_classwise.png": true,
+    "summary\\spearman_descriptive.csv": true,
+    "summary\\target_proxy_consistency.png": true
+  },
+  "new_stage1_target_labels_read": false,
+  "export_read_target_label_containers": true,
+  "export_is_separate_process": true,
+  "stage1_manifest_sha256": "564701db52105e62f0d75f932e972f390985fc7831e99dab8c14e49fa40948ba",
+  "stage2_started_at": "2026-11-30T20:04:33.569190+08:00",
+  "stage1_manifest_earlier_than_stage2": true,
+  "stage1_sha_unchanged_after_stage2": {
+    "no_target_metrics_seedwise.csv": true,
+    "source_classwise.csv": true,
+    "prior_shift.csv": true,
+    "effect_context.csv": true,
+    "spearman_descriptive.csv": true,
+    "center_audit_airport_usa_to_airport_europe_seed0.npz": true,
+    "center_audit_airport_usa_to_airport_europe_seed1.npz": true,
+    "center_audit_airport_usa_to_airport_europe_seed2.npz": true,
+    "center_audit_twitch_es_to_twitch_de_seed0.npz": true,
+    "center_audit_twitch_es_to_twitch_de_seed1.npz": true,
+    "center_audit_twitch_es_to_twitch_de_seed2.npz": true,
+    "center_audit_airport_europe_to_airport_usa_seed0.npz": true,
+    "center_audit_airport_europe_to_airport_usa_seed1.npz": true,
+    "center_audit_airport_europe_to_airport_usa_seed2.npz": true,
+    "geometry_top5_vs_random5.png": true,
+    "source_purity_classwise.png": true,
+    "target_proxy_consistency.png": true,
+    "prior_shift_and_collapse.png": true,
+    "effect_context_descriptive.png": true,
+    "stage1_runtime_evidence.json": true
+  },
+  "strict_five_unique_legal_nonself_members": true,
+  "center_counts_matched": true,
+  "member_files_exact_match": true,
+  "checkpoint_identity": "specified paths, epoch200 and current SHA; historical base SHA available only E45; E34/E35 temporal provenance limited",
+  "source_indices_match_all_three_protocols": true,
+  "softmax_checks": [
+    {
+      "task": "airport_usa_to_airport_europe",
+      "seed": 0,
+      "method": "no_structure",
+      "path": "E:\\知识图谱图的域迁移问题\\实验\\E43_低学习率跨数据复核\\airport_usa_to_airport_europe\\continue_baseline_seed0\\outputs.npz",
+      "sha256": "b6daafc0f3ceb90ba1abde0c9c298daf2ef1113e3d887d48f5df566faad1f0a4",
+      "softmax_max_error": 1.1920928955078125e-07,
+      "manual_sklearn_agree": true,
+      "confusion_matrix": [
+        [
+          32,
+          4,
+          10,
+          53
+        ],
+        [
+          4,
+          0,
+          11,
+          84
+        ],
+        [
+          0,
+          0,
+          6,
+          93
+        ],
+        [
+          0,
+          0,
+          2,
+          100
+        ]
+      ]
+    },
+    {
+      "task": "airport_usa_to_airport_europe",
+      "seed": 0,
+      "method": "top5",
+      "path": "E:\\知识图谱图的域迁移问题\\实验\\E43_低学习率跨数据复核\\airport_usa_to_airport_europe\\joint_top5_seed0\\outputs.npz",
+      "sha256": "b94c75ac7a67f6a8768452e5e0781332ecffe6c341e64afcdf9d7d81efd5bd06",
+      "softmax_max_error": 2.384185791015625e-07,
+      "manual_sklearn_agree": true,
+      "confusion_matrix": [
+        [
+          27,
+          44,
+          18,
+          10
+        ],
+        [
+          13,
+          36,
+          25,
+          25
+        ],
+        [
+          6,
+          10,
+          17,
+          66
+        ],
+        [
+          1,
+          4,
+          7,
+          90
+        ]
+      ]
+    },
+    {
+      "task": "airport_usa_to_airport_europe",
+      "seed": 0,
+      "method": "random5",
+      "path": "E:\\知识图谱图的域迁移问题\\实验\\E44_随机成员与平衡中心任务\\airport_usa_to_airport_europe\\joint_random5_seed0\\outputs.npz",
+      "sha256": "f677ed26169f939a7be42d4c9b566b576642e7701eb9efc57b096233d62895ed",
+      "softmax_max_error": 1.7881393432617188e-07,
+      "manual_sklearn_agree": true,
+      "confusion_matrix": [
+        [
+          9,
+          28,
+          44,
+          18
+        ],
+        [
+          2,
+          33,
+          32,
+          32
+        ],
+        [
+          0,
+          8,
+          20,
+          71
+        ],
+        [
+          0,
+          2,
+          8,
+          92
+        ]
+      ]
+    },
+    {
+      "task": "airport_usa_to_airport_europe",
+      "seed": 1,
+      "method": "no_structure",
+      "path": "E:\\知识图谱图的域迁移问题\\实验\\E43_低学习率跨数据复核\\airport_usa_to_airport_europe\\continue_baseline_seed1\\outputs.npz",
+      "sha256": "2e5db61098f5c35963eef68681f1db1b601739846e0abbca344e3470fa868797",
+      "softmax_max_error": 1.1920928955078125e-07,
+      "manual_sklearn_agree": true,
+      "confusion_matrix": [
+        [
+          30,
+          2,
+          12,
+          55
+        ],
+        [
+          4,
+          0,
+          11,
+          84
+        ],
+        [
+          0,
+          0,
+          8,
+          91
+        ],
+        [
+          0,
+          0,
+          6,
+          96
+        ]
+      ]
+    },
+    {
+      "task": "airport_usa_to_airport_europe",
+      "seed": 1,
+      "method": "top5",
+      "path": "E:\\知识图谱图的域迁移问题\\实验\\E43_低学习率跨数据复核\\airport_usa_to_airport_europe\\joint_top5_seed1\\outputs.npz",
+      "sha256": "82fc2db362fcdd5450033d8248cea2dc28fed2e36b0615d2fc47910aad366bda",
+      "softmax_max_error": 1.7881393432617188e-07,
+      "manual_sklearn_agree": true,
+      "confusion_matrix": [
+        [
+          44,
+          26,
+          18,
+          11
+        ],
+        [
+          23,
+          28,
+          23,
+          25
+        ],
+        [
+          8,
+          8,
+          18,
+          65
+        ],
+        [
+          8,
+          1,
+          8,
+          85
+        ]
+      ]
+    },
+    {
+      "task": "airport_usa_to_airport_europe",
+      "seed": 1,
+      "method": "random5",
+      "path": "E:\\知识图谱图的域迁移问题\\实验\\E44_随机成员与平衡中心任务\\airport_usa_to_airport_europe\\joint_random5_seed1\\outputs.npz",
+      "sha256": "22aa828c5bc9c7696403acb3e8c26d07309ea5cdfa4001ce43050d8578df9fe3",
+      "softmax_max_error": 1.7881393432617188e-07,
+      "manual_sklearn_agree": true,
+      "confusion_matrix": [
+        [
+          25,
+          44,
+          16,
+          14
+        ],
+        [
+          8,
+          35,
+          23,
+          33
+        ],
+        [
+          1,
+          12,
+          13,
+          73
+        ],
+        [
+          1,
+          2,
+          5,
+          94
+        ]
+      ]
+    },
+    {
+      "task": "airport_usa_to_airport_europe",
+      "seed": 2,
+      "method": "no_structure",
+      "path": "E:\\知识图谱图的域迁移问题\\实验\\E43_低学习率跨数据复核\\airport_usa_to_airport_europe\\continue_baseline_seed2\\outputs.npz",
+      "sha256": "44b5dfcf88343df0609776252a9da84744d3246b749dcd5eb8c3e8286a2dbfbf",
+      "softmax_max_error": 1.1920928955078125e-07,
+      "manual_sklearn_agree": true,
+      "confusion_matrix": [
+        [
+          23,
+          2,
+          14,
+          60
+        ],
+        [
+          2,
+          1,
+          12,
+          84
+        ],
+        [
+          0,
+          0,
+          7,
+          92
+        ],
+        [
+          0,
+          0,
+          5,
+          97
+        ]
+      ]
+    },
+    {
+      "task": "airport_usa_to_airport_europe",
+      "seed": 2,
+      "method": "top5",
+      "path": "E:\\知识图谱图的域迁移问题\\实验\\E43_低学习率跨数据复核\\airport_usa_to_airport_europe\\joint_top5_seed2\\outputs.npz",
+      "sha256": "5ba0c7308984799a3b82b23b38aff1ff07c8726f313e3b12eac4e292afe59a8d",
+      "softmax_max_error": 1.1920928955078125e-07,
+      "manual_sklearn_agree": true,
+      "confusion_matrix": [
+        [
+          23,
+          50,
+          17,
+          9
+        ],
+        [
+          13,
+          38,
+          24,
+          24
+        ],
+        [
+          6,
+          10,
+          20,
+          63
+        ],
+        [
+          5,
+          4,
+          8,
+          85
+        ]
+      ]
+    },
+    {
+      "task": "airport_usa_to_airport_europe",
+      "seed": 2,
+      "method": "random5",
+      "path": "E:\\知识图谱图的域迁移问题\\实验\\E44_随机成员与平衡中心任务\\airport_usa_to_airport_europe\\joint_random5_seed2\\outputs.npz",
+      "sha256": "3fea0c2aa0d528aaedcb96c27842d299568c18dd89d1ab4eb2c1967bbc415124",
+      "softmax_max_error": 1.7881393432617188e-07,
+      "manual_sklearn_agree": true,
+      "confusion_matrix": [
+        [
+          6,
+          24,
+          55,
+          14
+        ],
+        [
+          3,
+          32,
+          33,
+          31
+        ],
+        [
+          0,
+          7,
+          23,
+          69
+        ],
+        [
+          0,
+          2,
+          11,
+          89
+        ]
+      ]
+    },
+    {
+      "task": "twitch_es_to_twitch_de",
+      "seed": 0,
+      "method": "no_structure",
+      "path": "E:\\知识图谱图的域迁移问题\\实验\\E43_低学习率跨数据复核\\twitch_es_to_twitch_de\\continue_baseline_seed0\\outputs.npz",
+      "sha256": "d829fa1fc5d1f6b5f05304fc23efeb71f552d0af20b323c5592e9030e30e2658",
+      "softmax_max_error": 1.1920928955078125e-07,
+      "manual_sklearn_agree": true,
+      "confusion_matrix": [
+        [
+          2904,
+          852
+        ],
+        [
+          3275,
+          2467
+        ]
+      ]
+    },
+    {
+      "task": "twitch_es_to_twitch_de",
+      "seed": 0,
+      "method": "top5",
+      "path": "E:\\知识图谱图的域迁移问题\\实验\\E43_低学习率跨数据复核\\twitch_es_to_twitch_de\\joint_top5_seed0\\outputs.npz",
+      "sha256": "2adb748f346ad13cea6c11cd44188a0752b05efe840ee8108ce66e72059dd009",
+      "softmax_max_error": 1.1920928955078125e-07,
+      "manual_sklearn_agree": true,
+      "confusion_matrix": [
+        [
+          3726,
+          30
+        ],
+        [
+          5418,
+          324
+        ]
+      ]
+    },
+    {
+      "task": "twitch_es_to_twitch_de",
+      "seed": 0,
+      "method": "random5",
+      "path": "E:\\知识图谱图的域迁移问题\\实验\\E44_随机成员与平衡中心任务\\twitch_es_to_twitch_de\\joint_random5_seed0\\outputs.npz",
+      "sha256": "bd8c401732484472c777d966ac4345a4373046dc5d5154c5a9e0c2b25d2fb2d0",
+      "softmax_max_error": 1.1920928955078125e-07,
+      "manual_sklearn_agree": true,
+      "confusion_matrix": [
+        [
+          3718,
+          38
+        ],
+        [
+          5396,
+          346
+        ]
+      ]
+    },
+    {
+      "task": "twitch_es_to_twitch_de",
+      "seed": 1,
+      "method": "no_structure",
+      "path": "E:\\知识图谱图的域迁移问题\\实验\\E43_低学习率跨数据复核\\twitch_es_to_twitch_de\\continue_baseline_seed1\\outputs.npz",
+      "sha256": "f6b13686f63be91722ccdb1ba81c595dd174e7e3da9889281192e0e2c54df17e",
+      "softmax_max_error": 1.1920928955078125e-07,
+      "manual_sklearn_agree": true,
+      "confusion_matrix": [
+        [
+          2790,
+          966
+        ],
+        [
+          3098,
+          2644
+        ]
+      ]
+    },
+    {
+      "task": "twitch_es_to_twitch_de",
+      "seed": 1,
+      "method": "top5",
+      "path": "E:\\知识图谱图的域迁移问题\\实验\\E43_低学习率跨数据复核\\twitch_es_to_twitch_de\\joint_top5_seed1\\outputs.npz",
+      "sha256": "547fc7df492992fcccb6eacb7c1ecd6c5ca5995eaec4aefcb06dbe0b866cdc07",
+      "softmax_max_error": 1.1920928955078125e-07,
+      "manual_sklearn_agree": true,
+      "confusion_matrix": [
+        [
+          3674,
+          82
+        ],
+        [
+          5162,
+          580
+        ]
+      ]
+    },
+    {
+      "task": "twitch_es_to_twitch_de",
+      "seed": 1,
+      "method": "random5",
+      "path": "E:\\知识图谱图的域迁移问题\\实验\\E44_随机成员与平衡中心任务\\twitch_es_to_twitch_de\\joint_random5_seed1\\outputs.npz",
+      "sha256": "13af910c36d9dd2461cdda7f229b5e157ae9d92c00bcb6d1d28285103ef6e510",
+      "softmax_max_error": 1.1920928955078125e-07,
+      "manual_sklearn_agree": true,
+      "confusion_matrix": [
+        [
+          3730,
+          26
+        ],
+        [
+          5461,
+          281
+        ]
+      ]
+    },
+    {
+      "task": "twitch_es_to_twitch_de",
+      "seed": 2,
+      "method": "no_structure",
+      "path": "E:\\知识图谱图的域迁移问题\\实验\\E43_低学习率跨数据复核\\twitch_es_to_twitch_de\\continue_baseline_seed2\\outputs.npz",
+      "sha256": "dd169a4e128a9f59ece5e2e0920ef660f09e99dd6844875912e84ffcf6d2ee21",
+      "softmax_max_error": 1.1920928955078125e-07,
+      "manual_sklearn_agree": true,
+      "confusion_matrix": [
+        [
+          2918,
+          838
+        ],
+        [
+          3313,
+          2429
+        ]
+      ]
+    },
+    {
+      "task": "twitch_es_to_twitch_de",
+      "seed": 2,
+      "method": "top5",
+      "path": "E:\\知识图谱图的域迁移问题\\实验\\E43_低学习率跨数据复核\\twitch_es_to_twitch_de\\joint_top5_seed2\\outputs.npz",
+      "sha256": "5cec2c3937b675fd213cb6778f85c414ccde2124cd93d7bc5068e2133bc9ab47",
+      "softmax_max_error": 1.1920928955078125e-07,
+      "manual_sklearn_agree": true,
+      "confusion_matrix": [
+        [
+          3683,
+          73
+        ],
+        [
+          5180,
+          562
+        ]
+      ]
+    },
+    {
+      "task": "twitch_es_to_twitch_de",
+      "seed": 2,
+      "method": "random5",
+      "path": "E:\\知识图谱图的域迁移问题\\实验\\E44_随机成员与平衡中心任务\\twitch_es_to_twitch_de\\joint_random5_seed2\\outputs.npz",
+      "sha256": "eb08ed630513ab41a2d8522ba51719d20e55c244d08cfef04c7326a7bf341ce4",
+      "softmax_max_error": 1.1920928955078125e-07,
+      "manual_sklearn_agree": true,
+      "confusion_matrix": [
+        [
+          3727,
+          29
+        ],
+        [
+          5425,
+          317
+        ]
+      ]
+    },
+    {
+      "task": "airport_europe_to_airport_usa",
+      "seed": 0,
+      "method": "no_structure",
+      "path": "E:\\知识图谱图的域迁移问题\\实验\\E45_Airport反向成员选择复核\\airport_europe_to_airport_usa\\base_seed0\\outputs.npz",
+      "sha256": "767437ed170e7f653174c677e245c6edaecf573dec152898396e11eade4fb5a1",
+      "softmax_max_error": 1.1920928955078125e-07,
+      "manual_sklearn_agree": true,
+      "confusion_matrix": [
+        [
+          1,
+          0,
+          0,
+          296
+        ],
+        [
+          4,
+          0,
+          0,
+          293
+        ],
+        [
+          3,
+          0,
+          0,
+          294
+        ],
+        [
+          10,
+          0,
+          0,
+          289
+        ]
+      ]
+    },
+    {
+      "task": "airport_europe_to_airport_usa",
+      "seed": 0,
+      "method": "top5",
+      "path": "E:\\知识图谱图的域迁移问题\\实验\\E45_Airport反向成员选择复核\\airport_europe_to_airport_usa\\joint_top5_seed0\\outputs.npz",
+      "sha256": "3b8ee227fbe560ffc82ff8c368ac181577cdc8e0b4e66db18357a3f6a2888e0f",
+      "softmax_max_error": 1.1920928955078125e-07,
+      "manual_sklearn_agree": true,
+      "confusion_matrix": [
+        [
+          5,
+          16,
+          15,
+          261
+        ],
+        [
+          0,
+          5,
+          11,
+          281
+        ],
+        [
+          0,
+          0,
+          3,
+          294
+        ],
+        [
+          0,
+          1,
+          0,
+          298
+        ]
+      ]
+    },
+    {
+      "task": "airport_europe_to_airport_usa",
+      "seed": 0,
+      "method": "random5",
+      "path": "E:\\知识图谱图的域迁移问题\\实验\\E45_Airport反向成员选择复核\\airport_europe_to_airport_usa\\joint_random5_seed0\\outputs.npz",
+      "sha256": "defebe8a9862d95bd24ff08f6611a50f23cc2e63cc71b5e6a132ffd2e050e7e7",
+      "softmax_max_error": 1.1920928955078125e-07,
+      "manual_sklearn_agree": true,
+      "confusion_matrix": [
+        [
+          2,
+          14,
+          7,
+          274
+        ],
+        [
+          0,
+          4,
+          7,
+          286
+        ],
+        [
+          0,
+          0,
+          3,
+          294
+        ],
+        [
+          0,
+          1,
+          0,
+          298
+        ]
+      ]
+    },
+    {
+      "task": "airport_europe_to_airport_usa",
+      "seed": 1,
+      "method": "no_structure",
+      "path": "E:\\知识图谱图的域迁移问题\\实验\\E45_Airport反向成员选择复核\\airport_europe_to_airport_usa\\base_seed1\\outputs.npz",
+      "sha256": "dd743e6ae08f1478fb5223cbf686f0f58d01c5fd69612d2fb3b4e19e571ac0c5",
+      "softmax_max_error": 1.1920928955078125e-07,
+      "manual_sklearn_agree": true,
+      "confusion_matrix": [
+        [
+          1,
+          0,
+          0,
+          296
+        ],
+        [
+          4,
+          0,
+          0,
+          293
+        ],
+        [
+          2,
+          0,
+          0,
+          295
+        ],
+        [
+          9,
+          0,
+          0,
+          290
+        ]
+      ]
+    },
+    {
+      "task": "airport_europe_to_airport_usa",
+      "seed": 1,
+      "method": "top5",
+      "path": "E:\\知识图谱图的域迁移问题\\实验\\E45_Airport反向成员选择复核\\airport_europe_to_airport_usa\\joint_top5_seed1\\outputs.npz",
+      "sha256": "485ec013b65e5a95362dca91e44ad443d129208eec9db06c639d3964f5f972e8",
+      "softmax_max_error": 1.1920928955078125e-07,
+      "manual_sklearn_agree": true,
+      "confusion_matrix": [
+        [
+          5,
+          18,
+          13,
+          261
+        ],
+        [
+          0,
+          5,
+          11,
+          281
+        ],
+        [
+          0,
+          0,
+          3,
+          294
+        ],
+        [
+          0,
+          1,
+          0,
+          298
+        ]
+      ]
+    },
+    {
+      "task": "airport_europe_to_airport_usa",
+      "seed": 1,
+      "method": "random5",
+      "path": "E:\\知识图谱图的域迁移问题\\实验\\E45_Airport反向成员选择复核\\airport_europe_to_airport_usa\\joint_random5_seed1\\outputs.npz",
+      "sha256": "3354d9f3e84d0f9603349ec9223d5e401d80b69178559c05319f3994a5ace7e9",
+      "softmax_max_error": 1.1920928955078125e-07,
+      "manual_sklearn_agree": true,
+      "confusion_matrix": [
+        [
+          1,
+          9,
+          6,
+          281
+        ],
+        [
+          0,
+          6,
+          5,
+          286
+        ],
+        [
+          0,
+          0,
+          3,
+          294
+        ],
+        [
+          0,
+          1,
+          0,
+          298
+        ]
+      ]
+    },
+    {
+      "task": "airport_europe_to_airport_usa",
+      "seed": 2,
+      "method": "no_structure",
+      "path": "E:\\知识图谱图的域迁移问题\\实验\\E45_Airport反向成员选择复核\\airport_europe_to_airport_usa\\base_seed2\\outputs.npz",
+      "sha256": "c2c7f8fe23665ea6078c31097aac1dd4b097e043d986535faf4431069fd60778",
+      "softmax_max_error": 1.1920928955078125e-07,
+      "manual_sklearn_agree": true,
+      "confusion_matrix": [
+        [
+          1,
+          0,
+          0,
+          296
+        ],
+        [
+          4,
+          0,
+          0,
+          293
+        ],
+        [
+          2,
+          0,
+          0,
+          295
+        ],
+        [
+          10,
+          0,
+          0,
+          289
+        ]
+      ]
+    },
+    {
+      "task": "airport_europe_to_airport_usa",
+      "seed": 2,
+      "method": "top5",
+      "path": "E:\\知识图谱图的域迁移问题\\实验\\E45_Airport反向成员选择复核\\airport_europe_to_airport_usa\\joint_top5_seed2\\outputs.npz",
+      "sha256": "3f7aab588e6b832a644611859b9c268eb1460653392ee9e0981bbd931b870cba",
+      "softmax_max_error": 1.1920928955078125e-07,
+      "manual_sklearn_agree": true,
+      "confusion_matrix": [
+        [
+          3,
+          15,
+          15,
+          264
+        ],
+        [
+          0,
+          5,
+          11,
+          281
+        ],
+        [
+          0,
+          0,
+          3,
+          294
+        ],
+        [
+          0,
+          1,
+          0,
+          298
+        ]
+      ]
+    },
+    {
+      "task": "airport_europe_to_airport_usa",
+      "seed": 2,
+      "method": "random5",
+      "path": "E:\\知识图谱图的域迁移问题\\实验\\E45_Airport反向成员选择复核\\airport_europe_to_airport_usa\\joint_random5_seed2\\outputs.npz",
+      "sha256": "f6a04a0527ad0a9e1ce36f540afb9f6e4a881cd6b0148f0d3f59c34e5c70e7cd",
+      "softmax_max_error": 1.1920928955078125e-07,
+      "manual_sklearn_agree": true,
+      "confusion_matrix": [
+        [
+          1,
+          9,
+          2,
+          285
+        ],
+        [
+          0,
+          4,
+          4,
+          289
+        ],
+        [
+          0,
+          0,
+          1,
+          296
+        ],
+        [
+          0,
+          1,
+          0,
+          298
+        ]
+      ]
+    }
+  ],
+  "all_center_metrics_finite": true,
+  "new_training_steps": 0,
+  "new_checkpoints": 0,
+  "target_truth_used_for_selection": false,
+  "training_rng_paired": {
+    "airport_usa_to_airport_europe": false,
+    "twitch_es_to_twitch_de": false,
+    "airport_europe_to_airport_usa": true
+  },
+  "definitions_corrected": [
+    "source prototype: mean raw shared embedding, then normalize; legacy averaged normalized embeddings"
+  ],
+  "stage1_probability_evidence": "stage1_runtime_evidence.json",
+  "n9_correlations": "descriptive; tasks confounded; not significance or causality",
+  "historical_endpoint_metrics_independently_recomputed": true
+}

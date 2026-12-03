@@ -1,0 +1,1650 @@
+{
+  "status": "complete",
+  "completed_at": "2026-12-01T10:48:31.096589+08:00",
+  "trained_units": 60,
+  "expected_units": 60,
+  "epochs_per_unit": 50,
+  "all_probabilities_finite_and_normalized": true,
+  "manual_sklearn_metrics_agree": true,
+  "trained_predictions_sealed_before_target_truth": true,
+  "training_manifest_sha256": "f0507f5df12dd886aa97e2aaaefa9147f9c59bdc6197f15afdb003891f6f773a",
+  "training_completed_at": "2026-12-01T03:54:31.588724+08:00",
+  "target_truth_used_for_selection": false,
+  "member_counts_and_accepted_centers_matched": true,
+  "actual_H_group_counts_matched": true,
+  "all_members_legal_unique_nonself": true,
+  "prepared_artifacts_sha_unchanged": true,
+  "shared_backbone_source_indices_anchors_and_initial_extra_modules_match": true,
+  "edge_node_parameter_counts_match": true,
+  "checks": [
+    {
+      "task": "airport_usa_to_airport_europe",
+      "seed": 0,
+      "variant": "baseline",
+      "softmax_max_sum_error": 1.1920928955078125e-07,
+      "manual_sklearn_match": true,
+      "checkpoint_replay_max_error": 0.0,
+      "confusion_matrix": [
+        [
+          31,
+          4,
+          8,
+          56
+        ],
+        [
+          4,
+          0,
+          10,
+          85
+        ],
+        [
+          0,
+          0,
+          4,
+          95
+        ],
+        [
+          0,
+          0,
+          2,
+          100
+        ]
+      ],
+      "checkpoint_sha256": "f6028b0bcc2ed60834879ebf289290a24bf61c18c3e3bf91813ba446ba897b80"
+    },
+    {
+      "task": "airport_usa_to_airport_europe",
+      "seed": 0,
+      "variant": "binary",
+      "softmax_max_sum_error": 1.7881393432617188e-07,
+      "manual_sklearn_match": true,
+      "checkpoint_replay_max_error": 0.0,
+      "confusion_matrix": [
+        [
+          15,
+          40,
+          26,
+          18
+        ],
+        [
+          5,
+          39,
+          23,
+          32
+        ],
+        [
+          0,
+          12,
+          15,
+          72
+        ],
+        [
+          0,
+          3,
+          6,
+          93
+        ]
+      ],
+      "checkpoint_sha256": "570c858466ec5a55736f85238b8e3c0b9f6b6c6592f834e06f2cd32ffbc09d8b"
+    },
+    {
+      "task": "airport_usa_to_airport_europe",
+      "seed": 0,
+      "variant": "top5_linear",
+      "softmax_max_sum_error": 1.1920928955078125e-07,
+      "manual_sklearn_match": true,
+      "checkpoint_replay_max_error": 0.0,
+      "confusion_matrix": [
+        [
+          16,
+          42,
+          28,
+          13
+        ],
+        [
+          7,
+          38,
+          25,
+          29
+        ],
+        [
+          1,
+          11,
+          20,
+          67
+        ],
+        [
+          1,
+          3,
+          7,
+          91
+        ]
+      ],
+      "checkpoint_sha256": "a41475c0220d54f83435be99b6c88429bd946715c4bd3f7a5d41ba11851e7860"
+    },
+    {
+      "task": "airport_usa_to_airport_europe",
+      "seed": 0,
+      "variant": "rule_linear",
+      "softmax_max_sum_error": 1.1920928955078125e-07,
+      "manual_sklearn_match": true,
+      "checkpoint_replay_max_error": 0.0,
+      "confusion_matrix": [
+        [
+          15,
+          50,
+          17,
+          17
+        ],
+        [
+          6,
+          39,
+          22,
+          32
+        ],
+        [
+          0,
+          14,
+          12,
+          73
+        ],
+        [
+          0,
+          3,
+          5,
+          94
+        ]
+      ],
+      "checkpoint_sha256": "c8b670578bde99c2732cf3de9b062b82e3fb1c035e5c10b44ccd56bc49d836bb"
+    },
+    {
+      "task": "airport_usa_to_airport_europe",
+      "seed": 0,
+      "variant": "top5_edge",
+      "softmax_max_sum_error": 2.384185791015625e-07,
+      "manual_sklearn_match": true,
+      "checkpoint_replay_max_error": 0.0,
+      "confusion_matrix": [
+        [
+          49,
+          29,
+          16,
+          5
+        ],
+        [
+          25,
+          26,
+          24,
+          24
+        ],
+        [
+          9,
+          7,
+          20,
+          63
+        ],
+        [
+          7,
+          2,
+          8,
+          85
+        ]
+      ],
+      "checkpoint_sha256": "54a1a9b8327b2f1c29df75f99263994cb31a0f81add11b57ae84e117a3eabead"
+    },
+    {
+      "task": "airport_usa_to_airport_europe",
+      "seed": 0,
+      "variant": "rule_edge",
+      "softmax_max_sum_error": 1.1920928955078125e-07,
+      "manual_sklearn_match": true,
+      "checkpoint_replay_max_error": 0.0,
+      "confusion_matrix": [
+        [
+          35,
+          37,
+          16,
+          11
+        ],
+        [
+          12,
+          33,
+          23,
+          31
+        ],
+        [
+          5,
+          9,
+          17,
+          68
+        ],
+        [
+          1,
+          2,
+          6,
+          93
+        ]
+      ],
+      "checkpoint_sha256": "83c27e64d0a80f5fdf131f6fe2b4196bc1289a1ac5877564e74afc712ea3cecb"
+    },
+    {
+      "task": "airport_usa_to_airport_europe",
+      "seed": 0,
+      "variant": "random5_linear",
+      "softmax_max_sum_error": 2.384185791015625e-07,
+      "manual_sklearn_match": true,
+      "checkpoint_replay_max_error": 0.0,
+      "confusion_matrix": [
+        [
+          6,
+          46,
+          31,
+          16
+        ],
+        [
+          2,
+          39,
+          25,
+          33
+        ],
+        [
+          0,
+          8,
+          16,
+          75
+        ],
+        [
+          0,
+          3,
+          4,
+          95
+        ]
+      ],
+      "checkpoint_sha256": "c6eb1975f4a3d27ed6f88bab9d7443a0fc384ed5305127d7266c7af72523c3d9"
+    },
+    {
+      "task": "airport_usa_to_airport_europe",
+      "seed": 0,
+      "variant": "matched_linear",
+      "softmax_max_sum_error": 1.7881393432617188e-07,
+      "manual_sklearn_match": true,
+      "checkpoint_replay_max_error": 0.0,
+      "confusion_matrix": [
+        [
+          11,
+          35,
+          38,
+          15
+        ],
+        [
+          4,
+          36,
+          27,
+          32
+        ],
+        [
+          2,
+          9,
+          21,
+          67
+        ],
+        [
+          0,
+          2,
+          6,
+          94
+        ]
+      ],
+      "checkpoint_sha256": "88664b0b6ebb70ca675ea7def0a71c4f2010abba46cacb753bf697cec33e2af0"
+    },
+    {
+      "task": "airport_usa_to_airport_europe",
+      "seed": 0,
+      "variant": "matched_edge",
+      "softmax_max_sum_error": 2.384185791015625e-07,
+      "manual_sklearn_match": true,
+      "checkpoint_replay_max_error": 0.0,
+      "confusion_matrix": [
+        [
+          36,
+          28,
+          27,
+          8
+        ],
+        [
+          18,
+          27,
+          27,
+          27
+        ],
+        [
+          6,
+          8,
+          21,
+          64
+        ],
+        [
+          3,
+          2,
+          6,
+          91
+        ]
+      ],
+      "checkpoint_sha256": "c76c9bb67a29c9c75e75dc429f2f84f86b3064b979e92e0831b3032f1fe2dfc9"
+    },
+    {
+      "task": "airport_usa_to_airport_europe",
+      "seed": 0,
+      "variant": "top5_node",
+      "softmax_max_sum_error": 1.1920928955078125e-07,
+      "manual_sklearn_match": true,
+      "checkpoint_replay_max_error": 0.0,
+      "confusion_matrix": [
+        [
+          27,
+          35,
+          24,
+          13
+        ],
+        [
+          7,
+          35,
+          27,
+          30
+        ],
+        [
+          2,
+          10,
+          20,
+          67
+        ],
+        [
+          1,
+          2,
+          7,
+          92
+        ]
+      ],
+      "checkpoint_sha256": "f3a108b076b6aaeaa489abaacfa2a3d79d62016b2f5ef9a545b294af210f9770"
+    },
+    {
+      "task": "airport_usa_to_airport_europe",
+      "seed": 1,
+      "variant": "baseline",
+      "softmax_max_sum_error": 1.1920928955078125e-07,
+      "manual_sklearn_match": true,
+      "checkpoint_replay_max_error": 0.0,
+      "confusion_matrix": [
+        [
+          28,
+          2,
+          13,
+          56
+        ],
+        [
+          4,
+          0,
+          12,
+          83
+        ],
+        [
+          0,
+          0,
+          9,
+          90
+        ],
+        [
+          0,
+          0,
+          6,
+          96
+        ]
+      ],
+      "checkpoint_sha256": "6bcc7207c0b51e49a86b1655e6837123ded9bb66103fe1405a8c6e69c689d96f"
+    },
+    {
+      "task": "airport_usa_to_airport_europe",
+      "seed": 1,
+      "variant": "binary",
+      "softmax_max_sum_error": 1.7881393432617188e-07,
+      "manual_sklearn_match": true,
+      "checkpoint_replay_max_error": 0.0,
+      "confusion_matrix": [
+        [
+          28,
+          24,
+          25,
+          22
+        ],
+        [
+          10,
+          30,
+          24,
+          35
+        ],
+        [
+          2,
+          8,
+          14,
+          75
+        ],
+        [
+          1,
+          2,
+          5,
+          94
+        ]
+      ],
+      "checkpoint_sha256": "f2ab3f605826717b4def9261fc400d21ce5586ded2ed30e1f3ac40314e4458eb"
+    },
+    {
+      "task": "airport_usa_to_airport_europe",
+      "seed": 1,
+      "variant": "top5_linear",
+      "softmax_max_sum_error": 1.7881393432617188e-07,
+      "manual_sklearn_match": true,
+      "checkpoint_replay_max_error": 0.0,
+      "confusion_matrix": [
+        [
+          35,
+          34,
+          18,
+          12
+        ],
+        [
+          17,
+          35,
+          23,
+          24
+        ],
+        [
+          6,
+          9,
+          20,
+          64
+        ],
+        [
+          6,
+          2,
+          7,
+          87
+        ]
+      ],
+      "checkpoint_sha256": "4c7ae173c5de7ecaa7c4fa3fbbd6777a422c9672cb884d08d986b50078899c6f"
+    },
+    {
+      "task": "airport_usa_to_airport_europe",
+      "seed": 1,
+      "variant": "rule_linear",
+      "softmax_max_sum_error": 2.384185791015625e-07,
+      "manual_sklearn_match": true,
+      "checkpoint_replay_max_error": 0.0,
+      "confusion_matrix": [
+        [
+          45,
+          28,
+          15,
+          11
+        ],
+        [
+          23,
+          30,
+          21,
+          25
+        ],
+        [
+          9,
+          9,
+          16,
+          65
+        ],
+        [
+          8,
+          2,
+          7,
+          85
+        ]
+      ],
+      "checkpoint_sha256": "823dd27205a82b411b1bb737275aa02cc96fb3fbc56defd1abc4bac0a87d7a1c"
+    },
+    {
+      "task": "airport_usa_to_airport_europe",
+      "seed": 1,
+      "variant": "top5_edge",
+      "softmax_max_sum_error": 1.7881393432617188e-07,
+      "manual_sklearn_match": true,
+      "checkpoint_replay_max_error": 0.0,
+      "confusion_matrix": [
+        [
+          44,
+          30,
+          14,
+          11
+        ],
+        [
+          21,
+          30,
+          23,
+          25
+        ],
+        [
+          8,
+          9,
+          18,
+          64
+        ],
+        [
+          6,
+          2,
+          7,
+          87
+        ]
+      ],
+      "checkpoint_sha256": "892e2c08f103b67ac20b93812e823093d9a573331668c93a6a0c4f9ce09d61e6"
+    },
+    {
+      "task": "airport_usa_to_airport_europe",
+      "seed": 1,
+      "variant": "rule_edge",
+      "softmax_max_sum_error": 1.1920928955078125e-07,
+      "manual_sklearn_match": true,
+      "checkpoint_replay_max_error": 0.0,
+      "confusion_matrix": [
+        [
+          47,
+          28,
+          12,
+          12
+        ],
+        [
+          21,
+          28,
+          21,
+          29
+        ],
+        [
+          8,
+          8,
+          15,
+          68
+        ],
+        [
+          4,
+          2,
+          5,
+          91
+        ]
+      ],
+      "checkpoint_sha256": "0eafb71673c9ac2d52756af8776b132fb36cbcab758add9716761dbf736f713e"
+    },
+    {
+      "task": "airport_usa_to_airport_europe",
+      "seed": 1,
+      "variant": "random5_linear",
+      "softmax_max_sum_error": 1.1920928955078125e-07,
+      "manual_sklearn_match": true,
+      "checkpoint_replay_max_error": 0.0,
+      "confusion_matrix": [
+        [
+          9,
+          55,
+          23,
+          12
+        ],
+        [
+          1,
+          43,
+          24,
+          31
+        ],
+        [
+          0,
+          18,
+          10,
+          71
+        ],
+        [
+          0,
+          2,
+          5,
+          95
+        ]
+      ],
+      "checkpoint_sha256": "a3994c1bfff405e118ecb1946402107ff0a3d3a240c1a6c6a988be05d328843e"
+    },
+    {
+      "task": "airport_usa_to_airport_europe",
+      "seed": 1,
+      "variant": "matched_linear",
+      "softmax_max_sum_error": 1.7881393432617188e-07,
+      "manual_sklearn_match": true,
+      "checkpoint_replay_max_error": 0.0,
+      "confusion_matrix": [
+        [
+          12,
+          35,
+          32,
+          20
+        ],
+        [
+          6,
+          30,
+          26,
+          37
+        ],
+        [
+          1,
+          11,
+          13,
+          74
+        ],
+        [
+          0,
+          2,
+          4,
+          96
+        ]
+      ],
+      "checkpoint_sha256": "497d8ee9fcb1fca684850823744c4d73a20a643918c57bbf3e04ed9ba7cb9476"
+    },
+    {
+      "task": "airport_usa_to_airport_europe",
+      "seed": 1,
+      "variant": "matched_edge",
+      "softmax_max_sum_error": 1.1920928955078125e-07,
+      "manual_sklearn_match": true,
+      "checkpoint_replay_max_error": 0.0,
+      "confusion_matrix": [
+        [
+          43,
+          35,
+          13,
+          8
+        ],
+        [
+          18,
+          36,
+          19,
+          26
+        ],
+        [
+          7,
+          10,
+          12,
+          70
+        ],
+        [
+          4,
+          2,
+          5,
+          91
+        ]
+      ],
+      "checkpoint_sha256": "598c33ad8a8ce54f3a679f7db8237d54d578384e3f9155d4bb55fab77bdefb93"
+    },
+    {
+      "task": "airport_usa_to_airport_europe",
+      "seed": 1,
+      "variant": "top5_node",
+      "softmax_max_sum_error": 1.1920928955078125e-07,
+      "manual_sklearn_match": true,
+      "checkpoint_replay_max_error": 0.0,
+      "confusion_matrix": [
+        [
+          33,
+          19,
+          29,
+          18
+        ],
+        [
+          10,
+          27,
+          27,
+          35
+        ],
+        [
+          5,
+          7,
+          20,
+          67
+        ],
+        [
+          3,
+          1,
+          8,
+          90
+        ]
+      ],
+      "checkpoint_sha256": "16a3c3464c72915eb43709ecff456bc9293da9c36635311fa340e0db47f1c642"
+    },
+    {
+      "task": "airport_usa_to_airport_europe",
+      "seed": 2,
+      "variant": "baseline",
+      "softmax_max_sum_error": 1.1920928955078125e-07,
+      "manual_sklearn_match": true,
+      "checkpoint_replay_max_error": 0.0,
+      "confusion_matrix": [
+        [
+          29,
+          1,
+          13,
+          56
+        ],
+        [
+          4,
+          0,
+          12,
+          83
+        ],
+        [
+          0,
+          0,
+          8,
+          91
+        ],
+        [
+          0,
+          0,
+          5,
+          97
+        ]
+      ],
+      "checkpoint_sha256": "488842a5135ccfd5844ee23d8e0ae3042a316a2691c2c031b8f83f576f748b63"
+    },
+    {
+      "task": "airport_usa_to_airport_europe",
+      "seed": 2,
+      "variant": "binary",
+      "softmax_max_sum_error": 2.384185791015625e-07,
+      "manual_sklearn_match": true,
+      "checkpoint_replay_max_error": 0.0,
+      "confusion_matrix": [
+        [
+          7,
+          34,
+          36,
+          22
+        ],
+        [
+          4,
+          36,
+          25,
+          34
+        ],
+        [
+          1,
+          8,
+          17,
+          73
+        ],
+        [
+          0,
+          2,
+          5,
+          95
+        ]
+      ],
+      "checkpoint_sha256": "2e45e4a84adf9db14d7b9f1b5e2e25731600d4cf9856e3d90b8d16a4cc77e880"
+    },
+    {
+      "task": "airport_usa_to_airport_europe",
+      "seed": 2,
+      "variant": "top5_linear",
+      "softmax_max_sum_error": 1.7881393432617188e-07,
+      "manual_sklearn_match": true,
+      "checkpoint_replay_max_error": 0.0,
+      "confusion_matrix": [
+        [
+          12,
+          52,
+          22,
+          13
+        ],
+        [
+          6,
+          44,
+          23,
+          26
+        ],
+        [
+          3,
+          12,
+          18,
+          66
+        ],
+        [
+          0,
+          3,
+          6,
+          93
+        ]
+      ],
+      "checkpoint_sha256": "dc06eff00b72d5dedf56fb79fa1d94715437281b835f1d68b52033377d243355"
+    },
+    {
+      "task": "airport_usa_to_airport_europe",
+      "seed": 2,
+      "variant": "rule_linear",
+      "softmax_max_sum_error": 1.7881393432617188e-07,
+      "manual_sklearn_match": true,
+      "checkpoint_replay_max_error": 0.0,
+      "confusion_matrix": [
+        [
+          13,
+          46,
+          20,
+          20
+        ],
+        [
+          5,
+          40,
+          22,
+          32
+        ],
+        [
+          1,
+          10,
+          15,
+          73
+        ],
+        [
+          0,
+          2,
+          6,
+          94
+        ]
+      ],
+      "checkpoint_sha256": "a8d6c2efdd936045e599da11f55fa9ebb4f18b18a152b854a196db0379202f3e"
+    },
+    {
+      "task": "airport_usa_to_airport_europe",
+      "seed": 2,
+      "variant": "top5_edge",
+      "softmax_max_sum_error": 1.7881393432617188e-07,
+      "manual_sklearn_match": true,
+      "checkpoint_replay_max_error": 0.0,
+      "confusion_matrix": [
+        [
+          31,
+          42,
+          16,
+          10
+        ],
+        [
+          7,
+          40,
+          23,
+          29
+        ],
+        [
+          3,
+          11,
+          18,
+          67
+        ],
+        [
+          0,
+          3,
+          6,
+          93
+        ]
+      ],
+      "checkpoint_sha256": "3e095e637dde93d1cb8c4a6469166069808079a712edda41763fcebd60adbedd"
+    },
+    {
+      "task": "airport_usa_to_airport_europe",
+      "seed": 2,
+      "variant": "rule_edge",
+      "softmax_max_sum_error": 1.1920928955078125e-07,
+      "manual_sklearn_match": true,
+      "checkpoint_replay_max_error": 0.0,
+      "confusion_matrix": [
+        [
+          34,
+          40,
+          14,
+          11
+        ],
+        [
+          12,
+          37,
+          20,
+          30
+        ],
+        [
+          3,
+          13,
+          14,
+          69
+        ],
+        [
+          1,
+          2,
+          5,
+          94
+        ]
+      ],
+      "checkpoint_sha256": "0c7a8597cf2606943d6d7fd7aafa442a8e2106abf4fc0152d9a038b62b6e6cb3"
+    },
+    {
+      "task": "airport_usa_to_airport_europe",
+      "seed": 2,
+      "variant": "random5_linear",
+      "softmax_max_sum_error": 1.1920928955078125e-07,
+      "manual_sklearn_match": true,
+      "checkpoint_replay_max_error": 0.0,
+      "confusion_matrix": [
+        [
+          6,
+          13,
+          52,
+          28
+        ],
+        [
+          1,
+          24,
+          31,
+          43
+        ],
+        [
+          0,
+          6,
+          16,
+          77
+        ],
+        [
+          0,
+          1,
+          5,
+          96
+        ]
+      ],
+      "checkpoint_sha256": "badec5edb1e7583c99f7d341bc2a01b21d93df0bac04e5311607d904666181d6"
+    },
+    {
+      "task": "airport_usa_to_airport_europe",
+      "seed": 2,
+      "variant": "matched_linear",
+      "softmax_max_sum_error": 1.7881393432617188e-07,
+      "manual_sklearn_match": true,
+      "checkpoint_replay_max_error": 0.0,
+      "confusion_matrix": [
+        [
+          7,
+          18,
+          49,
+          25
+        ],
+        [
+          4,
+          30,
+          26,
+          39
+        ],
+        [
+          0,
+          7,
+          19,
+          73
+        ],
+        [
+          0,
+          1,
+          6,
+          95
+        ]
+      ],
+      "checkpoint_sha256": "f627ee9b33a7d4a9534d09d0efcbb16e537b09fe2a57cb7debbe43de27dcce21"
+    },
+    {
+      "task": "airport_usa_to_airport_europe",
+      "seed": 2,
+      "variant": "matched_edge",
+      "softmax_max_sum_error": 1.1920928955078125e-07,
+      "manual_sklearn_match": true,
+      "checkpoint_replay_max_error": 0.0,
+      "confusion_matrix": [
+        [
+          19,
+          38,
+          29,
+          13
+        ],
+        [
+          5,
+          36,
+          26,
+          32
+        ],
+        [
+          1,
+          8,
+          17,
+          73
+        ],
+        [
+          0,
+          2,
+          6,
+          94
+        ]
+      ],
+      "checkpoint_sha256": "7b532c17a996c9d69db0513eac6515c5b8e13cf3f45e2341b15ddd981c0d2e97"
+    },
+    {
+      "task": "airport_usa_to_airport_europe",
+      "seed": 2,
+      "variant": "top5_node",
+      "softmax_max_sum_error": 1.7881393432617188e-07,
+      "manual_sklearn_match": true,
+      "checkpoint_replay_max_error": 0.0,
+      "confusion_matrix": [
+        [
+          28,
+          43,
+          17,
+          11
+        ],
+        [
+          9,
+          39,
+          25,
+          26
+        ],
+        [
+          4,
+          10,
+          19,
+          66
+        ],
+        [
+          0,
+          2,
+          7,
+          93
+        ]
+      ],
+      "checkpoint_sha256": "dbb7e9539047276aa03ad79b17639ec6a4508761c08d71c536e064d670b78521"
+    },
+    {
+      "task": "twitch_es_to_twitch_de",
+      "seed": 0,
+      "variant": "baseline",
+      "softmax_max_sum_error": 1.1920928955078125e-07,
+      "manual_sklearn_match": true,
+      "checkpoint_replay_max_error": 0.0,
+      "confusion_matrix": [
+        [
+          2980,
+          776
+        ],
+        [
+          3389,
+          2353
+        ]
+      ],
+      "checkpoint_sha256": "9509e64c73d9989b4ea05bfa9cd174e7c6fd31f3c9b276841883ce58d03e1962"
+    },
+    {
+      "task": "twitch_es_to_twitch_de",
+      "seed": 0,
+      "variant": "binary",
+      "softmax_max_sum_error": 1.1920928955078125e-07,
+      "manual_sklearn_match": true,
+      "checkpoint_replay_max_error": 0.0,
+      "confusion_matrix": [
+        [
+          3659,
+          97
+        ],
+        [
+          5133,
+          609
+        ]
+      ],
+      "checkpoint_sha256": "2e0755e89fcf420dca154566a80d4a22c06e9ce00e41caf1d75ec2e39fdce137"
+    },
+    {
+      "task": "twitch_es_to_twitch_de",
+      "seed": 0,
+      "variant": "top5_linear",
+      "softmax_max_sum_error": 1.1920928955078125e-07,
+      "manual_sklearn_match": true,
+      "checkpoint_replay_max_error": 0.0,
+      "confusion_matrix": [
+        [
+          3683,
+          73
+        ],
+        [
+          5203,
+          539
+        ]
+      ],
+      "checkpoint_sha256": "ffe7fc58c2455500df0c17a58557e2ad9887e0475da8ce847dbd0fa6db5b52c6"
+    },
+    {
+      "task": "twitch_es_to_twitch_de",
+      "seed": 0,
+      "variant": "rule_linear",
+      "softmax_max_sum_error": 1.1920928955078125e-07,
+      "manual_sklearn_match": true,
+      "checkpoint_replay_max_error": 0.0,
+      "confusion_matrix": [
+        [
+          3744,
+          12
+        ],
+        [
+          5575,
+          167
+        ]
+      ],
+      "checkpoint_sha256": "d452e7e62eacebe1a19f1c9988fb616c359f2860244c794cca6534081a03f47a"
+    },
+    {
+      "task": "twitch_es_to_twitch_de",
+      "seed": 0,
+      "variant": "top5_edge",
+      "softmax_max_sum_error": 1.1920928955078125e-07,
+      "manual_sklearn_match": true,
+      "checkpoint_replay_max_error": 0.0,
+      "confusion_matrix": [
+        [
+          3754,
+          2
+        ],
+        [
+          5714,
+          28
+        ]
+      ],
+      "checkpoint_sha256": "d428dce142d5a8c736719fbeb5eb661ab621527a46f360ffb148a536ce7c46fc"
+    },
+    {
+      "task": "twitch_es_to_twitch_de",
+      "seed": 0,
+      "variant": "rule_edge",
+      "softmax_max_sum_error": 1.1920928955078125e-07,
+      "manual_sklearn_match": true,
+      "checkpoint_replay_max_error": 0.0,
+      "confusion_matrix": [
+        [
+          3731,
+          25
+        ],
+        [
+          5498,
+          244
+        ]
+      ],
+      "checkpoint_sha256": "788cd993f8b3d9f6f8741f1ff33d7581a5188977053f61e499753ac0e7d3286d"
+    },
+    {
+      "task": "twitch_es_to_twitch_de",
+      "seed": 0,
+      "variant": "random5_linear",
+      "softmax_max_sum_error": 1.1920928955078125e-07,
+      "manual_sklearn_match": true,
+      "checkpoint_replay_max_error": 0.0,
+      "confusion_matrix": [
+        [
+          3753,
+          3
+        ],
+        [
+          5683,
+          59
+        ]
+      ],
+      "checkpoint_sha256": "bb001cc779c52a736c0449f22d0b887f3df5ebf3bccee0653620dd20a5d1595c"
+    },
+    {
+      "task": "twitch_es_to_twitch_de",
+      "seed": 0,
+      "variant": "matched_linear",
+      "softmax_max_sum_error": 1.1920928955078125e-07,
+      "manual_sklearn_match": true,
+      "checkpoint_replay_max_error": 0.0,
+      "confusion_matrix": [
+        [
+          3682,
+          74
+        ],
+        [
+          5212,
+          530
+        ]
+      ],
+      "checkpoint_sha256": "77a68cbf2cee736ab28d0f02ff9924c94e959c24bb7c45eb66490e3286a9be99"
+    },
+    {
+      "task": "twitch_es_to_twitch_de",
+      "seed": 0,
+      "variant": "matched_edge",
+      "softmax_max_sum_error": 1.1920928955078125e-07,
+      "manual_sklearn_match": true,
+      "checkpoint_replay_max_error": 0.0,
+      "confusion_matrix": [
+        [
+          3752,
+          4
+        ],
+        [
+          5708,
+          34
+        ]
+      ],
+      "checkpoint_sha256": "d0e218bf9a05d936a9d9e816f71054a50f1fa6ed317e84060572198a8e4ce612"
+    },
+    {
+      "task": "twitch_es_to_twitch_de",
+      "seed": 0,
+      "variant": "top5_node",
+      "softmax_max_sum_error": 1.1920928955078125e-07,
+      "manual_sklearn_match": true,
+      "checkpoint_replay_max_error": 0.0,
+      "confusion_matrix": [
+        [
+          3753,
+          3
+        ],
+        [
+          5698,
+          44
+        ]
+      ],
+      "checkpoint_sha256": "9ba13e59d4c29dd5008adcfa9bb9378085630e76af106ffb3eafb63364afa3d0"
+    },
+    {
+      "task": "twitch_es_to_twitch_de",
+      "seed": 1,
+      "variant": "baseline",
+      "softmax_max_sum_error": 1.1920928955078125e-07,
+      "manual_sklearn_match": true,
+      "checkpoint_replay_max_error": 0.0,
+      "confusion_matrix": [
+        [
+          2596,
+          1160
+        ],
+        [
+          2826,
+          2916
+        ]
+      ],
+      "checkpoint_sha256": "ba81e8b2881591fb54617fc8a7d8e57cbbe04f7c59cc5dd3fa834aa7ec8e6060"
+    },
+    {
+      "task": "twitch_es_to_twitch_de",
+      "seed": 1,
+      "variant": "binary",
+      "softmax_max_sum_error": 1.1920928955078125e-07,
+      "manual_sklearn_match": true,
+      "checkpoint_replay_max_error": 0.0,
+      "confusion_matrix": [
+        [
+          3675,
+          81
+        ],
+        [
+          5240,
+          502
+        ]
+      ],
+      "checkpoint_sha256": "719d0fac77c89cd1757c40d14be10e49d947f907ebd2c4fbb8bb6f59d78ee7a1"
+    },
+    {
+      "task": "twitch_es_to_twitch_de",
+      "seed": 1,
+      "variant": "top5_linear",
+      "softmax_max_sum_error": 1.1920928955078125e-07,
+      "manual_sklearn_match": true,
+      "checkpoint_replay_max_error": 0.0,
+      "confusion_matrix": [
+        [
+          3692,
+          64
+        ],
+        [
+          5240,
+          502
+        ]
+      ],
+      "checkpoint_sha256": "ab8245f794e36d553ceea7651c36534639a0fd771284631c49ffd2012ad0563a"
+    },
+    {
+      "task": "twitch_es_to_twitch_de",
+      "seed": 1,
+      "variant": "rule_linear",
+      "softmax_max_sum_error": 1.1920928955078125e-07,
+      "manual_sklearn_match": true,
+      "checkpoint_replay_max_error": 0.0,
+      "confusion_matrix": [
+        [
+          3669,
+          87
+        ],
+        [
+          5141,
+          601
+        ]
+      ],
+      "checkpoint_sha256": "55fef4f1b1126f8ab3214f5f59bbb59e76f5f595be9d11eeba76db51427e4f76"
+    },
+    {
+      "task": "twitch_es_to_twitch_de",
+      "seed": 1,
+      "variant": "top5_edge",
+      "softmax_max_sum_error": 1.1920928955078125e-07,
+      "manual_sklearn_match": true,
+      "checkpoint_replay_max_error": 0.0,
+      "confusion_matrix": [
+        [
+          3741,
+          15
+        ],
+        [
+          5544,
+          198
+        ]
+      ],
+      "checkpoint_sha256": "a9c908d21471b1da162ff17497b488ba8479e77bd0fa19c8227b365962ff030f"
+    },
+    {
+      "task": "twitch_es_to_twitch_de",
+      "seed": 1,
+      "variant": "rule_edge",
+      "softmax_max_sum_error": 1.1920928955078125e-07,
+      "manual_sklearn_match": true,
+      "checkpoint_replay_max_error": 0.0,
+      "confusion_matrix": [
+        [
+          3745,
+          11
+        ],
+        [
+          5622,
+          120
+        ]
+      ],
+      "checkpoint_sha256": "8fb58a258c078cc96c1973a070ac493941c1556972f81f071b00199c46678c2f"
+    },
+    {
+      "task": "twitch_es_to_twitch_de",
+      "seed": 1,
+      "variant": "random5_linear",
+      "softmax_max_sum_error": 1.1920928955078125e-07,
+      "manual_sklearn_match": true,
+      "checkpoint_replay_max_error": 0.0,
+      "confusion_matrix": [
+        [
+          3701,
+          55
+        ],
+        [
+          5303,
+          439
+        ]
+      ],
+      "checkpoint_sha256": "5fd538ad9134842a345d85ff43cd20a56edcb3a8d9e5490e990d38bd214ddf5e"
+    },
+    {
+      "task": "twitch_es_to_twitch_de",
+      "seed": 1,
+      "variant": "matched_linear",
+      "softmax_max_sum_error": 1.1920928955078125e-07,
+      "manual_sklearn_match": true,
+      "checkpoint_replay_max_error": 0.0,
+      "confusion_matrix": [
+        [
+          3697,
+          59
+        ],
+        [
+          5273,
+          469
+        ]
+      ],
+      "checkpoint_sha256": "a992a1751712a4b338de8402208d2c5bf92e29d2ace518c44a6faff953edac55"
+    },
+    {
+      "task": "twitch_es_to_twitch_de",
+      "seed": 1,
+      "variant": "matched_edge",
+      "softmax_max_sum_error": 1.1920928955078125e-07,
+      "manual_sklearn_match": true,
+      "checkpoint_replay_max_error": 0.0,
+      "confusion_matrix": [
+        [
+          3751,
+          5
+        ],
+        [
+          5666,
+          76
+        ]
+      ],
+      "checkpoint_sha256": "b61b4bb0f3e38b35176ee82eb1d98b5da837c11cbdbcc7abc05952e8ab0d85cf"
+    },
+    {
+      "task": "twitch_es_to_twitch_de",
+      "seed": 1,
+      "variant": "top5_node",
+      "softmax_max_sum_error": 1.1920928955078125e-07,
+      "manual_sklearn_match": true,
+      "checkpoint_replay_max_error": 0.0,
+      "confusion_matrix": [
+        [
+          3751,
+          5
+        ],
+        [
+          5640,
+          102
+        ]
+      ],
+      "checkpoint_sha256": "4b30f205a9d2207538916524f9b0a6e7756a10a60c9e1013396c4902e699ee49"
+    },
+    {
+      "task": "twitch_es_to_twitch_de",
+      "seed": 2,
+      "variant": "baseline",
+      "softmax_max_sum_error": 1.1920928955078125e-07,
+      "manual_sklearn_match": true,
+      "checkpoint_replay_max_error": 0.0,
+      "confusion_matrix": [
+        [
+          2919,
+          837
+        ],
+        [
+          3309,
+          2433
+        ]
+      ],
+      "checkpoint_sha256": "c1f601d2758263fe58e6f715c5d1eee6576ee7e36c3a3ff88fe74fbadb35fa3f"
+    },
+    {
+      "task": "twitch_es_to_twitch_de",
+      "seed": 2,
+      "variant": "binary",
+      "softmax_max_sum_error": 1.1920928955078125e-07,
+      "manual_sklearn_match": true,
+      "checkpoint_replay_max_error": 0.0,
+      "confusion_matrix": [
+        [
+          3746,
+          10
+        ],
+        [
+          5628,
+          114
+        ]
+      ],
+      "checkpoint_sha256": "6f3774cd00cf3c28f3f68cb3a3532c6edf8f607d9ae54f064c18c30ec0b87cd9"
+    },
+    {
+      "task": "twitch_es_to_twitch_de",
+      "seed": 2,
+      "variant": "top5_linear",
+      "softmax_max_sum_error": 1.1920928955078125e-07,
+      "manual_sklearn_match": true,
+      "checkpoint_replay_max_error": 0.0,
+      "confusion_matrix": [
+        [
+          3689,
+          67
+        ],
+        [
+          5227,
+          515
+        ]
+      ],
+      "checkpoint_sha256": "981e4f79580c5db19bea04e0670c6a66f3f1d779358492b9377c86e0595e2b76"
+    },
+    {
+      "task": "twitch_es_to_twitch_de",
+      "seed": 2,
+      "variant": "rule_linear",
+      "softmax_max_sum_error": 1.1920928955078125e-07,
+      "manual_sklearn_match": true,
+      "checkpoint_replay_max_error": 0.0,
+      "confusion_matrix": [
+        [
+          3754,
+          2
+        ],
+        [
+          5722,
+          20
+        ]
+      ],
+      "checkpoint_sha256": "9c375df7d7e7fbc1b6d82ab18a8016489834729265ea3ba41ab752715cced234"
+    },
+    {
+      "task": "twitch_es_to_twitch_de",
+      "seed": 2,
+      "variant": "top5_edge",
+      "softmax_max_sum_error": 1.1920928955078125e-07,
+      "manual_sklearn_match": true,
+      "checkpoint_replay_max_error": 0.0,
+      "confusion_matrix": [
+        [
+          3740,
+          16
+        ],
+        [
+          5547,
+          195
+        ]
+      ],
+      "checkpoint_sha256": "e36b4fe909e11b539bcf31e20f00bb43251bf3bd52688e183db6e8175fe9294d"
+    },
+    {
+      "task": "twitch_es_to_twitch_de",
+      "seed": 2,
+      "variant": "rule_edge",
+      "softmax_max_sum_error": 1.1920928955078125e-07,
+      "manual_sklearn_match": true,
+      "checkpoint_replay_max_error": 0.0,
+      "confusion_matrix": [
+        [
+          3750,
+          6
+        ],
+        [
+          5632,
+          110
+        ]
+      ],
+      "checkpoint_sha256": "ad3f30a504d4fa3c213efba9df136468e563135f5acffe04e8cf9afbc1ac1087"
+    },
+    {
+      "task": "twitch_es_to_twitch_de",
+      "seed": 2,
+      "variant": "random5_linear",
+      "softmax_max_sum_error": 1.1920928955078125e-07,
+      "manual_sklearn_match": true,
+      "checkpoint_replay_max_error": 0.0,
+      "confusion_matrix": [
+        [
+          3706,
+          50
+        ],
+        [
+          5345,
+          397
+        ]
+      ],
+      "checkpoint_sha256": "06c94ace8d5bc67e9cffb6c71289f8639a1581f57e89071083483e6a9ffe60c0"
+    },
+    {
+      "task": "twitch_es_to_twitch_de",
+      "seed": 2,
+      "variant": "matched_linear",
+      "softmax_max_sum_error": 1.1920928955078125e-07,
+      "manual_sklearn_match": true,
+      "checkpoint_replay_max_error": 0.0,
+      "confusion_matrix": [
+        [
+          3715,
+          41
+        ],
+        [
+          5373,
+          369
+        ]
+      ],
+      "checkpoint_sha256": "380891d3681f1437ef9f48e1cfe1e7f4101d98e2ae74435d7fa6ea85db56b59d"
+    },
+    {
+      "task": "twitch_es_to_twitch_de",
+      "seed": 2,
+      "variant": "matched_edge",
+      "softmax_max_sum_error": 1.1920928955078125e-07,
+      "manual_sklearn_match": true,
+      "checkpoint_replay_max_error": 0.0,
+      "confusion_matrix": [
+        [
+          3727,
+          29
+        ],
+        [
+          5434,
+          308
+        ]
+      ],
+      "checkpoint_sha256": "edd08d2273739878d6350e2f7c11c71e523ebd0e9db939422c3cc77c6f059064"
+    },
+    {
+      "task": "twitch_es_to_twitch_de",
+      "seed": 2,
+      "variant": "top5_node",
+      "softmax_max_sum_error": 1.1920928955078125e-07,
+      "manual_sklearn_match": true,
+      "checkpoint_replay_max_error": 0.0,
+      "confusion_matrix": [
+        [
+          3731,
+          25
+        ],
+        [
+          5473,
+          269
+        ]
+      ],
+      "checkpoint_sha256": "d85b7a436d8f13f5bec99b8cbc53e1fb66d371a0e9fe2d8ccdac57567fbc90f5"
+    }
+  ],
+  "source_calibration_is_postfit_not_independent": true,
+  "different_from_legacy": "center-identified added groups are not deduplicated; new RNG protocol; no historical results used as paired controls",
+  "caveats": [
+    "2 tasks/3 seeds; no statistical significance claim",
+    "backbone saw all source labels before calibration split",
+    "no parameter-matched rule_node arm",
+    "no strict general ordinary-graph expressivity comparison"
+  ],
+  "code_sha256": "3148c8a6817c0f387f8db593b2cd825629d732131b170f27f3e2f2b59e954d70"
+}

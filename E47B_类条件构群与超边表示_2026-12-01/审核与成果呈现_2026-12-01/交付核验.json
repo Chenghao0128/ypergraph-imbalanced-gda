@@ -1,0 +1,89 @@
+{
+  "completed_at": "2026-12-01T15:52:24.166491+08:00",
+  "all_60_models_independently_replayed": true,
+  "all_metrics_independently_recomputed": true,
+  "original_review_unchanged": true,
+  "original_training_manifest_unchanged": true,
+  "figures_visually_checked": [
+    "成果总览.png",
+    "成果总览_汇报版.png",
+    "逐类表现与预测塌缩.png"
+  ],
+  "files": {
+    "independent_review.py": {
+      "sha256": "27be6d02e28a790ef583d32fe19b8578bec15f8d4de3464da0874714d4dc42dc",
+      "size": 8878
+    },
+    "present_review.py": {
+      "sha256": "7a92d06d6c88a640e7a9de39f4ca91322e24534c87cc99e8840245b9733469ec",
+      "size": 15487
+    },
+    "审核修订清单.csv": {
+      "sha256": "aa4092bc1afda2f275b4689eabcb08d4a42b071059bcc89f8221f8d0b4877838",
+      "size": 1529
+    },
+    "审核报告与成果呈现.md": {
+      "sha256": "619b521acabd7bd2de517014a4cad10cb67b044480b8d45a11e0f20dcc0f0bb9",
+      "size": 9550
+    },
+    "成果主表.csv": {
+      "sha256": "867fe6e1bef998ed1d7d1c015b03d7a7c357929483ec2d42aaa90ff08ab7ee7f",
+      "size": 2242
+    },
+    "成果总览.png": {
+      "sha256": "2011e3f462c5e6317dbeef124e0a7a9b1da54ca3e28e07037c3b0c59edf791af",
+      "size": 325025
+    },
+    "成果总览_汇报版.png": {
+      "sha256": "3d348730c72a04f8e2b7a672dac02783de376f3c57f283c2822a045be6a497a6",
+      "size": 325431
+    },
+    "成果清单.json": {
+      "sha256": "68eab0c1e8f08668f0025e104902cf613164626951bafd6b64afac6087cfa07e",
+      "size": 1690
+    },
+    "成果配对差值.csv": {
+      "sha256": "75522a3846a8e1146a61725fb0c8f50b578bc736ebe607a2bab2473669e384f7",
+      "size": 2286
+    },
+    "独立复算_三种子.csv": {
+      "sha256": "9ef3800190e8c0c5b1a75dd01b64dbd33d9dd3182dd22d53d69389d4ef47dc73",
+      "size": 4158
+    },
+    "独立复算_检查点重放.csv": {
+      "sha256": "31bcfc57627d013715f37a309fbdbd104e5a8a05141b5fd09988a925f52e4965",
+      "size": 3051
+    },
+    "独立复算_结构支持.csv": {
+      "sha256": "aa19ddb8c13e5a978a381777daafd6eb7b600496b3338258707e0886028f4dd6",
+      "size": 13548
+    },
+    "独立复算_逐种子.csv": {
+      "sha256": "d5a69b22bf43404837f40c4a4840308461653c451e84aec4b91f05bc7f129a64",
+      "size": 7200
+    },
+    "独立复算_逐类.csv": {
+      "sha256": "716d72ae84dea2840878de7ffc24480d23796ec21855792ccf1afe172de0ce0f",
+      "size": 17913
+    },
+    "独立复算_配对效应.csv": {
+      "sha256": "a1912d1dd08e4a87eabaaeff50c4b2741ffc1812db397c0e3f9ca52134746c93",
+      "size": 4358
+    },
+    "独立核验.json": {
+      "sha256": "951d24b4a4a023d9878f8a7e83cbba5c990d2ee041cdf485377a89fc9f8a71bf",
+      "size": 2329
+    },
+    "补充审核说明.md": {
+      "sha256": "9833f7f8ee57ee6ccde2f6d99f540b4d2be638484b3033d1d93206022193d180",
+      "size": 610
+    },
+    "逐类表现与预测塌缩.png": {
+      "sha256": "c8eb7a450c0d5d49acbea7ca5bba37aadd537ef49551542a4529379121b32826",
+      "size": 380674
+    }
+  },
+  "git_committed": false,
+  "git_pushed": false,
+  "new_training": false
+}

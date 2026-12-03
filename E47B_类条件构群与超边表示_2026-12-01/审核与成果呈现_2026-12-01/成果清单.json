@@ -1,0 +1,23 @@
+{
+  "created_at": "2026-12-01T15:50:05.354611+08:00",
+  "numeric_audit_passed": true,
+  "original_evidence_modified": false,
+  "training_started": false,
+  "files": {
+    "independent_review.py": "27be6d02e28a790ef583d32fe19b8578bec15f8d4de3464da0874714d4dc42dc",
+    "present_review.py": "7a92d06d6c88a640e7a9de39f4ca91322e24534c87cc99e8840245b9733469ec",
+    "审核修订清单.csv": "aa4092bc1afda2f275b4689eabcb08d4a42b071059bcc89f8221f8d0b4877838",
+    "审核报告与成果呈现.md": "619b521acabd7bd2de517014a4cad10cb67b044480b8d45a11e0f20dcc0f0bb9",
+    "成果主表.csv": "867fe6e1bef998ed1d7d1c015b03d7a7c357929483ec2d42aaa90ff08ab7ee7f",
+    "成果总览.png": "2011e3f462c5e6317dbeef124e0a7a9b1da54ca3e28e07037c3b0c59edf791af",
+    "成果配对差值.csv": "75522a3846a8e1146a61725fb0c8f50b578bc736ebe607a2bab2473669e384f7",
+    "独立复算_三种子.csv": "9ef3800190e8c0c5b1a75dd01b64dbd33d9dd3182dd22d53d69389d4ef47dc73",
+    "独立复算_检查点重放.csv": "31bcfc57627d013715f37a309fbdbd104e5a8a05141b5fd09988a925f52e4965",
+    "独立复算_结构支持.csv": "aa19ddb8c13e5a978a381777daafd6eb7b600496b3338258707e0886028f4dd6",
+    "独立复算_逐种子.csv": "d5a69b22bf43404837f40c4a4840308461653c451e84aec4b91f05bc7f129a64",
+    "独立复算_逐类.csv": "716d72ae84dea2840878de7ffc24480d23796ec21855792ccf1afe172de0ce0f",
+    "独立复算_配对效应.csv": "a1912d1dd08e4a87eabaaeff50c4b2741ffc1812db397c0e3f9ca52134746c93",
+    "独立核验.json": "951d24b4a4a023d9878f8a7e83cbba5c990d2ee041cdf485377a89fc9f8a71bf",
+    "逐类表现与预测塌缩.png": "c8eb7a450c0d5d49acbea7ca5bba37aadd537ef49551542a4529379121b32826"
+  }
+}

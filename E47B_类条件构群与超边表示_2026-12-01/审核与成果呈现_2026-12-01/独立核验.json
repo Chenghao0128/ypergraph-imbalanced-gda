@@ -1,0 +1,61 @@
+{
+  "completed_at": "2026-12-01T12:49:18.988355+08:00",
+  "status": "numeric_and_artifact_checks_passed_interpretation_needs_correction",
+  "audited_runs": 60,
+  "checkpoint_replays": 60,
+  "max_replay_error": 0.0,
+  "all_metrics_and_sample_sd_match": true,
+  "paired_effects_match": true,
+  "training_and_closeout_hash_checks": 979,
+  "external_document_changes": [],
+  "training_precedes_evaluation": true,
+  "member_validity_and_matched_counts_pass": true,
+  "runtime_initialization_identity_groups": [
+    {
+      "task": "airport_usa_to_airport_europe",
+      "seed": 0,
+      "all_ten_initial_backbones_equal": true,
+      "all_ten_initial_extra_modules_equal": true,
+      "source_indices_and_anchors_equal": true
+    },
+    {
+      "task": "airport_usa_to_airport_europe",
+      "seed": 1,
+      "all_ten_initial_backbones_equal": true,
+      "all_ten_initial_extra_modules_equal": true,
+      "source_indices_and_anchors_equal": true
+    },
+    {
+      "task": "airport_usa_to_airport_europe",
+      "seed": 2,
+      "all_ten_initial_backbones_equal": true,
+      "all_ten_initial_extra_modules_equal": true,
+      "source_indices_and_anchors_equal": true
+    },
+    {
+      "task": "twitch_es_to_twitch_de",
+      "seed": 0,
+      "all_ten_initial_backbones_equal": true,
+      "all_ten_initial_extra_modules_equal": true,
+      "source_indices_and_anchors_equal": true
+    },
+    {
+      "task": "twitch_es_to_twitch_de",
+      "seed": 1,
+      "all_ten_initial_backbones_equal": true,
+      "all_ten_initial_extra_modules_equal": true,
+      "source_indices_and_anchors_equal": true
+    },
+    {
+      "task": "twitch_es_to_twitch_de",
+      "seed": 2,
+      "all_ten_initial_backbones_equal": true,
+      "all_ten_initial_extra_modules_equal": true,
+      "source_indices_and_anchors_equal": true
+    }
+  ],
+  "training_manifest_sha256": "f0507f5df12dd886aa97e2aaaefa9147f9c59bdc6197f15afdb003891f6f773a",
+  "original_review_sha256": "92d730e6a28565468bb9c1b039af36f86a686ee17d2be30907c79c6cab90b066",
+  "code_sha256": "27be6d02e28a790ef583d32fe19b8578bec15f8d4de3464da0874714d4dc42dc",
+  "limitation": "Historical runtime isolation is supported by frozen code and logs; this retrospective audit is not proof that no external label access ever occurred."
+}

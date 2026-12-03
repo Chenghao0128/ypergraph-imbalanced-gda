@@ -1,0 +1,133 @@
+{
+  "captured_at": "2026-11-30T20:02:40.460183+08:00",
+  "files": {
+    "audit.py": {
+      "sha256": "d2f8ad7ba5f98780d7e2737000d0eacafb0b2d6a202b038b4dcadb45c3785a04",
+      "mtime_ns": 1795803540522999300,
+      "size": 36857
+    },
+    "_first_check.py": {
+      "sha256": "a649bc20b7e556bf802faf4e36e96fd311697a6f75fd5d8ad1181b092236fc11",
+      "mtime_ns": 1795803540519775100,
+      "size": 2140
+    },
+    "_inspect.py": {
+      "sha256": "8ddad4b36249e1d2766fa1bca41a98a040f816d724d4698bd5e51b3b202d7542",
+      "mtime_ns": 1795803540520382800,
+      "size": 4219
+    },
+    "_test_figs.py": {
+      "sha256": "88a1db1c9338b1eede4dc5051f31a9bd515324393a90a8d8b7f07fcb2d3397cf",
+      "mtime_ns": 1795803540520952500,
+      "size": 624
+    },
+    "_write_manifest.py": {
+      "sha256": "2992e28945e9d426bd85b94816a1a1597da5d439465d197c56a2d47b132aa604",
+      "mtime_ns": 1795803540521906000,
+      "size": 2214
+    },
+    "实验方案.md": {
+      "sha256": "70607dc365bb990745b3eb7964987fc327d5d9bae2d93ceba6ca9449a3c745c0",
+      "mtime_ns": 1795803540537796900,
+      "size": 6053
+    },
+    "summary\\center_audit_airport_europe_to_airport_usa_seed0.npz": {
+      "sha256": "4c701053c2c04bb14664d528b9dc31ddd153d6d31763f503c0a1085a4ea72a94",
+      "mtime_ns": 1795801567156082100,
+      "size": 162385
+    },
+    "summary\\center_audit_airport_europe_to_airport_usa_seed1.npz": {
+      "sha256": "7331fd69661599aac064d36ca7461267ef6c7388b90f3528a5c200f27a9b47a6",
+      "mtime_ns": 1795801567211294200,
+      "size": 161709
+    },
+    "summary\\center_audit_airport_europe_to_airport_usa_seed2.npz": {
+      "sha256": "3e322aaff376cde74e36bcb1d0186916f2e74cff9cfcb210a45bf8408d02f550",
+      "mtime_ns": 1795801567259574500,
+      "size": 161271
+    },
+    "summary\\center_audit_airport_usa_to_airport_europe_seed0.npz": {
+      "sha256": "b80df7566d91c433598e2908df8cadcdc2a2b761da90ad57b2cfcd64b49b53e6",
+      "mtime_ns": 1795801565947829000,
+      "size": 132870
+    },
+    "summary\\center_audit_airport_usa_to_airport_europe_seed1.npz": {
+      "sha256": "1d10d22e7f1610e1ecae95ca48ee9d1b4b37406a85cbdc931b2b220c3d6cd716",
+      "mtime_ns": 1795801565992996100,
+      "size": 132687
+    },
+    "summary\\center_audit_airport_usa_to_airport_europe_seed2.npz": {
+      "sha256": "789c5633b006e5e7de3cafb9a6528eac321cd3f5740f00f169c0e0177c310fd0",
+      "mtime_ns": 1795801566053332100,
+      "size": 132426
+    },
+    "summary\\center_audit_twitch_es_to_twitch_de_seed0.npz": {
+      "sha256": "024013e648f326198786a86ddc2b22587953e9e4cb4d5261680d30b20956c8f7",
+      "mtime_ns": 1795801566453124100,
+      "size": 1912874
+    },
+    "summary\\center_audit_twitch_es_to_twitch_de_seed1.npz": {
+      "sha256": "94e64bd1619db2737226d73563e59b44f1d65a8d79bd7acb1161a139bbf76828",
+      "mtime_ns": 1795801566805003600,
+      "size": 1920503
+    },
+    "summary\\center_audit_twitch_es_to_twitch_de_seed2.npz": {
+      "sha256": "812ffdee1f6d0a7f3cd24edf3c51676ec0785a0b59e45b374d502dec5f484652",
+      "mtime_ns": 1795801567105060900,
+      "size": 1913796
+    },
+    "summary\\effect_context.csv": {
+      "sha256": "051448957dcf11f96149f2ab600e80439356e1f094ad8c6bf61b9778476d4cda",
+      "mtime_ns": 1795803540523966400,
+      "size": 3421
+    },
+    "summary\\effect_context_descriptive.png": {
+      "sha256": "68a115b4d24f5e9925ea3be64f8ebcd1452bd9ecc13cfd1cadf19e96380460ec",
+      "mtime_ns": 1795803540525760800,
+      "size": 43962
+    },
+    "summary\\geometry_top5_vs_random5.png": {
+      "sha256": "fa6a8fe68eadd0c03000debda4221dccd082fac81b7b496ac64686afdc768b55",
+      "mtime_ns": 1795803540526490600,
+      "size": 41378
+    },
+    "summary\\no_target_metrics_seedwise.csv": {
+      "sha256": "1a909adc629e45b799e33911a4145a28ddb7782f1a29e42602966c1705002fad",
+      "mtime_ns": 1795803540527995000,
+      "size": 10402
+    },
+    "summary\\prior_shift.csv": {
+      "sha256": "9dc05c6e8de04eb822adf08857cad2bc48ca6ec9c1f3b131f1c6d50aa6f7a71c",
+      "mtime_ns": 1795803540529519800,
+      "size": 2235
+    },
+    "summary\\prior_shift_and_collapse.png": {
+      "sha256": "c767328c0deb7b54ada46edb47f812f0c18b937252cc7a078a038e66d07a05fb",
+      "mtime_ns": 1795803540531714500,
+      "size": 98732
+    },
+    "summary\\source_classwise.csv": {
+      "sha256": "072b5f3569e0b17a47ba20a7a81c1fe5fbde51cc28786c29b5894a53170f74b2",
+      "mtime_ns": 1795803540532824000,
+      "size": 4473
+    },
+    "summary\\source_purity_classwise.png": {
+      "sha256": "bbb210412a223136ece31f8ed4362e60d94b9d2491e20edf1b57da2334983cb7",
+      "mtime_ns": 1795803540535263400,
+      "size": 96684
+    },
+    "summary\\spearman_descriptive.csv": {
+      "sha256": "5eb5b26be5329ec383ef813f479843e386fb9ca891fe3868a3237f9a9dc33b9a",
+      "mtime_ns": 1795803540536282000,
+      "size": 2019
+    },
+    "summary\\target_proxy_consistency.png": {
+      "sha256": "0ead6cf0e7efd47df922d73dd993fc6e166aaf570f77c402e4ad54f153e1c6aa",
+      "mtime_ns": 1795803540537796900,
+      "size": 48122
+    }
+  },
+  "target_labels_read": null,
+  "isolation_status": "insufficient; loader deserializes target labels; no contemporaneous manifest",
+  "direct_target_truth_use_found_in_stage1": false
+}

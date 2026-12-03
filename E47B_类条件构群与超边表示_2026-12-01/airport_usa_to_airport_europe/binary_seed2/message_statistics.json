@@ -1,0 +1,7 @@
+{
+  "source": {},
+  "target": {},
+  "unit_basis": "linear",
+  "extra_operator": "h+0.1 W2 ReLU(W1 h)",
+  "target_labels_read": false
+}
