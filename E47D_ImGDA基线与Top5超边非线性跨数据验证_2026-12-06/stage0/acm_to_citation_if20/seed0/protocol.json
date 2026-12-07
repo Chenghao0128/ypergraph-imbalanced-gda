@@ -1,0 +1,19 @@
+{
+  "task": "acm_to_citation_if20",
+  "seed": 0,
+  "epochs": 200,
+  "lr": 0.01,
+  "weight_decay": 0.001,
+  "IF": "as_prepared",
+  "loss": "CE+CB+CD; full original source class counts; E33 nonnegative PPMI",
+  "compensation_scale": 0.1,
+  "source_indices_sha256": "cd814b624f36abf14c894be4c61dd013afd745cd34e486edd6c2b8950f005338",
+  "initial_parameters_sha256": "df09e6d444537e859fba6f49e3b571169076a85adc8ba3ef22079f0eb0b0db37",
+  "anchors_sha256": [
+    "05178357c8c9a491869fe608e14539187081ae3585f36519bdd98c4ab36c0b2e",
+    "3d90ad316b3bfe70342963abdfbd18d522b87b9a386860ebc43ab0a1fac37c4f"
+  ],
+  "prepared_meta_sha256": "bba911838a2dcb5e3bd80ca272d10ff53b7870b9c658af158198861514756ab2",
+  "code_sha256": "25abfc3a5a7b8e268cc3a09572c87a93786bae65dc5d0b1cd062b779d34b4242",
+  "target_labels_read": false
+}

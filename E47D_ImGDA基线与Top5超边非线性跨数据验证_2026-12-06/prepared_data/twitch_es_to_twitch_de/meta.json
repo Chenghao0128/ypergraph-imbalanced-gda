@@ -1,0 +1,27 @@
+{
+  "task": "twitch_es_to_twitch_de",
+  "source": "twitch_es",
+  "target": "twitch_de",
+  "created_at": "2026-12-07T00:16:25.968926+08:00",
+  "target_labels_read": false,
+  "source_nodes": 3616,
+  "target_nodes": 9498,
+  "features": 3170,
+  "source_counts": [
+    3288,
+    328
+  ],
+  "source_full_counts": [
+    3288,
+    1360
+  ],
+  "target_counts": [
+    3756,
+    5742
+  ],
+  "source_indices_sha256": "7da5187e731f9144a2623073be776e2007e2844dc0d33256d06383ffe856f895",
+  "source_x_sha256": "afa9e6c4ed0672594a2724565d05ebda5d6c010a22ec3bed18209c23841c69ba",
+  "target_x_sha256": "f7299fd3aa5aac44139adbd8e8a5d745ef992026f3efafb034e5c69981962808",
+  "source_edges_sha256": "cd0237fc4e1e1b3172f10160690b18728eb1f0e79941d8121ff728706646e741",
+  "target_edges_sha256": "01da5e19d39ed1947c8254a9097a63eb0fbba5372c5460ac8a50358516d49ae3"
+}

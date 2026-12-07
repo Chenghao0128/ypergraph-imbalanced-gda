@@ -1,0 +1,24 @@
+{
+  "created_at": "2026-12-05T00:24:58.631791+08:00",
+  "files": {
+    "checkpoint_replay.csv": "56b3e242e8d67708d48bf9b95a76ab30013b7e8ada597117a88855de85fc2aae",
+    "classes_seedwise.csv": "3e5145a43f1a109a72ada59d76a2688fa0ce8233169afec90ffba7d6a898b3d5",
+    "class_recall.png": "b053f6ef8045772874039af1856c5c92b841757312132d10e0c4be6e67f8bb66",
+    "identity_checks.csv": "fdcac848b6907dbbb7102809899819aa8a784320339fbd0e8f5a254dfe1aaafa",
+    "main_structure_operator.png": "a540c4599b8fc0e1475e466f3a807ea7ad465addf29bd9830c78258c08e80751",
+    "metrics_seedwise.csv": "9f4db0a609d7338a37e9a0a1ca1343d38365a483a98205b15021be5eb5a519a8",
+    "metrics_three_seed.csv": "e029df0b875b6aa212829efbd9f93413a08174c61be1f2bd7dd5b3454c3cdb4e",
+    "paired_effects.csv": "7c4105eb452f4f37a25a1523878bf8a40e856d829cdf8f034ee602c205b4ca2e",
+    "paired_interactions.png": "bc2f8f39cfddcb5b27aa22c1f39922d85df304c7670941c25e533246f37f9220",
+    "prediction_distribution.csv": "9186aa6bbc310a2bc6532be69fd726fd1e92fcb18153d3ffa51c4e5af2432e17",
+    "prediction_distribution.png": "ac79c8ba360c5f9177e8647d29f8e48826d4429449706106baa1fee04a979a39",
+    "training_curves.png": "ce1cbdbb744832545da56e1d26b0986634668a63d8c2817552802a9f58b0c5af",
+    "training_history.csv": "57a906c24257a43ddf9fc7be6319e2c33624054acf2d208ea78916476dd24692",
+    "verification.json": "7781f4c9d046d94b8853c53e5002aa7ecba9f892b872fe019865d76391fb8c37",
+    "实验分析.md": "15b9f46a7d85e49ef9e3ed22d8548b402e6fc65531d89e54ef4f4ed605d34465",
+    "实验结果.md": "ca49e13bff6a8e95913a8b56f1e5fd87922ec55f1cee2998f0cfc2ef425d4fd4"
+  },
+  "run_sha256": "31a56f56eb8f808db08f17bf467c66af973b9fe291cd29b78b35ea6a355d2f81",
+  "plan_sha256": "e4ecbc6fa8e2ee962146c4e8cae3a7924bc00e505c80c53cd529f4ad2abc0a01",
+  "training_manifest_sha256": "7942debb6f5c83cb959dabd2aa10bfce6948001d71e5d58dfb559c4d46349ee8"
+}

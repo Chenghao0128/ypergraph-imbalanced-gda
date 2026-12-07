@@ -1,0 +1,8 @@
+{
+  "completed_at": "2026-12-07T09:20:50.682093+08:00",
+  "prediction_sha256": "8d15103e5d24f19d7e736718e173f09a299610644980f7f960c4c1e6f7d21f34",
+  "checkpoint_sha256": "3aa75d58d167e50fd9522ba4177b9431e04b7649cfbdbf423749fd5696868faa",
+  "protocol_sha256": "e2ed22a0da58b80a79edd8320d0b0af249babfcf9700f81e75dcc60d1d79808f",
+  "target_labels_read": false,
+  "elapsed_seconds": 117.18531942367554
+}

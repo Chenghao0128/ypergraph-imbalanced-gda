@@ -1,0 +1,22 @@
+{
+  "task": "acm_to_citation_if20",
+  "seed": 1,
+  "variant": "baseline",
+  "epochs": 50,
+  "lr": 0.001,
+  "weight_decay": 0.001,
+  "loss": "CE+CB+CD; unweighted CE; legacy CB full counts",
+  "base_parameter_hash": "89aca6940129c677423ca119d2babe177089db447ef73f0c704699e8dfcc3597",
+  "extra_initial_hash": "08d296e37ee8b0c637e11ca852fad2a32ab290fd65ac9589651cd78955080692",
+  "base_checkpoint_sha256": "7f92814cabe8ab5acd4c1a399b32f88effbb2ac822f2a7b10645654c5f28cacc",
+  "source_indices_sha256": "cd814b624f36abf14c894be4c61dd013afd745cd34e486edd6c2b8950f005338",
+  "anchors_sha256": [
+    "05178357c8c9a491869fe608e14539187081ae3585f36519bdd98c4ab36c0b2e",
+    "3d90ad316b3bfe70342963abdfbd18d522b87b9a386860ebc43ab0a1fac37c4f"
+  ],
+  "trainable_parameters": 7935013,
+  "rng_formula": "4710000+seed*10000+epoch*10+branch; fork_rng per branch",
+  "module_initialization_seed": 4720001,
+  "run_sha256": "375828608fa89008dd74deb118ead9dace4a226744f856682ddbe5b14aa2d903",
+  "target_labels_read": false
+}

@@ -1,0 +1,19 @@
+{
+  "task": "webkb_cornell_to_webkb_texas",
+  "seed": 1,
+  "epochs": 200,
+  "lr": 0.01,
+  "weight_decay": 0.001,
+  "IF": "as_prepared",
+  "loss": "CE+CB+CD; full original source class counts; E33 nonnegative PPMI",
+  "compensation_scale": 0.1,
+  "source_indices_sha256": "50d4cc622fe0f7ad471ae42f7e3980e40dd0c8a4bcf5481258edc66a1796ece4",
+  "initial_parameters_sha256": "a9d0f225ddd9b9edb56dce2b2bcd1efbbc5043a4ff202eff406bb84b6a34101d",
+  "anchors_sha256": [
+    "6baac38e6a099d8bce4e5cedce55fb238f6a480de8dee2a5b025fc360a7ec36c",
+    "f4812b648d20ce3b43af28cdef897020671ec2aad45db36e8523a3ec8c7acc79"
+  ],
+  "prepared_meta_sha256": "c4f2491f76da49571fe437c784964e80454ff22e3c82530f83e205adf5e8d9d8",
+  "code_sha256": "25abfc3a5a7b8e268cc3a09572c87a93786bae65dc5d0b1cd062b779d34b4242",
+  "target_labels_read": false
+}

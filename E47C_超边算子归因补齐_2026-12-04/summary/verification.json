@@ -1,0 +1,25 @@
+{
+  "status": "complete",
+  "completed_at": "2026-12-05T00:24:58.630584+08:00",
+  "trained_units": 24,
+  "expected_units": 24,
+  "combined_evaluations": 54,
+  "new_checkpoint_replays": 24,
+  "max_replay_error": 0.0,
+  "training_manifest_sha256": "7942debb6f5c83cb959dabd2aa10bfce6948001d71e5d58dfb559c4d46349ee8",
+  "training_completed_at": "2026-12-05T00:21:30.976893+08:00",
+  "trained_predictions_sealed_before_target_truth": true,
+  "target_truth_used_for_selection": false,
+  "all_probabilities_finite_and_normalized": true,
+  "manual_sklearn_metrics_agree": true,
+  "all_new_checkpoints_replayed": true,
+  "all_source_indices_base_parameters_anchors_and_extra_initializations_match": true,
+  "parent_e47b_verification_sha256": "79e04c20bcf7474b22306273613a9b4588590d8168c7a00bd59ea58dcff065ef",
+  "caveats": [
+    "2 tasks/3 seeds; no significance or universality claim",
+    "current tail class is source-minority class index",
+    "binary/random5/top5 groups all include original binary edges",
+    "no claim of general ordinary-graph inexpressibility"
+  ],
+  "code_sha256": "4f480f7d864aad2d79b0d8a15017d416e25d7e0fc11d5445bcdd7612b71be7a3"
+}

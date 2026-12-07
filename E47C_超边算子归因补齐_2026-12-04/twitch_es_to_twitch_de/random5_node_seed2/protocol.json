@@ -1,0 +1,27 @@
+{
+  "task": "twitch_es_to_twitch_de",
+  "seed": 2,
+  "variant": "random5_node",
+  "epochs": 50,
+  "lr": 0.001,
+  "weight_decay": 0.001,
+  "loss": "CE+CB+CD; unweighted CE; legacy CB full counts",
+  "base_parameter_hash": "a6042d4f8340e23c7d6550a097f6e9d450958b53bd543b8118f77f06cc08f08c",
+  "extra_initial_hash": "c76cd3250c79198f1f8cfc7dac5ced54b7a6b5c2806791ceede13d11ad9a47a3",
+  "base_checkpoint_sha256": "0c602e51868f92fe600aaf9182ccc18dcbc3f05216816d66971137de36d42566",
+  "source_indices_sha256": "7da5187e731f9144a2623073be776e2007e2844dc0d33256d06383ffe856f895",
+  "source_support_sha256": "e43ce49a590a7ba660d6508e0890c2b72c5216769bea12ef3458a54a60209a91",
+  "source_calibration_sha256": "1ff05e4cdecfa3955bc21a4644e37ff638ccd37ebd78e46e3ab45add202367e4",
+  "anchors_sha256": [
+    "0ed37d611a4539225e59551450b5f24f8a2805b04116086b0c968365cb4371d7",
+    "2012896c9c193cd63575e1597dbaf3161336ea6d42a2cc01480929fb82c84e9c"
+  ],
+  "trainable_parameters": 5623842,
+  "extra_trainable_parameters": 33824,
+  "rng_formula": "4710000+seed*10000+epoch*10+branch; fork_rng per source-local,target-local,source-structure,target-structure",
+  "module_initialization_seed": 4720002,
+  "parent_preparation_manifest_sha256": "8ae7d2e419ce42cc076b936558663df1a72aba55daf3c5125f36ae3f81c0bd03",
+  "dependency_manifest_sha256": "cea6dcd194915aab201433d9067bb3e2c71c19ebf8065caf20876fb98c1025a4",
+  "run_sha256": "31a56f56eb8f808db08f17bf467c66af973b9fe291cd29b78b35ea6a355d2f81",
+  "target_labels_read": false
+}

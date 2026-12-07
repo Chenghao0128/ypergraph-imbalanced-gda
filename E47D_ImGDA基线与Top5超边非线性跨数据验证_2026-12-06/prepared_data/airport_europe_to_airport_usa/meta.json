@@ -1,0 +1,33 @@
+{
+  "task": "airport_europe_to_airport_usa",
+  "source": "airport_europe",
+  "target": "airport_usa",
+  "created_at": "2026-12-07T00:16:25.594375+08:00",
+  "target_labels_read": false,
+  "source_nodes": 180,
+  "target_nodes": 1190,
+  "features": 239,
+  "source_counts": [
+    47,
+    21,
+    10,
+    102
+  ],
+  "source_full_counts": [
+    99,
+    99,
+    99,
+    102
+  ],
+  "target_counts": [
+    297,
+    297,
+    297,
+    299
+  ],
+  "source_indices_sha256": "8291818711f38e4d0881cdd9528acc0cbeca2c06920ef1c79154700532a9d6ab",
+  "source_x_sha256": "b12056fd00f4cc8e2b4c6c0137e49b597d5791d41034b38857249126cf66c3fe",
+  "target_x_sha256": "e12516cf5c5c15d6bf75bb7015794ecc6c73ddfd4ab7b5ab693a07895c7166d7",
+  "source_edges_sha256": "80243a9418f08ecf5b2b764c9a56fb57378931863bbca6f7f3de13742837b45f",
+  "target_edges_sha256": "3fa3800958a444e722ce704b9830a0c2d120b4a232f4237badbf3540667cba15"
+}

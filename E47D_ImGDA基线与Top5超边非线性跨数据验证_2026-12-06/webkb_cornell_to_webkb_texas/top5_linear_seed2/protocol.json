@@ -1,0 +1,22 @@
+{
+  "task": "webkb_cornell_to_webkb_texas",
+  "seed": 2,
+  "variant": "top5_linear",
+  "epochs": 50,
+  "lr": 0.001,
+  "weight_decay": 0.001,
+  "loss": "CE+CB+CD; unweighted CE; legacy CB full counts",
+  "base_parameter_hash": "65505af16821d93603f70c6f472f9536ea33b3d97d415fd5d4534928a0c6c470",
+  "extra_initial_hash": "c76cd3250c79198f1f8cfc7dac5ced54b7a6b5c2806791ceede13d11ad9a47a3",
+  "base_checkpoint_sha256": "d0eb24c416b3fc98d4449174a06bbfa8eae76b9ba6c0e0cafba7dd175cd77bbe",
+  "source_indices_sha256": "50d4cc622fe0f7ad471ae42f7e3980e40dd0c8a4bcf5481258edc66a1796ece4",
+  "anchors_sha256": [
+    "6baac38e6a099d8bce4e5cedce55fb238f6a480de8dee2a5b025fc360a7ec36c",
+    "f4812b648d20ce3b43af28cdef897020671ec2aad45db36e8523a3ec8c7acc79"
+  ],
+  "trainable_parameters": 1342501,
+  "rng_formula": "4710000+seed*10000+epoch*10+branch; fork_rng per branch",
+  "module_initialization_seed": 4720002,
+  "run_sha256": "375828608fa89008dd74deb118ead9dace4a226744f856682ddbe5b14aa2d903",
+  "target_labels_read": false
+}

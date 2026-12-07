@@ -1,0 +1,105 @@
+{
+  "completed_at": "2026-12-07T01:30:00.249107+08:00",
+  "target_labels_read": false,
+  "epochs_per_base": 200,
+  "compensation_scale": 0.1,
+  "code_sha256": "375828608fa89008dd74deb118ead9dace4a226744f856682ddbe5b14aa2d903",
+  "units": {
+    "acm_to_citation_if20_seed0": {
+      "checkpoint_path": "E:\\知识图谱图的域迁移问题\\实验\\E47D_ImGDA基线与Top5超边非线性跨数据验证_2026-12-06\\stage0\\acm_to_citation_if20\\seed0\\checkpoint_0200.pt",
+      "checkpoint_sha256": "91cb83ed1cbd858499e9b4dbf245667b9958c0962cb01adf52166e2c5a64fb57",
+      "epoch": 200,
+      "status": "trained",
+      "source_indices_sha256": "cd814b624f36abf14c894be4c61dd013afd745cd34e486edd6c2b8950f005338",
+      "weights_sha256": "b511f455e927df2cf57ab96b6960f6e7c6af2051b92073d122df1a403b3730db"
+    },
+    "acm_to_citation_if20_seed1": {
+      "checkpoint_path": "E:\\知识图谱图的域迁移问题\\实验\\E47D_ImGDA基线与Top5超边非线性跨数据验证_2026-12-06\\stage0\\acm_to_citation_if20\\seed1\\checkpoint_0200.pt",
+      "checkpoint_sha256": "5383c5c387e0bcf8171c533720cc21bd7b2cac228635754a51eb89f0e5680b96",
+      "epoch": 200,
+      "status": "trained",
+      "source_indices_sha256": "cd814b624f36abf14c894be4c61dd013afd745cd34e486edd6c2b8950f005338",
+      "weights_sha256": "7f92814cabe8ab5acd4c1a399b32f88effbb2ac822f2a7b10645654c5f28cacc"
+    },
+    "acm_to_citation_if20_seed2": {
+      "checkpoint_path": "E:\\知识图谱图的域迁移问题\\实验\\E47D_ImGDA基线与Top5超边非线性跨数据验证_2026-12-06\\stage0\\acm_to_citation_if20\\seed2\\checkpoint_0200.pt",
+      "checkpoint_sha256": "c9a3acb59e01a0a7224ed77fec33df140efcd00938ad4443a8221e41154d1349",
+      "epoch": 200,
+      "status": "trained",
+      "source_indices_sha256": "cd814b624f36abf14c894be4c61dd013afd745cd34e486edd6c2b8950f005338",
+      "weights_sha256": "1224539c21611d7fbce45eeda65923b2d90cb6e322e2d6dd5abbf1157db7072a"
+    },
+    "airport_europe_to_airport_usa_seed0": {
+      "checkpoint_path": "E:\\知识图谱图的域迁移问题\\实验\\E45_Airport反向成员选择复核\\airport_europe_to_airport_usa\\base_seed0\\checkpoint_0200.pt",
+      "checkpoint_sha256": "fe73a84b4123600bb14c307cbafbd6f23b5241622547465229400c356eb32b8f",
+      "epoch": 200,
+      "status": "reused",
+      "source_indices_sha256": "8291818711f38e4d0881cdd9528acc0cbeca2c06920ef1c79154700532a9d6ab",
+      "weights_sha256": "e5cf83698f62a130e219b6f77a05eaf53291333cb34444cc59e0f770a2277fe8"
+    },
+    "airport_europe_to_airport_usa_seed1": {
+      "checkpoint_path": "E:\\知识图谱图的域迁移问题\\实验\\E45_Airport反向成员选择复核\\airport_europe_to_airport_usa\\base_seed1\\checkpoint_0200.pt",
+      "checkpoint_sha256": "49bf4c5ebb44219d63af037a9ecfefbef484e422de134c187f0b777bd0cc8ba4",
+      "epoch": 200,
+      "status": "reused",
+      "source_indices_sha256": "8291818711f38e4d0881cdd9528acc0cbeca2c06920ef1c79154700532a9d6ab",
+      "weights_sha256": "847f7f6932c18ed40f896321ad50d724dab4763cd5c8ffae46c885317c3377f1"
+    },
+    "airport_europe_to_airport_usa_seed2": {
+      "checkpoint_path": "E:\\知识图谱图的域迁移问题\\实验\\E45_Airport反向成员选择复核\\airport_europe_to_airport_usa\\base_seed2\\checkpoint_0200.pt",
+      "checkpoint_sha256": "e5bdafd1c13de481c5e6f6869923253244e96a8234b32607ebeea0414f6ab3a4",
+      "epoch": 200,
+      "status": "reused",
+      "source_indices_sha256": "8291818711f38e4d0881cdd9528acc0cbeca2c06920ef1c79154700532a9d6ab",
+      "weights_sha256": "23975278895ed190a9d4f358757deb10096f91faaa70ca38feee2e79f7cb3a52"
+    },
+    "webkb_cornell_to_webkb_texas_seed0": {
+      "checkpoint_path": "E:\\知识图谱图的域迁移问题\\实验\\E47D_ImGDA基线与Top5超边非线性跨数据验证_2026-12-06\\stage0\\webkb_cornell_to_webkb_texas\\seed0\\checkpoint_0200.pt",
+      "checkpoint_sha256": "2b4b87b4f4eb61bd2a4262fdb59a9a317e91082d2a25138e41cbd175cdab4971",
+      "epoch": 200,
+      "status": "trained",
+      "source_indices_sha256": "50d4cc622fe0f7ad471ae42f7e3980e40dd0c8a4bcf5481258edc66a1796ece4",
+      "weights_sha256": "231574fa848223395ccf5396d8d0bdec65eccf5002b4619dec1f1e9e59dceb9a"
+    },
+    "webkb_cornell_to_webkb_texas_seed1": {
+      "checkpoint_path": "E:\\知识图谱图的域迁移问题\\实验\\E47D_ImGDA基线与Top5超边非线性跨数据验证_2026-12-06\\stage0\\webkb_cornell_to_webkb_texas\\seed1\\checkpoint_0200.pt",
+      "checkpoint_sha256": "8aea68d67e7a15f8c81622c960e3dd87da9a6eaf7e2f6969420bc50fa4d91c6c",
+      "epoch": 200,
+      "status": "trained",
+      "source_indices_sha256": "50d4cc622fe0f7ad471ae42f7e3980e40dd0c8a4bcf5481258edc66a1796ece4",
+      "weights_sha256": "d8e529b650822923de6828126445111077915798535545f69928dbf5a6c48acd"
+    },
+    "webkb_cornell_to_webkb_texas_seed2": {
+      "checkpoint_path": "E:\\知识图谱图的域迁移问题\\实验\\E47D_ImGDA基线与Top5超边非线性跨数据验证_2026-12-06\\stage0\\webkb_cornell_to_webkb_texas\\seed2\\checkpoint_0200.pt",
+      "checkpoint_sha256": "9be424459d052e5795ba1be497f4ccbe657a513a09f99cdf2e075fde30ef47b3",
+      "epoch": 200,
+      "status": "trained",
+      "source_indices_sha256": "50d4cc622fe0f7ad471ae42f7e3980e40dd0c8a4bcf5481258edc66a1796ece4",
+      "weights_sha256": "d0eb24c416b3fc98d4449174a06bbfa8eae76b9ba6c0e0cafba7dd175cd77bbe"
+    },
+    "twitch_es_to_twitch_de_seed0": {
+      "checkpoint_path": "E:\\知识图谱图的域迁移问题\\实验\\E34_源补偿依赖与成员对照\\twitch_es_to_twitch_de\\reduced\\checkpoint_0200.pt",
+      "checkpoint_sha256": "c847b0bf7a93b69a684474042ebfadd6b93f8769786511c0354555b1f06fae08",
+      "epoch": 200,
+      "status": "reused",
+      "source_indices_sha256": "7da5187e731f9144a2623073be776e2007e2844dc0d33256d06383ffe856f895",
+      "weights_sha256": "279f8ee8ee264058a7c7c8e7e7da6b1d9bc125b160d6ff58c30b2da3343cff3e"
+    },
+    "twitch_es_to_twitch_de_seed1": {
+      "checkpoint_path": "E:\\知识图谱图的域迁移问题\\实验\\E35_补偿多种子复核\\twitch_es_to_twitch_de\\reduced_seed1\\checkpoint_0200.pt",
+      "checkpoint_sha256": "41fffd3a781f075de302687981b5822f9daf90e1ff5fbe3d1e9f51c53ba98a2f",
+      "epoch": 200,
+      "status": "reused",
+      "source_indices_sha256": "7da5187e731f9144a2623073be776e2007e2844dc0d33256d06383ffe856f895",
+      "weights_sha256": "8cafdc9bed233e59323358a47ec1cbccac52905b1859771ac758e853796684fa"
+    },
+    "twitch_es_to_twitch_de_seed2": {
+      "checkpoint_path": "E:\\知识图谱图的域迁移问题\\实验\\E35_补偿多种子复核\\twitch_es_to_twitch_de\\reduced_seed2\\checkpoint_0200.pt",
+      "checkpoint_sha256": "0c602e51868f92fe600aaf9182ccc18dcbc3f05216816d66971137de36d42566",
+      "epoch": 200,
+      "status": "reused",
+      "source_indices_sha256": "7da5187e731f9144a2623073be776e2007e2844dc0d33256d06383ffe856f895",
+      "weights_sha256": "afd17e6056f7efd927c3c2e9a68aa460b534cabf699f8d479e758f174c0964fc"
+    }
+  }
+}

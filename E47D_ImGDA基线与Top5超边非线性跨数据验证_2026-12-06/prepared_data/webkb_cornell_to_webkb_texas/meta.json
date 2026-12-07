@@ -1,0 +1,36 @@
+{
+  "task": "webkb_cornell_to_webkb_texas",
+  "source": "webkb_cornell",
+  "target": "webkb_texas",
+  "created_at": "2026-12-07T00:16:25.900384+08:00",
+  "target_labels_read": false,
+  "source_nodes": 167,
+  "target_nodes": 183,
+  "features": 1703,
+  "source_counts": [
+    38,
+    25,
+    14,
+    8,
+    82
+  ],
+  "source_full_counts": [
+    38,
+    30,
+    17,
+    16,
+    82
+  ],
+  "target_counts": [
+    33,
+    30,
+    18,
+    1,
+    101
+  ],
+  "source_indices_sha256": "50d4cc622fe0f7ad471ae42f7e3980e40dd0c8a4bcf5481258edc66a1796ece4",
+  "source_x_sha256": "4a4467bd42a201f479fdcd951c5b6a6a470d96d0be3fe7227ac0ba34221db7ee",
+  "target_x_sha256": "2a6070d8fc484c06e192f65548b0228e474883658db9891cbc92bd68d862bc48",
+  "source_edges_sha256": "a75cd3a9657ef0febf8134062d8858094306a430aa8e3607f435ac1dd80d8e5a",
+  "target_edges_sha256": "19e87aa755f9aeb7e12d540d826b4643cec9a2a9c5d99b7f18db69cc696f5b1c"
+}

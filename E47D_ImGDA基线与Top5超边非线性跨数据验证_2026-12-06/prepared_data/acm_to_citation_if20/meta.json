@@ -1,0 +1,36 @@
+{
+  "task": "acm_to_citation_if20",
+  "source": "acm",
+  "target": "citation",
+  "created_at": "2026-12-07T00:16:25.565043+08:00",
+  "target_labels_read": false,
+  "source_nodes": 4069,
+  "target_nodes": 8935,
+  "features": 6775,
+  "source_counts": [
+    491,
+    2198,
+    1039,
+    109,
+    232
+  ],
+  "source_full_counts": [
+    1802,
+    2326,
+    2095,
+    792,
+    1764
+  ],
+  "target_counts": [
+    2262,
+    2323,
+    2004,
+    690,
+    1656
+  ],
+  "source_indices_sha256": "cd814b624f36abf14c894be4c61dd013afd745cd34e486edd6c2b8950f005338",
+  "source_x_sha256": "95e50d1508f2e40564f937f00da43b112fa7be911ca83e4afee7c0c395891f38",
+  "target_x_sha256": "5758e813b4083fd065af56e56593dfadb09289d74b0a3ac97351b205c275ff22",
+  "source_edges_sha256": "bf6bc07c678dbf27022a90ced4b6a463b064b9940ae8659449d5fb784c0ab400",
+  "target_edges_sha256": "d6ee4e2f9585b1c218a184ba4053de2e21d246f4b295cddeea3d86be8387ec9b"
+}

@@ -1,0 +1,133 @@
+{
+  "completed_at": "2026-12-04T23:22:00.371036+08:00",
+  "target_labels_read": false,
+  "parent_run_sha256": "99ac268c0b68067e5660b3dd028619b1ee3f7a6fd35fb6a9cba288882e141644",
+  "parent_preparation_manifest_sha256": "a3e1b1863d20e9d9a97edfd43acc7b03ddc06e9de5b116bc5ed16cef97b0d0e7",
+  "parent_source_counts_sha256": "a1c690836ba347b26cf8385c872d1d2353b7f768a4fd9d55fa163af2fea957a5",
+  "plan_sha256": "e4ecbc6fa8e2ee962146c4e8cae3a7924bc00e505c80c53cd529f4ad2abc0a01",
+  "code_sha256": "31a56f56eb8f808db08f17bf467c66af973b9fe291cd29b78b35ea6a355d2f81",
+  "variants": [
+    "binary_node",
+    "binary_edge",
+    "random5_node",
+    "random5_edge"
+  ],
+  "units": {
+    "airport_usa_to_airport_europe_seed0": {
+      "parent_manifest_sha256": "8106271ce6908f305f63f71ec09789abc746c4be9e731a16ce1eb8ddb7ae9583",
+      "base_checkpoint_sha256": "5a3e9d761e0f9be0e3a3613ab87388f3f25c85cd485fabc910b6bd3728490340",
+      "source_indices_sha256": "f1e4e294f87d3aff49c7636b32d15b66b0b2ecdb0cc8915c4dbe7aaf6f587a53",
+      "source_support_sha256": "779aa03d1de69188e581c67f6b38dc8c75b006331d082a5dd0ddd102746a2027",
+      "source_calibration_sha256": "d75a6989938b04f3e241556cc722baace1b40fabc3ac10d8e1158a8d6fc6a250",
+      "files": {
+        "E47B_类条件构群与超边表示_2026-12-01\\prepared\\airport_usa_to_airport_europe\\seed0\\source_binary_B.npz": "340f15297b7490a7b04fd5cb6c8652984d115092bc67ca7068f53f49723b358d",
+        "E47B_类条件构群与超边表示_2026-12-01\\prepared\\airport_usa_to_airport_europe\\seed0\\source_random5_B.npz": "9428d71947c1f5c57952ec0ffa3d51582768f1148000f95858c62eb7784af2f5",
+        "E47B_类条件构群与超边表示_2026-12-01\\prepared\\airport_usa_to_airport_europe\\seed0\\target_binary_B.npz": "840e90f0b30ee996a1ba493bbf60ce1ed1e544579876d5b157810cbb81c43ce7",
+        "E47B_类条件构群与超边表示_2026-12-01\\prepared\\airport_usa_to_airport_europe\\seed0\\target_random5_B.npz": "c4beb3340982cbb6e59b62566e148681ee95a6fdeb076949e244504f5e9cb438"
+      }
+    },
+    "airport_usa_to_airport_europe_seed1": {
+      "parent_manifest_sha256": "81a2da618c0fe264f2d2aee8dc26df63e83c624946ba70bdfb66a73dbae2e7b7",
+      "base_checkpoint_sha256": "d13274f67328441bf02f08139ba2c402cc4a9ada849c49051e6e5f1fd58ad52a",
+      "source_indices_sha256": "f1e4e294f87d3aff49c7636b32d15b66b0b2ecdb0cc8915c4dbe7aaf6f587a53",
+      "source_support_sha256": "d6786587ddb8407a1617e231b2178d26277c6eec62688865b92e47eaaae11a70",
+      "source_calibration_sha256": "cc9ec8cd996258236380fc30563c89cdf9b781266c9b344aaf287b13f06e3cf4",
+      "files": {
+        "E47B_类条件构群与超边表示_2026-12-01\\prepared\\airport_usa_to_airport_europe\\seed1\\source_binary_B.npz": "340f15297b7490a7b04fd5cb6c8652984d115092bc67ca7068f53f49723b358d",
+        "E47B_类条件构群与超边表示_2026-12-01\\prepared\\airport_usa_to_airport_europe\\seed1\\source_random5_B.npz": "292a44b169b1da568084330525ab8efe3b6c0a2e4db3a72ca100b08e5656dfd7",
+        "E47B_类条件构群与超边表示_2026-12-01\\prepared\\airport_usa_to_airport_europe\\seed1\\target_binary_B.npz": "840e90f0b30ee996a1ba493bbf60ce1ed1e544579876d5b157810cbb81c43ce7",
+        "E47B_类条件构群与超边表示_2026-12-01\\prepared\\airport_usa_to_airport_europe\\seed1\\target_random5_B.npz": "6ff2b69f54bcc3a7e53c9cecde679a317feb92fb4f36e295b65b186d08c688b2"
+      }
+    },
+    "airport_usa_to_airport_europe_seed2": {
+      "parent_manifest_sha256": "927e5ac6e00333acd1c2d28c308cef0c08b8b32cbbd334a1ab8124b5c556f677",
+      "base_checkpoint_sha256": "a07715403c7795851f99e7bd8920dcb5852933f4bc07cc5f1a4df351414f4e2a",
+      "source_indices_sha256": "f1e4e294f87d3aff49c7636b32d15b66b0b2ecdb0cc8915c4dbe7aaf6f587a53",
+      "source_support_sha256": "c643457ed23f475145778d38413679be8f27a416b46ab98004d808adc65d92ab",
+      "source_calibration_sha256": "dd031a4a4b547d14c737aa2a27cab238c2a1d1b2ea24a703540bbe7201fa3253",
+      "files": {
+        "E47B_类条件构群与超边表示_2026-12-01\\prepared\\airport_usa_to_airport_europe\\seed2\\source_binary_B.npz": "340f15297b7490a7b04fd5cb6c8652984d115092bc67ca7068f53f49723b358d",
+        "E47B_类条件构群与超边表示_2026-12-01\\prepared\\airport_usa_to_airport_europe\\seed2\\source_random5_B.npz": "8bbba5b6167bd05eadbf280d9781ecd454b8b668e175f945a45cc08fc35c001d",
+        "E47B_类条件构群与超边表示_2026-12-01\\prepared\\airport_usa_to_airport_europe\\seed2\\target_binary_B.npz": "840e90f0b30ee996a1ba493bbf60ce1ed1e544579876d5b157810cbb81c43ce7",
+        "E47B_类条件构群与超边表示_2026-12-01\\prepared\\airport_usa_to_airport_europe\\seed2\\target_random5_B.npz": "359e00c8a6bb9b87be543e1407121a51ac5b5d3aa9ad55dc3ba6dec0efda101e"
+      }
+    },
+    "twitch_es_to_twitch_de_seed0": {
+      "parent_manifest_sha256": "ce5cdcffe74a62b9cb8f409546f6a9842416d0b7e5e5c1e1a25a3aafc84665bf",
+      "base_checkpoint_sha256": "c847b0bf7a93b69a684474042ebfadd6b93f8769786511c0354555b1f06fae08",
+      "source_indices_sha256": "7da5187e731f9144a2623073be776e2007e2844dc0d33256d06383ffe856f895",
+      "source_support_sha256": "48aba6734f7bfa8e383c709b33d5fd74aceffbf63bb9f63d4775ebba90676953",
+      "source_calibration_sha256": "0b97c80cfe402ee50cb9fd6d8d4afe282c455282b55126c2d7482ecd8719b925",
+      "files": {
+        "E47B_类条件构群与超边表示_2026-12-01\\prepared\\twitch_es_to_twitch_de\\seed0\\source_binary_B.npz": "9f01d5bdccec034b234ce7047d33b45cf1b9cf6605c39e407713277c8a50c64e",
+        "E47B_类条件构群与超边表示_2026-12-01\\prepared\\twitch_es_to_twitch_de\\seed0\\source_random5_B.npz": "2e00dcae126b87b9b06e3ab13faaf11cfefffcb83ca6e01a282c5ce58cc189c8",
+        "E47B_类条件构群与超边表示_2026-12-01\\prepared\\twitch_es_to_twitch_de\\seed0\\target_binary_B.npz": "1d450082c2989fcc736a12ae539c894ca303b83e677b56af71901f7db3f3a2e4",
+        "E47B_类条件构群与超边表示_2026-12-01\\prepared\\twitch_es_to_twitch_de\\seed0\\target_random5_B.npz": "866e4a370b57398471096fac68b139063e039f45187419c45bcf448420dc8bc7"
+      }
+    },
+    "twitch_es_to_twitch_de_seed1": {
+      "parent_manifest_sha256": "9add8610d4288153aa5b110c9849dd22aad64a1afd165b198126bcbd4496b011",
+      "base_checkpoint_sha256": "41fffd3a781f075de302687981b5822f9daf90e1ff5fbe3d1e9f51c53ba98a2f",
+      "source_indices_sha256": "7da5187e731f9144a2623073be776e2007e2844dc0d33256d06383ffe856f895",
+      "source_support_sha256": "a380a5d84307d13c782e2622f79d9b30bb0feb16e2faee226843a81ef3fafe70",
+      "source_calibration_sha256": "5b4398c0d85a25f984cab6c96766ca39324c913153a209f58b359625031aadec",
+      "files": {
+        "E47B_类条件构群与超边表示_2026-12-01\\prepared\\twitch_es_to_twitch_de\\seed1\\source_binary_B.npz": "9f01d5bdccec034b234ce7047d33b45cf1b9cf6605c39e407713277c8a50c64e",
+        "E47B_类条件构群与超边表示_2026-12-01\\prepared\\twitch_es_to_twitch_de\\seed1\\source_random5_B.npz": "6cc70964906a526bc3830631641a4b468ef86cb9892d7ec53bb0a0e028700595",
+        "E47B_类条件构群与超边表示_2026-12-01\\prepared\\twitch_es_to_twitch_de\\seed1\\target_binary_B.npz": "1d450082c2989fcc736a12ae539c894ca303b83e677b56af71901f7db3f3a2e4",
+        "E47B_类条件构群与超边表示_2026-12-01\\prepared\\twitch_es_to_twitch_de\\seed1\\target_random5_B.npz": "e43705135553fcfe9aa33f3f84f2c98d6cdf67b6d2eef06c9b2fdcb81de87634"
+      }
+    },
+    "twitch_es_to_twitch_de_seed2": {
+      "parent_manifest_sha256": "8ae7d2e419ce42cc076b936558663df1a72aba55daf3c5125f36ae3f81c0bd03",
+      "base_checkpoint_sha256": "0c602e51868f92fe600aaf9182ccc18dcbc3f05216816d66971137de36d42566",
+      "source_indices_sha256": "7da5187e731f9144a2623073be776e2007e2844dc0d33256d06383ffe856f895",
+      "source_support_sha256": "e43ce49a590a7ba660d6508e0890c2b72c5216769bea12ef3458a54a60209a91",
+      "source_calibration_sha256": "1ff05e4cdecfa3955bc21a4644e37ff638ccd37ebd78e46e3ab45add202367e4",
+      "files": {
+        "E47B_类条件构群与超边表示_2026-12-01\\prepared\\twitch_es_to_twitch_de\\seed2\\source_binary_B.npz": "9f01d5bdccec034b234ce7047d33b45cf1b9cf6605c39e407713277c8a50c64e",
+        "E47B_类条件构群与超边表示_2026-12-01\\prepared\\twitch_es_to_twitch_de\\seed2\\source_random5_B.npz": "e45d200042bb4fe0c6c1355b5913b774c0cfd412110c47deb27fa23bb5421e93",
+        "E47B_类条件构群与超边表示_2026-12-01\\prepared\\twitch_es_to_twitch_de\\seed2\\target_binary_B.npz": "1d450082c2989fcc736a12ae539c894ca303b83e677b56af71901f7db3f3a2e4",
+        "E47B_类条件构群与超边表示_2026-12-01\\prepared\\twitch_es_to_twitch_de\\seed2\\target_random5_B.npz": "d9ef09bb9a5aaddb58928ae72e20d93543df8dba4a92f3196fc71216bbf7e5b0"
+      }
+    }
+  },
+  "read_files": [
+    "E:\\知识图谱图的域迁移问题\\实验\\E47B_类条件构群与超边表示_2026-12-01\\preparation_manifest.json",
+    "E:\\知识图谱图的域迁移问题\\实验\\E47B_类条件构群与超边表示_2026-12-01\\prepared\\airport_usa_to_airport_europe\\seed0\\manifest.json",
+    "E:\\知识图谱图的域迁移问题\\实验\\E47B_类条件构群与超边表示_2026-12-01\\prepared\\airport_usa_to_airport_europe\\seed0\\source_binary_B.npz",
+    "E:\\知识图谱图的域迁移问题\\实验\\E47B_类条件构群与超边表示_2026-12-01\\prepared\\airport_usa_to_airport_europe\\seed0\\source_random5_B.npz",
+    "E:\\知识图谱图的域迁移问题\\实验\\E47B_类条件构群与超边表示_2026-12-01\\prepared\\airport_usa_to_airport_europe\\seed0\\target_binary_B.npz",
+    "E:\\知识图谱图的域迁移问题\\实验\\E47B_类条件构群与超边表示_2026-12-01\\prepared\\airport_usa_to_airport_europe\\seed0\\target_random5_B.npz",
+    "E:\\知识图谱图的域迁移问题\\实验\\E47B_类条件构群与超边表示_2026-12-01\\prepared\\airport_usa_to_airport_europe\\seed1\\manifest.json",
+    "E:\\知识图谱图的域迁移问题\\实验\\E47B_类条件构群与超边表示_2026-12-01\\prepared\\airport_usa_to_airport_europe\\seed1\\source_binary_B.npz",
+    "E:\\知识图谱图的域迁移问题\\实验\\E47B_类条件构群与超边表示_2026-12-01\\prepared\\airport_usa_to_airport_europe\\seed1\\source_random5_B.npz",
+    "E:\\知识图谱图的域迁移问题\\实验\\E47B_类条件构群与超边表示_2026-12-01\\prepared\\airport_usa_to_airport_europe\\seed1\\target_binary_B.npz",
+    "E:\\知识图谱图的域迁移问题\\实验\\E47B_类条件构群与超边表示_2026-12-01\\prepared\\airport_usa_to_airport_europe\\seed1\\target_random5_B.npz",
+    "E:\\知识图谱图的域迁移问题\\实验\\E47B_类条件构群与超边表示_2026-12-01\\prepared\\airport_usa_to_airport_europe\\seed2\\manifest.json",
+    "E:\\知识图谱图的域迁移问题\\实验\\E47B_类条件构群与超边表示_2026-12-01\\prepared\\airport_usa_to_airport_europe\\seed2\\source_binary_B.npz",
+    "E:\\知识图谱图的域迁移问题\\实验\\E47B_类条件构群与超边表示_2026-12-01\\prepared\\airport_usa_to_airport_europe\\seed2\\source_random5_B.npz",
+    "E:\\知识图谱图的域迁移问题\\实验\\E47B_类条件构群与超边表示_2026-12-01\\prepared\\airport_usa_to_airport_europe\\seed2\\target_binary_B.npz",
+    "E:\\知识图谱图的域迁移问题\\实验\\E47B_类条件构群与超边表示_2026-12-01\\prepared\\airport_usa_to_airport_europe\\seed2\\target_random5_B.npz",
+    "E:\\知识图谱图的域迁移问题\\实验\\E47B_类条件构群与超边表示_2026-12-01\\prepared\\twitch_es_to_twitch_de\\seed0\\manifest.json",
+    "E:\\知识图谱图的域迁移问题\\实验\\E47B_类条件构群与超边表示_2026-12-01\\prepared\\twitch_es_to_twitch_de\\seed0\\source_binary_B.npz",
+    "E:\\知识图谱图的域迁移问题\\实验\\E47B_类条件构群与超边表示_2026-12-01\\prepared\\twitch_es_to_twitch_de\\seed0\\source_random5_B.npz",
+    "E:\\知识图谱图的域迁移问题\\实验\\E47B_类条件构群与超边表示_2026-12-01\\prepared\\twitch_es_to_twitch_de\\seed0\\target_binary_B.npz",
+    "E:\\知识图谱图的域迁移问题\\实验\\E47B_类条件构群与超边表示_2026-12-01\\prepared\\twitch_es_to_twitch_de\\seed0\\target_random5_B.npz",
+    "E:\\知识图谱图的域迁移问题\\实验\\E47B_类条件构群与超边表示_2026-12-01\\prepared\\twitch_es_to_twitch_de\\seed1\\manifest.json",
+    "E:\\知识图谱图的域迁移问题\\实验\\E47B_类条件构群与超边表示_2026-12-01\\prepared\\twitch_es_to_twitch_de\\seed1\\source_binary_B.npz",
+    "E:\\知识图谱图的域迁移问题\\实验\\E47B_类条件构群与超边表示_2026-12-01\\prepared\\twitch_es_to_twitch_de\\seed1\\source_random5_B.npz",
+    "E:\\知识图谱图的域迁移问题\\实验\\E47B_类条件构群与超边表示_2026-12-01\\prepared\\twitch_es_to_twitch_de\\seed1\\target_binary_B.npz",
+    "E:\\知识图谱图的域迁移问题\\实验\\E47B_类条件构群与超边表示_2026-12-01\\prepared\\twitch_es_to_twitch_de\\seed1\\target_random5_B.npz",
+    "E:\\知识图谱图的域迁移问题\\实验\\E47B_类条件构群与超边表示_2026-12-01\\prepared\\twitch_es_to_twitch_de\\seed2\\manifest.json",
+    "E:\\知识图谱图的域迁移问题\\实验\\E47B_类条件构群与超边表示_2026-12-01\\prepared\\twitch_es_to_twitch_de\\seed2\\source_binary_B.npz",
+    "E:\\知识图谱图的域迁移问题\\实验\\E47B_类条件构群与超边表示_2026-12-01\\prepared\\twitch_es_to_twitch_de\\seed2\\source_random5_B.npz",
+    "E:\\知识图谱图的域迁移问题\\实验\\E47B_类条件构群与超边表示_2026-12-01\\prepared\\twitch_es_to_twitch_de\\seed2\\target_binary_B.npz",
+    "E:\\知识图谱图的域迁移问题\\实验\\E47B_类条件构群与超边表示_2026-12-01\\prepared\\twitch_es_to_twitch_de\\seed2\\target_random5_B.npz",
+    "E:\\知识图谱图的域迁移问题\\实验\\E47B_类条件构群与超边表示_2026-12-01\\run.py",
+    "E:\\知识图谱图的域迁移问题\\实验\\E47B_类条件构群与超边表示_2026-12-01\\source_counts.json",
+    "E:\\知识图谱图的域迁移问题\\实验\\E47C_超边算子归因补齐_2026-12-04\\run.py",
+    "E:\\知识图谱图的域迁移问题\\实验\\E47C_超边算子归因补齐_2026-12-04\\实验方案.md"
+  ],
+  "blocked_reads": []
+}

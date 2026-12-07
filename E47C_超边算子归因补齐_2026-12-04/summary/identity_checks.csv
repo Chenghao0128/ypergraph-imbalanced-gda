@@ -1,0 +1,7 @@
+﻿task,seed,source_indices_equal,base_parameters_equal,extra_initialization_equal,anchors_equal
+airport_usa_to_airport_europe,0,True,True,True,True
+airport_usa_to_airport_europe,1,True,True,True,True
+airport_usa_to_airport_europe,2,True,True,True,True
+twitch_es_to_twitch_de,0,True,True,True,True
+twitch_es_to_twitch_de,1,True,True,True,True
+twitch_es_to_twitch_de,2,True,True,True,True

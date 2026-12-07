@@ -1,0 +1,2686 @@
+{
+  "status": "complete",
+  "completed_at": "2026-12-07T11:21:46.193016+08:00",
+  "tasks": 4,
+  "seeds": 3,
+  "variants": 6,
+  "runs": 72,
+  "epochs_per_run": 50,
+  "all_probabilities_finite_and_normalized": true,
+  "manual_sklearn_metrics_agree": true,
+  "all_checkpoints_replayed": true,
+  "target_truth_used_for_selection": false,
+  "training_manifest_sha256": "6979f19e0272d059201d88984dd766a628310b860e3501754718b4dcc7ba246f",
+  "single_task_validity": {
+    "acm_to_citation_if20": {
+      "task": "acm_to_citation_if20",
+      "cond1_above_baseline": false,
+      "cond2_above_random5": true,
+      "cond3_two_of_three_pos": false,
+      "cond4_no_new_collapse": true,
+      "cond5_worst_class_not_worse": false,
+      "valid": false
+    },
+    "airport_europe_to_airport_usa": {
+      "task": "airport_europe_to_airport_usa",
+      "cond1_above_baseline": true,
+      "cond2_above_random5": false,
+      "cond3_two_of_three_pos": true,
+      "cond4_no_new_collapse": false,
+      "cond5_worst_class_not_worse": true,
+      "valid": false
+    },
+    "webkb_cornell_to_webkb_texas": {
+      "task": "webkb_cornell_to_webkb_texas",
+      "cond1_above_baseline": true,
+      "cond2_above_random5": true,
+      "cond3_two_of_three_pos": true,
+      "cond4_no_new_collapse": true,
+      "cond5_worst_class_not_worse": true,
+      "valid": true
+    },
+    "twitch_es_to_twitch_de": {
+      "task": "twitch_es_to_twitch_de",
+      "cond1_above_baseline": false,
+      "cond2_above_random5": false,
+      "cond3_two_of_three_pos": false,
+      "cond4_no_new_collapse": false,
+      "cond5_worst_class_not_worse": false,
+      "valid": false
+    }
+  },
+  "valid_task_count": 1,
+  "cross_data_universal": false,
+  "stage2_read_target_truth_after_seal": true,
+  "code_sha256": "3615cd61cef8277c1d5737bcccaa0e0bb2ce9ae0ad89402ba04c843bd82b34b7",
+  "checks": [
+    {
+      "task": "acm_to_citation_if20",
+      "seed": 0,
+      "variant": "baseline",
+      "softmax_max_sum_error": 2.384185791015625e-07,
+      "manual_sklearn_match": true,
+      "checkpoint_replay_max_error": 0.0,
+      "confusion_matrix": [
+        [
+          1431,
+          688,
+          123,
+          0,
+          20
+        ],
+        [
+          45,
+          2046,
+          213,
+          0,
+          19
+        ],
+        [
+          11,
+          546,
+          1441,
+          0,
+          6
+        ],
+        [
+          24,
+          311,
+          218,
+          7,
+          130
+        ],
+        [
+          68,
+          230,
+          173,
+          4,
+          1181
+        ]
+      ],
+      "checkpoint_sha256": "7469e34451ac97d52c0ac381b0199c9a756e8dab90f582886293b40acef7c64e"
+    },
+    {
+      "task": "acm_to_citation_if20",
+      "seed": 0,
+      "variant": "binary_edge",
+      "softmax_max_sum_error": 2.384185791015625e-07,
+      "manual_sklearn_match": true,
+      "checkpoint_replay_max_error": 0.0,
+      "confusion_matrix": [
+        [
+          937,
+          1103,
+          201,
+          0,
+          21
+        ],
+        [
+          46,
+          2047,
+          222,
+          0,
+          8
+        ],
+        [
+          27,
+          973,
+          999,
+          0,
+          5
+        ],
+        [
+          31,
+          425,
+          185,
+          3,
+          46
+        ],
+        [
+          65,
+          703,
+          287,
+          0,
+          601
+        ]
+      ],
+      "checkpoint_sha256": "fb37946a2dc5b499916e533bbc224eed91b23495bb0bd7dc20c8a9d5063e4e35"
+    },
+    {
+      "task": "acm_to_citation_if20",
+      "seed": 0,
+      "variant": "random5_edge",
+      "softmax_max_sum_error": 2.384185791015625e-07,
+      "manual_sklearn_match": true,
+      "checkpoint_replay_max_error": 0.0,
+      "confusion_matrix": [
+        [
+          679,
+          1468,
+          41,
+          1,
+          73
+        ],
+        [
+          16,
+          2269,
+          29,
+          0,
+          9
+        ],
+        [
+          10,
+          1585,
+          392,
+          1,
+          16
+        ],
+        [
+          9,
+          608,
+          16,
+          0,
+          57
+        ],
+        [
+          25,
+          1171,
+          32,
+          0,
+          428
+        ]
+      ],
+      "checkpoint_sha256": "dc7c25fa3d828ef9754d3b7bd1b2b3ef17330e75c060fc92c45f8c610ee8879b"
+    },
+    {
+      "task": "acm_to_citation_if20",
+      "seed": 0,
+      "variant": "top5_linear",
+      "softmax_max_sum_error": 2.384185791015625e-07,
+      "manual_sklearn_match": true,
+      "checkpoint_replay_max_error": 0.0,
+      "confusion_matrix": [
+        [
+          1271,
+          729,
+          56,
+          2,
+          204
+        ],
+        [
+          95,
+          2005,
+          107,
+          0,
+          116
+        ],
+        [
+          64,
+          1123,
+          727,
+          0,
+          90
+        ],
+        [
+          50,
+          366,
+          49,
+          2,
+          223
+        ],
+        [
+          60,
+          439,
+          56,
+          0,
+          1101
+        ]
+      ],
+      "checkpoint_sha256": "ee508287efd1c8f1c687e5f3703baf8f955cb2d5f3c070a6666a278d818e23ec"
+    },
+    {
+      "task": "acm_to_citation_if20",
+      "seed": 0,
+      "variant": "top5_node",
+      "softmax_max_sum_error": 2.384185791015625e-07,
+      "manual_sklearn_match": true,
+      "checkpoint_replay_max_error": 0.0,
+      "confusion_matrix": [
+        [
+          1263,
+          826,
+          89,
+          0,
+          84
+        ],
+        [
+          93,
+          2050,
+          128,
+          0,
+          52
+        ],
+        [
+          53,
+          1118,
+          794,
+          0,
+          39
+        ],
+        [
+          59,
+          429,
+          88,
+          2,
+          112
+        ],
+        [
+          79,
+          562,
+          110,
+          0,
+          905
+        ]
+      ],
+      "checkpoint_sha256": "52409b92433c236b6522afb86224a539e105d27545b1593a351f0f1924aa92b3"
+    },
+    {
+      "task": "acm_to_citation_if20",
+      "seed": 0,
+      "variant": "top5_edge",
+      "softmax_max_sum_error": 2.384185791015625e-07,
+      "manual_sklearn_match": true,
+      "checkpoint_replay_max_error": 0.0,
+      "confusion_matrix": [
+        [
+          1627,
+          340,
+          66,
+          2,
+          227
+        ],
+        [
+          341,
+          1548,
+          181,
+          0,
+          253
+        ],
+        [
+          202,
+          673,
+          938,
+          1,
+          190
+        ],
+        [
+          130,
+          201,
+          73,
+          4,
+          282
+        ],
+        [
+          140,
+          227,
+          62,
+          0,
+          1227
+        ]
+      ],
+      "checkpoint_sha256": "3fbc932c029f1b7c2691300ba32b6f5cba33a55ef8d0d50c1217eb2e747f37c3"
+    },
+    {
+      "task": "acm_to_citation_if20",
+      "seed": 1,
+      "variant": "baseline",
+      "softmax_max_sum_error": 2.384185791015625e-07,
+      "manual_sklearn_match": true,
+      "checkpoint_replay_max_error": 0.0,
+      "confusion_matrix": [
+        [
+          1611,
+          537,
+          92,
+          2,
+          20
+        ],
+        [
+          61,
+          1962,
+          265,
+          6,
+          29
+        ],
+        [
+          16,
+          398,
+          1576,
+          4,
+          10
+        ],
+        [
+          33,
+          315,
+          184,
+          31,
+          127
+        ],
+        [
+          82,
+          228,
+          183,
+          13,
+          1150
+        ]
+      ],
+      "checkpoint_sha256": "8cdf88274c81ffdcf711be4aaa517920670933e5bb7ea33270c63902d6d5f9d7"
+    },
+    {
+      "task": "acm_to_citation_if20",
+      "seed": 1,
+      "variant": "binary_edge",
+      "softmax_max_sum_error": 2.384185791015625e-07,
+      "manual_sklearn_match": true,
+      "checkpoint_replay_max_error": 0.0,
+      "confusion_matrix": [
+        [
+          786,
+          1259,
+          203,
+          0,
+          14
+        ],
+        [
+          47,
+          2047,
+          226,
+          0,
+          3
+        ],
+        [
+          20,
+          989,
+          990,
+          0,
+          5
+        ],
+        [
+          25,
+          447,
+          185,
+          3,
+          30
+        ],
+        [
+          76,
+          797,
+          299,
+          2,
+          482
+        ]
+      ],
+      "checkpoint_sha256": "1b44b24b8228abdbe2e881871b1b966d07615e0b16974e39226697d6f55eb238"
+    },
+    {
+      "task": "acm_to_citation_if20",
+      "seed": 1,
+      "variant": "random5_edge",
+      "softmax_max_sum_error": 2.384185791015625e-07,
+      "manual_sklearn_match": true,
+      "checkpoint_replay_max_error": 0.0,
+      "confusion_matrix": [
+        [
+          1000,
+          1118,
+          46,
+          1,
+          97
+        ],
+        [
+          80,
+          2138,
+          62,
+          0,
+          43
+        ],
+        [
+          40,
+          1375,
+          539,
+          0,
+          50
+        ],
+        [
+          31,
+          556,
+          34,
+          0,
+          69
+        ],
+        [
+          80,
+          977,
+          53,
+          0,
+          546
+        ]
+      ],
+      "checkpoint_sha256": "b58da627d75e1401cc52529ec7ba84f8e78d274f3da309b3be13cebbe6d49fbe"
+    },
+    {
+      "task": "acm_to_citation_if20",
+      "seed": 1,
+      "variant": "top5_linear",
+      "softmax_max_sum_error": 2.384185791015625e-07,
+      "manual_sklearn_match": true,
+      "checkpoint_replay_max_error": 0.0,
+      "confusion_matrix": [
+        [
+          978,
+          1196,
+          58,
+          1,
+          29
+        ],
+        [
+          51,
+          2194,
+          68,
+          0,
+          10
+        ],
+        [
+          19,
+          1389,
+          586,
+          0,
+          10
+        ],
+        [
+          35,
+          557,
+          51,
+          2,
+          45
+        ],
+        [
+          56,
+          914,
+          65,
+          0,
+          621
+        ]
+      ],
+      "checkpoint_sha256": "eb46a423e6e929bef1a36368d30597b27c56f5934d8f17f186659f2f0056670f"
+    },
+    {
+      "task": "acm_to_citation_if20",
+      "seed": 1,
+      "variant": "top5_node",
+      "softmax_max_sum_error": 2.384185791015625e-07,
+      "manual_sklearn_match": true,
+      "checkpoint_replay_max_error": 0.0,
+      "confusion_matrix": [
+        [
+          1163,
+          949,
+          83,
+          2,
+          65
+        ],
+        [
+          84,
+          2091,
+          109,
+          0,
+          39
+        ],
+        [
+          46,
+          1204,
+          731,
+          0,
+          23
+        ],
+        [
+          44,
+          483,
+          68,
+          3,
+          92
+        ],
+        [
+          76,
+          658,
+          92,
+          0,
+          830
+        ]
+      ],
+      "checkpoint_sha256": "f01e83970a3314a8d5fbbc8434def821fc0156b15b3bf3fbd18a7950735d5c04"
+    },
+    {
+      "task": "acm_to_citation_if20",
+      "seed": 1,
+      "variant": "top5_edge",
+      "softmax_max_sum_error": 2.384185791015625e-07,
+      "manual_sklearn_match": true,
+      "checkpoint_replay_max_error": 0.0,
+      "confusion_matrix": [
+        [
+          1187,
+          932,
+          77,
+          2,
+          64
+        ],
+        [
+          91,
+          2090,
+          103,
+          0,
+          39
+        ],
+        [
+          49,
+          1211,
+          721,
+          0,
+          23
+        ],
+        [
+          45,
+          482,
+          67,
+          7,
+          89
+        ],
+        [
+          79,
+          669,
+          89,
+          0,
+          819
+        ]
+      ],
+      "checkpoint_sha256": "58a1fa6e62d209d7799fd846a539b121fd015ad229c0bbb3ca6c48d1a39b6b10"
+    },
+    {
+      "task": "acm_to_citation_if20",
+      "seed": 2,
+      "variant": "baseline",
+      "softmax_max_sum_error": 2.980232238769531e-07,
+      "manual_sklearn_match": true,
+      "checkpoint_replay_max_error": 0.0,
+      "confusion_matrix": [
+        [
+          1442,
+          534,
+          266,
+          0,
+          20
+        ],
+        [
+          57,
+          1900,
+          338,
+          5,
+          23
+        ],
+        [
+          11,
+          305,
+          1678,
+          0,
+          10
+        ],
+        [
+          15,
+          196,
+          328,
+          23,
+          128
+        ],
+        [
+          62,
+          202,
+          235,
+          13,
+          1144
+        ]
+      ],
+      "checkpoint_sha256": "058dee2f68b0a85c729062da5403953744d62252876519512dd56c7747bfb63a"
+    },
+    {
+      "task": "acm_to_citation_if20",
+      "seed": 2,
+      "variant": "binary_edge",
+      "softmax_max_sum_error": 2.384185791015625e-07,
+      "manual_sklearn_match": true,
+      "checkpoint_replay_max_error": 0.0,
+      "confusion_matrix": [
+        [
+          733,
+          1304,
+          212,
+          0,
+          13
+        ],
+        [
+          33,
+          2073,
+          210,
+          0,
+          7
+        ],
+        [
+          12,
+          1051,
+          939,
+          0,
+          2
+        ],
+        [
+          15,
+          463,
+          175,
+          3,
+          34
+        ],
+        [
+          54,
+          854,
+          284,
+          2,
+          462
+        ]
+      ],
+      "checkpoint_sha256": "0adfd55e826da3f53f2c47fa4e5d0ab482c60398b45700de6fc7a42a08aeba76"
+    },
+    {
+      "task": "acm_to_citation_if20",
+      "seed": 2,
+      "variant": "random5_edge",
+      "softmax_max_sum_error": 2.384185791015625e-07,
+      "manual_sklearn_match": true,
+      "checkpoint_replay_max_error": 0.0,
+      "confusion_matrix": [
+        [
+          790,
+          1265,
+          112,
+          0,
+          95
+        ],
+        [
+          17,
+          2189,
+          95,
+          0,
+          22
+        ],
+        [
+          11,
+          1337,
+          637,
+          0,
+          19
+        ],
+        [
+          13,
+          557,
+          71,
+          1,
+          48
+        ],
+        [
+          28,
+          1064,
+          111,
+          0,
+          453
+        ]
+      ],
+      "checkpoint_sha256": "3aa75d58d167e50fd9522ba4177b9431e04b7649cfbdbf423749fd5696868faa"
+    },
+    {
+      "task": "acm_to_citation_if20",
+      "seed": 2,
+      "variant": "top5_linear",
+      "softmax_max_sum_error": 2.384185791015625e-07,
+      "manual_sklearn_match": true,
+      "checkpoint_replay_max_error": 0.0,
+      "confusion_matrix": [
+        [
+          980,
+          1167,
+          74,
+          0,
+          41
+        ],
+        [
+          42,
+          2194,
+          69,
+          0,
+          18
+        ],
+        [
+          29,
+          1372,
+          592,
+          0,
+          11
+        ],
+        [
+          23,
+          546,
+          62,
+          4,
+          55
+        ],
+        [
+          59,
+          853,
+          73,
+          0,
+          671
+        ]
+      ],
+      "checkpoint_sha256": "1a971ca19a943d021a0e7b85cf8cc4d6437322a344774bfdc23236403eba712f"
+    },
+    {
+      "task": "acm_to_citation_if20",
+      "seed": 2,
+      "variant": "top5_node",
+      "softmax_max_sum_error": 2.384185791015625e-07,
+      "manual_sklearn_match": true,
+      "checkpoint_replay_max_error": 0.0,
+      "confusion_matrix": [
+        [
+          929,
+          1195,
+          104,
+          0,
+          34
+        ],
+        [
+          39,
+          2178,
+          89,
+          0,
+          17
+        ],
+        [
+          25,
+          1316,
+          654,
+          0,
+          9
+        ],
+        [
+          21,
+          539,
+          79,
+          1,
+          50
+        ],
+        [
+          58,
+          873,
+          104,
+          0,
+          621
+        ]
+      ],
+      "checkpoint_sha256": "8a55c88fe95a868f5791f239a91b87ce73a27514ee3545bfde8a5cdc1e401a6c"
+    },
+    {
+      "task": "acm_to_citation_if20",
+      "seed": 2,
+      "variant": "top5_edge",
+      "softmax_max_sum_error": 2.384185791015625e-07,
+      "manual_sklearn_match": true,
+      "checkpoint_replay_max_error": 0.0,
+      "confusion_matrix": [
+        [
+          1099,
+          965,
+          127,
+          0,
+          71
+        ],
+        [
+          65,
+          2088,
+          136,
+          0,
+          34
+        ],
+        [
+          34,
+          1122,
+          829,
+          0,
+          19
+        ],
+        [
+          27,
+          475,
+          103,
+          3,
+          82
+        ],
+        [
+          65,
+          691,
+          132,
+          0,
+          768
+        ]
+      ],
+      "checkpoint_sha256": "cd0cc0f16d21e3d8bc80e06395eb68ab7b33cda9c915095d2599c2570613a035"
+    },
+    {
+      "task": "airport_europe_to_airport_usa",
+      "seed": 0,
+      "variant": "baseline",
+      "softmax_max_sum_error": 1.1920928955078125e-07,
+      "manual_sklearn_match": true,
+      "checkpoint_replay_max_error": 0.0,
+      "confusion_matrix": [
+        [
+          1,
+          0,
+          0,
+          296
+        ],
+        [
+          4,
+          0,
+          0,
+          293
+        ],
+        [
+          3,
+          0,
+          0,
+          294
+        ],
+        [
+          10,
+          0,
+          0,
+          289
+        ]
+      ],
+      "checkpoint_sha256": "bea603baa6c414d32bf87a1aaac375d72bb3f4be9c6e421b46e5e7a421810b27"
+    },
+    {
+      "task": "airport_europe_to_airport_usa",
+      "seed": 0,
+      "variant": "binary_edge",
+      "softmax_max_sum_error": 1.7881393432617188e-07,
+      "manual_sklearn_match": true,
+      "checkpoint_replay_max_error": 0.0,
+      "confusion_matrix": [
+        [
+          10,
+          15,
+          10,
+          262
+        ],
+        [
+          0,
+          3,
+          10,
+          284
+        ],
+        [
+          0,
+          0,
+          3,
+          294
+        ],
+        [
+          0,
+          1,
+          0,
+          298
+        ]
+      ],
+      "checkpoint_sha256": "b9f111b5bd72a95c6dfc232eeba7e125d7b00b4f224ca0755cb43d11847089f5"
+    },
+    {
+      "task": "airport_europe_to_airport_usa",
+      "seed": 0,
+      "variant": "random5_edge",
+      "softmax_max_sum_error": 1.1920928955078125e-07,
+      "manual_sklearn_match": true,
+      "checkpoint_replay_max_error": 0.0,
+      "confusion_matrix": [
+        [
+          9,
+          14,
+          7,
+          267
+        ],
+        [
+          0,
+          5,
+          5,
+          287
+        ],
+        [
+          0,
+          0,
+          2,
+          295
+        ],
+        [
+          0,
+          1,
+          0,
+          298
+        ]
+      ],
+      "checkpoint_sha256": "0c8b333441e0deacefafeaa06b5d9a8536040adec949290d59563bc1011144ba"
+    },
+    {
+      "task": "airport_europe_to_airport_usa",
+      "seed": 0,
+      "variant": "top5_linear",
+      "softmax_max_sum_error": 1.7881393432617188e-07,
+      "manual_sklearn_match": true,
+      "checkpoint_replay_max_error": 0.0,
+      "confusion_matrix": [
+        [
+          3,
+          16,
+          15,
+          263
+        ],
+        [
+          0,
+          5,
+          11,
+          281
+        ],
+        [
+          0,
+          0,
+          3,
+          294
+        ],
+        [
+          0,
+          1,
+          0,
+          298
+        ]
+      ],
+      "checkpoint_sha256": "bff7d380eb978bc9274a430da4677e7a2c4a4abfd2e7c3f3125eeb0437e122d5"
+    },
+    {
+      "task": "airport_europe_to_airport_usa",
+      "seed": 0,
+      "variant": "top5_node",
+      "softmax_max_sum_error": 1.1920928955078125e-07,
+      "manual_sklearn_match": true,
+      "checkpoint_replay_max_error": 0.0,
+      "confusion_matrix": [
+        [
+          5,
+          16,
+          15,
+          261
+        ],
+        [
+          0,
+          6,
+          11,
+          280
+        ],
+        [
+          0,
+          0,
+          3,
+          294
+        ],
+        [
+          0,
+          1,
+          0,
+          298
+        ]
+      ],
+      "checkpoint_sha256": "40a2c22950be713842c880ee3f45ef0ef0a362a6336ac8f609c048d50ba66436"
+    },
+    {
+      "task": "airport_europe_to_airport_usa",
+      "seed": 0,
+      "variant": "top5_edge",
+      "softmax_max_sum_error": 2.384185791015625e-07,
+      "manual_sklearn_match": true,
+      "checkpoint_replay_max_error": 0.0,
+      "confusion_matrix": [
+        [
+          8,
+          16,
+          15,
+          258
+        ],
+        [
+          0,
+          6,
+          11,
+          280
+        ],
+        [
+          0,
+          0,
+          3,
+          294
+        ],
+        [
+          0,
+          1,
+          0,
+          298
+        ]
+      ],
+      "checkpoint_sha256": "6c3b50eead6f3838f12c684dd5d713bd3cb52573faeed52bfe2062a0a2ea0ed2"
+    },
+    {
+      "task": "airport_europe_to_airport_usa",
+      "seed": 1,
+      "variant": "baseline",
+      "softmax_max_sum_error": 1.1920928955078125e-07,
+      "manual_sklearn_match": true,
+      "checkpoint_replay_max_error": 0.0,
+      "confusion_matrix": [
+        [
+          1,
+          0,
+          0,
+          296
+        ],
+        [
+          4,
+          0,
+          0,
+          293
+        ],
+        [
+          2,
+          0,
+          0,
+          295
+        ],
+        [
+          10,
+          0,
+          0,
+          289
+        ]
+      ],
+      "checkpoint_sha256": "8637a3fb8b47de62e00a45632982c1be34787b13e9a1c442a00598ecee83ab07"
+    },
+    {
+      "task": "airport_europe_to_airport_usa",
+      "seed": 1,
+      "variant": "binary_edge",
+      "softmax_max_sum_error": 1.1920928955078125e-07,
+      "manual_sklearn_match": true,
+      "checkpoint_replay_max_error": 0.0,
+      "confusion_matrix": [
+        [
+          9,
+          16,
+          9,
+          263
+        ],
+        [
+          0,
+          4,
+          10,
+          283
+        ],
+        [
+          0,
+          0,
+          3,
+          294
+        ],
+        [
+          0,
+          1,
+          0,
+          298
+        ]
+      ],
+      "checkpoint_sha256": "d36e99b5654ded600e66313dea5b6abc8d7b6e76c2b1b7a2782038e10b2d9f4c"
+    },
+    {
+      "task": "airport_europe_to_airport_usa",
+      "seed": 1,
+      "variant": "random5_edge",
+      "softmax_max_sum_error": 1.1920928955078125e-07,
+      "manual_sklearn_match": true,
+      "checkpoint_replay_max_error": 0.0,
+      "confusion_matrix": [
+        [
+          12,
+          15,
+          5,
+          265
+        ],
+        [
+          0,
+          4,
+          7,
+          286
+        ],
+        [
+          0,
+          0,
+          1,
+          296
+        ],
+        [
+          0,
+          1,
+          0,
+          298
+        ]
+      ],
+      "checkpoint_sha256": "5b76b68b266cfd7b16d18cac9b8423fb4ea2c1984cb0a71a93349bbf7a7247f1"
+    },
+    {
+      "task": "airport_europe_to_airport_usa",
+      "seed": 1,
+      "variant": "top5_linear",
+      "softmax_max_sum_error": 1.1920928955078125e-07,
+      "manual_sklearn_match": true,
+      "checkpoint_replay_max_error": 0.0,
+      "confusion_matrix": [
+        [
+          5,
+          18,
+          13,
+          261
+        ],
+        [
+          0,
+          5,
+          11,
+          281
+        ],
+        [
+          0,
+          0,
+          3,
+          294
+        ],
+        [
+          0,
+          1,
+          0,
+          298
+        ]
+      ],
+      "checkpoint_sha256": "6322990c61070bcd02ad2e2caba10a2ebf97bce548abfb4e64d53740be26cc74"
+    },
+    {
+      "task": "airport_europe_to_airport_usa",
+      "seed": 1,
+      "variant": "top5_node",
+      "softmax_max_sum_error": 1.1920928955078125e-07,
+      "manual_sklearn_match": true,
+      "checkpoint_replay_max_error": 0.0,
+      "confusion_matrix": [
+        [
+          5,
+          18,
+          12,
+          262
+        ],
+        [
+          0,
+          5,
+          11,
+          281
+        ],
+        [
+          0,
+          0,
+          3,
+          294
+        ],
+        [
+          0,
+          1,
+          0,
+          298
+        ]
+      ],
+      "checkpoint_sha256": "5bd033c1e6cbf7cd36e6a41649a81d6f3bf4b97dfe69f6063466a1fb53909676"
+    },
+    {
+      "task": "airport_europe_to_airport_usa",
+      "seed": 1,
+      "variant": "top5_edge",
+      "softmax_max_sum_error": 1.1920928955078125e-07,
+      "manual_sklearn_match": true,
+      "checkpoint_replay_max_error": 0.0,
+      "confusion_matrix": [
+        [
+          9,
+          17,
+          12,
+          259
+        ],
+        [
+          0,
+          5,
+          11,
+          281
+        ],
+        [
+          0,
+          0,
+          3,
+          294
+        ],
+        [
+          0,
+          1,
+          0,
+          298
+        ]
+      ],
+      "checkpoint_sha256": "660359fb4fd4902652a6c0a9af090ba3faeae58d1b5b54e4fecce1eb325ca181"
+    },
+    {
+      "task": "airport_europe_to_airport_usa",
+      "seed": 2,
+      "variant": "baseline",
+      "softmax_max_sum_error": 1.1920928955078125e-07,
+      "manual_sklearn_match": true,
+      "checkpoint_replay_max_error": 0.0,
+      "confusion_matrix": [
+        [
+          1,
+          0,
+          0,
+          296
+        ],
+        [
+          4,
+          0,
+          0,
+          293
+        ],
+        [
+          3,
+          0,
+          0,
+          294
+        ],
+        [
+          10,
+          0,
+          0,
+          289
+        ]
+      ],
+      "checkpoint_sha256": "e8b9c727d09c963e8808476a3741163e5a7f2ee995259a00426a39d628c2cb91"
+    },
+    {
+      "task": "airport_europe_to_airport_usa",
+      "seed": 2,
+      "variant": "binary_edge",
+      "softmax_max_sum_error": 1.7881393432617188e-07,
+      "manual_sklearn_match": true,
+      "checkpoint_replay_max_error": 0.0,
+      "confusion_matrix": [
+        [
+          9,
+          12,
+          8,
+          268
+        ],
+        [
+          0,
+          2,
+          8,
+          287
+        ],
+        [
+          0,
+          0,
+          3,
+          294
+        ],
+        [
+          0,
+          1,
+          0,
+          298
+        ]
+      ],
+      "checkpoint_sha256": "dc43ec8bb05c7931998c796f826e2151e0a85bdfac2bf85811c3de6941594716"
+    },
+    {
+      "task": "airport_europe_to_airport_usa",
+      "seed": 2,
+      "variant": "random5_edge",
+      "softmax_max_sum_error": 1.1920928955078125e-07,
+      "manual_sklearn_match": true,
+      "checkpoint_replay_max_error": 0.0,
+      "confusion_matrix": [
+        [
+          9,
+          18,
+          4,
+          266
+        ],
+        [
+          0,
+          6,
+          2,
+          289
+        ],
+        [
+          0,
+          0,
+          3,
+          294
+        ],
+        [
+          0,
+          1,
+          0,
+          298
+        ]
+      ],
+      "checkpoint_sha256": "daefd896f8b321ae6d6922621edc084f097db434dee46f021fa77be24955b99c"
+    },
+    {
+      "task": "airport_europe_to_airport_usa",
+      "seed": 2,
+      "variant": "top5_linear",
+      "softmax_max_sum_error": 1.1920928955078125e-07,
+      "manual_sklearn_match": true,
+      "checkpoint_replay_max_error": 0.0,
+      "confusion_matrix": [
+        [
+          3,
+          15,
+          15,
+          264
+        ],
+        [
+          0,
+          5,
+          11,
+          281
+        ],
+        [
+          0,
+          0,
+          3,
+          294
+        ],
+        [
+          0,
+          1,
+          0,
+          298
+        ]
+      ],
+      "checkpoint_sha256": "539398ad85684d5d0edae4e574d710c970d88844db74586576ce14af7d97be11"
+    },
+    {
+      "task": "airport_europe_to_airport_usa",
+      "seed": 2,
+      "variant": "top5_node",
+      "softmax_max_sum_error": 1.1920928955078125e-07,
+      "manual_sklearn_match": true,
+      "checkpoint_replay_max_error": 0.0,
+      "confusion_matrix": [
+        [
+          4,
+          15,
+          15,
+          263
+        ],
+        [
+          0,
+          5,
+          11,
+          281
+        ],
+        [
+          0,
+          0,
+          3,
+          294
+        ],
+        [
+          0,
+          1,
+          0,
+          298
+        ]
+      ],
+      "checkpoint_sha256": "7117ec42ff68e1a8adb9c996e052bd5c42854ec48db9020b0bb9c56729d2482e"
+    },
+    {
+      "task": "airport_europe_to_airport_usa",
+      "seed": 2,
+      "variant": "top5_edge",
+      "softmax_max_sum_error": 1.1920928955078125e-07,
+      "manual_sklearn_match": true,
+      "checkpoint_replay_max_error": 0.0,
+      "confusion_matrix": [
+        [
+          6,
+          13,
+          12,
+          266
+        ],
+        [
+          0,
+          4,
+          11,
+          282
+        ],
+        [
+          0,
+          0,
+          3,
+          294
+        ],
+        [
+          0,
+          1,
+          0,
+          298
+        ]
+      ],
+      "checkpoint_sha256": "29d55089d9fe6db8e4aeffad566335f17e4e99f82638d9c02db4dc84a664f91d"
+    },
+    {
+      "task": "webkb_cornell_to_webkb_texas",
+      "seed": 0,
+      "variant": "baseline",
+      "softmax_max_sum_error": 2.384185791015625e-07,
+      "manual_sklearn_match": true,
+      "checkpoint_replay_max_error": 0.0,
+      "confusion_matrix": [
+        [
+          15,
+          5,
+          0,
+          0,
+          13
+        ],
+        [
+          6,
+          6,
+          0,
+          0,
+          18
+        ],
+        [
+          4,
+          3,
+          0,
+          0,
+          11
+        ],
+        [
+          1,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          11,
+          6,
+          0,
+          0,
+          84
+        ]
+      ],
+      "checkpoint_sha256": "c15ef4956cb8dd0b86e6776abeba91d86a110620220f118c3309e1398bdf0a0d"
+    },
+    {
+      "task": "webkb_cornell_to_webkb_texas",
+      "seed": 0,
+      "variant": "binary_edge",
+      "softmax_max_sum_error": 1.7881393432617188e-07,
+      "manual_sklearn_match": true,
+      "checkpoint_replay_max_error": 0.0,
+      "confusion_matrix": [
+        [
+          9,
+          5,
+          0,
+          0,
+          19
+        ],
+        [
+          4,
+          7,
+          0,
+          0,
+          19
+        ],
+        [
+          0,
+          1,
+          0,
+          0,
+          17
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          1
+        ],
+        [
+          4,
+          2,
+          0,
+          0,
+          95
+        ]
+      ],
+      "checkpoint_sha256": "694ca3217a536f14dd65a2534fd394513257a032868d78503eca97964fe208bf"
+    },
+    {
+      "task": "webkb_cornell_to_webkb_texas",
+      "seed": 0,
+      "variant": "random5_edge",
+      "softmax_max_sum_error": 1.1920928955078125e-07,
+      "manual_sklearn_match": true,
+      "checkpoint_replay_max_error": 0.0,
+      "confusion_matrix": [
+        [
+          2,
+          4,
+          0,
+          0,
+          27
+        ],
+        [
+          0,
+          13,
+          0,
+          0,
+          17
+        ],
+        [
+          0,
+          3,
+          0,
+          0,
+          15
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          1
+        ],
+        [
+          0,
+          4,
+          0,
+          0,
+          97
+        ]
+      ],
+      "checkpoint_sha256": "92a890c9e3e606e6e612839050ee3e396ec112535988dbac12100915370d197d"
+    },
+    {
+      "task": "webkb_cornell_to_webkb_texas",
+      "seed": 0,
+      "variant": "top5_linear",
+      "softmax_max_sum_error": 1.1920928955078125e-07,
+      "manual_sklearn_match": true,
+      "checkpoint_replay_max_error": 0.0,
+      "confusion_matrix": [
+        [
+          15,
+          4,
+          0,
+          0,
+          14
+        ],
+        [
+          0,
+          1,
+          0,
+          0,
+          29
+        ],
+        [
+          2,
+          1,
+          0,
+          0,
+          15
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          1
+        ],
+        [
+          2,
+          0,
+          0,
+          0,
+          99
+        ]
+      ],
+      "checkpoint_sha256": "86280114698cd7774962566f8df20a6b01d97a585fc7977bfb52b0e0ab98789a"
+    },
+    {
+      "task": "webkb_cornell_to_webkb_texas",
+      "seed": 0,
+      "variant": "top5_node",
+      "softmax_max_sum_error": 1.1920928955078125e-07,
+      "manual_sklearn_match": true,
+      "checkpoint_replay_max_error": 0.0,
+      "confusion_matrix": [
+        [
+          14,
+          3,
+          0,
+          0,
+          16
+        ],
+        [
+          0,
+          1,
+          0,
+          0,
+          29
+        ],
+        [
+          1,
+          0,
+          0,
+          0,
+          17
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          1
+        ],
+        [
+          2,
+          0,
+          0,
+          0,
+          99
+        ]
+      ],
+      "checkpoint_sha256": "45d188fc644e603002ab4928a3711068ab658b96c35416c6b1abe59fd24d2a5c"
+    },
+    {
+      "task": "webkb_cornell_to_webkb_texas",
+      "seed": 0,
+      "variant": "top5_edge",
+      "softmax_max_sum_error": 1.1920928955078125e-07,
+      "manual_sklearn_match": true,
+      "checkpoint_replay_max_error": 0.0,
+      "confusion_matrix": [
+        [
+          15,
+          4,
+          0,
+          0,
+          14
+        ],
+        [
+          0,
+          1,
+          0,
+          0,
+          29
+        ],
+        [
+          2,
+          1,
+          0,
+          0,
+          15
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          1
+        ],
+        [
+          3,
+          0,
+          0,
+          0,
+          98
+        ]
+      ],
+      "checkpoint_sha256": "45441955c0a1fa567b47d09cbd896bb139ea7c419f832605b12e87e3ac8cc510"
+    },
+    {
+      "task": "webkb_cornell_to_webkb_texas",
+      "seed": 1,
+      "variant": "baseline",
+      "softmax_max_sum_error": 1.1920928955078125e-07,
+      "manual_sklearn_match": true,
+      "checkpoint_replay_max_error": 0.0,
+      "confusion_matrix": [
+        [
+          12,
+          5,
+          0,
+          0,
+          16
+        ],
+        [
+          4,
+          2,
+          0,
+          0,
+          24
+        ],
+        [
+          3,
+          0,
+          0,
+          0,
+          15
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          1
+        ],
+        [
+          8,
+          3,
+          0,
+          0,
+          90
+        ]
+      ],
+      "checkpoint_sha256": "e7166cc42356d5244a954a3383fc544b645d391a394a62f0c5faa7114d6e81f4"
+    },
+    {
+      "task": "webkb_cornell_to_webkb_texas",
+      "seed": 1,
+      "variant": "binary_edge",
+      "softmax_max_sum_error": 1.1920928955078125e-07,
+      "manual_sklearn_match": true,
+      "checkpoint_replay_max_error": 0.0,
+      "confusion_matrix": [
+        [
+          10,
+          7,
+          0,
+          0,
+          16
+        ],
+        [
+          4,
+          8,
+          0,
+          0,
+          18
+        ],
+        [
+          0,
+          2,
+          0,
+          0,
+          16
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          1
+        ],
+        [
+          5,
+          4,
+          0,
+          0,
+          92
+        ]
+      ],
+      "checkpoint_sha256": "7ef6e4d1aca6fe4f5ae7cb4b9776ea2334f8db7031bd67139ef0acf8c65877b0"
+    },
+    {
+      "task": "webkb_cornell_to_webkb_texas",
+      "seed": 1,
+      "variant": "random5_edge",
+      "softmax_max_sum_error": 1.1920928955078125e-07,
+      "manual_sklearn_match": true,
+      "checkpoint_replay_max_error": 0.0,
+      "confusion_matrix": [
+        [
+          0,
+          2,
+          0,
+          0,
+          31
+        ],
+        [
+          0,
+          1,
+          0,
+          0,
+          29
+        ],
+        [
+          0,
+          1,
+          0,
+          0,
+          17
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          1
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          101
+        ]
+      ],
+      "checkpoint_sha256": "8dccbc5605367f016f10a65bc66ccec946566270f1cfa51295cca7918da98774"
+    },
+    {
+      "task": "webkb_cornell_to_webkb_texas",
+      "seed": 1,
+      "variant": "top5_linear",
+      "softmax_max_sum_error": 1.1920928955078125e-07,
+      "manual_sklearn_match": true,
+      "checkpoint_replay_max_error": 0.0,
+      "confusion_matrix": [
+        [
+          14,
+          1,
+          0,
+          0,
+          18
+        ],
+        [
+          0,
+          1,
+          0,
+          0,
+          29
+        ],
+        [
+          1,
+          0,
+          0,
+          0,
+          17
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          1
+        ],
+        [
+          1,
+          0,
+          0,
+          0,
+          100
+        ]
+      ],
+      "checkpoint_sha256": "abdea57a282a25f4714d81c0ceb7c39c4e4cebdf956c15592c8b04d21e35c0dd"
+    },
+    {
+      "task": "webkb_cornell_to_webkb_texas",
+      "seed": 1,
+      "variant": "top5_node",
+      "softmax_max_sum_error": 1.1920928955078125e-07,
+      "manual_sklearn_match": true,
+      "checkpoint_replay_max_error": 0.0,
+      "confusion_matrix": [
+        [
+          14,
+          1,
+          0,
+          0,
+          18
+        ],
+        [
+          0,
+          1,
+          0,
+          0,
+          29
+        ],
+        [
+          1,
+          0,
+          0,
+          0,
+          17
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          1
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          101
+        ]
+      ],
+      "checkpoint_sha256": "e2fb9cbe3834996e9f308dc63346676a847b0aedccc78aa65fa895a69fe11da6"
+    },
+    {
+      "task": "webkb_cornell_to_webkb_texas",
+      "seed": 1,
+      "variant": "top5_edge",
+      "softmax_max_sum_error": 2.384185791015625e-07,
+      "manual_sklearn_match": true,
+      "checkpoint_replay_max_error": 0.0,
+      "confusion_matrix": [
+        [
+          14,
+          1,
+          0,
+          0,
+          18
+        ],
+        [
+          0,
+          1,
+          0,
+          0,
+          29
+        ],
+        [
+          1,
+          0,
+          0,
+          0,
+          17
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          1
+        ],
+        [
+          1,
+          0,
+          0,
+          0,
+          100
+        ]
+      ],
+      "checkpoint_sha256": "e05ae70e0f5698a16c614066772342eef2f1cc6ac003059e49f0f5ba15995d8e"
+    },
+    {
+      "task": "webkb_cornell_to_webkb_texas",
+      "seed": 2,
+      "variant": "baseline",
+      "softmax_max_sum_error": 1.7881393432617188e-07,
+      "manual_sklearn_match": true,
+      "checkpoint_replay_max_error": 0.0,
+      "confusion_matrix": [
+        [
+          12,
+          4,
+          0,
+          0,
+          17
+        ],
+        [
+          5,
+          2,
+          0,
+          0,
+          23
+        ],
+        [
+          3,
+          1,
+          0,
+          0,
+          14
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          1
+        ],
+        [
+          8,
+          5,
+          0,
+          0,
+          88
+        ]
+      ],
+      "checkpoint_sha256": "13f251cc73f2feccc58fddbf56737bbb38d83220c73f626a15d7105562347af4"
+    },
+    {
+      "task": "webkb_cornell_to_webkb_texas",
+      "seed": 2,
+      "variant": "binary_edge",
+      "softmax_max_sum_error": 1.7881393432617188e-07,
+      "manual_sklearn_match": true,
+      "checkpoint_replay_max_error": 0.0,
+      "confusion_matrix": [
+        [
+          9,
+          5,
+          0,
+          0,
+          19
+        ],
+        [
+          4,
+          7,
+          0,
+          0,
+          19
+        ],
+        [
+          0,
+          1,
+          0,
+          0,
+          17
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          1
+        ],
+        [
+          3,
+          2,
+          0,
+          0,
+          96
+        ]
+      ],
+      "checkpoint_sha256": "06a7f220bbdf06eba972b270298bdfcad26c2eaf2ff91b7896e97c6fa169faa2"
+    },
+    {
+      "task": "webkb_cornell_to_webkb_texas",
+      "seed": 2,
+      "variant": "random5_edge",
+      "softmax_max_sum_error": 1.1920928955078125e-07,
+      "manual_sklearn_match": true,
+      "checkpoint_replay_max_error": 0.0,
+      "confusion_matrix": [
+        [
+          10,
+          2,
+          0,
+          0,
+          21
+        ],
+        [
+          2,
+          4,
+          0,
+          0,
+          24
+        ],
+        [
+          0,
+          1,
+          0,
+          0,
+          17
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          1
+        ],
+        [
+          5,
+          1,
+          0,
+          0,
+          95
+        ]
+      ],
+      "checkpoint_sha256": "47c65ec76b20832f7171864e64ebd5593534e63753b5d4f83e574745a47644c3"
+    },
+    {
+      "task": "webkb_cornell_to_webkb_texas",
+      "seed": 2,
+      "variant": "top5_linear",
+      "softmax_max_sum_error": 2.384185791015625e-07,
+      "manual_sklearn_match": true,
+      "checkpoint_replay_max_error": 0.0,
+      "confusion_matrix": [
+        [
+          16,
+          0,
+          0,
+          0,
+          17
+        ],
+        [
+          0,
+          2,
+          0,
+          0,
+          28
+        ],
+        [
+          2,
+          1,
+          0,
+          0,
+          15
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          1
+        ],
+        [
+          2,
+          0,
+          0,
+          0,
+          99
+        ]
+      ],
+      "checkpoint_sha256": "45afa4a176ba991e1b792239a2b31d02302c25ba13693eec93c4328c571b895c"
+    },
+    {
+      "task": "webkb_cornell_to_webkb_texas",
+      "seed": 2,
+      "variant": "top5_node",
+      "softmax_max_sum_error": 1.1920928955078125e-07,
+      "manual_sklearn_match": true,
+      "checkpoint_replay_max_error": 0.0,
+      "confusion_matrix": [
+        [
+          15,
+          1,
+          0,
+          0,
+          17
+        ],
+        [
+          0,
+          2,
+          0,
+          0,
+          28
+        ],
+        [
+          1,
+          1,
+          0,
+          0,
+          16
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          1
+        ],
+        [
+          2,
+          0,
+          0,
+          0,
+          99
+        ]
+      ],
+      "checkpoint_sha256": "10b6ccb4ec3ad05985e412d873544b174f16a379480e9e95e8eb4bf8c604c09f"
+    },
+    {
+      "task": "webkb_cornell_to_webkb_texas",
+      "seed": 2,
+      "variant": "top5_edge",
+      "softmax_max_sum_error": 1.1920928955078125e-07,
+      "manual_sklearn_match": true,
+      "checkpoint_replay_max_error": 0.0,
+      "confusion_matrix": [
+        [
+          16,
+          0,
+          0,
+          0,
+          17
+        ],
+        [
+          0,
+          1,
+          0,
+          0,
+          29
+        ],
+        [
+          1,
+          1,
+          0,
+          0,
+          16
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          1
+        ],
+        [
+          2,
+          0,
+          0,
+          0,
+          99
+        ]
+      ],
+      "checkpoint_sha256": "c236dd0dc723567237db2dab539bcd3dacd86c184a9bac237d7d20ae765c7a28"
+    },
+    {
+      "task": "twitch_es_to_twitch_de",
+      "seed": 0,
+      "variant": "baseline",
+      "softmax_max_sum_error": 1.1920928955078125e-07,
+      "manual_sklearn_match": true,
+      "checkpoint_replay_max_error": 0.0,
+      "confusion_matrix": [
+        [
+          2980,
+          776
+        ],
+        [
+          3389,
+          2353
+        ]
+      ],
+      "checkpoint_sha256": "feefac639b0369dae39d122c561e0387ad5d6692dd061a5f207e926ee5dab611"
+    },
+    {
+      "task": "twitch_es_to_twitch_de",
+      "seed": 0,
+      "variant": "binary_edge",
+      "softmax_max_sum_error": 1.1920928955078125e-07,
+      "manual_sklearn_match": true,
+      "checkpoint_replay_max_error": 0.0,
+      "confusion_matrix": [
+        [
+          3754,
+          2
+        ],
+        [
+          5718,
+          24
+        ]
+      ],
+      "checkpoint_sha256": "5f63c69f7773a2ab80aad35d2d8853d4388d7344ba3205668ff6409ddeb10596"
+    },
+    {
+      "task": "twitch_es_to_twitch_de",
+      "seed": 0,
+      "variant": "random5_edge",
+      "softmax_max_sum_error": 1.1920928955078125e-07,
+      "manual_sklearn_match": true,
+      "checkpoint_replay_max_error": 0.0,
+      "confusion_matrix": [
+        [
+          3750,
+          6
+        ],
+        [
+          5677,
+          65
+        ]
+      ],
+      "checkpoint_sha256": "a5ab1fadcd04af58e163ce3468177c5711fb5c9f81e23ca2e812f9bf06c2a0f1"
+    },
+    {
+      "task": "twitch_es_to_twitch_de",
+      "seed": 0,
+      "variant": "top5_linear",
+      "softmax_max_sum_error": 1.1920928955078125e-07,
+      "manual_sklearn_match": true,
+      "checkpoint_replay_max_error": 0.0,
+      "confusion_matrix": [
+        [
+          3683,
+          73
+        ],
+        [
+          5203,
+          539
+        ]
+      ],
+      "checkpoint_sha256": "1907c88390cb02f5d2f26cc8494b2a5331c9a386354a960c0c5a762e0ea2c817"
+    },
+    {
+      "task": "twitch_es_to_twitch_de",
+      "seed": 0,
+      "variant": "top5_node",
+      "softmax_max_sum_error": 1.1920928955078125e-07,
+      "manual_sklearn_match": true,
+      "checkpoint_replay_max_error": 0.0,
+      "confusion_matrix": [
+        [
+          3753,
+          3
+        ],
+        [
+          5698,
+          44
+        ]
+      ],
+      "checkpoint_sha256": "b3fe7eaea448c4d533bde99f01e6cd6a702fa40e3e55ba68893834c483099d64"
+    },
+    {
+      "task": "twitch_es_to_twitch_de",
+      "seed": 0,
+      "variant": "top5_edge",
+      "softmax_max_sum_error": 1.1920928955078125e-07,
+      "manual_sklearn_match": true,
+      "checkpoint_replay_max_error": 0.0,
+      "confusion_matrix": [
+        [
+          3754,
+          2
+        ],
+        [
+          5714,
+          28
+        ]
+      ],
+      "checkpoint_sha256": "4ceadcab9458272efe55d96d2b6628b489e22dabe602392bdc0567fd23635476"
+    },
+    {
+      "task": "twitch_es_to_twitch_de",
+      "seed": 1,
+      "variant": "baseline",
+      "softmax_max_sum_error": 1.1920928955078125e-07,
+      "manual_sklearn_match": true,
+      "checkpoint_replay_max_error": 0.0,
+      "confusion_matrix": [
+        [
+          2596,
+          1160
+        ],
+        [
+          2826,
+          2916
+        ]
+      ],
+      "checkpoint_sha256": "e1c50227ff123d995d11ce43164caa70ecbc15c6398ec8ce2f15de0e56aa7c94"
+    },
+    {
+      "task": "twitch_es_to_twitch_de",
+      "seed": 1,
+      "variant": "binary_edge",
+      "softmax_max_sum_error": 1.1920928955078125e-07,
+      "manual_sklearn_match": true,
+      "checkpoint_replay_max_error": 0.0,
+      "confusion_matrix": [
+        [
+          3744,
+          12
+        ],
+        [
+          5610,
+          132
+        ]
+      ],
+      "checkpoint_sha256": "96c865c388044a98c30c39ce03159b4e54106abca29f85254fad58e3f6d7192c"
+    },
+    {
+      "task": "twitch_es_to_twitch_de",
+      "seed": 1,
+      "variant": "random5_edge",
+      "softmax_max_sum_error": 1.1920928955078125e-07,
+      "manual_sklearn_match": true,
+      "checkpoint_replay_max_error": 0.0,
+      "confusion_matrix": [
+        [
+          3726,
+          30
+        ],
+        [
+          5464,
+          278
+        ]
+      ],
+      "checkpoint_sha256": "35a804161791289620a65fa058d35234f58564aeb637874f2773fef2858af6b9"
+    },
+    {
+      "task": "twitch_es_to_twitch_de",
+      "seed": 1,
+      "variant": "top5_linear",
+      "softmax_max_sum_error": 1.1920928955078125e-07,
+      "manual_sklearn_match": true,
+      "checkpoint_replay_max_error": 0.0,
+      "confusion_matrix": [
+        [
+          3692,
+          64
+        ],
+        [
+          5240,
+          502
+        ]
+      ],
+      "checkpoint_sha256": "f33b34bb73c6fd78f7dfed27caba3811d9bcb7ec8c5648f196eb3da26d7c1558"
+    },
+    {
+      "task": "twitch_es_to_twitch_de",
+      "seed": 1,
+      "variant": "top5_node",
+      "softmax_max_sum_error": 1.1920928955078125e-07,
+      "manual_sklearn_match": true,
+      "checkpoint_replay_max_error": 0.0,
+      "confusion_matrix": [
+        [
+          3751,
+          5
+        ],
+        [
+          5640,
+          102
+        ]
+      ],
+      "checkpoint_sha256": "55dee46c14f55a9ad6038f57b0e51e7ee284954febfd8d7fd9a0e2850d68b53f"
+    },
+    {
+      "task": "twitch_es_to_twitch_de",
+      "seed": 1,
+      "variant": "top5_edge",
+      "softmax_max_sum_error": 1.1920928955078125e-07,
+      "manual_sklearn_match": true,
+      "checkpoint_replay_max_error": 0.0,
+      "confusion_matrix": [
+        [
+          3741,
+          15
+        ],
+        [
+          5544,
+          198
+        ]
+      ],
+      "checkpoint_sha256": "415368f4f0fad5c7810799001a2a9aa9eb0692152c9a6ecc7d470963059ab508"
+    },
+    {
+      "task": "twitch_es_to_twitch_de",
+      "seed": 2,
+      "variant": "baseline",
+      "softmax_max_sum_error": 1.1920928955078125e-07,
+      "manual_sklearn_match": true,
+      "checkpoint_replay_max_error": 0.0,
+      "confusion_matrix": [
+        [
+          2919,
+          837
+        ],
+        [
+          3309,
+          2433
+        ]
+      ],
+      "checkpoint_sha256": "03a3b651958e15ca1280f95c258c4f3972b38b9a90f4298f2a02ee3e48174c25"
+    },
+    {
+      "task": "twitch_es_to_twitch_de",
+      "seed": 2,
+      "variant": "binary_edge",
+      "softmax_max_sum_error": 1.1920928955078125e-07,
+      "manual_sklearn_match": true,
+      "checkpoint_replay_max_error": 0.0,
+      "confusion_matrix": [
+        [
+          3740,
+          16
+        ],
+        [
+          5574,
+          168
+        ]
+      ],
+      "checkpoint_sha256": "2556516f8fe3b6fa5a546bfc5c7edd9dfcbb0bd9cede994880144b6d503a1aa9"
+    },
+    {
+      "task": "twitch_es_to_twitch_de",
+      "seed": 2,
+      "variant": "random5_edge",
+      "softmax_max_sum_error": 1.1920928955078125e-07,
+      "manual_sklearn_match": true,
+      "checkpoint_replay_max_error": 0.0,
+      "confusion_matrix": [
+        [
+          3720,
+          36
+        ],
+        [
+          5409,
+          333
+        ]
+      ],
+      "checkpoint_sha256": "92a3602cbfb912bb7a5f237b1dd44cfed051dbb59dcde2ca07695ae8824ced7e"
+    },
+    {
+      "task": "twitch_es_to_twitch_de",
+      "seed": 2,
+      "variant": "top5_linear",
+      "softmax_max_sum_error": 1.1920928955078125e-07,
+      "manual_sklearn_match": true,
+      "checkpoint_replay_max_error": 0.0,
+      "confusion_matrix": [
+        [
+          3689,
+          67
+        ],
+        [
+          5227,
+          515
+        ]
+      ],
+      "checkpoint_sha256": "cb2a0478adda5311e219decff2e4ea16873ec08b756b0f13cba8225535e4fde2"
+    },
+    {
+      "task": "twitch_es_to_twitch_de",
+      "seed": 2,
+      "variant": "top5_node",
+      "softmax_max_sum_error": 1.1920928955078125e-07,
+      "manual_sklearn_match": true,
+      "checkpoint_replay_max_error": 0.0,
+      "confusion_matrix": [
+        [
+          3731,
+          25
+        ],
+        [
+          5473,
+          269
+        ]
+      ],
+      "checkpoint_sha256": "46965a082f753da191ad739602888f87d207696aa5aa12c7644898bb3732878e"
+    },
+    {
+      "task": "twitch_es_to_twitch_de",
+      "seed": 2,
+      "variant": "top5_edge",
+      "softmax_max_sum_error": 1.1920928955078125e-07,
+      "manual_sklearn_match": true,
+      "checkpoint_replay_max_error": 0.0,
+      "confusion_matrix": [
+        [
+          3740,
+          16
+        ],
+        [
+          5547,
+          195
+        ]
+      ],
+      "checkpoint_sha256": "3e4f929dbb5e7b8c717517eec707b2933735076a85ea4a5148c4c75fc08def3c"
+    }
+  ]
+}
